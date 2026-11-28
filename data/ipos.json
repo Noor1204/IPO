@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-11-28T15:04:18.819Z",
+ "generatedAt": "2026-11-28T15:29:06.047Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
-   "fetchedAt": "2026-11-28T14:58:30.495Z"
+   "fetchedAt": "2026-11-28T15:23:17.441Z"
   },
   {
    "name": "RHP documents via NSE (official): financials, KPI, peers, risks",
@@ -15,7 +15,7 @@
   },
   {
    "name": "ipowatch.in + investorgain.com: GMP (unofficial, rumour data)",
-   "fetchedAt": "2026-11-28T14:58:32.161Z"
+   "fetchedAt": "2026-11-28T15:23:19.087Z"
   },
   {
    "name": "Yahoo Finance: post-listing prices",
@@ -55,7 +55,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-11-28T14:58:32.148Z",
+   "subsAsOn": "2026-11-28T15:23:18.966Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -83,12 +83,34 @@
     }
    ],
    "anchor": true,
-   "gmp": null,
+   "gmp": {
+    "value": 5,
+    "min": 5,
+    "max": 5,
+    "sources": [
+     {
+      "source": "investorgain.com",
+      "gmp": 5,
+      "pct": 5.56,
+      "updated": "28-Nov 19:02",
+      "seenLow": 5,
+      "seenHigh": 5
+     }
+    ],
+    "rating": 2,
+    "updated": "28-Nov 19:02",
+    "history": [
+     {
+      "date": "2026-11-28",
+      "gmp": 5
+     }
+    ]
+   },
    "subHistory": [],
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-11-28T14:58:32.148Z",
+   "fetchedAt": "2026-11-28T15:23:18.966Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -275,13 +297,13 @@
       "source": "investorgain.com",
       "gmp": 20,
       "pct": 30.77,
-      "updated": "28-Nov 16:02",
+      "updated": "28-Nov 19:02",
       "seenLow": 20,
       "seenHigh": 24
      }
     ],
     "rating": 4,
-    "updated": "28-Nov 16:02",
+    "updated": "28-Nov 19:02",
     "history": [
      {
       "date": "2026-11-22",
@@ -385,7 +407,7 @@
     "total": null
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-11-28T14:58:30.495Z",
+   "subsAsOn": "2026-11-28T15:23:17.441Z",
    "subsAsOnSource": "fetched",
    "applyAs": [
     {
@@ -469,13 +491,13 @@
       "source": "investorgain.com",
       "gmp": 1.5,
       "pct": 1.35,
-      "updated": "28-Nov 16:02",
+      "updated": "28-Nov 19:02",
       "seenLow": 1.5,
       "seenHigh": 3
      }
     ],
     "rating": 1,
-    "updated": "28-Nov 16:02",
+    "updated": "28-Nov 19:02",
     "history": [
      {
       "date": "2026-11-27",
@@ -511,7 +533,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-11-28T14:58:30.495Z"
+   "fetchedAt": "2026-11-28T15:23:17.441Z"
   },
   {
    "symbol": "MATANGI",
@@ -698,13 +720,13 @@
       "source": "investorgain.com",
       "gmp": 30,
       "pct": 17.44,
-      "updated": "28-Nov 16:02",
+      "updated": "28-Nov 19:02",
       "seenLow": 21.5,
       "seenHigh": 31
      }
     ],
     "rating": 3,
-    "updated": "28-Nov 16:02",
+    "updated": "28-Nov 19:02",
     "history": [
      {
       "date": "2026-11-23",
@@ -1211,13 +1233,13 @@
       "source": "investorgain.com",
       "gmp": 24,
       "pct": 13.33,
-      "updated": "28-Nov 16:02",
+      "updated": "28-Nov 19:02",
       "seenLow": 18,
       "seenHigh": 24
      }
     ],
     "rating": 3,
-    "updated": "28-Nov 16:02",
+    "updated": "28-Nov 19:02",
     "history": [
      {
       "date": "2026-11-23",
@@ -1499,13 +1521,13 @@
       "source": "investorgain.com",
       "gmp": 3,
       "pct": 3.03,
-      "updated": "28-Nov 16:02",
+      "updated": "28-Nov 19:02",
       "seenLow": 3,
       "seenHigh": 4
      }
     ],
     "rating": 1,
-    "updated": "28-Nov 16:02",
+    "updated": "28-Nov 19:02",
     "history": [
      {
       "date": "2026-11-25",
@@ -1537,7 +1559,7 @@
      "total": 0.56
     },
     {
-     "at": "2026-11-28T15:04:18.796Z",
+     "at": "2026-11-28T15:29:06.020Z",
      "date": "2026-11-28",
      "qib": null,
      "bnii": null,
@@ -1891,13 +1913,13 @@
       "source": "investorgain.com",
       "gmp": 3.5,
       "pct": 1.83,
-      "updated": "28-Nov 16:02",
+      "updated": "28-Nov 19:02",
       "seenLow": 3.5,
       "seenHigh": 21
      }
     ],
     "rating": 1,
-    "updated": "28-Nov 16:02",
+    "updated": "28-Nov 19:02",
     "history": [
      {
       "date": "2026-11-19",
@@ -1963,7 +1985,7 @@
      "total": 1.4065478791008024
     },
     {
-     "at": "2026-11-28T15:04:18.795Z",
+     "at": "2026-11-28T15:29:06.019Z",
      "date": "2026-11-28",
      "qib": 1.0094490377266727,
      "bnii": 0.511652450841223,
@@ -2542,13 +2564,13 @@
       "source": "investorgain.com",
       "gmp": 1,
       "pct": 0.7,
-      "updated": "28-Nov 16:02",
+      "updated": "28-Nov 19:02",
       "seenLow": 1,
       "seenHigh": 25
      }
     ],
     "rating": 1,
-    "updated": "28-Nov 16:02",
+    "updated": "28-Nov 19:02",
     "history": [
      {
       "date": "2026-11-23",
@@ -30798,7 +30820,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-11-28T14:58:32.148Z",
+   "subsAsOn": "2026-11-28T15:23:18.966Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -30838,7 +30860,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-11-28T14:58:32.148Z",
+   "fetchedAt": "2026-11-28T15:23:18.966Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   }
  ],
