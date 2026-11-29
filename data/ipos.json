@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T18:24:02.080Z",
+ "generatedAt": "2026-11-29T18:47:33.223Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
@@ -11,11 +11,11 @@
   },
   {
    "name": "SEBI public issues (official): DRHP / RHP filings",
-   "fetchedAt": "2026-11-29T18:22:31.681Z"
+   "fetchedAt": "2026-11-29T18:46:47.032Z"
   },
   {
    "name": "ipowatch.in + investorgain.com: GMP (unofficial, rumour data)",
-   "fetchedAt": "2026-11-29T18:22:25.204Z"
+   "fetchedAt": "2026-11-29T18:46:41.135Z"
   },
   {
    "name": "Yahoo Finance: post-listing prices",
@@ -55,7 +55,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-11-29T18:22:25.183Z",
+   "subsAsOn": "2026-11-29T18:46:41.121Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -95,7 +95,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-11-29T18:22:25.183Z",
+   "fetchedAt": "2026-11-29T18:46:41.121Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -130,7 +130,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-11-29T18:22:25.183Z",
+   "subsAsOn": "2026-11-29T18:46:41.121Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -189,7 +189,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-11-29T18:22:25.183Z",
+   "fetchedAt": "2026-11-29T18:46:41.121Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -446,8 +446,307 @@
      "ok": true
     }
    ],
-   "fundamentals": null,
-   "verification": null,
+   "fundamentals": {
+    "company": "Monomark Engineering (India) Limited",
+    "basis": "Consolidated",
+    "about": "Monomark Engineering (India) Limited provides integrated engineering services including Industrial Operations and Maintenance (O&M), Metal Fabrication solutions, and Industrial Project Execution (EPC). The company operates across multiple industrial sectors such as metals, cement, ports, and OEMs in 7 Indian states, with an international subsidiary in the UAE. It supports operations with an owned fleet of 232 industrial vehicles and equipment and an in-house metal fabrication facility in Rajasthan.",
+    "sector": "Industrial Engineering & Maintenance Services",
+    "headquarters": "Chittorgarh, Rajasthan",
+    "founded_year": null,
+    "periods": [
+     "Mar-24",
+     "Mar-25",
+     "Mar-26"
+    ],
+    "financials": {
+     "total_assets": [
+      240.81,
+      293.52,
+      342.19
+     ],
+     "revenue": [
+      389.86,
+      475.03,
+      561.89
+     ],
+     "other_income": [
+      2.28,
+      2.26,
+      2.85
+     ],
+     "ebitda": [
+      31.89,
+      39.26,
+      48.74
+     ],
+     "pbt": [
+      20.62,
+      25.72,
+      35.3
+     ],
+     "pat": [
+      14.83,
+      18.21,
+      25.9
+     ],
+     "net_worth": [
+      60.11,
+      73.26,
+      116.74
+     ],
+     "reserves": [
+      51.1,
+      64.25,
+      47.7
+     ],
+     "borrowings": [
+      80.16,
+      84.77,
+      87.34
+     ],
+     "cash_and_bank": [
+      22.29,
+      11.62,
+      32.54
+     ],
+     "operating_cash_flow": [
+      15.23,
+      16.17,
+      8.14
+     ]
+    },
+    "kpi": {
+     "roce": [
+      20.05,
+      21.95,
+      21.47
+     ],
+     "ronw": [
+      24.67,
+      24.86,
+      22.19
+     ],
+     "roe": [
+      26.87,
+      27.31,
+      27.27
+     ],
+     "eps_basic": [
+      2.35,
+      2.89,
+      3.84
+     ],
+     "eps_diluted": [
+      2.35,
+      2.89,
+      3.84
+     ],
+     "pat_margin": [
+      3.8,
+      3.83,
+      4.61
+     ],
+     "ebitda_margin": [
+      8.18,
+      8.27,
+      8.67
+     ],
+     "debt_equity": null,
+     "current_ratio": null,
+     "nav_per_share": 16.91,
+     "pe_pre_ipo": null,
+     "pe_post_ipo": null,
+     "weighted_avg_eps": 3.27,
+     "other": [
+      {
+       "name": "Gross Profit Margin",
+       "unit": "%",
+       "values": [
+        14.49,
+        13.83,
+        14.05
+       ]
+      },
+      {
+       "name": "Net Fixed Asset Turnover",
+       "unit": "times",
+       "values": [
+        7.75,
+        9.08,
+        8.54
+       ]
+      },
+      {
+       "name": "Net Working Capital Days",
+       "unit": "days",
+       "values": [
+        21,
+        12,
+        42
+       ]
+      },
+      {
+       "name": "Percentage of Business from Repeat Clients",
+       "unit": "%",
+       "values": [
+        93.96,
+        93.41,
+        87.3
+       ]
+      }
+     ]
+    },
+    "peers": [
+     {
+      "name": "ANI Integrated Services Limited",
+      "revenue_cr": 254.23,
+      "face_value": 10,
+      "cmp": null,
+      "eps_basic": 5.17,
+      "eps_diluted": 5.17,
+      "nav": 71.41,
+      "pe": 5.99,
+      "ronw": 6.46
+     },
+     {
+      "name": "Thejo Engineering Limited",
+      "revenue_cr": 632.09,
+      "face_value": 10,
+      "cmp": null,
+      "eps_basic": 45.41,
+      "eps_diluted": 45.41,
+      "nav": 349.34,
+      "pe": 44.24,
+      "ronw": 12.89
+     },
+     {
+      "name": "Power Mech Projects Limited",
+      "revenue_cr": 6061.57,
+      "face_value": 10,
+      "cmp": null,
+      "eps_basic": 115.12,
+      "eps_diluted": 115.12,
+      "nav": 796.55,
+      "pe": 18.79,
+      "ronw": 16.35
+     },
+     {
+      "name": "Thermax Limited",
+      "revenue_cr": 10694.15,
+      "face_value": 2,
+      "cmp": null,
+      "eps_basic": 63.95,
+      "eps_diluted": 63.95,
+      "nav": 495.27,
+      "pe": 48.66,
+      "ronw": 12.91
+     }
+    ],
+    "issue": {
+     "price_low": null,
+     "price_high": null,
+     "total_issue_cr": null,
+     "fresh_issue_cr": null,
+     "ofs_cr": null,
+     "fresh_issue_shares": 27000000,
+     "ofs_shares": null,
+     "pre_issue_shares": 69041200,
+     "post_issue_shares": null,
+     "face_value": 10,
+     "objects": [
+      {
+       "purpose": "Funding the incremental working capital requirements of our Company",
+       "amount_cr": 120
+      },
+      {
+       "purpose": "General Corporate Purposes",
+       "amount_cr": null
+      }
+     ],
+     "reservation_pct": {
+      "anchor": null,
+      "qib": null,
+      "nii": null,
+      "retail": null,
+      "employee": null
+     }
+    },
+    "promoters": {
+     "names": [
+      "Narendra Chordia",
+      "Nitesh Chordia",
+      "Gaurav Chordia"
+     ],
+     "holding_pre_pct": null,
+     "holding_post_pct": null,
+     "background": "Founder Promoter Narendra Chordia has around 40 years of experience across industrial O&M, project execution, and metal fabrication."
+    },
+    "concentration": {
+     "top_customers_pct": 79.3,
+     "govt_share_pct": 1.94,
+     "note": "Single largest customer Hindustan Zinc Limited accounted for 35.35% of FY26 revenue, while the top 5 customers contributed 79.30%."
+    },
+    "order_book_cr": 1761.92,
+    "litigation_note": "Total contingent liabilities of ₹ 56.47 crore as of June 30, 2026, including ₹ 23.00 crore in recourse vendor financing and ₹ 30.01 crore in bank guarantees.",
+    "strengths": [
+     "Integrated engineering service capabilities spanning O&M, project execution, and metal fabrication.",
+     "Experienced promoters with around 40 years of domain expertise and technically qualified workforce.",
+     "Strong unexecuted order book of ₹ 1,761.92 crore providing clear long-term revenue visibility.",
+     "High customer retention with 87.30% of FY26 revenue derived from repeat clients.",
+     "Dedicated metal fabrication facility with 4,000 MT annual capacity and fleet of 232 owned equipment."
+    ],
+    "risks": [
+     {
+      "title": "Customer Concentration Risk",
+      "detail": "Derived 35.35% of FY26 revenue from Hindustan Zinc Limited and 79.30% from the top 5 customers, exposing operations to significant client loss risk.",
+      "severity": "high"
+     },
+     {
+      "title": "Industry Concentration",
+      "detail": "Derived 92.69% of FY26 revenue from metal (83.68%) and cement (9.01%) industries, leaving earnings vulnerable to cyclical sector downturns.",
+      "severity": "high"
+     },
+     {
+      "title": "Segment Dependency on O&M",
+      "detail": "O&M services accounted for 80.14% of FY26 revenue; failure to execute or secure O&M contracts could severely impact financial performance.",
+      "severity": "medium"
+     },
+     {
+      "title": "Substantial Contingent Liabilities",
+      "detail": "Contingent liabilities amounted to ₹ 56.47 crore as on June 30, 2026, representing 47.32% of total net worth.",
+      "severity": "medium"
+     },
+     {
+      "title": "Inventory Control at Client Sites",
+      "detail": "Consumables, stores, and spares form 80.82% of total inventory and are deployed at client sites where physical control is limited.",
+      "severity": "medium"
+     },
+     {
+      "title": "Significant Unbilled Revenue",
+      "detail": "Unbilled revenue represented 10.12% of FY26 revenue (and 43.21% in Q1 stub), subject to certification delays and collection risks.",
+      "severity": "medium"
+     },
+     {
+      "title": "Unfunded Gratuity Obligations",
+      "detail": "Unfunded and uninsured gratuity liability stood at ₹ 18.02 crore as of March 31, 2026, posing liquidity risks upon employee departures.",
+      "severity": "low"
+     },
+     {
+      "title": "First Quarter Seasonality",
+      "detail": "Revenue, EBITDA margin (5.41%), and operating cash flow are lower in Q1 due to planned customer annual maintenance cycles.",
+      "severity": "low"
+     }
+    ],
+    "source_doc": "RHP",
+    "notes": "Consolidated financial data extracted for FY24, FY25, and FY26. Stub period ended June 30, 2026 excluded from historical trend arrays. Issue price and related valuation multiples are omitted in the RHP."
+   },
+   "verification": {
+    "status": "warn",
+    "checked": 73,
+    "notFound": 1,
+    "issues": [],
+    "sourceDoc": "RHP"
+   },
    "fetchedAt": "2026-11-29T13:05:35.063Z"
   },
   {
@@ -1731,7 +2030,7 @@
      "total": 0.75
     },
     {
-     "at": "2026-11-29T18:24:02.038Z",
+     "at": "2026-11-29T18:47:33.160Z",
      "date": "2026-11-29",
      "qib": null,
      "bnii": null,
@@ -2171,7 +2470,7 @@
      "total": 1.474456867106204
     },
     {
-     "at": "2026-11-29T18:24:02.036Z",
+     "at": "2026-11-29T18:47:33.158Z",
      "date": "2026-11-29",
      "qib": 1.0096435767386924,
      "bnii": 0.5921673064816758,
