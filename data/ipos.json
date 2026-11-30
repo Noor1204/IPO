@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-11-30T16:11:35.229Z",
+ "generatedAt": "2026-11-30T16:36:55.947Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
-   "fetchedAt": "2026-11-30T16:09:10.551Z"
+   "fetchedAt": "2026-11-30T16:34:18.934Z"
   },
   {
    "name": "RHP documents via NSE (official): financials, KPI, peers, risks",
@@ -11,11 +11,11 @@
   },
   {
    "name": "SEBI public issues (official): DRHP / RHP filings",
-   "fetchedAt": "2026-11-30T16:09:20.059Z"
+   "fetchedAt": "2026-11-30T16:34:26.307Z"
   },
   {
    "name": "ipowatch.in + investorgain.com: GMP (unofficial, rumour data)",
-   "fetchedAt": "2026-11-30T16:09:12.527Z"
+   "fetchedAt": "2026-11-30T16:34:20.736Z"
   },
   {
    "name": "Yahoo Finance: post-listing prices",
@@ -55,7 +55,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-11-30T16:09:12.509Z",
+   "subsAsOn": "2026-11-30T16:34:20.719Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -91,25 +91,25 @@
    ],
    "anchor": true,
    "gmp": {
-    "value": 51,
-    "min": 51,
-    "max": 51,
+    "value": 49,
+    "min": 49,
+    "max": 49,
     "sources": [
      {
       "source": "investorgain.com",
-      "gmp": 51,
-      "pct": 10.78,
-      "updated": "30-Nov 20:37",
-      "seenLow": 51,
-      "seenHigh": 51
+      "gmp": 49,
+      "pct": 10.36,
+      "updated": "30-Nov 20:02",
+      "seenLow": 49,
+      "seenHigh": 49
      }
     ],
     "rating": 3,
-    "updated": "30-Nov 20:37",
+    "updated": "30-Nov 20:02",
     "history": [
      {
       "date": "2026-11-30",
-      "gmp": 51
+      "gmp": 49
      }
     ]
    },
@@ -117,7 +117,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-11-30T16:09:12.509Z",
+   "fetchedAt": "2026-11-30T16:34:20.719Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -152,7 +152,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-11-30T16:09:12.509Z",
+   "subsAsOn": "2026-11-30T16:34:20.719Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -180,35 +180,191 @@
     }
    ],
    "anchor": true,
+   "gmp": null,
+   "subHistory": [],
+   "listingPerf": null,
+   "checks": [],
+   "fundamentals": null,
+   "fetchedAt": "2026-11-30T16:34:20.719Z",
+   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
+  },
+  {
+   "symbol": "ENCUBE",
+   "name": "Encube Ethicals Limited",
+   "board": "Mainboard",
+   "status": "upcoming",
+   "open": "2026-12-03",
+   "close": "2026-12-07",
+   "timeline": {
+    "open": "2026-12-03",
+    "close": "2026-12-07",
+    "allotment": "2026-12-08",
+    "refund": "2026-12-09",
+    "demat": "2026-12-09",
+    "listing": "2026-12-10"
+   },
+   "allotment": "2026-12-08",
+   "listing": "2026-12-10",
+   "datesExpected": false,
+   "priceLow": 625,
+   "priceHigh": 657,
+   "lot": 22,
+   "faceValue": 1,
+   "issueShares": 45293341,
+   "issueSizeCr": 2975.77,
+   "issueType": "Book Building",
+   "maxRetailAmount": null,
+   "issueDetail": null,
+   "upiCutoff": null,
+   "bids": {
+    "qib": null,
+    "nii": null,
+    "bnii": null,
+    "snii": null,
+    "retail": null,
+    "employee": null,
+    "shareholders": null,
+    "other": null,
+    "total": null
+   },
+   "bidsSource": "NSE bid table",
+   "subsAsOn": "2026-11-30T16:34:17.938Z",
+   "subsAsOnSource": "fetched",
+   "applyAs": [
+    {
+     "category": "Regular",
+     "priceLow": 625,
+     "priceHigh": 657,
+     "maxAmount": null,
+     "minAmount": null,
+     "lot": 22,
+     "note": "Retail individual investors"
+    }
+   ],
+   "minInvestment": 14454,
+   "minInvestmentLots": 1,
+   "contacts": {
+    "company": null,
+    "registrar": {
+     "name": "MUFG Intime India Private Limited",
+     "address": "C-101, Embassy 247 L.B.S. Marg, Vikhroli West Mumbai 400 083 Maharashtra, India",
+     "phone": null,
+     "email": "encubeethicals.ipo@in.mpms.mufg.com",
+     "contactPerson": "encubeethicals.ipo@in.mpms.mufg.com",
+     "website": null
+    },
+    "source": "NSE issue info"
+   },
+   "anchorSummary": null,
+   "bidSplit": null,
+   "nseInfo": {
+    "tickSize": null,
+    "discount": null,
+    "faceValue": "Rs. 1 per Equity Share",
+    "bidLot": null,
+    "maxBidQib": null,
+    "maxBidNib": null,
+    "marketTimings": null,
+    "upiSubCategories": null,
+    "categories": null,
+    "remark": null
+   },
+   "anchorInvestors": null,
+   "demand": null,
+   "registrar": {
+    "name": "MUFG Intime India Private Limited",
+    "address": "C-101, Embassy 247 L.B.S. Marg, Vikhroli West Mumbai 400 083 Maharashtra, India",
+    "contact": "encubeethicals.ipo@in.mpms.mufg.com"
+   },
+   "leadManagers": "JM Financial Limited",
+   "leadManagersList": [
+    "JM Financial Limited"
+   ],
+   "sponsorBank": "AXIS BANK",
+   "docs": {
+    "rhp": null,
+    "anchor": null
+   },
+   "logo": null,
+   "documents": [
+    {
+     "label": "Prospectus / RHP with GID (zip from BSE)",
+     "url": "https://listing.bseindia.com/Download//PreAnchor/EncubeEthicalsLimitedRHP_20261130202831.pdf",
+     "source": "BSE",
+     "kind": "zip",
+     "group": "Offer document"
+    },
+    {
+     "label": "Price band advertisement",
+     "url": "https://listing.bseindia.com/Download//PreAnchor/EncubeEthicalsLimitedPriceBandAdvertisement_20261130202832.pdf",
+     "source": "BSE",
+     "kind": "pdf-link",
+     "group": "Price band & basis"
+    },
+    {
+     "label": "RHP — SEBI copy",
+     "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796012913005.pdf",
+     "source": "SEBI",
+     "kind": "pdf-link",
+     "group": "Offer document"
+    },
+    {
+     "label": "GMP & schedule page",
+     "url": "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/",
+     "source": "InvestorGain",
+     "kind": "link",
+     "group": "Links"
+    }
+   ],
+   "anchor": true,
    "gmp": {
-    "value": 45,
-    "min": 45,
-    "max": 45,
+    "value": 170,
+    "min": 170,
+    "max": 170,
     "sources": [
      {
       "source": "investorgain.com",
-      "gmp": 45,
-      "pct": null,
-      "updated": "30-Nov 20:37",
-      "seenLow": 45,
-      "seenHigh": 45
+      "gmp": 170,
+      "pct": 25.88,
+      "updated": "30-Nov 20:02",
+      "seenLow": 170,
+      "seenHigh": 170
      }
     ],
-    "rating": 1,
-    "updated": "30-Nov 20:37",
+    "rating": 4,
+    "updated": "30-Nov 20:02",
     "history": [
      {
       "date": "2026-11-30",
-      "gmp": 45
+      "gmp": 170
      }
     ]
    },
    "subHistory": [],
    "listingPerf": null,
-   "checks": [],
+   "checks": [
+    {
+     "field": "Lot size",
+     "nse": 22,
+     "other": 22,
+     "ok": true
+    },
+    {
+     "field": "Cap price",
+     "nse": 657,
+     "other": 657,
+     "ok": true
+    },
+    {
+     "field": "Close date",
+     "nse": "2026-12-07",
+     "other": "2026-12-07",
+     "ok": true
+    }
+   ],
    "fundamentals": null,
-   "fetchedAt": "2026-11-30T16:09:12.509Z",
-   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
+   "verification": null,
+   "fetchedAt": "2026-11-30T16:34:17.938Z"
   },
   {
    "symbol": "VRCL",
@@ -250,7 +406,7 @@
     "total": null
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-11-30T16:09:10.551Z",
+   "subsAsOn": "2026-11-30T16:34:18.934Z",
    "subsAsOnSource": "fetched",
    "applyAs": [
     {
@@ -348,13 +504,13 @@
       "source": "investorgain.com",
       "gmp": 3,
       "pct": 3.33,
-      "updated": "30-Nov 20:37",
+      "updated": "30-Nov 20:02",
       "seenLow": 3,
       "seenHigh": 5
      }
     ],
     "rating": 1,
-    "updated": "30-Nov 20:37",
+    "updated": "30-Nov 20:02",
     "history": [
      {
       "date": "2026-11-28",
@@ -394,97 +550,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-11-30T16:09:10.551Z"
-  },
-  {
-   "symbol": "IG-2365",
-   "name": "Encube Ethicals",
-   "board": "Mainboard",
-   "status": "upcoming",
-   "open": "2026-12-03",
-   "close": "2026-12-07",
-   "timeline": {
-    "open": "2026-12-03",
-    "close": "2026-12-07",
-    "allotment": "2026-12-08",
-    "refund": "2026-12-09",
-    "demat": "2026-12-09",
-    "listing": "2026-12-10"
-   },
-   "allotment": "2026-12-08",
-   "listing": "2026-12-10",
-   "datesExpected": false,
-   "priceLow": null,
-   "priceHigh": 657,
-   "lot": 22,
-   "faceValue": null,
-   "issueShares": null,
-   "issueSizeCr": 2830.79,
-   "issueType": null,
-   "maxRetailAmount": null,
-   "issueDetail": null,
-   "upiCutoff": null,
-   "bids": {
-    "total": null
-   },
-   "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-11-30T16:09:12.526Z",
-   "subsAsOnSource": "fetched",
-   "applyAs": null,
-   "minInvestment": null,
-   "minInvestmentLots": null,
-   "contacts": null,
-   "anchorSummary": null,
-   "anchorInvestors": null,
-   "demand": null,
-   "registrar": {
-    "name": null,
-    "address": null,
-    "contact": null
-   },
-   "leadManagers": null,
-   "leadManagersList": null,
-   "sponsorBank": null,
-   "docs": {},
-   "documents": [
-    {
-     "label": "GMP & schedule page",
-     "url": "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/",
-     "source": "InvestorGain",
-     "kind": "link",
-     "group": "Links"
-    }
-   ],
-   "anchor": true,
-   "gmp": {
-    "value": 168,
-    "min": 168,
-    "max": 168,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 168,
-      "pct": 25.57,
-      "updated": "30-Nov 20:37",
-      "seenLow": 168,
-      "seenHigh": 168
-     }
-    ],
-    "rating": 4,
-    "updated": "30-Nov 20:37",
-    "history": [
-     {
-      "date": "2026-11-30",
-      "gmp": 168
-     }
-    ]
-   },
-   "subHistory": [],
-   "listingPerf": null,
-   "checks": [],
-   "fundamentals": null,
-   "fetchedAt": "2026-11-30T16:09:12.526Z",
-   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
+   "fetchedAt": "2026-11-30T16:34:18.934Z"
   },
   {
    "symbol": "MONOMARK",
@@ -670,13 +736,13 @@
       "source": "investorgain.com",
       "gmp": 17,
       "pct": 26.15,
-      "updated": "30-Nov 20:37",
+      "updated": "30-Nov 20:02",
       "seenLow": 17,
       "seenHigh": 24
      }
     ],
     "rating": 4,
-    "updated": "30-Nov 20:37",
+    "updated": "30-Nov 20:02",
     "history": [
      {
       "date": "2026-11-22",
@@ -1241,13 +1307,13 @@
       "source": "investorgain.com",
       "gmp": 1.5,
       "pct": 1.35,
-      "updated": "30-Nov 20:37",
+      "updated": "30-Nov 20:02",
       "seenLow": 1.5,
       "seenHigh": 3
      }
     ],
     "rating": 1,
-    "updated": "30-Nov 20:37",
+    "updated": "30-Nov 20:02",
     "history": [
      {
       "date": "2026-11-27",
@@ -1763,13 +1829,13 @@
       "source": "investorgain.com",
       "gmp": 28,
       "pct": 16.28,
-      "updated": "30-Nov 20:37",
+      "updated": "30-Nov 20:02",
       "seenLow": 21.5,
       "seenHigh": 31
      }
     ],
     "rating": 3,
-    "updated": "30-Nov 20:37",
+    "updated": "30-Nov 20:02",
     "history": [
      {
       "date": "2026-11-23",
@@ -2284,13 +2350,13 @@
       "source": "investorgain.com",
       "gmp": 26,
       "pct": 14.44,
-      "updated": "30-Nov 20:37",
+      "updated": "30-Nov 20:02",
       "seenLow": 18,
       "seenHigh": 26
      }
     ],
     "rating": 3,
-    "updated": "30-Nov 20:37",
+    "updated": "30-Nov 20:02",
     "history": [
      {
       "date": "2026-11-23",
@@ -2580,13 +2646,13 @@
       "source": "investorgain.com",
       "gmp": 3,
       "pct": 3.03,
-      "updated": "30-Nov 20:37",
+      "updated": "30-Nov 20:02",
       "seenLow": 1,
       "seenHigh": 4
      }
     ],
     "rating": 1,
-    "updated": "30-Nov 20:37",
+    "updated": "30-Nov 20:02",
     "history": [
      {
       "date": "2026-11-25",
@@ -2646,7 +2712,7 @@
      "total": 0.75
     },
     {
-     "at": "2026-11-30T16:11:35.189Z",
+     "at": "2026-11-30T16:36:55.904Z",
      "date": "2026-11-30",
      "qib": null,
      "bnii": null,
@@ -3000,13 +3066,13 @@
       "source": "investorgain.com",
       "gmp": 1,
       "pct": 0.52,
-      "updated": "30-Nov 20:37",
+      "updated": "30-Nov 20:02",
       "seenLow": 1,
       "seenHigh": 21
      }
     ],
     "rating": 1,
-    "updated": "30-Nov 20:37",
+    "updated": "30-Nov 20:02",
     "history": [
      {
       "date": "2026-11-19",
@@ -3100,7 +3166,7 @@
      "total": 1.474456867106204
     },
     {
-     "at": "2026-11-30T16:11:35.186Z",
+     "at": "2026-11-30T16:36:55.901Z",
      "date": "2026-11-30",
      "qib": 1.275481136663656,
      "bnii": 1.6423907274141187,
@@ -3679,13 +3745,13 @@
       "source": "investorgain.com",
       "gmp": 1,
       "pct": 0.7,
-      "updated": "30-Nov 20:37",
+      "updated": "30-Nov 20:02",
       "seenLow": 1,
       "seenHigh": 25
      }
     ],
     "rating": 1,
-    "updated": "30-Nov 20:37",
+    "updated": "30-Nov 20:02",
     "history": [
      {
       "date": "2026-11-23",
