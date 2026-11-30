@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-11-30T15:01:04.642Z",
+ "generatedAt": "2026-11-30T15:21:44.650Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
-   "fetchedAt": "2026-11-30T14:59:06.310Z"
+   "fetchedAt": "2026-11-30T15:19:55.227Z"
   },
   {
    "name": "RHP documents via NSE (official): financials, KPI, peers, risks",
@@ -11,11 +11,11 @@
   },
   {
    "name": "SEBI public issues (official): DRHP / RHP filings",
-   "fetchedAt": "2026-11-30T14:59:14.968Z"
+   "fetchedAt": "2026-11-30T15:20:03.629Z"
   },
   {
    "name": "ipowatch.in + investorgain.com: GMP (unofficial, rumour data)",
-   "fetchedAt": "2026-11-30T14:59:08.093Z"
+   "fetchedAt": "2026-11-30T15:19:57.160Z"
   },
   {
    "name": "Yahoo Finance: post-listing prices",
@@ -23,74 +23,6 @@
   }
  ],
  "ipos": [
-  {
-   "symbol": "IG-2332",
-   "name": "Tmc Transformers (India)",
-   "board": "Mainboard",
-   "status": "upcoming",
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "timeline": {
-    "open": "2026-12-04",
-    "close": "2026-12-08",
-    "allotment": "2026-12-09",
-    "refund": "2026-12-10",
-    "demat": "2026-12-10",
-    "listing": "2026-12-11"
-   },
-   "allotment": "2026-12-09",
-   "listing": "2026-12-11",
-   "datesExpected": false,
-   "priceLow": null,
-   "priceHigh": null,
-   "lot": null,
-   "faceValue": null,
-   "issueShares": null,
-   "issueSizeCr": 550,
-   "issueType": null,
-   "maxRetailAmount": null,
-   "issueDetail": null,
-   "upiCutoff": null,
-   "bids": {
-    "total": null
-   },
-   "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-11-30T14:59:08.081Z",
-   "subsAsOnSource": "fetched",
-   "applyAs": null,
-   "minInvestment": null,
-   "minInvestmentLots": null,
-   "contacts": null,
-   "anchorSummary": null,
-   "anchorInvestors": null,
-   "demand": null,
-   "registrar": {
-    "name": null,
-    "address": null,
-    "contact": null
-   },
-   "leadManagers": null,
-   "leadManagersList": null,
-   "sponsorBank": null,
-   "docs": {},
-   "documents": [
-    {
-     "label": "GMP & schedule page",
-     "url": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
-     "source": "InvestorGain",
-     "kind": "link",
-     "group": "Links"
-    }
-   ],
-   "anchor": true,
-   "gmp": null,
-   "subHistory": [],
-   "listingPerf": null,
-   "checks": [],
-   "fundamentals": null,
-   "fetchedAt": "2026-11-30T14:59:08.081Z",
-   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
-  },
   {
    "symbol": "IG-2029",
    "name": "Integris Medtech",
@@ -123,7 +55,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-11-30T14:59:08.081Z",
+   "subsAsOn": "2026-11-30T15:19:57.031Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -159,25 +91,25 @@
    ],
    "anchor": true,
    "gmp": {
-    "value": 60,
-    "min": 60,
-    "max": 60,
+    "value": 53,
+    "min": 53,
+    "max": 53,
     "sources": [
      {
       "source": "investorgain.com",
-      "gmp": 60,
-      "pct": 12.68,
-      "updated": "30-Nov 16:37",
-      "seenLow": 60,
-      "seenHigh": 60
+      "gmp": 53,
+      "pct": 11.21,
+      "updated": "30-Nov 18:37",
+      "seenLow": 53,
+      "seenHigh": 53
      }
     ],
     "rating": 3,
-    "updated": "30-Nov 16:37",
+    "updated": "30-Nov 18:37",
     "history": [
      {
       "date": "2026-11-30",
-      "gmp": 60
+      "gmp": 53
      }
     ]
    },
@@ -185,7 +117,75 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-11-30T14:59:08.081Z",
+   "fetchedAt": "2026-11-30T15:19:57.031Z",
+   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
+  },
+  {
+   "symbol": "IG-2332",
+   "name": "Tmc Transformers (India)",
+   "board": "Mainboard",
+   "status": "upcoming",
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "timeline": {
+    "open": "2026-12-04",
+    "close": "2026-12-08",
+    "allotment": "2026-12-09",
+    "refund": "2026-12-10",
+    "demat": "2026-12-10",
+    "listing": "2026-12-11"
+   },
+   "allotment": "2026-12-09",
+   "listing": "2026-12-11",
+   "datesExpected": false,
+   "priceLow": null,
+   "priceHigh": null,
+   "lot": null,
+   "faceValue": null,
+   "issueShares": null,
+   "issueSizeCr": 550,
+   "issueType": null,
+   "maxRetailAmount": null,
+   "issueDetail": null,
+   "upiCutoff": null,
+   "bids": {
+    "total": null
+   },
+   "bidsSource": "InvestorGain (unofficial)",
+   "subsAsOn": "2026-11-30T15:19:57.031Z",
+   "subsAsOnSource": "fetched",
+   "applyAs": null,
+   "minInvestment": null,
+   "minInvestmentLots": null,
+   "contacts": null,
+   "anchorSummary": null,
+   "anchorInvestors": null,
+   "demand": null,
+   "registrar": {
+    "name": null,
+    "address": null,
+    "contact": null
+   },
+   "leadManagers": null,
+   "leadManagersList": null,
+   "sponsorBank": null,
+   "docs": {},
+   "documents": [
+    {
+     "label": "GMP & schedule page",
+     "url": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
+     "source": "InvestorGain",
+     "kind": "link",
+     "group": "Links"
+    }
+   ],
+   "anchor": true,
+   "gmp": null,
+   "subHistory": [],
+   "listingPerf": null,
+   "checks": [],
+   "fundamentals": null,
+   "fetchedAt": "2026-11-30T15:19:57.031Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -228,7 +228,7 @@
     "total": null
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-11-30T14:59:06.310Z",
+   "subsAsOn": "2026-11-30T15:19:55.227Z",
    "subsAsOnSource": "fetched",
    "applyAs": [
     {
@@ -326,13 +326,13 @@
       "source": "investorgain.com",
       "gmp": 3,
       "pct": 3.33,
-      "updated": "30-Nov 16:37",
+      "updated": "30-Nov 18:37",
       "seenLow": 3,
       "seenHigh": 5
      }
     ],
     "rating": 1,
-    "updated": "30-Nov 16:37",
+    "updated": "30-Nov 18:37",
     "history": [
      {
       "date": "2026-11-28",
@@ -372,7 +372,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-11-30T14:59:06.310Z"
+   "fetchedAt": "2026-11-30T15:19:55.227Z"
   },
   {
    "symbol": "IG-2365",
@@ -406,7 +406,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-11-30T14:59:08.092Z",
+   "subsAsOn": "2026-11-30T15:19:57.159Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -435,25 +435,25 @@
    ],
    "anchor": true,
    "gmp": {
-    "value": 170,
-    "min": 170,
-    "max": 170,
+    "value": 161,
+    "min": 161,
+    "max": 161,
     "sources": [
      {
       "source": "investorgain.com",
-      "gmp": 170,
-      "pct": 25.88,
-      "updated": "30-Nov 16:37",
-      "seenLow": 170,
-      "seenHigh": 170
+      "gmp": 161,
+      "pct": 24.51,
+      "updated": "30-Nov 18:37",
+      "seenLow": 161,
+      "seenHigh": 161
      }
     ],
     "rating": 4,
-    "updated": "30-Nov 16:37",
+    "updated": "30-Nov 18:37",
     "history": [
      {
       "date": "2026-11-30",
-      "gmp": 170
+      "gmp": 161
      }
     ]
    },
@@ -461,7 +461,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-11-30T14:59:08.092Z",
+   "fetchedAt": "2026-11-30T15:19:57.159Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -648,13 +648,13 @@
       "source": "investorgain.com",
       "gmp": 17,
       "pct": 26.15,
-      "updated": "30-Nov 16:37",
+      "updated": "30-Nov 18:37",
       "seenLow": 17,
       "seenHigh": 24
      }
     ],
     "rating": 4,
-    "updated": "30-Nov 16:37",
+    "updated": "30-Nov 18:37",
     "history": [
      {
       "date": "2026-11-22",
@@ -1219,13 +1219,13 @@
       "source": "investorgain.com",
       "gmp": 1.5,
       "pct": 1.35,
-      "updated": "30-Nov 16:37",
+      "updated": "30-Nov 18:37",
       "seenLow": 1.5,
       "seenHigh": 3
      }
     ],
     "rating": 1,
-    "updated": "30-Nov 16:37",
+    "updated": "30-Nov 18:37",
     "history": [
      {
       "date": "2026-11-27",
@@ -1741,13 +1741,13 @@
       "source": "investorgain.com",
       "gmp": 28,
       "pct": 16.28,
-      "updated": "30-Nov 16:37",
+      "updated": "30-Nov 18:37",
       "seenLow": 21.5,
       "seenHigh": 31
      }
     ],
     "rating": 3,
-    "updated": "30-Nov 16:37",
+    "updated": "30-Nov 18:37",
     "history": [
      {
       "date": "2026-11-23",
@@ -2262,13 +2262,13 @@
       "source": "investorgain.com",
       "gmp": 20,
       "pct": 11.11,
-      "updated": "30-Nov 16:37",
+      "updated": "30-Nov 18:37",
       "seenLow": 18,
       "seenHigh": 24
      }
     ],
     "rating": 3,
-    "updated": "30-Nov 16:37",
+    "updated": "30-Nov 18:37",
     "history": [
      {
       "date": "2026-11-23",
@@ -2558,13 +2558,13 @@
       "source": "investorgain.com",
       "gmp": 3,
       "pct": 3.03,
-      "updated": "30-Nov 16:37",
+      "updated": "30-Nov 18:37",
       "seenLow": 1,
       "seenHigh": 4
      }
     ],
     "rating": 1,
-    "updated": "30-Nov 16:37",
+    "updated": "30-Nov 18:37",
     "history": [
      {
       "date": "2026-11-25",
@@ -2624,7 +2624,7 @@
      "total": 0.75
     },
     {
-     "at": "2026-11-30T15:01:04.616Z",
+     "at": "2026-11-30T15:21:44.610Z",
      "date": "2026-11-30",
      "qib": null,
      "bnii": null,
@@ -2978,13 +2978,13 @@
       "source": "investorgain.com",
       "gmp": 1,
       "pct": 0.52,
-      "updated": "30-Nov 16:37",
+      "updated": "30-Nov 18:37",
       "seenLow": 1,
       "seenHigh": 21
      }
     ],
     "rating": 1,
-    "updated": "30-Nov 16:37",
+    "updated": "30-Nov 18:37",
     "history": [
      {
       "date": "2026-11-19",
@@ -3078,7 +3078,7 @@
      "total": 1.474456867106204
     },
     {
-     "at": "2026-11-30T15:01:04.614Z",
+     "at": "2026-11-30T15:21:44.607Z",
      "date": "2026-11-30",
      "qib": 1.275481136663656,
      "bnii": 1.6423907274141187,
@@ -3657,13 +3657,13 @@
       "source": "investorgain.com",
       "gmp": 1,
       "pct": 0.7,
-      "updated": "30-Nov 16:37",
+      "updated": "30-Nov 18:37",
       "seenLow": 1,
       "seenHigh": 25
      }
     ],
     "rating": 1,
-    "updated": "30-Nov 16:37",
+    "updated": "30-Nov 18:37",
     "history": [
      {
       "date": "2026-11-23",
