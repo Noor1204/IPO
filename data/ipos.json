@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-11-30T10:24:14.754Z",
+ "generatedAt": "2026-11-30T10:50:02.393Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
-   "fetchedAt": "2026-11-30T08:43:22.205Z"
+   "fetchedAt": "2026-11-30T10:46:53.300Z"
   },
   {
    "name": "RHP documents via NSE (official): financials, KPI, peers, risks",
@@ -11,11 +11,11 @@
   },
   {
    "name": "SEBI public issues (official): DRHP / RHP filings",
-   "fetchedAt": "2026-11-30T10:21:27.074Z"
+   "fetchedAt": "2026-11-30T10:47:02.404Z"
   },
   {
    "name": "ipowatch.in + investorgain.com: GMP (unofficial, rumour data)",
-   "fetchedAt": "2026-11-30T10:21:20.183Z"
+   "fetchedAt": "2026-11-30T10:46:54.921Z"
   },
   {
    "name": "Yahoo Finance: post-listing prices",
@@ -55,7 +55,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-11-30T10:21:19.948Z",
+   "subsAsOn": "2026-11-30T10:46:54.904Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -117,12 +117,12 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-11-30T10:21:19.948Z",
+   "fetchedAt": "2026-11-30T10:46:54.904Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
-   "symbol": "IG-2384",
-   "name": "Vishwas Refoils & Consumer",
+   "symbol": "VRCL",
+   "name": "Vishwas Refoils & Consumer Limited",
    "board": "SME",
    "status": "upcoming",
    "open": "2026-12-03",
@@ -138,39 +138,108 @@
    "allotment": "2026-12-08",
    "listing": "2026-12-10",
    "datesExpected": false,
-   "priceLow": null,
+   "priceLow": 85,
    "priceHigh": 90,
    "lot": 1600,
-   "faceValue": null,
-   "issueShares": null,
+   "faceValue": 10,
+   "issueShares": 2864000,
    "issueSizeCr": 25.78,
-   "issueType": null,
+   "issueType": "Book Building",
    "maxRetailAmount": null,
    "issueDetail": null,
    "upiCutoff": null,
    "bids": {
+    "qib": null,
+    "nii": null,
+    "bnii": null,
+    "snii": null,
+    "retail": null,
+    "employee": null,
+    "shareholders": null,
+    "other": null,
     "total": null
    },
-   "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-11-30T10:21:19.948Z",
+   "bidsSource": "NSE bid table",
+   "subsAsOn": "2026-11-30T10:46:53.300Z",
    "subsAsOnSource": "fetched",
-   "applyAs": null,
+   "applyAs": [
+    {
+     "category": "Regular",
+     "priceLow": 85,
+     "priceHigh": 90,
+     "maxAmount": null,
+     "minAmount": null,
+     "lot": 1600,
+     "note": "Retail individual investors"
+    }
+   ],
    "minInvestment": null,
    "minInvestmentLots": null,
-   "contacts": null,
+   "contacts": {
+    "company": null,
+    "registrar": {
+     "name": "MUFG Intime India Private Limited",
+     "address": "C-101, Embassy 247, L. B. S. Marg, Vikhroli (West), Mumbai 400083, Maharashtra, India.",
+     "phone": null,
+     "email": "vishwasrefoils.smeipo@in.mpms.mufg.com",
+     "contactPerson": "vishwasrefoils.smeipo@in.mpms.mufg.com",
+     "website": null
+    },
+    "source": "NSE issue info"
+   },
    "anchorSummary": null,
+   "bidSplit": null,
+   "nseInfo": {
+    "tickSize": null,
+    "discount": null,
+    "faceValue": "Rs. 10 per Equity Share",
+    "bidLot": null,
+    "maxBidQib": null,
+    "maxBidNib": null,
+    "marketTimings": null,
+    "upiSubCategories": null,
+    "categories": null,
+    "remark": null
+   },
    "anchorInvestors": null,
    "demand": null,
    "registrar": {
-    "name": null,
-    "address": null,
-    "contact": null
+    "name": "MUFG Intime India Private Limited",
+    "address": "C-101, Embassy 247, L. B. S. Marg, Vikhroli (West), Mumbai 400083, Maharashtra, India.",
+    "contact": "vishwasrefoils.smeipo@in.mpms.mufg.com"
    },
-   "leadManagers": null,
-   "leadManagersList": null,
-   "sponsorBank": null,
-   "docs": {},
+   "leadManagers": "Cumulative Capital Private Limited",
+   "leadManagersList": [
+    "Cumulative Capital Private Limited"
+   ],
+   "sponsorBank": "AXIS BANK",
+   "docs": {
+    "rhp": null,
+    "anchor": null
+   },
+   "logo": null,
    "documents": [
+    {
+     "label": "Prospectus / RHP with GID (zip from BSE)",
+     "url": "https://listing.bseindia.com/Download/E:/inetpub/LISTING/RTA/DocumentsSMEiPO/288376/Prospectus_And_GID_Document_RHP_GID.zip",
+     "source": "BSE",
+     "kind": "zip",
+     "group": "Offer document"
+    },
+    {
+     "label": "Price band advertisement",
+     "url": "https://listing.bseindia.com/Download/E:/inetpub/LISTING/RTA/DocumentsSMEiPO/288376/Price_Band_Advertisement_VRCL-_Price_Band_Advertisement.pdf",
+     "source": "BSE",
+     "kind": "pdf-link",
+     "group": "Price band & basis"
+    },
+    {
+     "label": "Addendum",
+     "url": "https://listing.bseindia.com/Download/E:/inetpub/LISTING/RTA/DocumentsSMEiPO/288376/Addendum_Addendum_to_DRHP.pdf",
+     "source": "BSE",
+     "kind": "pdf-link",
+     "group": "Offer document"
+    },
     {
      "label": "GMP & schedule page",
      "url": "https://www.investorgain.com/gmp/vishwas-refoils-consumer-ipo/2384/",
@@ -213,10 +282,29 @@
    },
    "subHistory": [],
    "listingPerf": null,
-   "checks": [],
+   "checks": [
+    {
+     "field": "Lot size",
+     "nse": 1600,
+     "other": 1600,
+     "ok": true
+    },
+    {
+     "field": "Cap price",
+     "nse": 90,
+     "other": 90,
+     "ok": true
+    },
+    {
+     "field": "Close date",
+     "nse": "2026-12-07",
+     "other": "2026-12-07",
+     "ok": true
+    }
+   ],
    "fundamentals": null,
-   "fetchedAt": "2026-11-30T10:21:19.948Z",
-   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
+   "verification": null,
+   "fetchedAt": "2026-11-30T10:46:53.300Z"
   },
   {
    "symbol": "IG-2365",
@@ -250,7 +338,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-11-30T10:21:20.182Z",
+   "subsAsOn": "2026-11-30T10:46:54.920Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -305,7 +393,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-11-30T10:21:20.182Z",
+   "fetchedAt": "2026-11-30T10:46:54.920Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -2183,7 +2271,7 @@
      "total": 0.75
     },
     {
-     "at": "2026-11-30T10:24:14.724Z",
+     "at": "2026-11-30T10:50:02.351Z",
      "date": "2026-11-30",
      "qib": null,
      "bnii": null,
@@ -2637,7 +2725,7 @@
      "total": 1.474456867106204
     },
     {
-     "at": "2026-11-30T10:24:14.722Z",
+     "at": "2026-11-30T10:50:02.349Z",
      "date": "2026-11-30",
      "qib": 1.275481136663656,
      "bnii": 1.6423907274141187,
@@ -7236,6 +7324,13 @@
      "source": "NSE",
      "kind": "zip",
      "group": "Anchor investors"
+    },
+    {
+     "label": "Prospectus (final) — SEBI copy",
+     "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796034882053.pdf",
+     "source": "SEBI",
+     "kind": "pdf-link",
+     "group": "Offer document"
     },
     {
      "label": "GMP & schedule page",
