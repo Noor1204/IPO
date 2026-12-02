@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-02T08:57:35.271Z",
+ "generatedAt": "2026-12-02T09:23:58.030Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
-   "fetchedAt": "2026-12-02T08:54:06.951Z"
+   "fetchedAt": "2026-12-02T09:20:20.247Z"
   },
   {
    "name": "RHP documents via NSE (official): financials, KPI, peers, risks",
@@ -11,11 +11,11 @@
   },
   {
    "name": "SEBI public issues (official): DRHP / RHP filings",
-   "fetchedAt": "2026-12-02T08:54:17.923Z"
+   "fetchedAt": "2026-12-02T09:20:31.099Z"
   },
   {
    "name": "ipowatch.in + investorgain.com: GMP (unofficial, rumour data)",
-   "fetchedAt": "2026-12-02T08:54:11.862Z"
+   "fetchedAt": "2026-12-02T09:20:24.796Z"
   },
   {
    "name": "Yahoo Finance: post-listing prices",
@@ -55,7 +55,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-02T08:54:11.740Z",
+   "subsAsOn": "2026-12-02T09:20:24.786Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -83,12 +83,34 @@
     }
    ],
    "anchor": true,
-   "gmp": null,
+   "gmp": {
+    "value": 3,
+    "min": 3,
+    "max": 3,
+    "sources": [
+     {
+      "source": "investorgain.com",
+      "gmp": 3,
+      "pct": 4.29,
+      "updated": "2-Dec 14:02",
+      "seenLow": 3,
+      "seenHigh": 3
+     }
+    ],
+    "rating": 1,
+    "updated": "2-Dec 14:02",
+    "history": [
+     {
+      "date": "2026-12-02",
+      "gmp": 3
+     }
+    ]
+   },
    "subHistory": [],
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-02T08:54:11.740Z",
+   "fetchedAt": "2026-12-02T09:20:24.786Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -123,7 +145,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-02T08:54:11.740Z",
+   "subsAsOn": "2026-12-02T09:20:24.786Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -156,7 +178,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-02T08:54:11.740Z",
+   "fetchedAt": "2026-12-02T09:20:24.786Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -191,7 +213,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-02T08:54:11.740Z",
+   "subsAsOn": "2026-12-02T09:20:24.786Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -224,7 +246,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-02T08:54:11.740Z",
+   "fetchedAt": "2026-12-02T09:20:24.786Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -259,7 +281,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-02T08:54:11.740Z",
+   "subsAsOn": "2026-12-02T09:20:24.786Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -292,7 +314,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-02T08:54:11.740Z",
+   "fetchedAt": "2026-12-02T09:20:24.786Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -468,21 +490,21 @@
    ],
    "anchor": true,
    "gmp": {
-    "value": 22,
-    "min": 22,
-    "max": 22,
+    "value": 19,
+    "min": 19,
+    "max": 19,
     "sources": [
      {
       "source": "investorgain.com",
-      "gmp": 22,
-      "pct": 4.65,
-      "updated": "2-Dec 10:02",
-      "seenLow": 22,
+      "gmp": 19,
+      "pct": 4.02,
+      "updated": "2-Dec 14:02",
+      "seenLow": 19,
       "seenHigh": 45
      }
     ],
     "rating": 1,
-    "updated": "2-Dec 10:02",
+    "updated": "2-Dec 14:02",
     "history": [
      {
       "date": "2026-11-30",
@@ -494,7 +516,7 @@
      },
      {
       "date": "2026-12-02",
-      "gmp": 22
+      "gmp": 19
      }
     ]
    },
@@ -710,21 +732,21 @@
    ],
    "anchor": true,
    "gmp": {
-    "value": 26,
-    "min": 26,
-    "max": 26,
+    "value": 33,
+    "min": 33,
+    "max": 33,
     "sources": [
      {
       "source": "investorgain.com",
-      "gmp": 26,
-      "pct": 4.05,
-      "updated": "2-Dec 10:02",
+      "gmp": 33,
+      "pct": 5.14,
+      "updated": "2-Dec 14:02",
       "seenLow": 25,
       "seenHigh": 80
      }
     ],
-    "rating": 1,
-    "updated": "2-Dec 10:02",
+    "rating": 2,
+    "updated": "2-Dec 14:02",
     "history": [
      {
       "date": "2026-11-30",
@@ -736,7 +758,7 @@
      },
      {
       "date": "2026-12-02",
-      "gmp": 26
+      "gmp": 33
      }
     ]
    },
@@ -1008,7 +1030,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-02T08:54:11.740Z",
+   "subsAsOn": "2026-12-02T09:20:24.786Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -1041,7 +1063,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-02T08:54:11.740Z",
+   "fetchedAt": "2026-12-02T09:20:24.786Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -1231,21 +1253,21 @@
    ],
    "anchor": true,
    "gmp": {
-    "value": 183,
-    "min": 183,
-    "max": 183,
+    "value": 186,
+    "min": 186,
+    "max": 186,
     "sources": [
      {
       "source": "investorgain.com",
-      "gmp": 183,
-      "pct": 27.85,
-      "updated": "2-Dec 10:02",
+      "gmp": 186,
+      "pct": 28.31,
+      "updated": "2-Dec 14:02",
       "seenLow": 166,
-      "seenHigh": 183
+      "seenHigh": 186
      }
     ],
     "rating": 4,
-    "updated": "2-Dec 10:02",
+    "updated": "2-Dec 14:02",
     "history": [
      {
       "date": "2026-11-30",
@@ -1257,7 +1279,7 @@
      },
      {
       "date": "2026-12-02",
-      "gmp": 183
+      "gmp": 186
      }
     ]
    },
@@ -1333,7 +1355,7 @@
     "total": null
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-02T08:54:06.951Z",
+   "subsAsOn": "2026-12-02T09:20:20.247Z",
    "subsAsOnSource": "fetched",
    "applyAs": [
     {
@@ -1431,13 +1453,13 @@
       "source": "investorgain.com",
       "gmp": 3,
       "pct": 3.33,
-      "updated": "2-Dec 10:02",
+      "updated": "2-Dec 14:02",
       "seenLow": 3,
       "seenHigh": 5
      }
     ],
     "rating": 1,
-    "updated": "2-Dec 10:02",
+    "updated": "2-Dec 14:02",
     "history": [
      {
       "date": "2026-11-28",
@@ -1485,7 +1507,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-02T08:54:06.951Z"
+   "fetchedAt": "2026-12-02T09:20:20.247Z"
   },
   {
    "symbol": "MONOMARK",
@@ -1789,21 +1811,21 @@
    ],
    "anchor": true,
    "gmp": {
-    "value": 15,
-    "min": 15,
-    "max": 15,
+    "value": 18,
+    "min": 18,
+    "max": 18,
     "sources": [
      {
       "source": "investorgain.com",
-      "gmp": 15,
-      "pct": 23.08,
-      "updated": "2-Dec 10:02",
+      "gmp": 18,
+      "pct": 27.69,
+      "updated": "2-Dec 14:02",
       "seenLow": 15,
       "seenHigh": 24
      }
     ],
     "rating": 4,
-    "updated": "2-Dec 10:02",
+    "updated": "2-Dec 14:02",
     "history": [
      {
       "date": "2026-11-22",
@@ -1847,13 +1869,13 @@
      },
      {
       "date": "2026-12-02",
-      "gmp": 15
+      "gmp": 18
      }
     ]
    },
    "subHistory": [
     {
-     "at": "2026-12-02T08:57:35.240Z",
+     "at": "2026-12-02T09:23:58.007Z",
      "date": "2026-12-02",
      "qib": 0.749582916249583,
      "bnii": 5.817985372340425,
@@ -2534,21 +2556,21 @@
    ],
    "anchor": true,
    "gmp": {
-    "value": 1.75,
-    "min": 1.75,
-    "max": 1.75,
+    "value": 1,
+    "min": 1,
+    "max": 1,
     "sources": [
      {
       "source": "investorgain.com",
-      "gmp": 1.75,
-      "pct": 1.58,
-      "updated": "2-Dec 10:02",
+      "gmp": 1,
+      "pct": 0.9,
+      "updated": "2-Dec 14:02",
       "seenLow": 1,
       "seenHigh": 3
      }
     ],
     "rating": 1,
-    "updated": "2-Dec 10:02",
+    "updated": "2-Dec 14:02",
     "history": [
      {
       "date": "2026-11-27",
@@ -2572,13 +2594,13 @@
      },
      {
       "date": "2026-12-02",
-      "gmp": 1.75
+      "gmp": 1
      }
     ]
    },
    "subHistory": [
     {
-     "at": "2026-12-02T08:57:35.241Z",
+     "at": "2026-12-02T09:23:58.007Z",
      "date": "2026-12-02",
      "qib": 0,
      "bnii": 0.007258308768704786,
@@ -3213,13 +3235,13 @@
       "source": "investorgain.com",
       "gmp": 34,
       "pct": 19.77,
-      "updated": "2-Dec 10:02",
+      "updated": "2-Dec 14:02",
       "seenLow": 21.5,
       "seenHigh": 34
      }
     ],
     "rating": 3,
-    "updated": "2-Dec 10:02",
+    "updated": "2-Dec 14:02",
     "history": [
      {
       "date": "2026-11-23",
@@ -3275,7 +3297,7 @@
      "total": 9.618419593195064
     },
     {
-     "at": "2026-12-02T08:57:35.238Z",
+     "at": "2026-12-02T09:23:58.005Z",
      "date": "2026-12-02",
      "qib": 10.53000113371284,
      "bnii": 37.50169850213,
@@ -3870,21 +3892,21 @@
    ],
    "anchor": true,
    "gmp": {
-    "value": 26,
-    "min": 26,
-    "max": 26,
+    "value": 25,
+    "min": 25,
+    "max": 25,
     "sources": [
      {
       "source": "investorgain.com",
-      "gmp": 26,
-      "pct": 14.44,
-      "updated": "2-Dec 10:02",
+      "gmp": 25,
+      "pct": 13.89,
+      "updated": "2-Dec 14:02",
       "seenLow": 18,
       "seenHigh": 26
      }
     ],
     "rating": 3,
-    "updated": "2-Dec 10:02",
+    "updated": "2-Dec 14:02",
     "history": [
      {
       "date": "2026-11-23",
@@ -3924,7 +3946,7 @@
      },
      {
       "date": "2026-12-02",
-      "gmp": 26
+      "gmp": 25
      }
     ]
    },
@@ -3940,7 +3962,7 @@
      "total": 4.65
     },
     {
-     "at": "2026-12-02T08:57:35.240Z",
+     "at": "2026-12-02T09:23:58.006Z",
      "date": "2026-12-02",
      "qib": null,
      "bnii": null,
@@ -4591,13 +4613,13 @@
       "source": "investorgain.com",
       "gmp": 1,
       "pct": 0.52,
-      "updated": "2-Dec 10:02",
+      "updated": "2-Dec 14:02",
       "seenLow": 1,
       "seenHigh": 21
      }
     ],
     "rating": 1,
-    "updated": "2-Dec 10:02",
+    "updated": "2-Dec 14:02",
     "history": [
      {
       "date": "2026-11-19",
@@ -5893,12 +5915,12 @@
    ],
    "listingPerf": {
     "dayOpen": 134.02999877929688,
-    "ltp": 135.82,
+    "ltp": 135.84,
     "exchange": "NSE",
     "listDate": "2026-12-02",
     "asOf": "2026-12-02",
     "dayOpenGainPct": -1.45,
-    "ltpGainPct": -0.13
+    "ltpGainPct": -0.12
    },
    "checks": [
     {
@@ -7169,12 +7191,12 @@
    ],
    "listingPerf": {
     "dayOpen": 250.5500030517578,
-    "ltp": 252,
+    "ltp": 251.27,
     "exchange": "NSE",
     "listDate": "2026-12-02",
     "asOf": "2026-12-02",
     "dayOpenGainPct": -7.89,
-    "ltpGainPct": -7.35
+    "ltpGainPct": -7.62
    },
    "checks": [
     {
@@ -9953,13 +9975,13 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 91,
-    "ltp": 82.67,
+    "dayOpen": 81.2699966430664,
+    "ltp": 82.5,
     "exchange": "NSE",
-    "listDate": "2026-11-05",
+    "listDate": "2026-12-02",
     "asOf": "2026-12-02",
-    "dayOpenGainPct": 10.98,
-    "ltpGainPct": 0.82
+    "dayOpenGainPct": -0.89,
+    "ltpGainPct": 0.61
    },
    "checks": [],
    "fundamentals": {
@@ -10372,12 +10394,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 171,
-    "ltp": 157.47,
+    "ltp": 157.94,
     "exchange": "NSE",
     "listDate": "2026-11-04",
     "asOf": "2026-12-02",
     "dayOpenGainPct": 5.56,
-    "ltpGainPct": -2.8
+    "ltpGainPct": -2.51
    },
    "checks": [],
    "fundamentals": null,
@@ -11354,12 +11376,12 @@
    ],
    "listingPerf": {
     "dayOpen": 248,
-    "ltp": 275.85,
+    "ltp": 277.35,
     "exchange": "NSE",
     "listDate": "2026-11-03",
     "asOf": "2026-12-02",
     "dayOpenGainPct": 65.33,
-    "ltpGainPct": 83.9
+    "ltpGainPct": 84.9
    },
    "checks": [],
    "fundamentals": {
@@ -11987,13 +12009,13 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 355.1000061035156,
-    "ltp": 457.05,
+    "dayOpen": 467.95001220703125,
+    "ltp": 457,
     "exchange": "NSE",
-    "listDate": "2026-11-03",
+    "listDate": "2026-12-02",
     "asOf": "2026-12-02",
-    "dayOpenGainPct": 7.61,
-    "ltpGainPct": 38.5
+    "dayOpenGainPct": 41.8,
+    "ltpGainPct": 38.48
    },
    "checks": [],
    "fundamentals": {
@@ -12619,12 +12641,12 @@
    ],
    "listingPerf": {
     "dayOpen": 1675.5,
-    "ltp": 1988.1,
+    "ltp": 1984.8,
     "exchange": "NSE",
     "listDate": "2026-11-02",
     "asOf": "2026-12-02",
     "dayOpenGainPct": 0.63,
-    "ltpGainPct": 19.41
+    "ltpGainPct": 19.21
    },
    "checks": [],
    "fundamentals": {
@@ -13393,12 +13415,12 @@
    ],
    "listingPerf": {
     "dayOpen": 1358,
-    "ltp": 1400.1,
+    "ltp": 1398.5,
     "exchange": "NSE",
     "listDate": "2026-10-28",
     "asOf": "2026-12-02",
     "dayOpenGainPct": 21.36,
-    "ltpGainPct": 25.12
+    "ltpGainPct": 24.98
    },
    "checks": [],
    "fundamentals": {
@@ -14019,12 +14041,12 @@
    ],
    "listingPerf": {
     "dayOpen": 721,
-    "ltp": 871.2,
+    "ltp": 870.15,
     "exchange": "NSE",
     "listDate": "2026-10-29",
     "asOf": "2026-12-02",
     "dayOpenGainPct": 4.04,
-    "ltpGainPct": 25.71
+    "ltpGainPct": 25.56
    },
    "checks": [],
    "fundamentals": {
@@ -14784,13 +14806,13 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 1160,
-    "ltp": 1507.6,
+    "dayOpen": 1490,
+    "ltp": 1496.7,
     "exchange": "NSE",
-    "listDate": "2026-10-23",
+    "listDate": "2026-12-02",
     "asOf": "2026-12-02",
-    "dayOpenGainPct": 65.71,
-    "ltpGainPct": 115.37
+    "dayOpenGainPct": 112.86,
+    "ltpGainPct": 113.81
    },
    "checks": [],
    "fundamentals": {
@@ -15466,13 +15488,13 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 586,
-    "ltp": 826.5,
+    "dayOpen": 835,
+    "ltp": 829.65,
     "exchange": "NSE",
-    "listDate": "2026-10-23",
+    "listDate": "2026-12-02",
     "asOf": "2026-12-02",
-    "dayOpenGainPct": 0,
-    "ltpGainPct": 41.04
+    "dayOpenGainPct": 42.49,
+    "ltpGainPct": 41.58
    },
    "checks": [],
    "fundamentals": {
@@ -16178,13 +16200,13 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 371.1499938964844,
-    "ltp": 523.05,
+    "dayOpen": 507,
+    "ltp": 525.55,
     "exchange": "NSE",
-    "listDate": "2026-10-23",
+    "listDate": "2026-12-02",
     "asOf": "2026-12-02",
-    "dayOpenGainPct": 7.89,
-    "ltpGainPct": 52.05
+    "dayOpenGainPct": 47.38,
+    "ltpGainPct": 52.78
    },
    "checks": [],
    "fundamentals": {
@@ -16865,13 +16887,13 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 159.25,
-    "ltp": 190,
+    "dayOpen": 188,
+    "ltp": 189.18,
     "exchange": "NSE",
-    "listDate": "2026-10-23",
+    "listDate": "2026-12-02",
     "asOf": "2026-12-02",
-    "dayOpenGainPct": 5.46,
-    "ltpGainPct": 25.83
+    "dayOpenGainPct": 24.5,
+    "ltpGainPct": 25.28
    },
    "checks": [],
    "fundamentals": {
@@ -18050,13 +18072,13 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 305,
-    "ltp": 268.85,
+    "dayOpen": 271.29998779296875,
+    "ltp": 268.9,
     "exchange": "NSE",
-    "listDate": "2026-10-22",
+    "listDate": "2026-12-02",
     "asOf": "2026-12-02",
-    "dayOpenGainPct": 5.54,
-    "ltpGainPct": -6.97
+    "dayOpenGainPct": -6.12,
+    "ltpGainPct": -6.96
    },
    "checks": [],
    "fundamentals": {
@@ -18761,12 +18783,12 @@
    ],
    "listingPerf": {
     "dayOpen": 335,
-    "ltp": 296,
+    "ltp": 295.7,
     "exchange": "NSE",
     "listDate": "2026-10-21",
     "asOf": "2026-12-02",
     "dayOpenGainPct": 23.62,
-    "ltpGainPct": 9.23
+    "ltpGainPct": 9.11
    },
    "checks": [],
    "fundamentals": {
@@ -20591,13 +20613,13 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 215,
-    "ltp": 112.28,
+    "dayOpen": 111.5999984741211,
+    "ltp": 112.27,
     "exchange": "NSE",
-    "listDate": "2026-10-08",
+    "listDate": "2026-12-02",
     "asOf": "2026-12-02",
-    "dayOpenGainPct": -2.27,
-    "ltpGainPct": -48.96
+    "dayOpenGainPct": -49.27,
+    "ltpGainPct": -48.97
    },
    "checks": [],
    "fundamentals": {
@@ -21211,13 +21233,13 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 80,
-    "ltp": 62.84,
+    "dayOpen": 61.130001068115234,
+    "ltp": 62.63,
     "exchange": "NSE",
-    "listDate": "2026-10-08",
+    "listDate": "2026-12-02",
     "asOf": "2026-12-02",
-    "dayOpenGainPct": 6.67,
-    "ltpGainPct": -16.21
+    "dayOpenGainPct": -18.49,
+    "ltpGainPct": -16.49
    },
    "checks": [],
    "fundamentals": {
@@ -22966,12 +22988,12 @@
    ],
    "listingPerf": {
     "dayOpen": 171,
-    "ltp": 138,
+    "ltp": 137.35,
     "exchange": "NSE",
     "listDate": "2026-10-06",
     "asOf": "2026-12-02",
     "dayOpenGainPct": 2.4,
-    "ltpGainPct": -17.37
+    "ltpGainPct": -17.75
    },
    "checks": [],
    "fundamentals": {
@@ -23597,12 +23619,12 @@
    ],
    "listingPerf": {
     "dayOpen": 148,
-    "ltp": 114.57,
+    "ltp": 113.8,
     "exchange": "NSE",
     "listDate": "2026-10-06",
     "asOf": "2026-12-02",
     "dayOpenGainPct": 13.85,
-    "ltpGainPct": -11.87
+    "ltpGainPct": -12.46
    },
    "checks": [],
    "fundamentals": {
@@ -24242,13 +24264,13 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 450,
-    "ltp": 361.6,
+    "dayOpen": 370.20001220703125,
+    "ltp": 362,
     "exchange": "NSE",
-    "listDate": "2026-10-05",
+    "listDate": "2026-12-02",
     "asOf": "2026-12-02",
-    "dayOpenGainPct": 65.44,
-    "ltpGainPct": 32.94
+    "dayOpenGainPct": 36.1,
+    "ltpGainPct": 33.09
    },
    "checks": [],
    "fundamentals": {
@@ -24952,12 +24974,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 305,
-    "ltp": 250.01,
+    "ltp": 250.84,
     "exchange": "NSE",
     "listDate": "2026-10-05",
     "asOf": "2026-12-02",
     "dayOpenGainPct": 0.99,
-    "ltpGainPct": -17.22
+    "ltpGainPct": -16.94
    },
    "checks": [],
    "fundamentals": {
@@ -25622,12 +25644,12 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 142,
-    "ltp": 109.01,
+    "dayOpen": 109.26000213623047,
+    "ltp": 109,
     "exchange": "NSE",
-    "listDate": "2026-10-05",
+    "listDate": "2026-12-02",
     "asOf": "2026-12-02",
-    "dayOpenGainPct": 2.16,
+    "dayOpenGainPct": -21.4,
     "ltpGainPct": -21.58
    },
    "checks": [],
@@ -26269,13 +26291,13 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 28.31999969482422,
-    "ltp": 18.94,
+    "dayOpen": 18.93000030517578,
+    "ltp": 18.86,
     "exchange": "NSE",
-    "listDate": "2026-10-05",
+    "listDate": "2026-12-02",
     "asOf": "2026-12-02",
-    "dayOpenGainPct": -11.5,
-    "ltpGainPct": -40.81
+    "dayOpenGainPct": -40.84,
+    "ltpGainPct": -41.06
    },
    "checks": [],
    "fundamentals": {
@@ -28654,13 +28676,13 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 455,
-    "ltp": 516.65,
+    "dayOpen": 469.5,
+    "ltp": 511.2,
     "exchange": "NSE",
-    "listDate": "2026-10-01",
+    "listDate": "2026-12-02",
     "asOf": "2026-12-02",
-    "dayOpenGainPct": 12.35,
-    "ltpGainPct": 27.57
+    "dayOpenGainPct": 15.93,
+    "ltpGainPct": 26.22
    },
    "checks": [],
    "fundamentals": {
@@ -29287,12 +29309,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 55,
-    "ltp": 54.7,
+    "ltp": 54.42,
     "exchange": "NSE",
     "listDate": "2026-10-01",
     "asOf": "2026-12-02",
     "dayOpenGainPct": 61.76,
-    "ltpGainPct": 60.88
+    "ltpGainPct": 60.06
    },
    "checks": [],
    "fundamentals": {
@@ -29931,12 +29953,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 235,
-    "ltp": 174.01,
+    "ltp": 173.94,
     "exchange": "NSE",
     "listDate": "2026-09-30",
     "asOf": "2026-12-02",
     "dayOpenGainPct": 75.37,
-    "ltpGainPct": 29.86
+    "ltpGainPct": 29.81
    },
    "checks": [],
    "fundamentals": {
@@ -30555,13 +30577,13 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 355.1000061035156,
-    "ltp": 325.85,
+    "dayOpen": 324.8500061035156,
+    "ltp": 323.6,
     "exchange": "NSE",
-    "listDate": "2026-09-30",
+    "listDate": "2026-12-02",
     "asOf": "2026-12-02",
-    "dayOpenGainPct": -1.91,
-    "ltpGainPct": -9.99
+    "dayOpenGainPct": -10.26,
+    "ltpGainPct": -10.61
    },
    "checks": [],
    "fundamentals": {
@@ -31148,12 +31170,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 375,
-    "ltp": 284,
+    "ltp": 283.65,
     "exchange": "NSE",
     "listDate": "2026-09-30",
     "asOf": "2026-12-02",
     "dayOpenGainPct": 0,
-    "ltpGainPct": -24.27
+    "ltpGainPct": -24.36
    },
    "checks": [],
    "fundamentals": {
@@ -31776,13 +31798,13 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 200,
-    "ltp": 193.35,
+    "dayOpen": 197,
+    "ltp": 192.84,
     "exchange": "NSE",
-    "listDate": "2026-09-30",
+    "listDate": "2026-12-02",
     "asOf": "2026-12-02",
-    "dayOpenGainPct": 8.11,
-    "ltpGainPct": 4.51
+    "dayOpenGainPct": 6.49,
+    "ltpGainPct": 4.24
    },
    "checks": [],
    "fundamentals": {
