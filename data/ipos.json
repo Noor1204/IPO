@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T05:30:23.348Z",
+ "generatedAt": "2026-12-04T05:30:24.406Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
@@ -1100,7 +1100,7 @@
     "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_INTEGRIS.zip",
     "anchor": null
    },
-   "logo": null,
+   "logo": "data/logos/INTEGRIS.png",
    "documents": [
     {
      "label": "Price band ad / basis for issue price (zip from NSE)",
@@ -1302,16 +1302,22 @@
    "minInvestment": 14766,
    "minInvestmentLots": 1,
    "contacts": {
-    "company": null,
+    "company": {
+     "address": "Survey No. 26 1/2 Part B, Village- Khandiwada Vadodara- Halol Highway, Waghodiya, Vadodara - 391510, Gujarat, India",
+     "phone": null,
+     "email": null,
+     "website": null,
+     "contactPerson": null
+    },
     "registrar": {
      "name": "MUFG Intime India Private Limited",
      "address": "C 101, Embassy 247, LBS Marg, Vikhroli (West) Mumbai 400 083 Maharashtra, India",
      "phone": "+91 81081 14949",
      "email": "tmctransformers.ipo@in.mpms.mufg.com",
      "contactPerson": "Shanti Gopalkrishnan",
-     "website": null
+     "website": "https://www.in.mpms.mufg.com"
     },
-    "source": "NSE issue info"
+    "source": "NSE issue info + offer document"
    },
    "anchorSummary": null,
    "bidSplit": null,
@@ -1350,7 +1356,7 @@
     "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_TMCINDIA.zip",
     "anchor": null
    },
-   "logo": null,
+   "logo": "data/logos/TMCINDIA.png",
    "documents": [
     {
      "label": "Price band ad / basis for issue price (zip from NSE)",
@@ -1470,8 +1476,381 @@
      "ok": true
     }
    ],
-   "fundamentals": null,
-   "verification": null,
+   "fundamentals": {
+    "company": "TMC Transformers (India) Limited",
+    "basis": "Consolidated",
+    "about": "TMC Transformers (India) Limited is an Indian manufacturer of oil-filled and dry-type transformers and compact sub-stations. The company operates manufacturing facilities at Vadodara, Gujarat with backward integration into CRGO electrical steel processing through its wholly-owned subsidiary. It supplies transformers up to 160 MVA / 220 kV class across sectors including railways, renewables, metro rail, DISCOMs, and industrial infrastructure.",
+    "sector": "Heavy Electrical Equipment",
+    "headquarters": "Vadodara, Gujarat",
+    "founded_year": 2009,
+    "periods": [
+     "Mar-24",
+     "Mar-25",
+     "Mar-26"
+    ],
+    "financials": {
+     "total_assets": [
+      94.52,
+      172.12,
+      395.2
+     ],
+     "revenue": [
+      247.53,
+      271.69,
+      417.24
+     ],
+     "other_income": [
+      0.48,
+      1.47,
+      2.41
+     ],
+     "ebitda": [
+      22.39,
+      66.69,
+      133.05
+     ],
+     "pbt": [
+      20.26,
+      63.01,
+      128.09
+     ],
+     "pat": [
+      15.1,
+      46.65,
+      95.71
+     ],
+     "net_worth": [
+      28.99,
+      75.61,
+      178.91
+     ],
+     "reserves": [
+      28.96,
+      75.59,
+      178.89
+     ],
+     "borrowings": [
+      22.86,
+      20.7,
+      117.42
+     ],
+     "cash_and_bank": [
+      21.69,
+      29.77,
+      94.15
+     ],
+     "operating_cash_flow": [
+      11.29,
+      21.26,
+      -9.82
+     ]
+    },
+    "kpi": {
+     "roce": [
+      100.17,
+      122.05,
+      79.31
+     ],
+     "ronw": [
+      31.54,
+      59.25,
+      62.28
+     ],
+     "roe": [
+      70.39,
+      89.19,
+      75.21
+     ],
+     "eps_basic": [
+      2.23,
+      6.88,
+      14.11
+     ],
+     "eps_diluted": [
+      2.23,
+      6.88,
+      14.05
+     ],
+     "pat_margin": [
+      6.1,
+      17.17,
+      22.94
+     ],
+     "ebitda_margin": [
+      9.04,
+      24.55,
+      31.89
+     ],
+     "debt_equity": [
+      0.04,
+      -0.12,
+      0.13
+     ],
+     "current_ratio": null,
+     "nav_per_share": 26.27,
+     "pe_pre_ipo": null,
+     "pe_post_ipo": null,
+     "weighted_avg_eps": 9.72,
+     "other": [
+      {
+       "name": "Installed Capacity",
+       "unit": "MVA p.a",
+       "values": [
+        8500,
+        8500,
+        8500
+       ]
+      },
+      {
+       "name": "MVA Produced / Sold",
+       "unit": "MVA",
+       "values": [
+        2487.07,
+        2853.4,
+        4659.59
+       ]
+      },
+      {
+       "name": "Transformers Sold",
+       "unit": "No.",
+       "values": [
+        658,
+        640,
+        618
+       ]
+      },
+      {
+       "name": "MVA per Transformer Sold",
+       "unit": "MVA",
+       "values": [
+        3.78,
+        4.46,
+        7.54
+       ]
+      },
+      {
+       "name": "Order Book",
+       "unit": "₹ crore",
+       "values": [
+        137.51,
+        327.1,
+        673.42
+       ]
+      },
+      {
+       "name": "Gross Profit Margin",
+       "unit": "%",
+       "values": [
+        18.76,
+        38.57,
+        43.01
+       ]
+      }
+     ]
+    },
+    "peers": [
+     {
+      "name": "Transformers & Rectifiers India Limited",
+      "revenue_cr": 2508.8,
+      "face_value": 1,
+      "cmp": 306.8,
+      "eps_basic": 9.07,
+      "eps_diluted": 9.07,
+      "nav": 50.47,
+      "pe": 33.83,
+      "ronw": 19.67
+     },
+     {
+      "name": "Voltamp Transformers Limited",
+      "revenue_cr": 2153.69,
+      "face_value": 10,
+      "cmp": 9470.25,
+      "eps_basic": 301.85,
+      "eps_diluted": 301.85,
+      "nav": 1771.06,
+      "pe": 31.37,
+      "ronw": 18.07
+     },
+     {
+      "name": "Atlanta Electricals Limited",
+      "revenue_cr": 1851.52,
+      "face_value": 2,
+      "cmp": 1467.35,
+      "eps_basic": 27.17,
+      "eps_diluted": 27.17,
+      "nav": 125.12,
+      "pe": 54.01,
+      "ronw": 31.52
+     },
+     {
+      "name": "Shilchar Technologies Limited",
+      "revenue_cr": 651.94,
+      "face_value": 10,
+      "cmp": 3402.35,
+      "eps_basic": 138.25,
+      "eps_diluted": 138.25,
+      "nav": 429.05,
+      "pe": 24.61,
+      "ronw": 37.91
+     },
+     {
+      "name": "Marsons Limited",
+      "revenue_cr": 245.43,
+      "face_value": 1,
+      "cmp": 160.95,
+      "eps_basic": 2.69,
+      "eps_diluted": 2.69,
+      "nav": 12.64,
+      "pe": 59.83,
+      "ronw": 31.9
+     },
+     {
+      "name": "Indo Tech Transformers Limited",
+      "revenue_cr": 782.08,
+      "face_value": 10,
+      "cmp": 2540.15,
+      "eps_basic": 87.36,
+      "eps_diluted": 87.36,
+      "nav": 351.89,
+      "pe": 29.08,
+      "ronw": 51.43
+     },
+     {
+      "name": "Danish Power Limited",
+      "revenue_cr": 521.45,
+      "face_value": 10,
+      "cmp": 961.65,
+      "eps_basic": 35.03,
+      "eps_diluted": 35.03,
+      "nav": 234.32,
+      "pe": 27.45,
+      "ronw": 19.59
+     },
+     {
+      "name": "Kanohar Electricals Ltd",
+      "revenue_cr": 653.84,
+      "face_value": 2,
+      "cmp": 1070.9,
+      "eps_basic": 17.41,
+      "eps_diluted": 17.41,
+      "nav": 50.09,
+      "pe": 61.51,
+      "ronw": 42.07
+     }
+    ],
+    "issue": {
+     "price_low": null,
+     "price_high": null,
+     "total_issue_cr": 550,
+     "fresh_issue_cr": 550,
+     "ofs_cr": null,
+     "fresh_issue_shares": null,
+     "ofs_shares": null,
+     "pre_issue_shares": null,
+     "post_issue_shares": null,
+     "face_value": 10,
+     "objects": [
+      {
+       "purpose": "Funding capital expenditure towards setting up a greenfield EHV transformer manufacturing facility at Halol, Gujarat",
+       "amount_cr": 243.4
+      },
+      {
+       "purpose": "Part funding of incremental working capital requirements",
+       "amount_cr": 165.95
+      },
+      {
+       "purpose": "General corporate purposes",
+       "amount_cr": null
+      }
+     ],
+     "reservation_pct": {
+      "anchor": null,
+      "qib": null,
+      "nii": null,
+      "retail": null,
+      "employee": null
+     }
+    },
+    "promoters": {
+     "names": [
+      "Hriday Narayan R Shukla"
+     ],
+     "holding_pre_pct": null,
+     "holding_post_pct": null,
+     "background": "Hriday Narayan R Shukla has over 24 years of experience in electrical insulation and transformer manufacturing industry."
+    },
+    "concentration": {
+     "top_customers_pct": 74.65,
+     "govt_share_pct": null,
+     "note": "Top 10 customers accounted for 74.65% of revenue in FY26 (96.71% in Q1 FY27). Railways sector accounted for 42.19% of revenue in FY26."
+    },
+    "order_book_cr": 1063.77,
+    "litigation_note": null,
+    "strengths": [
+     "Established transformer manufacturer transitioning towards higher MVA and kV classes with capabilities up to 160 MVA / 220 kV class.",
+     "Sole transformer manufacturer in India certified by RDSO for all transformer classes required for 2x25 kV railway traction substations.",
+     "Integrated manufacturing capabilities with backward integration into CRGO steel processing meeting 100% of internal requirements.",
+     "In-house design and engineering capabilities supported by NABL-accredited testing laboratory and CESI international certifications.",
+     "Strong revenue growth at 29.83% CAGR (FY24-FY26) with peer-leading gross profit margin of 43.01% in FY26.",
+     "Robust unexecuted order book of ₹1,063.77 crore as of September 30, 2026 providing medium-term revenue visibility.",
+     "Experienced leadership team with extensive technical and domain expertise in transformer design and manufacturing."
+    ],
+    "risks": [
+     {
+      "title": "High revenue concentration in railways sector",
+      "detail": "Derived 42.19% (₹176.05 crore) of revenue in FY26 and 36.35% in Q1 FY27 from railways; exposed to railway capex cuts or tendering delays.",
+      "severity": "high"
+     },
+     {
+      "title": "Substantial customer concentration",
+      "detail": "Top 10 customers accounted for 74.65% (₹311.45 crore) of revenue in FY26 and 96.71% in Q1 FY27; loss of key clients could severely hurt business.",
+      "severity": "high"
+     },
+     {
+      "title": "Negative operating cash flows and working capital intensity",
+      "detail": "Operating cash flow was negative at ₹(9.82) crore in FY26 and ₹(41.71) crore in Q1 FY27, with net working capital days expanding to 136 days.",
+      "severity": "high"
+     },
+     {
+      "title": "High supplier concentration",
+      "detail": "Top 10 suppliers contributed 79.92% (₹190.01 crore) of cost of goods sold in FY26, without long-term supply agreements.",
+      "severity": "medium"
+     },
+     {
+      "title": "Execution risks in greenfield EHV facility expansion",
+      "detail": "Capex to set up 78,000 MVA greenfield facility at Halol enters high-voltage class where the company has limited operating experience.",
+      "severity": "medium"
+     },
+     {
+      "title": "Premises leased from promoter entity",
+      "detail": "Registered office and manufacturing facility are located on premises leased from promoter-owned entity United Insulation Industries.",
+      "severity": "medium"
+     },
+     {
+      "title": "Outstanding borrowings and repayment delays",
+      "detail": "Total borrowings stood at ₹117.42 crore in FY26 with outstanding loans of ₹47.02 crore as of September 30, 2026, including two past delayed vehicle loan instalments.",
+      "severity": "medium"
+     },
+     {
+      "title": "Capacity utilization risks",
+      "detail": "Transformer facility utilization was 57.88% in FY26 and 50.08% in H1 FY27; under-utilization could negatively impact fixed cost absorption.",
+      "severity": "low"
+     }
+    ],
+    "source_doc": "RHP",
+    "notes": "Financial figures converted from ₹ million to ₹ crore. FY24, FY25, and FY26 audited restated consolidated numbers extracted; Q1 FY27 (three-month period ended June 30, 2026) stub period excluded from financial arrays."
+   },
+   "verification": {
+    "status": "warn",
+    "checked": 105,
+    "notFound": 0,
+    "issues": [
+     "Mar-24: reported debt/equity 0.04 vs borrowings/net worth 0.79 (RHP debt may include leases)",
+     "Mar-25: reported debt/equity -0.12 vs borrowings/net worth 0.27 (RHP debt may include leases)",
+     "Mar-26: reported debt/equity 0.13 vs borrowings/net worth 0.66 (RHP debt may include leases)"
+    ],
+    "sourceDoc": "RHP"
+   },
    "fetchedAt": "2026-12-03T01:49:12.946Z"
   },
   {
@@ -1550,9 +1929,9 @@
      "phone": "+91 81081 14949",
      "email": "travelstacktech.ipo@in.mpms.mufg.com",
      "contactPerson": "Shanti Gopalkrishnan",
-     "website": null
+     "website": "https://www.in.mpms.mufg.com"
     },
-    "source": "NSE issue info"
+    "source": "NSE issue info + offer document"
    },
    "anchorSummary": null,
    "bidSplit": null,
@@ -1704,8 +2083,296 @@
      "ok": true
     }
    ],
-   "fundamentals": null,
-   "verification": null,
+   "fundamentals": {
+    "company": "Travelstack Tech Limited",
+    "basis": "Standalone",
+    "about": "Travelstack Tech Limited operates TravelPlus, India's largest hotels-focused corporate travel management platform for enterprise clients. The platform enables corporate clients to book accommodation, manage approvals, and streamline expense workflows across a managed marketplace of over 30,000 active hotels. The company also operates asset-light private-label economy hotel brands FabHotels and Via.",
+    "sector": "Corporate Travel Management / Hospitality Technology",
+    "headquarters": "New Delhi",
+    "founded_year": 2014,
+    "periods": [
+     "Mar-24",
+     "Mar-25",
+     "Mar-26"
+    ],
+    "financials": {
+     "total_assets": [
+      199.09,
+      220.79,
+      322.23
+     ],
+     "revenue": [
+      547.77,
+      716.35,
+      968.12
+     ],
+     "other_income": [
+      11.31,
+      8.87,
+      6.95
+     ],
+     "ebitda": [
+      -5.06,
+      16.97,
+      33.29
+     ],
+     "pbt": [
+      -114.07,
+      -6.27,
+      5.61
+     ],
+     "pat": [
+      -114.07,
+      -6.27,
+      43.16
+     ],
+     "net_worth": [
+      -572.81,
+      130.74,
+      193.45
+     ],
+     "reserves": [
+      -573.82,
+      123.4,
+      183
+     ],
+     "borrowings": [
+      715.5,
+      41.46,
+      80.03
+     ],
+     "cash_and_bank": [
+      94.42,
+      95.49,
+      97.36
+     ],
+     "operating_cash_flow": [
+      -55.09,
+      -14.3,
+      -35.88
+     ]
+    },
+    "kpi": {
+     "roce": [
+      null,
+      null,
+      null
+     ],
+     "ronw": [
+      null,
+      null,
+      26.63
+     ],
+     "roe": [
+      null,
+      null,
+      null
+     ],
+     "eps_basic": [
+      -28.18,
+      -1.02,
+      3.05
+     ],
+     "eps_diluted": [
+      -28.18,
+      -1.02,
+      2.86
+     ],
+     "pat_margin": [
+      -20.83,
+      -0.88,
+      4.46
+     ],
+     "ebitda_margin": [
+      -0.81,
+      2.15,
+      3.19
+     ],
+     "debt_equity": [
+      -1.27,
+      0.41,
+      0.46
+     ],
+     "current_ratio": [
+      null,
+      null,
+      null
+     ],
+     "nav_per_share": 13.16,
+     "pe_pre_ipo": null,
+     "pe_post_ipo": null,
+     "weighted_avg_eps": -3.51,
+     "other": [
+      {
+       "name": "Total GTV",
+       "unit": "₹ crore",
+       "values": [
+        703.67,
+        879.04,
+        1139.42
+       ]
+      },
+      {
+       "name": "Hotels GTV",
+       "unit": "₹ crore",
+       "values": [
+        674.97,
+        827.91,
+        1062.77
+       ]
+      },
+      {
+       "name": "Hotels Share in Total GTV",
+       "unit": "%",
+       "values": [
+        95.92,
+        94.18,
+        93.27
+       ]
+      },
+      {
+       "name": "Take Rate",
+       "unit": "%",
+       "values": [
+        18.72,
+        18.64,
+        17.03
+       ]
+      },
+      {
+       "name": "Active Enterprise Clients",
+       "unit": "Count",
+       "values": [
+        379,
+        418,
+        501
+       ]
+      },
+      {
+       "name": "Active Hotels",
+       "unit": "Count",
+       "values": [
+        18198,
+        23691,
+        29992
+       ]
+      }
+     ]
+    },
+    "peers": [],
+    "issue": {
+     "price_low": null,
+     "price_high": null,
+     "total_issue_cr": null,
+     "fresh_issue_cr": 200,
+     "ofs_cr": null,
+     "fresh_issue_shares": null,
+     "ofs_shares": 26437236,
+     "pre_issue_shares": null,
+     "post_issue_shares": null,
+     "face_value": 1,
+     "objects": [
+      {
+       "purpose": "Funding additional/ incremental long-term working capital requirements of our Company",
+       "amount_cr": 108
+      },
+      {
+       "purpose": "Repayment and / or prepayment, in full or in part, of certain borrowings availed by our Company",
+       "amount_cr": 36
+      },
+      {
+       "purpose": "General corporate purposes",
+       "amount_cr": null
+      }
+     ],
+     "reservation_pct": {
+      "anchor": null,
+      "qib": null,
+      "nii": null,
+      "retail": null,
+      "employee": null
+     }
+    },
+    "promoters": {
+     "names": [
+      "Vaibhav Aggarwal",
+      "Adarssh Mnpuria"
+     ],
+     "holding_pre_pct": null,
+     "holding_post_pct": null,
+     "background": "Vaibhav Aggarwal (MD & CEO) has 19+ years of experience including co-founding FabFurnish.com and consulting at Bain & Co. Adarssh Mnpuria (Whole-time Director & CFO) has 16+ years of experience including Bain Capital."
+    },
+    "concentration": {
+     "top_customers_pct": 29.47,
+     "govt_share_pct": null,
+     "note": "Top 50 enterprise clients contributed 29.47% to Total GTV in Fiscal 2026. No single industry sector accounts for more than 10% of GTV across over 42 client sectors."
+    },
+    "order_book_cr": null,
+    "litigation_note": "SCORES complaint received alleging inadequate disclosure regarding an arbitration award; contingent liabilities stood at ₹24.95 crore as of June 30, 2026.",
+    "strengths": [
+     "India's largest hotels-focused corporate travel management platform for enterprise clients by Fiscal 2026 revenue.",
+     "Strong focus on hotel segment representing 93.27% of GTV in Fiscal 2026 with 4.31 user satisfaction rating.",
+     "Deep operational expertise rooted in 10 years of on-ground hotel management across FabHotels and Via brands.",
+     "High client retention with net GTV retention rates ranging from 141.24% to 201.35% across cohorts.",
+     "High enterprise stickiness driven by workflow embedding, 30-day rapid onboarding, and complex approval customizations.",
+     "Diversified client base across 42 industry sectors serving 528 enterprise clients including marquee corporations.",
+     "Proprietary technology platform providing automated GST-compliant invoicing, HRMS integration, and AI-enabled operations.",
+     "Demonstrated operational leverage with Adjusted EBITDA improving from negative ₹5.06 crore in FY24 to ₹33.29 crore in FY26."
+    ],
+    "risks": [
+     {
+      "title": "History of net losses",
+      "detail": "Incurred restated net losses of ₹114.07 crore in FY24 and ₹6.27 crore in FY25 before reporting restated profit of ₹43.16 crore in FY26.",
+      "severity": "high"
+     },
+     {
+      "title": "Persistent negative operating cash flows",
+      "detail": "Reported negative cash flow from operating activities of ₹55.09 crore in FY24, ₹14.30 crore in FY25, and ₹35.88 crore in FY26.",
+      "severity": "high"
+     },
+     {
+      "title": "Historical negative net worth",
+      "detail": "Recorded negative net worth of ₹572.81 crore as of March 31, 2024, primarily due to financial liability classification of CCPS.",
+      "severity": "high"
+     },
+     {
+      "title": "Substantial working capital requirements and credit risk",
+      "detail": "Trade receivables grew to ₹95.55 crore in FY26 and ₹111.21 crore as of June 30, 2026 due to extended enterprise credit terms.",
+      "severity": "medium"
+     },
+     {
+      "title": "Outstanding indebtedness and debt covenants",
+      "detail": "Total borrowings were ₹80.03 crore as of March 31, 2026, with debt-to-equity ratio increasing to 0.46x in FY26 and 0.54x in Q1 FY27.",
+      "severity": "medium"
+     },
+     {
+      "title": "Contingent liabilities and legal proceedings",
+      "detail": "Disclosed contingent liabilities of ₹24.95 crore as of June 30, 2026, alongside an outstanding SEBI SCORES complaint regarding arbitration disclosures.",
+      "severity": "medium"
+     },
+     {
+      "title": "Reliance on hotel supplier onboarding and retention",
+      "detail": "Operations depend on sustaining partnerships across 1,465 cities and 29,992 active hotels, where supply attrition could impair inventory availability.",
+      "severity": "medium"
+     },
+     {
+      "title": "No comparable listed industry peers",
+      "detail": "Absence of listed corporate travel management platform peers in India makes direct benchmark valuation and KPI comparison difficult for investors.",
+      "severity": "low"
+     }
+    ],
+    "source_doc": "RHP",
+    "notes": "Audited restated standalone financial statements for FY24, FY25, and FY26. Q1 FY27 (three months ended June 30, 2026) stub period omitted from financial arrays."
+   },
+   "verification": {
+    "status": "warn",
+    "checked": 49,
+    "notFound": 0,
+    "issues": [
+     "no peer companies extracted"
+    ],
+    "sourceDoc": "RHP"
+   },
    "fetchedAt": "2026-12-03T01:49:18.521Z"
   },
   {
@@ -2053,8 +2720,380 @@
      "ok": true
     }
    ],
-   "fundamentals": null,
-   "verification": null,
+   "fundamentals": {
+    "company": "Encube Ethicals Limited",
+    "basis": "Consolidated",
+    "about": "Encube Ethicals Limited is a global pharmaceutical formulations company specializing in topical and transdermal dosage forms, serving over 50 countries including regulated markets such as the US, UK, and Europe. It operates across Global Generics, Global CDMO, and India Branded Formulations verticals, supported by two manufacturing facilities in Goa and Indore and an R&D center in Palava, Mumbai.",
+    "sector": "Pharmaceuticals",
+    "headquarters": "Mumbai",
+    "founded_year": 1998,
+    "periods": [
+     "Mar-24",
+     "Mar-25",
+     "Mar-26"
+    ],
+    "financials": {
+     "total_assets": [
+      1871.8,
+      2300.1,
+      2792.1
+     ],
+     "revenue": [
+      1085.9,
+      1344.8,
+      1848.7
+     ],
+     "other_income": [
+      12.3,
+      24.2,
+      63.1
+     ],
+     "ebitda": [
+      297.6,
+      452.1,
+      663.3
+     ],
+     "pbt": [
+      208.1,
+      334.2,
+      590.2
+     ],
+     "pat": [
+      156.1,
+      249.6,
+      436.7
+     ],
+     "net_worth": [
+      1243.4,
+      1495.2,
+      1915.2
+     ],
+     "reserves": [
+      1233.3,
+      1485.1,
+      1905.1
+     ],
+     "borrowings": [
+      228.1,
+      230.5,
+      221.7
+     ],
+     "cash_and_bank": [
+      38.2,
+      46.5,
+      54.1
+     ],
+     "operating_cash_flow": [
+      181.9,
+      299.8,
+      303.1
+     ]
+    },
+    "kpi": {
+     "roce": [
+      18.47,
+      23.66,
+      32.3
+     ],
+     "ronw": [
+      13.24,
+      18.04,
+      25.21
+     ],
+     "roe": [
+      13.41,
+      18.26,
+      25.65
+     ],
+     "eps_basic": [
+      5.14,
+      8.23,
+      14.38
+     ],
+     "eps_diluted": [
+      5.13,
+      8.21,
+      14.36
+     ],
+     "pat_margin": [
+      14.38,
+      18.56,
+      23.62
+     ],
+     "ebitda_margin": [
+      27.41,
+      33.62,
+      35.88
+     ],
+     "debt_equity": [
+      0.2,
+      0.17,
+      0.13
+     ],
+     "current_ratio": null,
+     "nav_per_share": 64.29,
+     "pe_pre_ipo": null,
+     "pe_post_ipo": null,
+     "weighted_avg_eps": 10.79,
+     "other": [
+      {
+       "name": "Capacity Utilization",
+       "unit": "%",
+       "values": [
+        59.85,
+        66.64,
+        81.12
+       ]
+      },
+      {
+       "name": "Installed Manufacturing Capacity",
+       "unit": "MT",
+       "values": [
+        13320,
+        15480,
+        15624
+       ]
+      },
+      {
+       "name": "Cumulative ANDAs Commercialised",
+       "unit": "count",
+       "values": [
+        28,
+        35,
+        51
+       ]
+      },
+      {
+       "name": "R&D Expenses",
+       "unit": "₹ crore",
+       "values": [
+        120,
+        92.9,
+        137.6
+       ]
+      },
+      {
+       "name": "Free Cash Flows",
+       "unit": "₹ crore",
+       "values": [
+        -96.8,
+        150.9,
+        117.7
+       ]
+      },
+      {
+       "name": "Capital Expenditure",
+       "unit": "₹ crore",
+       "values": [
+        293.6,
+        159.2,
+        226.7
+       ]
+      }
+     ]
+    },
+    "peers": [
+     {
+      "name": "Dr. Reddy’s Laboratories Limited",
+      "revenue_cr": 33700.2,
+      "face_value": 1,
+      "cmp": 1388,
+      "eps_basic": 50.41,
+      "eps_diluted": 50.35,
+      "nav": 453.98,
+      "pe": 27.57,
+      "ronw": 11.75
+     },
+     {
+      "name": "Lupin Limited",
+      "revenue_cr": 27958,
+      "face_value": 2,
+      "cmp": 2006,
+      "eps_basic": 116.75,
+      "eps_diluted": 116.44,
+      "nav": 489.98,
+      "pe": 17.23,
+      "ronw": 26.9
+     },
+     {
+      "name": "Zydus Lifesciences Limited",
+      "revenue_cr": 27148.4,
+      "face_value": 1,
+      "cmp": 1192.5,
+      "eps_basic": 50.09,
+      "eps_diluted": 50.09,
+      "nav": 269.43,
+      "pe": 23.81,
+      "ronw": 19.74
+     },
+     {
+      "name": "Aurobindo Pharma Limited",
+      "revenue_cr": 33653.1,
+      "face_value": 1,
+      "cmp": 1812,
+      "eps_basic": 60.34,
+      "eps_diluted": 60.34,
+      "nav": 652.39,
+      "pe": 30.03,
+      "ronw": 9.94
+     },
+     {
+      "name": "Glenmark Pharmaceuticals Limited",
+      "revenue_cr": 16982.5,
+      "face_value": 1,
+      "cmp": 2743,
+      "eps_basic": 48.26,
+      "eps_diluted": 48.24,
+      "nav": 372.33,
+      "pe": 56.86,
+      "ronw": 14.07
+     },
+     {
+      "name": "Alembic Pharmaceuticals Limited",
+      "revenue_cr": 7344.9,
+      "face_value": 2,
+      "cmp": 1019.2,
+      "eps_basic": 34.33,
+      "eps_diluted": 34.33,
+      "nav": 288.7,
+      "pe": 29.69,
+      "ronw": 12.42
+     },
+     {
+      "name": "Rubicon Research Limited",
+      "revenue_cr": 1754,
+      "face_value": 1,
+      "cmp": 1850.75,
+      "eps_basic": 15.52,
+      "eps_diluted": 15.31,
+      "nav": 77.1,
+      "pe": 120.89,
+      "ronw": 26.97
+     },
+     {
+      "name": "Gland Pharma Limited",
+      "revenue_cr": 6430.7,
+      "face_value": 1,
+      "cmp": 3368.85,
+      "eps_basic": 62.35,
+      "eps_diluted": 62.28,
+      "nav": 625.62,
+      "pe": 54.09,
+      "ronw": 10.53
+     },
+     {
+      "name": "OneSource Specialty Pharma Limited",
+      "revenue_cr": 1421.6,
+      "face_value": 1,
+      "cmp": 1546.75,
+      "eps_basic": -6.44,
+      "eps_diluted": -6.44,
+      "nav": 508.22,
+      "pe": null,
+      "ronw": -1.26
+     }
+    ],
+    "issue": {
+     "price_low": null,
+     "price_high": null,
+     "total_issue_cr": 2830,
+     "fresh_issue_cr": 0,
+     "ofs_cr": 2830,
+     "fresh_issue_shares": 0,
+     "ofs_shares": null,
+     "pre_issue_shares": null,
+     "post_issue_shares": null,
+     "face_value": 1,
+     "objects": [
+      {
+       "purpose": "Offer for Sale of Equity Shares by Selling Shareholders",
+       "amount_cr": 2830
+      }
+     ],
+     "reservation_pct": {
+      "anchor": null,
+      "qib": null,
+      "nii": null,
+      "retail": null,
+      "employee": null
+     }
+    },
+    "promoters": {
+     "names": [
+      "Mehul Madhusudan Shah"
+     ],
+     "holding_pre_pct": null,
+     "holding_post_pct": null,
+     "background": "Mehul Madhusudan Shah is the Founder, Promoter, Chairman and Managing Director with over 30 years of leadership experience in the pharmaceutical industry."
+    },
+    "concentration": {
+     "top_customers_pct": 59.74,
+     "govt_share_pct": null,
+     "note": "Top 10 customers accounted for 59.74% of revenue from operations in Fiscal 2026 and 60.35% in the six-month period ended September 30, 2026."
+    },
+    "order_book_cr": null,
+    "litigation_note": "US DOJ is investigating subsidiary Encube Ethicals Inc regarding Medicare claims for Diclofenac Sodium gel 1% labelling; contingent liabilities stood at ₹8.30 crore as of September 30, 2026.",
+    "strengths": [
+     "Second largest player by volume in the US topical generics market with a 13.83% market share in MAT June 2026.",
+     "Comprehensive manufacturing scale with 21,384 MT installed capacity and 807 million units packaging capacity across two facilities.",
+     "Clean regulatory track record with zero USFDA OAI classifications and zero product recalls since inception.",
+     "USFDA-approved R&D center with 265 personnel and a pipeline of 66 US ANDAs and 25 European dossiers.",
+     "Long-standing CDMO customer relationships across 50 countries, with key client associations exceeding 15 to 20 years.",
+     "Established domestic consumer franchise led by iconic legacy antibacterial brand Soframycin, reaching over 500,000 retailers.",
+     "High operational efficiency generating 35.88% EBITDA margin and 32.30% ROCE in Fiscal 2026."
+    ],
+    "risks": [
+     {
+      "title": "Customer Concentration Risk",
+      "detail": "Top 10 customers contributed 59.74% of Fiscal 2026 revenue and 60.35% in H1 Fiscal 2027; loss of key clients could significantly affect earnings.",
+      "severity": "high"
+     },
+     {
+      "title": "High Geographic Concentration in the US",
+      "detail": "Products manufactured for the US represented 64.70% of revenue in Fiscal 2026 and 71.11% in H1 Fiscal 2027, exposing company to US regulatory and tariff actions.",
+      "severity": "high"
+     },
+     {
+      "title": "Reliance on a Single Manufacturing Facility",
+      "detail": "The Goa facility accounted for 85.12% of Fiscal 2026 revenue and 89.22% in H1 Fiscal 2027; any shutdown would disrupt operations materially.",
+      "severity": "high"
+     },
+     {
+      "title": "US DOJ Civil Investigation into Subsidiary",
+      "detail": "US DOJ issued a civil investigative demand regarding Medicare claims for Diclofenac Sodium gel 1% Rx vs OTC labelling for subsidiary Encube Ethicals Inc.",
+      "severity": "high"
+     },
+     {
+      "title": "Losses and Cash Burn at Overseas Subsidiaries",
+      "detail": "Subsidiaries Encube Ethicals Inc, Tioga Research, and EnZen Therapeutics have incurred ongoing losses and negative operating cash flows.",
+      "severity": "medium"
+     },
+     {
+      "title": "Raw Material Supplier Concentration",
+      "detail": "Top 10 raw and packaging material suppliers accounted for 35.40% of total procurement in Fiscal 2026.",
+      "severity": "medium"
+     },
+     {
+      "title": "High Research and Development Expenses",
+      "detail": "R&D expenditures accounted for ₹137.60 crore (7.44% of revenue) in Fiscal 2026 without guaranteed regulatory approvals or commercial success.",
+      "severity": "medium"
+     },
+     {
+      "title": "Auditor Emphasis of Matter Observations",
+      "detail": "Statutory Auditors highlighted observations regarding audit trail feature implementation in accounting software and CARO 2020 reporting matters.",
+      "severity": "low"
+     }
+    ],
+    "source_doc": "RHP",
+    "notes": "Financial arrays reflect audited consolidated figures for FY24, FY25, and FY26. Interim stub periods ended September 30, 2025, and September 30, 2026, are excluded from arrays. Issue is an entirely secondary Offer for Sale."
+   },
+   "verification": {
+    "status": "ok",
+    "checked": 109,
+    "notFound": 0,
+    "issues": [],
+    "sourceDoc": "RHP"
+   },
    "fetchedAt": "2026-12-03T01:49:01.207Z"
   },
   {
@@ -2264,7 +3303,7 @@
      "total": 2.91
     },
     {
-     "at": "2026-12-04T05:30:23.338Z",
+     "at": "2026-12-04T05:30:24.397Z",
      "date": "2026-12-04",
      "qib": null,
      "bnii": null,
@@ -2693,7 +3732,7 @@
      "total": 8.057505592308791
     },
     {
-     "at": "2026-12-04T05:30:23.312Z",
+     "at": "2026-12-04T05:30:24.367Z",
      "date": "2026-12-04",
      "qib": 0.7675175175175175,
      "bnii": 10.902260638297872,
@@ -3446,7 +4485,7 @@
      "total": 0.17120822093344637
     },
     {
-     "at": "2026-12-04T05:30:23.313Z",
+     "at": "2026-12-04T05:30:24.368Z",
      "date": "2026-12-04",
      "qib": 0.4174770618533832,
      "bnii": 0.01613154687225587,
@@ -9338,8 +10377,270 @@
    ],
    "listingPerf": null,
    "checks": [],
-   "fundamentals": null,
-   "verification": null,
+   "fundamentals": {
+    "company": "HGS (India) Limited",
+    "basis": "Consolidated",
+    "about": "HGS (India) Limited manufactures geophones, geophone strings, seismic cables, geophysical connectors, and accessories for the seismic, energy, and geoscience sectors. Operating from its manufacturing facility in Manesar, Haryana, the company caters to clients across 47 countries globally. It also operates a wholly owned marketing and sales subsidiary in the Netherlands.",
+    "sector": "Precision Engineering & Seismic Equipment",
+    "headquarters": "New Delhi",
+    "founded_year": 1986,
+    "periods": [
+     "Mar-24",
+     "Mar-25",
+     "Mar-26"
+    ],
+    "financials": {
+     "total_assets": [
+      113.7,
+      104.04,
+      110.12
+     ],
+     "revenue": [
+      35.48,
+      49.08,
+      45.16
+     ],
+     "other_income": [
+      2.45,
+      4.37,
+      3.75
+     ],
+     "ebitda": [
+      6.16,
+      15.31,
+      16.89
+     ],
+     "pbt": [
+      4.68,
+      13.82,
+      15.42
+     ],
+     "pat": [
+      4,
+      10.51,
+      11.64
+     ],
+     "net_worth": [
+      95.04,
+      85.16,
+      89.27
+     ],
+     "reserves": [
+      95.47,
+      87.97,
+      90.66
+     ],
+     "borrowings": [
+      0,
+      0,
+      0
+     ],
+     "cash_and_bank": [
+      4.78,
+      6.93,
+      5.83
+     ],
+     "operating_cash_flow": [
+      9.58,
+      14.09,
+      6.14
+     ]
+    },
+    "kpi": {
+     "roce": [
+      4.88,
+      16.06,
+      17.13
+     ],
+     "ronw": [
+      4.21,
+      12.34,
+      13.04
+     ],
+     "roe": [
+      4.21,
+      12.34,
+      13.04
+     ],
+     "eps_basic": [
+      3.51,
+      10.61,
+      13.64
+     ],
+     "eps_diluted": [
+      3.51,
+      10.61,
+      13.64
+     ],
+     "pat_margin": [
+      11.27,
+      21.4,
+      25.77
+     ],
+     "ebitda_margin": [
+      17.36,
+      31.19,
+      37.4
+     ],
+     "debt_equity": [
+      0,
+      0,
+      0
+     ],
+     "current_ratio": null,
+     "nav_per_share": 104.63,
+     "pe_pre_ipo": 8.8,
+     "pe_post_ipo": null,
+     "weighted_avg_eps": 10.94,
+     "other": [
+      {
+       "name": "Geophone Strings Capacity Utilization",
+       "unit": "%",
+       "values": [
+        18.47,
+        27.07,
+        13.63
+       ]
+      },
+      {
+       "name": "Seismic Cable (Nos) Capacity Utilization",
+       "unit": "%",
+       "values": [
+        47.51,
+        64.99,
+        24.32
+       ]
+      },
+      {
+       "name": "Export Share of Revenue",
+       "unit": "%",
+       "values": [
+        63.17,
+        59.15,
+        84.22
+       ]
+      }
+     ]
+    },
+    "peers": [],
+    "issue": {
+     "price_low": 114,
+     "price_high": 120,
+     "total_issue_cr": 34.56,
+     "fresh_issue_cr": 27.91,
+     "ofs_cr": 6.65,
+     "fresh_issue_shares": 2326000,
+     "ofs_shares": 554000,
+     "pre_issue_shares": 8532713,
+     "post_issue_shares": 10858713,
+     "face_value": 10,
+     "objects": [
+      {
+       "purpose": "Capital expenditure towards replacement of plant and machinery at Manesar facility",
+       "amount_cr": 15.05
+      },
+      {
+       "purpose": "Backward integration for setting up in-house gold plating facility",
+       "amount_cr": 1.05
+      },
+      {
+       "purpose": "Infrastructural development of building on 2nd floor at Manesar facility",
+       "amount_cr": 3.26
+      },
+      {
+       "purpose": "Pursuing unidentified acquisitions and general corporate purposes",
+       "amount_cr": 5.88
+      }
+     ],
+     "reservation_pct": {
+      "anchor": null,
+      "qib": null,
+      "nii": null,
+      "retail": null,
+      "employee": null
+     }
+    },
+    "promoters": {
+     "names": [
+      "Sowar Private Limited",
+      "Anil Dass",
+      "Shashi Singh",
+      "Cecilia Margareta Singh Ramel"
+     ],
+     "holding_pre_pct": 75.81,
+     "holding_post_pct": 64.34,
+     "background": "Led by Managing Director Anil Dass, a Chartered Management Accountant (UK) with approximately 40 years of experience in the precision seismic manufacturing industry."
+    },
+    "concentration": {
+     "top_customers_pct": 72.58,
+     "govt_share_pct": null,
+     "note": "Top 10 customers contributed 72.58%, top 5 contributed 60.21%, and top 1 customer contributed 21.79% of revenue from operations in FY26."
+    },
+    "order_book_cr": null,
+    "litigation_note": "Contingent liabilities in respect of bank guarantees were ₹1.57 crore as of March 31, 2026 and ₹0.81 crore as of April 30, 2026.",
+    "strengths": [
+     "Comprehensive product portfolio spanning sensors, cables, and connectors across the entire seismic data value chain.",
+     "Nearly four decades of precision engineering capabilities and high-tolerance manufacturing experience.",
+     "Established long-standing customer relationships with 51 repeat clients over the last three financial years.",
+     "Certified quality systems including ISO 9001:2015 and MSME ZED Gold certification.",
+     "Dual-hub operating structure pairing low-cost Indian manufacturing with a European marketing and sales hub.",
+     "Global footprint delivering customized geoscience hardware across 47 countries worldwide.",
+     "Experienced promoter and professional senior management team with decades of domain expertise."
+    ],
+    "risks": [
+     {
+      "title": "Customer Concentration",
+      "detail": "Top 10 customers accounted for 72.58% and top 5 accounted for 60.21% of revenue from operations in FY26.",
+      "severity": "high"
+     },
+     {
+      "title": "Related Party Loans to Corporate Promoter",
+      "detail": "The company extended unsecured loans aggregating ₹9.50 crore to corporate promoter Sowar Private Limited in FY24.",
+      "severity": "high"
+     },
+     {
+      "title": "Single Manufacturing Location",
+      "detail": "All manufacturing operations are concentrated at a single production facility in Manesar, Haryana, posing operational disruption risks.",
+      "severity": "high"
+     },
+     {
+      "title": "High Dependence on Export Markets",
+      "detail": "Exports constituted 84.22% of revenue from operations in FY26, exposing business to international trade and geopolitical volatility.",
+      "severity": "medium"
+     },
+     {
+      "title": "Unidentified Inorganic Acquisitions",
+      "detail": "₹5.88 crore of fresh issue proceeds is allocated to unidentified acquisitions and general corporate purposes without definitive targets.",
+      "severity": "medium"
+     },
+     {
+      "title": "Capacity Under-Utilization",
+      "detail": "Capacity utilization for geophone strings was only 13.63% and seismic cables was 24.32% in FY26.",
+      "severity": "medium"
+     },
+     {
+      "title": "Foreign Currency Fluctuation",
+      "detail": "Substantial revenue and raw material purchases are transacted in foreign currencies without complete hedging coverage.",
+      "severity": "medium"
+     },
+     {
+      "title": "Inability to Trace Historical Corporate Filings",
+      "detail": "Certain historical corporate and RoC secretarial records since incorporation in 1986 are untraceable, risking statutory penalties.",
+      "severity": "low"
+     }
+    ],
+    "source_doc": "Prospectus",
+    "notes": "Consolidated restated financials used. Stub period ended April 30, 2026 has been omitted from financial and KPI arrays. Net worth excludes revaluation reserve as reported in KPI definitions."
+   },
+   "verification": {
+    "status": "warn",
+    "checked": 59,
+    "notFound": 0,
+    "issues": [
+     "no peer companies extracted"
+    ],
+    "sourceDoc": "Prospectus"
+   },
    "fetchedAt": "2026-11-04T04:02:00.405Z"
   },
   {
