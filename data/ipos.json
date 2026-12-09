@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-09T07:53:08.283Z",
+ "generatedAt": "2026-12-09T08:02:14.948Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
-   "fetchedAt": "2026-12-09T07:52:41.607Z"
+   "fetchedAt": "2026-12-09T08:01:33.780Z"
   },
   {
    "name": "RHP documents via NSE (official): financials, KPI, peers, risks",
@@ -11,11 +11,11 @@
   },
   {
    "name": "SEBI public issues (official): DRHP / RHP filings",
-   "fetchedAt": "2026-12-09T07:52:55.231Z"
+   "fetchedAt": "2026-12-09T08:01:45.216Z"
   },
   {
    "name": "ipowatch.in + investorgain.com: GMP (unofficial, rumour data)",
-   "fetchedAt": "2026-12-09T07:52:47.812Z"
+   "fetchedAt": "2026-12-09T08:01:38.369Z"
   },
   {
    "name": "Yahoo Finance: post-listing prices",
@@ -67,7 +67,7 @@
     }
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-08T21:48:00.476Z",
+   "subsAsOn": "2026-12-09T08:01:29.118Z",
    "subsAsOnSource": "fetched",
    "applyAs": [
     {
@@ -518,7 +518,7 @@
     "issues": [],
     "sourceDoc": "RHP"
    },
-   "fetchedAt": "2026-12-08T21:48:00.476Z"
+   "fetchedAt": "2026-12-09T08:01:29.118Z"
   },
   {
    "symbol": "IG-2002",
@@ -552,7 +552,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-09T07:52:47.800Z",
+   "subsAsOn": "2026-12-09T08:01:38.135Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -585,7 +585,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-09T07:52:47.800Z",
+   "fetchedAt": "2026-12-09T08:01:38.135Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -620,7 +620,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-09T07:52:47.800Z",
+   "subsAsOn": "2026-12-09T08:01:38.135Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -679,7 +679,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-09T07:52:47.800Z",
+   "fetchedAt": "2026-12-09T08:01:38.135Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -714,7 +714,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-09T07:52:47.812Z",
+   "subsAsOn": "2026-12-09T08:01:38.369Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -777,7 +777,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-09T07:52:47.812Z",
+   "fetchedAt": "2026-12-09T08:01:38.369Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -824,7 +824,7 @@
     }
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-08T21:47:49.094Z",
+   "subsAsOn": "2026-12-09T08:01:22.433Z",
    "subsAsOnSource": "fetched",
    "applyAs": [
     {
@@ -1342,7 +1342,7 @@
     ],
     "sourceDoc": "RHP"
    },
-   "fetchedAt": "2026-12-08T21:47:49.094Z"
+   "fetchedAt": "2026-12-09T08:01:22.433Z"
   },
   {
    "symbol": "LALBABA",
@@ -1388,7 +1388,7 @@
     }
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-08T21:47:54.735Z",
+   "subsAsOn": "2026-12-09T08:01:28.165Z",
    "subsAsOnSource": "fetched",
    "applyAs": [
     {
@@ -1569,7 +1569,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-08T21:47:54.735Z"
+   "fetchedAt": "2026-12-09T08:01:28.165Z"
   },
   {
    "symbol": "INCRDFIN",
@@ -1600,23 +1600,47 @@
    "issueDetail": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 7,500 million and Offer for Sale of up to 57,234,563 Equity Shares (Including Eligible Employee Reservation portion aggregating up to Rs. 100 million and Anchor Investor Portion of 3,42,47,291 Equity Shares)",
    "upiCutoff": "11-Dec-2026 (upto 5:00 PM) The new cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence, investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate.",
    "bids": {
-    "qib": null,
-    "nii": null,
-    "bnii": null,
-    "snii": null,
-    "retail": null,
-    "employee": null,
+    "qib": {
+     "offered": 22502257,
+     "bid": 0,
+     "times": 0
+    },
+    "nii": {
+     "offered": 17609575,
+     "bid": 568100,
+     "times": 0.032260858084309244
+    },
+    "bnii": {
+     "offered": 11739717,
+     "bid": 366390,
+     "times": 0.03120944056828627
+    },
+    "snii": {
+     "offered": 5869858,
+     "bid": 201710,
+     "times": 0.03436369329547665
+    },
+    "retail": {
+     "offered": 41089008,
+     "bid": 1450150,
+     "times": 0.035292893904861365
+    },
+    "employee": {
+     "offered": 900900,
+     "bid": 89815,
+     "times": 0.0996947496947497
+    },
     "shareholders": null,
     "other": null,
     "total": {
-     "offered": 0,
-     "bid": 0,
-     "times": null
+     "offered": 82101740,
+     "bid": 2108065,
+     "times": 0.02567625241560045
     }
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-08T21:47:30.697Z",
-   "subsAsOnSource": "fetched",
+   "subsAsOn": "2026-12-09T13:24:00+05:30",
+   "subsAsOnSource": "exchange",
    "applyAs": [
     {
      "category": "Regular",
@@ -1661,7 +1685,106 @@
     "source": "NSE issue info"
    },
    "anchorSummary": null,
-   "bidSplit": null,
+   "bidSplit": [
+    {
+     "id": "1(a)",
+     "label": "Foreign Institutional Investors(FIIs)",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    },
+    {
+     "id": "1(b)",
+     "label": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    },
+    {
+     "id": "1(c)",
+     "label": "Mutual funds",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    },
+    {
+     "id": "1(d)",
+     "label": "Others",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    },
+    {
+     "id": "2.1(a)",
+     "label": "Corporates",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    },
+    {
+     "id": "2.1(b)",
+     "label": "Individuals(Other than RIIs)",
+     "offered": null,
+     "bid": 366390,
+     "times": null
+    },
+    {
+     "id": "2.1(c)",
+     "label": "Others",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    },
+    {
+     "id": "2.2(a)",
+     "label": "Corporates",
+     "offered": null,
+     "bid": 1610,
+     "times": null
+    },
+    {
+     "id": "2.2(b)",
+     "label": "Individuals(Other than RIIs)",
+     "offered": null,
+     "bid": 195270,
+     "times": null
+    },
+    {
+     "id": "2.2(c)",
+     "label": "Others",
+     "offered": null,
+     "bid": 4830,
+     "times": null
+    },
+    {
+     "id": "3(a)",
+     "label": "Cut Off",
+     "offered": null,
+     "bid": 1386440,
+     "times": null
+    },
+    {
+     "id": "3(b)",
+     "label": "Price bids",
+     "offered": null,
+     "bid": 63710,
+     "times": null
+    },
+    {
+     "id": "4(a)",
+     "label": "Cut Off",
+     "offered": null,
+     "bid": 75210,
+     "times": null
+    },
+    {
+     "id": "4(b)",
+     "label": "Price Bids",
+     "offered": null,
+     "bid": 14605,
+     "times": null
+    }
+   ],
    "nseInfo": {
     "tickSize": "Re. 1",
     "discount": "Rs. 12 per equity share to Eligible Employees",
@@ -1676,10 +1799,19 @@
    },
    "anchorInvestors": null,
    "demand": {
-    "totalBids": null,
-    "timesSubscribed": null,
+    "asOn": "As on 09-Dec-2026 13:24:00 IST",
+    "totalBids": 2131640,
+    "timesSubscribed": 0.03,
     "byPrice": {
-     "-": "-"
+     "123": "21,31,640",
+     "124": "21,20,025",
+     "125": "21,18,645",
+     "126": "21,12,090",
+     "127": "21,08,755",
+     "128": "21,08,180",
+     "129": "21,05,995",
+     "130": "21,03,580",
+     "Cut-Off": "14,61,765"
     }
    },
    "registrar": {
@@ -1803,7 +1935,18 @@
      }
     ]
    },
-   "subHistory": [],
+   "subHistory": [
+    {
+     "at": "2026-12-09T08:02:14.917Z",
+     "date": "2026-12-09",
+     "qib": 0,
+     "bnii": 0.03120944056828627,
+     "snii": 0.03436369329547665,
+     "nii": 0.032260858084309244,
+     "retail": 0.035292893904861365,
+     "total": 0.02567625241560045
+    }
+   ],
    "listingPerf": null,
    "checks": [
     {
@@ -1833,7 +1976,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-08T21:47:30.697Z"
+   "fetchedAt": "2026-12-09T08:01:08.876Z"
   },
   {
    "symbol": "VERITASFIN",
@@ -1864,23 +2007,43 @@
    "issueDetail": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 9,000 million and Offer for Sale of up to 8,078,966 Equity Shares (Including Anchor Allocation portion of 1,01,15,997 Equity Shares)",
    "upiCutoff": "11-Dec-2026 (upto 5:00 PM) The new cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence, investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate.",
    "bids": {
-    "qib": null,
-    "nii": null,
-    "bnii": null,
-    "snii": null,
-    "retail": null,
+    "qib": {
+     "offered": 6890188,
+     "bid": 0,
+     "times": 0
+    },
+    "nii": {
+     "offered": 5265899,
+     "bid": 28098,
+     "times": 0.005335841040627631
+    },
+    "bnii": {
+     "offered": 3510600,
+     "bid": 8652,
+     "times": 0.00246453597675611
+    },
+    "snii": {
+     "offered": 1755299,
+     "bid": 19446,
+     "times": 0.011078454439955815
+    },
+    "retail": {
+     "offered": 12287098,
+     "bid": 224196,
+     "times": 0.018246456567694015
+    },
     "employee": null,
     "shareholders": null,
     "other": null,
     "total": {
-     "offered": 0,
-     "bid": 0,
-     "times": null
+     "offered": 24443185,
+     "bid": 252294,
+     "times": 0.010321649981375176
     }
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-08T21:47:36.467Z",
-   "subsAsOnSource": "fetched",
+   "subsAsOn": "2026-12-09T13:24:00+05:30",
+   "subsAsOnSource": "exchange",
    "applyAs": [
     {
      "category": "Regular",
@@ -1916,7 +2079,92 @@
     "source": "NSE issue info"
    },
    "anchorSummary": null,
-   "bidSplit": null,
+   "bidSplit": [
+    {
+     "id": "1(a)",
+     "label": "Foreign Institutional Investors(FIIs)",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    },
+    {
+     "id": "1(b)",
+     "label": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    },
+    {
+     "id": "1(c)",
+     "label": "Mutual funds",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    },
+    {
+     "id": "1(d)",
+     "label": "Others",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    },
+    {
+     "id": "2.1(a)",
+     "label": "Corporates",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    },
+    {
+     "id": "2.1(b)",
+     "label": "Individuals(Other than RIIs)",
+     "offered": null,
+     "bid": 8652,
+     "times": null
+    },
+    {
+     "id": "2.1(c)",
+     "label": "Others",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    },
+    {
+     "id": "2.2(a)",
+     "label": "Corporates",
+     "offered": null,
+     "bid": 588,
+     "times": null
+    },
+    {
+     "id": "2.2(b)",
+     "label": "Individuals(Other than RIIs)",
+     "offered": null,
+     "bid": 18270,
+     "times": null
+    },
+    {
+     "id": "2.2(c)",
+     "label": "Others",
+     "offered": null,
+     "bid": 588,
+     "times": null
+    },
+    {
+     "id": "3(a)",
+     "label": "Cut Off",
+     "offered": null,
+     "bid": 214158,
+     "times": null
+    },
+    {
+     "id": "3(b)",
+     "label": "Price bids",
+     "offered": null,
+     "bid": 10038,
+     "times": null
+    }
+   ],
    "nseInfo": {
     "tickSize": "Re. 1",
     "discount": null,
@@ -1931,10 +2179,24 @@
    },
    "anchorInvestors": null,
    "demand": {
-    "totalBids": null,
-    "timesSubscribed": null,
+    "asOn": "As on 09-Dec-2026 13:24:00 IST",
+    "totalBids": 252210,
+    "timesSubscribed": 0.01,
     "byPrice": {
-     "-": "-"
+     "333": "2,52,210",
+     "334": "2,50,656",
+     "335": "2,50,488",
+     "336": "2,50,194",
+     "337": "2,50,152",
+     "340": "2,50,110",
+     "342": "2,49,438",
+     "343": "2,49,270",
+     "345": "2,49,228",
+     "348": "2,49,102",
+     "349": "2,49,018",
+     "350": "2,48,934",
+     "351": "2,48,766",
+     "Cut-Off": "2,13,738"
     }
    },
    "registrar": {
@@ -2053,7 +2315,18 @@
      }
     ]
    },
-   "subHistory": [],
+   "subHistory": [
+    {
+     "at": "2026-12-09T08:02:14.917Z",
+     "date": "2026-12-09",
+     "qib": 0,
+     "bnii": 0.00246453597675611,
+     "snii": 0.011078454439955815,
+     "nii": 0.005335841040627631,
+     "retail": 0.018246456567694015,
+     "total": 0.010321649981375176
+    }
+   ],
    "listingPerf": null,
    "checks": [
     {
@@ -2083,7 +2356,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-08T21:47:36.467Z"
+   "fetchedAt": "2026-12-09T08:01:09.855Z"
   },
   {
    "symbol": "ACOL",
@@ -2114,23 +2387,49 @@
    "issueDetail": "Initial Public Offer comprising of fresh issue of up to 51,96,000 Equity Shares (including Market Maker portion of 2,64,000 Equity Shares and Anchor Allocation portion of 5,91,600 Equity Shares)",
    "upiCutoff": "11-Dec-2026 (upto 5:00 PM) The cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate.",
    "bids": {
-    "qib": null,
-    "nii": null,
-    "bnii": null,
-    "snii": null,
-    "retail": null,
+    "qib": {
+     "offered": null,
+     "bid": 328800,
+     "times": null,
+     "applications": 2
+    },
+    "nii": {
+     "offered": null,
+     "bid": 211200,
+     "times": null,
+     "applications": 15
+    },
+    "bnii": {
+     "offered": null,
+     "bid": 188400,
+     "times": null,
+     "applications": 10
+    },
+    "snii": {
+     "offered": null,
+     "bid": 22800,
+     "times": null,
+     "applications": 5
+    },
+    "retail": {
+     "offered": null,
+     "bid": 386400,
+     "times": null,
+     "applications": 161
+    },
     "employee": null,
     "shareholders": null,
     "other": null,
+    "marketMaker": null,
     "total": {
-     "offered": 4604400,
-     "bid": null,
-     "times": null
+     "offered": null,
+     "bid": 926400,
+     "times": 0.2
     }
    },
-   "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-08T21:47:37.472Z",
-   "subsAsOnSource": "fetched",
+   "bidsSource": "NSE bid details (shares bid; shares offered per category not available)",
+   "subsAsOn": "2026-12-09T13:27:00+05:30",
+   "subsAsOnSource": "exchange",
    "applyAs": [
     {
      "category": "Regular",
@@ -2157,7 +2456,78 @@
     "source": "NSE issue info"
    },
    "anchorSummary": null,
-   "bidSplit": null,
+   "bidSplit": [
+    {
+     "id": "1(a)",
+     "label": "Foreign Institutional Investors(FIIs)",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    },
+    {
+     "id": "1(b)",
+     "label": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    },
+    {
+     "id": "1(c)",
+     "label": "Mutual funds",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    },
+    {
+     "id": "1(d)",
+     "label": "Others",
+     "offered": null,
+     "bid": 328800,
+     "times": null
+    },
+    {
+     "id": "2.1(a)",
+     "label": "Corporates",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    },
+    {
+     "id": "2.1(b)",
+     "label": "Individuals(Other than RIIs)",
+     "offered": null,
+     "bid": 178800,
+     "times": null
+    },
+    {
+     "id": "2.1(c)",
+     "label": "Others",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    },
+    {
+     "id": "2.2(a)",
+     "label": "Corporates",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    },
+    {
+     "id": "2.2(b)",
+     "label": "Individuals(Other than RIIs)",
+     "offered": null,
+     "bid": 22800,
+     "times": null
+    },
+    {
+     "id": "2.2(c)",
+     "label": "Others",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    }
+   ],
    "nseInfo": {
     "tickSize": "Re.1",
     "discount": null,
@@ -2172,10 +2542,11 @@
    },
    "anchorInvestors": null,
    "demand": {
-    "totalBids": null,
-    "timesSubscribed": null,
+    "asOn": "As on 09-Dec-2026 13:27:00 IST",
+    "totalBids": 916800,
+    "timesSubscribed": 0.2,
     "byPrice": {
-     "-": "-"
+     "106": "9,16,800"
     }
    },
    "registrar": {
@@ -2246,7 +2617,18 @@
    ],
    "anchor": true,
    "gmp": null,
-   "subHistory": [],
+   "subHistory": [
+    {
+     "at": "2026-12-09T08:02:14.917Z",
+     "date": "2026-12-09",
+     "qib": null,
+     "bnii": null,
+     "snii": null,
+     "nii": null,
+     "retail": null,
+     "total": 0.2
+    }
+   ],
    "listingPerf": null,
    "checks": [
     {
@@ -2276,7 +2658,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-08T21:47:37.472Z"
+   "fetchedAt": "2026-12-09T08:01:10.836Z"
   },
   {
    "symbol": "IG-1976",
@@ -2314,7 +2696,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-09T07:52:47.812Z",
+   "subsAsOn": "2026-12-09T08:01:38.369Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -2347,7 +2729,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-09T07:52:47.812Z",
+   "fetchedAt": "2026-12-09T08:01:38.369Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -2381,44 +2763,44 @@
    "bids": {
     "qib": {
      "offered": 1255200,
-     "bid": 1908960,
-     "times": 1.5208413001912047
+     "bid": 1933320,
+     "times": 1.5402485659655831
     },
     "nii": {
      "offered": 941400,
-     "bid": 1439340,
-     "times": 1.5289356277884003
+     "bid": 6061500,
+     "times": 6.438814531548757
     },
     "bnii": {
      "offered": 627600,
-     "bid": 901860,
-     "times": 1.4369980879541109
+     "bid": 3960540,
+     "times": 6.310611854684512
     },
     "snii": {
      "offered": 313800,
-     "bid": 537480,
-     "times": 1.712810707456979
+     "bid": 2100960,
+     "times": 6.695219885277247
     },
     "retail": {
      "offered": 2196600,
-     "bid": 2278680,
-     "times": 1.0373668396612947
+     "bid": 6989460,
+     "times": 3.181944823818629
     },
     "employee": {
      "offered": 120000,
-     "bid": 145440,
-     "times": 1.212
+     "bid": 231720,
+     "times": 1.931
     },
     "shareholders": null,
     "other": null,
     "total": {
      "offered": 4513200,
-     "bid": 5772420,
-     "times": 1.2790082424886997
+     "bid": 15216000,
+     "times": 3.371443764956129
     }
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-08T17:03:00+05:30",
+   "subsAsOn": "2026-12-09T13:24:00+05:30",
    "subsAsOnSource": "exchange",
    "applyAs": [
     {
@@ -2496,77 +2878,77 @@
      "id": "1(d)",
      "label": "Others",
      "offered": null,
-     "bid": 1908960,
+     "bid": 1933320,
      "times": null
     },
     {
      "id": "2.1(a)",
      "label": "Corporates",
      "offered": null,
-     "bid": 8400,
+     "bid": 58860,
      "times": null
     },
     {
      "id": "2.1(b)",
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 893460,
+     "bid": 3859680,
      "times": null
     },
     {
      "id": "2.1(c)",
      "label": "Others",
      "offered": null,
-     "bid": 0,
+     "bid": 42000,
      "times": null
     },
     {
      "id": "2.2(a)",
      "label": "Corporates",
      "offered": null,
-     "bid": 900,
+     "bid": 10620,
      "times": null
     },
     {
      "id": "2.2(b)",
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 521460,
+     "bid": 2049900,
      "times": null
     },
     {
      "id": "2.2(c)",
      "label": "Others",
      "offered": null,
-     "bid": 15120,
+     "bid": 40440,
      "times": null
     },
     {
      "id": "3(a)",
      "label": "Cut Off",
      "offered": null,
-     "bid": 2057220,
+     "bid": 6360960,
      "times": null
     },
     {
      "id": "3(b)",
      "label": "Price bids",
      "offered": null,
-     "bid": 221460,
+     "bid": 628500,
      "times": null
     },
     {
      "id": "4(a)",
      "label": "Cut Off",
      "offered": null,
-     "bid": 131640,
+     "bid": 204660,
      "times": null
     },
     {
      "id": "4(b)",
      "label": "Price Bids",
      "offered": null,
-     "bid": 13800,
+     "bid": 27060,
      "times": null
     }
    ],
@@ -2584,27 +2966,27 @@
    },
    "anchorInvestors": null,
    "demand": {
-    "asOn": "As on 08-Dec-2026 17:00:00 IST",
-    "totalBids": 5775360,
-    "timesSubscribed": 1.28,
+    "asOn": "As on 09-Dec-2026 13:24:00 IST",
+    "totalBids": 15219840,
+    "timesSubscribed": 3.37,
     "byPrice": {
-     "225": "57,75,360",
-     "226": "57,66,780",
-     "227": "57,65,940",
-     "228": "57,65,520",
-     "229": "57,65,340",
-     "230": "57,65,280",
-     "231": "57,62,040",
-     "232": "57,61,320",
-     "233": "57,60,900",
-     "234": "57,60,360",
-     "235": "57,60,240",
-     "236": "57,59,160",
-     "237": "57,59,100",
-     "238": "57,58,980",
-     "239": "57,58,800",
-     "240": "57,58,620",
-     "Cut-Off": "21,89,760"
+     "225": "1,52,19,840",
+     "226": "1,51,99,980",
+     "227": "1,51,98,600",
+     "228": "1,51,97,880",
+     "229": "1,51,97,400",
+     "230": "1,51,97,340",
+     "231": "1,51,89,480",
+     "232": "1,51,88,760",
+     "233": "1,51,88,100",
+     "234": "1,51,87,560",
+     "235": "1,51,87,440",
+     "236": "1,51,84,260",
+     "237": "1,51,84,020",
+     "238": "1,51,83,780",
+     "239": "1,51,82,880",
+     "240": "1,51,82,220",
+     "Cut-Off": "65,66,700"
     }
    },
    "registrar": {
@@ -2751,14 +3133,14 @@
      "total": 1.2790082424886997
     },
     {
-     "at": "2026-12-09T07:53:08.253Z",
+     "at": "2026-12-09T08:02:14.915Z",
      "date": "2026-12-09",
-     "qib": 1.5208413001912047,
-     "bnii": 1.4369980879541109,
-     "snii": 1.712810707456979,
-     "nii": 1.5289356277884003,
-     "retail": 1.0373668396612947,
-     "total": 1.2790082424886997
+     "qib": 1.5402485659655831,
+     "bnii": 6.310611854684512,
+     "snii": 6.695219885277247,
+     "nii": 6.438814531548757,
+     "retail": 3.181944823818629,
+     "total": 3.371443764956129
     }
    ],
    "listingPerf": null,
@@ -3084,7 +3466,7 @@
     "issues": [],
     "sourceDoc": "RHP"
    },
-   "fetchedAt": "2026-12-08T21:47:19.088Z"
+   "fetchedAt": "2026-12-09T08:01:06.912Z"
   },
   {
    "symbol": "MILEGEARS",
@@ -3122,35 +3504,35 @@
     },
     "nii": {
      "offered": 6931279,
-     "bid": 30887,
-     "times": 0.004456176125647229
+     "bid": 141638,
+     "times": 0.020434612428672977
     },
     "bnii": {
      "offered": 4620853,
-     "bid": 0,
-     "times": 0
+     "bid": 54806,
+     "times": 0.011860580719620381
     },
     "snii": {
      "offered": 2310426,
-     "bid": 30887,
-     "times": 0.013368530305666574
+     "bid": 86832,
+     "times": 0.03758267955779584
     },
     "retail": {
      "offered": 16172985,
-     "bid": 583972,
-     "times": 0.0361078675334207
+     "bid": 1259667,
+     "times": 0.0778871061835524
     },
     "employee": null,
     "shareholders": null,
     "other": null,
     "total": {
      "offered": 32345969,
-     "bid": 5323284,
-     "times": 0.16457333524310247
+     "bid": 6109730,
+     "times": 0.18888690581506462
     }
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-08T17:03:00+05:30",
+   "subsAsOn": "2026-12-09T13:24:00+05:30",
    "subsAsOnSource": "exchange",
    "applyAs": [
     {
@@ -3227,7 +3609,7 @@
      "id": "2.1(b)",
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 0,
+     "bid": 54806,
      "times": null
     },
     {
@@ -3241,14 +3623,14 @@
      "id": "2.2(a)",
      "label": "Corporates",
      "offered": null,
-     "bid": 938,
+     "bid": 4020,
      "times": null
     },
     {
      "id": "2.2(b)",
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 29949,
+     "bid": 82812,
      "times": null
     },
     {
@@ -3262,14 +3644,14 @@
      "id": "3(a)",
      "label": "Cut Off",
      "offered": null,
-     "bid": 541896,
+     "bid": 1164058,
      "times": null
     },
     {
      "id": "3(b)",
      "label": "Price bids",
      "offered": null,
-     "bid": 42076,
+     "bid": 95609,
      "times": null
     }
    ],
@@ -3287,21 +3669,23 @@
    },
    "anchorInvestors": null,
    "demand": {
-    "asOn": "As on 08-Dec-2026 17:00:00 IST",
-    "totalBids": 5323686,
-    "timesSubscribed": 0.16,
+    "asOn": "As on 09-Dec-2026 13:24:00 IST",
+    "totalBids": 6110869,
+    "timesSubscribed": 0.19,
     "byPrice": {
-     "211": "53,23,686",
-     "212": "53,18,058",
-     "214": "53,17,656",
-     "215": "53,17,455",
-     "216": "53,13,904",
-     "217": "53,13,703",
-     "218": "53,13,569",
-     "219": "53,13,368",
-     "220": "53,13,234",
-     "222": "53,12,631",
-     "Cut-Off": "5,41,963"
+     "211": "61,10,869",
+     "212": "60,99,211",
+     "213": "60,98,206",
+     "214": "60,98,139",
+     "215": "60,97,871",
+     "216": "60,92,578",
+     "217": "60,92,243",
+     "218": "60,92,042",
+     "219": "60,91,372",
+     "220": "60,91,171",
+     "221": "60,89,496",
+     "222": "60,89,094",
+     "Cut-Off": "11,64,125"
     }
    },
    "registrar": {
@@ -3439,14 +3823,14 @@
      "total": 0.16457333524310247
     },
     {
-     "at": "2026-12-09T07:53:08.253Z",
+     "at": "2026-12-09T08:02:14.916Z",
      "date": "2026-12-09",
      "qib": 0.5094757947802921,
-     "bnii": 0,
-     "snii": 0.013368530305666574,
-     "nii": 0.004456176125647229,
-     "retail": 0.0361078675334207,
-     "total": 0.16457333524310247
+     "bnii": 0.011860580719620381,
+     "snii": 0.03758267955779584,
+     "nii": 0.020434612428672977,
+     "retail": 0.0778871061835524,
+     "total": 0.18888690581506462
     }
    ],
    "listingPerf": null,
@@ -3478,7 +3862,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-08T21:47:24.672Z"
+   "fetchedAt": "2026-12-09T08:01:07.845Z"
   },
   {
    "symbol": "MOTHERAGRI",
@@ -3524,7 +3908,7 @@
     }
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-09T07:52:41.607Z",
+   "subsAsOn": "2026-12-09T08:01:33.780Z",
    "subsAsOnSource": "fetched",
    "applyAs": [
     {
@@ -3567,12 +3951,12 @@
    },
    "anchorInvestors": null,
    "demand": {
-    "asOn": "Wednesday, December 09 ,  2026  1:22:34 PM",
-    "totalBids": 1629000,
+    "asOn": "Wednesday, December 09 ,  2026  1:28:35 PM",
+    "totalBids": 1641000,
     "timesSubscribed": null,
     "byPrice": {
-     "40": 1629000,
-     "42": 1623000
+     "40": 1641000,
+     "42": 1635000
     }
    },
    "registrar": {
@@ -3634,7 +4018,7 @@
      "total": 0.09
     },
     {
-     "at": "2026-12-09T07:53:08.276Z",
+     "at": "2026-12-09T08:02:14.941Z",
      "date": "2026-12-09",
      "qib": null,
      "bnii": null,
@@ -3667,7 +4051,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-09T07:52:41.607Z"
+   "fetchedAt": "2026-12-09T08:01:33.780Z"
   },
   {
    "symbol": "GUJVICTORY",
@@ -3705,31 +4089,31 @@
     },
     "nii": {
      "offered": 2775000,
-     "bid": 6694380,
-     "times": 2.4123891891891893
+     "bid": 10786762,
+     "times": 3.8871214414414412
     },
     "bnii": {
      "offered": 1850000,
-     "bid": 5135788,
-     "times": 2.7761016216216214
+     "bid": 7873614,
+     "times": 4.2560075675675675
     },
     "snii": {
      "offered": 925000,
-     "bid": 1558592,
-     "times": 1.6849643243243244
+     "bid": 2913148,
+     "times": 3.149349189189189
     },
     "retail": {
      "offered": 6475000,
-     "bid": 6748182,
-     "times": 1.0421902702702703
+     "bid": 12546450,
+     "times": 1.9376756756756757
     },
     "employee": null,
     "shareholders": null,
     "other": null,
     "total": {
      "offered": 12950000,
-     "bid": 16197734,
-     "times": 1.2507902702702702
+     "bid": 26088384,
+     "times": 2.014547027027027
     },
     "anchor": {
      "offered": 5550000,
@@ -3738,7 +4122,7 @@
     }
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-08T17:03:00+05:30",
+   "subsAsOn": "2026-12-09T13:24:00+05:30",
    "subsAsOnSource": "exchange",
    "applyAs": [
     {
@@ -3813,56 +4197,56 @@
      "id": "2.1(a)",
      "label": "Corporates",
      "offered": null,
-     "bid": 1786344,
+     "bid": 1893262,
      "times": null
     },
     {
      "id": "2.1(b)",
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 2973908,
+     "bid": 5544252,
      "times": null
     },
     {
      "id": "2.1(c)",
      "label": "Others",
      "offered": null,
-     "bid": 375536,
+     "bid": 436100,
      "times": null
     },
     {
      "id": "2.2(a)",
      "label": "Corporates",
      "offered": null,
-     "bid": 2744,
+     "bid": 20482,
      "times": null
     },
     {
      "id": "2.2(b)",
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 1525272,
+     "bid": 2827202,
      "times": null
     },
     {
      "id": "2.2(c)",
      "label": "Others",
      "offered": null,
-     "bid": 30576,
+     "bid": 65464,
      "times": null
     },
     {
      "id": "3(a)",
      "label": "Cut Off",
      "offered": null,
-     "bid": 6193600,
+     "bid": 11527250,
      "times": null
     },
     {
      "id": "3(b)",
      "label": "Price bids",
      "offered": null,
-     "bid": 554582,
+     "bid": 1019200,
      "times": null
     }
    ],
@@ -3880,22 +4264,22 @@
    },
    "anchorInvestors": null,
    "demand": {
-    "asOn": "As on 08-Dec-2026 17:00:00 IST",
-    "totalBids": 16214394,
-    "timesSubscribed": 1.25,
+    "asOn": "As on 09-Dec-2026 13:24:00 IST",
+    "totalBids": 26182170,
+    "timesSubscribed": 2.02,
     "byPrice": {
-     "142": "1,62,14,394",
-     "143": "1,61,80,682",
-     "144": "1,61,78,624",
-     "145": "1,61,78,036",
-     "146": "1,61,66,962",
-     "147": "1,61,62,748",
-     "148": "1,61,59,122",
-     "149": "1,61,55,496",
-     "150": "1,61,53,928",
-     "151": "1,61,45,794",
-     "152": "1,61,41,874",
-     "Cut-Off": "61,97,618"
+     "142": "2,61,82,170",
+     "143": "2,60,94,460",
+     "144": "2,60,87,404",
+     "145": "2,60,84,954",
+     "146": "2,60,65,354",
+     "147": "2,60,59,964",
+     "148": "2,60,53,104",
+     "149": "2,60,45,558",
+     "150": "2,60,42,912",
+     "151": "2,60,26,154",
+     "152": "2,60,20,666",
+     "Cut-Off": "1,15,32,640"
     }
    },
    "registrar": {
@@ -3989,21 +4373,21 @@
      "total": 1.2507902702702702
     },
     {
-     "at": "2026-12-09T07:53:08.250Z",
+     "at": "2026-12-09T08:02:14.912Z",
      "date": "2026-12-09",
      "qib": 0.7446410810810811,
-     "bnii": 2.7761016216216214,
-     "snii": 1.6849643243243244,
-     "nii": 2.4123891891891893,
-     "retail": 1.0421902702702703,
-     "total": 1.2507902702702702
+     "bnii": 4.2560075675675675,
+     "snii": 3.149349189189189,
+     "nii": 3.8871214414414412,
+     "retail": 1.9376756756756757,
+     "total": 2.014547027027027
     }
    ],
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-08T21:47:01.112Z"
+   "fetchedAt": "2026-12-09T08:01:04.100Z"
   },
   {
    "symbol": "SFABTECH",
@@ -4042,27 +4426,27 @@
     },
     "nii": {
      "offered": null,
-     "bid": 4708000,
+     "bid": 8808000,
      "times": null,
-     "applications": 311
+     "applications": 800
     },
     "bnii": {
      "offered": null,
-     "bid": 4370000,
+     "bid": 6194000,
      "times": null,
-     "applications": 256
+     "applications": 370
     },
     "snii": {
      "offered": null,
-     "bid": 338000,
+     "bid": 2614000,
      "times": null,
-     "applications": 55
+     "applications": 430
     },
     "retail": {
      "offered": null,
-     "bid": 952000,
+     "bid": 3208000,
      "times": null,
-     "applications": 238
+     "applications": 802
     },
     "employee": null,
     "shareholders": null,
@@ -4070,12 +4454,12 @@
     "marketMaker": null,
     "total": {
      "offered": null,
-     "bid": 9504000,
-     "times": 2.3
+     "bid": 15860000,
+     "times": 3.78
     }
    },
    "bidsSource": "NSE bid details (shares bid; shares offered per category not available)",
-   "subsAsOn": "2026-12-08T17:03:00+05:30",
+   "subsAsOn": "2026-12-09T13:24:00+05:30",
    "subsAsOnSource": "exchange",
    "applyAs": [
     {
@@ -4143,14 +4527,14 @@
      "id": "2.1(b)",
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 3840000,
+     "bid": 5184000,
      "times": null
     },
     {
      "id": "2.1(c)",
      "label": "Others",
      "offered": null,
-     "bid": 112000,
+     "bid": 432000,
      "times": null
     },
     {
@@ -4164,14 +4548,14 @@
      "id": "2.2(b)",
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 320000,
+     "bid": 2542000,
      "times": null
     },
     {
      "id": "2.2(c)",
      "label": "Others",
      "offered": null,
-     "bid": 18000,
+     "bid": 24000,
      "times": null
     }
    ],
@@ -4189,12 +4573,14 @@
    },
    "anchorInvestors": null,
    "demand": {
-    "asOn": "As on 08-Dec-2026 17:00:00 IST",
-    "totalBids": 9504000,
-    "timesSubscribed": 2.3,
+    "asOn": "As on 09-Dec-2026 13:24:00 IST",
+    "totalBids": 15624000,
+    "timesSubscribed": 3.78,
     "byPrice": {
-     "66": "95,04,000",
-     "70": "94,92,000"
+     "66": "1,56,24,000",
+     "67": "1,55,88,000",
+     "68": "1,55,84,000",
+     "70": "1,55,74,000"
     }
    },
    "registrar": {
@@ -4337,14 +4723,14 @@
      "total": 2.3
     },
     {
-     "at": "2026-12-09T07:53:08.252Z",
+     "at": "2026-12-09T08:02:14.914Z",
      "date": "2026-12-09",
      "qib": null,
      "bnii": null,
      "snii": null,
      "nii": null,
      "retail": null,
-     "total": 2.3
+     "total": 3.84
     }
    ],
    "listingPerf": null,
@@ -4376,7 +4762,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-08T21:47:06.805Z"
+   "fetchedAt": "2026-12-09T08:01:05.094Z"
   },
   {
    "symbol": "YOGIRAJ",
@@ -4415,17 +4801,17 @@
     },
     "nii": {
      "offered": null,
-     "bid": 299200,
+     "bid": 1852800,
      "times": null,
-     "applications": 46
+     "applications": 227
     },
     "bnii": null,
     "snii": null,
     "retail": {
      "offered": null,
-     "bid": 2182400,
+     "bid": 7452800,
      "times": null,
-     "applications": 682
+     "applications": 2329
     },
     "employee": null,
     "shareholders": null,
@@ -4433,12 +4819,12 @@
     "marketMaker": null,
     "total": {
      "offered": null,
-     "bid": 2481600,
-     "times": 0.38
+     "bid": 9305600,
+     "times": 1.42
     }
    },
    "bidsSource": "NSE bid details (shares bid; shares offered per category not available)",
-   "subsAsOn": "2026-12-08T17:03:00+05:30",
+   "subsAsOn": "2026-12-09T13:24:00+05:30",
    "subsAsOnSource": "exchange",
    "applyAs": [
     {
@@ -4499,14 +4885,14 @@
      "id": "2(a)",
      "label": "Corporates",
      "offered": null,
-     "bid": 9600,
+     "bid": 356800,
      "times": null
     },
     {
      "id": "2(b)",
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 289600,
+     "bid": 1496000,
      "times": null
     },
     {
@@ -4531,11 +4917,11 @@
    },
    "anchorInvestors": null,
    "demand": {
-    "asOn": "As on 08-Dec-2026 17:00:00 IST",
-    "totalBids": 2481600,
-    "timesSubscribed": 0.38,
+    "asOn": "As on 09-Dec-2026 13:24:00 IST",
+    "totalBids": 9264000,
+    "timesSubscribed": 1.42,
     "byPrice": {
-     "81": "24,81,600"
+     "81": "92,64,000"
     }
    },
    "registrar": {
@@ -4656,14 +5042,14 @@
      "total": 0.38
     },
     {
-     "at": "2026-12-09T07:53:08.252Z",
+     "at": "2026-12-09T08:02:14.915Z",
      "date": "2026-12-09",
      "qib": null,
      "bnii": null,
      "snii": null,
      "nii": null,
      "retail": null,
-     "total": 0.38
+     "total": 1.43
     }
    ],
    "listingPerf": null,
@@ -4695,7 +5081,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-08T21:47:13.362Z"
+   "fetchedAt": "2026-12-09T08:01:05.999Z"
   },
   {
    "symbol": "CLOUD",
@@ -4741,7 +5127,7 @@
     }
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-09T07:52:38.676Z",
+   "subsAsOn": "2026-12-09T08:01:31.734Z",
    "subsAsOnSource": "fetched",
    "applyAs": [
     {
@@ -4784,13 +5170,13 @@
    },
    "anchorInvestors": null,
    "demand": {
-    "asOn": "Wednesday, December 09 ,  2026  1:22:34 PM",
-    "totalBids": 73714000,
+    "asOn": "Wednesday, December 09 ,  2026  1:28:35 PM",
+    "totalBids": 75340000,
     "timesSubscribed": null,
     "byPrice": {
-     "64": 73714000,
-     "65": 72514000,
-     "66": 72500000
+     "64": 75340000,
+     "65": 74140000,
+     "66": 74126000
     }
    },
    "registrar": {
@@ -4893,7 +5279,7 @@
      "total": 2.42
     },
     {
-     "at": "2026-12-09T07:53:08.276Z",
+     "at": "2026-12-09T08:02:14.941Z",
      "date": "2026-12-09",
      "qib": null,
      "bnii": null,
@@ -4926,7 +5312,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-09T07:52:38.676Z"
+   "fetchedAt": "2026-12-09T08:01:31.734Z"
   },
   {
    "symbol": "IG-2237",
@@ -4964,7 +5350,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-09T07:52:47.812Z",
+   "subsAsOn": "2026-12-09T08:01:38.369Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -5047,7 +5433,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-09T07:52:47.812Z",
+   "fetchedAt": "2026-12-09T08:01:38.369Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -8265,7 +8651,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-09T07:52:47.812Z",
+   "subsAsOn": "2026-12-09T08:01:38.369Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -8364,7 +8750,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-09T07:52:47.812Z",
+   "fetchedAt": "2026-12-09T08:01:38.369Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -9584,12 +9970,12 @@
    ],
    "listingPerf": {
     "dayOpen": 112.0999984741211,
-    "ltp": 109.15,
+    "ltp": 109.49,
     "exchange": "NSE",
     "listDate": "2026-12-09",
     "asOf": "2026-12-09",
     "dayOpenGainPct": 0.99,
-    "ltpGainPct": -1.67
+    "ltpGainPct": -1.36
    },
    "checks": [
     {
@@ -11787,12 +12173,12 @@
    ],
    "listingPerf": {
     "dayOpen": 192,
-    "ltp": 190.71,
+    "ltp": 190.4,
     "exchange": "NSE",
     "listDate": "2026-12-03",
     "asOf": "2026-12-09",
     "dayOpenGainPct": 0.52,
-    "ltpGainPct": -0.15
+    "ltpGainPct": -0.31
    },
    "checks": [
     {
@@ -13007,12 +13393,12 @@
    ],
    "listingPerf": {
     "dayOpen": 135.5,
-    "ltp": 136.59,
+    "ltp": 137.04,
     "exchange": "NSE",
     "listDate": "2026-12-09",
     "asOf": "2026-12-09",
     "dayOpenGainPct": -0.37,
-    "ltpGainPct": 0.43
+    "ltpGainPct": 0.76
    },
    "checks": [
     {
@@ -14319,12 +14705,12 @@
    ],
    "listingPerf": {
     "dayOpen": 264,
-    "ltp": 252.89,
+    "ltp": 252.91,
     "exchange": "NSE",
     "listDate": "2026-12-09",
     "asOf": "2026-12-09",
     "dayOpenGainPct": -2.94,
-    "ltpGainPct": -7.03
+    "ltpGainPct": -7.02
    },
    "checks": [
     {
@@ -17595,12 +17981,12 @@
    ],
    "listingPerf": {
     "dayOpen": 91,
-    "ltp": 80.87,
+    "ltp": 80.96,
     "exchange": "NSE",
     "listDate": "2026-11-05",
     "asOf": "2026-12-09",
     "dayOpenGainPct": 10.98,
-    "ltpGainPct": -1.38
+    "ltpGainPct": -1.27
    },
    "checks": [
     {
@@ -18926,12 +19312,12 @@
    ],
    "listingPerf": {
     "dayOpen": 355.1000061035156,
-    "ltp": 457.3,
+    "ltp": 457.2,
     "exchange": "NSE",
     "listDate": "2026-11-03",
     "asOf": "2026-12-09",
     "dayOpenGainPct": 7.61,
-    "ltpGainPct": 38.58
+    "ltpGainPct": 38.55
    },
    "checks": [],
    "fundamentals": {
@@ -19567,12 +19953,12 @@
    ],
    "listingPerf": {
     "dayOpen": 248,
-    "ltp": 308,
+    "ltp": 306.8,
     "exchange": "NSE",
     "listDate": "2026-11-03",
     "asOf": "2026-12-09",
     "dayOpenGainPct": 65.33,
-    "ltpGainPct": 105.33
+    "ltpGainPct": 104.53
    },
    "checks": [],
    "fundamentals": {
@@ -20185,12 +20571,12 @@
    ],
    "listingPerf": {
     "dayOpen": 1675.5,
-    "ltp": 1921.3,
+    "ltp": 1927.5,
     "exchange": "NSE",
     "listDate": "2026-11-02",
     "asOf": "2026-12-09",
     "dayOpenGainPct": 0.63,
-    "ltpGainPct": 15.39
+    "ltpGainPct": 15.77
    },
    "checks": [],
    "fundamentals": {
@@ -20959,12 +21345,12 @@
    ],
    "listingPerf": {
     "dayOpen": 1358,
-    "ltp": 1395.5,
+    "ltp": 1395.4,
     "exchange": "NSE",
     "listDate": "2026-10-28",
     "asOf": "2026-12-09",
     "dayOpenGainPct": 21.36,
-    "ltpGainPct": 24.71
+    "ltpGainPct": 24.7
    },
    "checks": [],
    "fundamentals": {
@@ -21585,12 +21971,12 @@
    ],
    "listingPerf": {
     "dayOpen": 721,
-    "ltp": 895,
+    "ltp": 895.1,
     "exchange": "NSE",
     "listDate": "2026-10-29",
     "asOf": "2026-12-09",
     "dayOpenGainPct": 4.04,
-    "ltpGainPct": 29.15
+    "ltpGainPct": 29.16
    },
    "checks": [],
    "fundamentals": {
@@ -22351,12 +22737,12 @@
    ],
    "listingPerf": {
     "dayOpen": 1160,
-    "ltp": 1544.4,
+    "ltp": 1541.3,
     "exchange": "NSE",
     "listDate": "2026-10-23",
     "asOf": "2026-12-09",
     "dayOpenGainPct": 65.71,
-    "ltpGainPct": 120.63
+    "ltpGainPct": 120.19
    },
    "checks": [],
    "fundamentals": {
@@ -23033,12 +23419,12 @@
    ],
    "listingPerf": {
     "dayOpen": 586,
-    "ltp": 775.9,
+    "ltp": 775,
     "exchange": "NSE",
     "listDate": "2026-10-23",
     "asOf": "2026-12-09",
     "dayOpenGainPct": 0,
-    "ltpGainPct": 32.41
+    "ltpGainPct": 32.25
    },
    "checks": [],
    "fundamentals": {
@@ -23745,12 +24131,12 @@
    ],
    "listingPerf": {
     "dayOpen": 371.1499938964844,
-    "ltp": 525.9,
+    "ltp": 526.7,
     "exchange": "NSE",
     "listDate": "2026-10-23",
     "asOf": "2026-12-09",
     "dayOpenGainPct": 7.89,
-    "ltpGainPct": 52.88
+    "ltpGainPct": 53.11
    },
    "checks": [],
    "fundamentals": {
@@ -24432,12 +24818,12 @@
    ],
    "listingPerf": {
     "dayOpen": 159.25,
-    "ltp": 198.32,
+    "ltp": 198.1,
     "exchange": "NSE",
     "listDate": "2026-10-23",
     "asOf": "2026-12-09",
     "dayOpenGainPct": 5.46,
-    "ltpGainPct": 31.34
+    "ltpGainPct": 31.19
    },
    "checks": [],
    "fundamentals": {
@@ -25617,12 +26003,12 @@
    ],
    "listingPerf": {
     "dayOpen": 305,
-    "ltp": 257.4,
+    "ltp": 255.9,
     "exchange": "NSE",
     "listDate": "2026-10-22",
     "asOf": "2026-12-09",
     "dayOpenGainPct": 5.54,
-    "ltpGainPct": -10.93
+    "ltpGainPct": -11.45
    },
    "checks": [],
    "fundamentals": {
@@ -26327,12 +26713,12 @@
    ],
    "listingPerf": {
     "dayOpen": 335,
-    "ltp": 325.55,
+    "ltp": 325.25,
     "exchange": "NSE",
     "listDate": "2026-10-21",
     "asOf": "2026-12-09",
     "dayOpenGainPct": 23.62,
-    "ltpGainPct": 20.13
+    "ltpGainPct": 20.02
    },
    "checks": [],
    "fundamentals": {
@@ -28158,12 +28544,12 @@
    ],
    "listingPerf": {
     "dayOpen": 215,
-    "ltp": 112.31,
+    "ltp": 112.09,
     "exchange": "NSE",
     "listDate": "2026-10-08",
     "asOf": "2026-12-09",
     "dayOpenGainPct": -2.27,
-    "ltpGainPct": -48.95
+    "ltpGainPct": -49.05
    },
    "checks": [],
    "fundamentals": {
@@ -30532,12 +30918,12 @@
    ],
    "listingPerf": {
     "dayOpen": 171,
-    "ltp": 132,
+    "ltp": 131.68,
     "exchange": "NSE",
     "listDate": "2026-10-06",
     "asOf": "2026-12-09",
     "dayOpenGainPct": 2.4,
-    "ltpGainPct": -20.96
+    "ltpGainPct": -21.15
    },
    "checks": [],
    "fundamentals": {
@@ -31163,12 +31549,12 @@
    ],
    "listingPerf": {
     "dayOpen": 148,
-    "ltp": 106.31,
+    "ltp": 106.2,
     "exchange": "NSE",
     "listDate": "2026-10-06",
     "asOf": "2026-12-09",
     "dayOpenGainPct": 13.85,
-    "ltpGainPct": -18.22
+    "ltpGainPct": -18.31
    },
    "checks": [],
    "fundamentals": {
@@ -32518,12 +32904,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 305,
-    "ltp": 260,
+    "ltp": 261.48,
     "exchange": "NSE",
     "listDate": "2026-10-05",
     "asOf": "2026-12-09",
     "dayOpenGainPct": 0.99,
-    "ltpGainPct": -13.91
+    "ltpGainPct": -13.42
    },
    "checks": [],
    "fundamentals": {
@@ -33189,12 +33575,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 142,
-    "ltp": 107.83,
+    "ltp": 108.1,
     "exchange": "NSE",
     "listDate": "2026-10-05",
     "asOf": "2026-12-09",
     "dayOpenGainPct": 2.16,
-    "ltpGainPct": -22.42
+    "ltpGainPct": -22.23
    },
    "checks": [],
    "fundamentals": {
@@ -33836,12 +34222,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 28.31999969482422,
-    "ltp": 18.33,
+    "ltp": 18.34,
     "exchange": "NSE",
     "listDate": "2026-10-05",
     "asOf": "2026-12-09",
     "dayOpenGainPct": -11.5,
-    "ltpGainPct": -42.72
+    "ltpGainPct": -42.69
    },
    "checks": [],
    "fundamentals": {
@@ -36221,12 +36607,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 455,
-    "ltp": 554.1,
+    "ltp": 553.85,
     "exchange": "NSE",
     "listDate": "2026-10-01",
     "asOf": "2026-12-09",
     "dayOpenGainPct": 12.35,
-    "ltpGainPct": 36.81
+    "ltpGainPct": 36.75
    },
    "checks": [],
    "fundamentals": {
@@ -36853,12 +37239,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 55,
-    "ltp": 51.82,
+    "ltp": 51.77,
     "exchange": "NSE",
     "listDate": "2026-10-01",
     "asOf": "2026-12-09",
     "dayOpenGainPct": 61.76,
-    "ltpGainPct": 52.41
+    "ltpGainPct": 52.26
    },
    "checks": [],
    "fundamentals": {
@@ -37497,12 +37883,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 235,
-    "ltp": 163.16,
+    "ltp": 163,
     "exchange": "NSE",
     "listDate": "2026-09-30",
     "asOf": "2026-12-09",
     "dayOpenGainPct": 75.37,
-    "ltpGainPct": 21.76
+    "ltpGainPct": 21.64
    },
    "checks": [],
    "fundamentals": {
@@ -38122,12 +38508,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 355.1000061035156,
-    "ltp": 305.4,
+    "ltp": 305,
     "exchange": "NSE",
     "listDate": "2026-09-30",
     "asOf": "2026-12-09",
     "dayOpenGainPct": -1.91,
-    "ltpGainPct": -15.64
+    "ltpGainPct": -15.75
    },
    "checks": [],
    "fundamentals": {
@@ -38714,12 +39100,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 375,
-    "ltp": 305.3,
+    "ltp": 305.1,
     "exchange": "NSE",
     "listDate": "2026-09-30",
     "asOf": "2026-12-09",
     "dayOpenGainPct": 0,
-    "ltpGainPct": -18.59
+    "ltpGainPct": -18.64
    },
    "checks": [],
    "fundamentals": {
@@ -39343,12 +39729,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 200,
-    "ltp": 187.36,
+    "ltp": 187.05,
     "exchange": "NSE",
     "listDate": "2026-09-30",
     "asOf": "2026-12-09",
     "dayOpenGainPct": 8.11,
-    "ltpGainPct": 1.28
+    "ltpGainPct": 1.11
    },
    "checks": [],
    "fundamentals": {
@@ -40218,7 +40604,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-09T07:52:47.800Z",
+   "subsAsOn": "2026-12-09T08:01:38.135Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -40251,7 +40637,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-09T07:52:47.800Z",
+   "fetchedAt": "2026-12-09T08:01:38.135Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   }
  ],
