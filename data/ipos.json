@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-09T22:25:32.112Z",
+ "generatedAt": "2026-12-09T22:47:33.294Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
-   "fetchedAt": "2026-12-09T09:48:23.749Z"
+   "fetchedAt": "2026-12-09T22:44:39.105Z"
   },
   {
    "name": "RHP documents via NSE (official): financials, KPI, peers, risks",
@@ -11,11 +11,11 @@
   },
   {
    "name": "SEBI public issues (official): DRHP / RHP filings",
-   "fetchedAt": "2026-12-09T22:24:13.955Z"
+   "fetchedAt": "2026-12-09T22:44:52.476Z"
   },
   {
    "name": "ipowatch.in + investorgain.com: GMP (unofficial, rumour data)",
-   "fetchedAt": "2026-12-09T22:24:06.114Z"
+   "fetchedAt": "2026-12-09T22:44:45.950Z"
   },
   {
    "name": "Yahoo Finance: post-listing prices",
@@ -521,8 +521,8 @@
    "fetchedAt": "2026-12-09T09:48:23.749Z"
   },
   {
-   "symbol": "IG-2002",
-   "name": "Govindah Nutrition",
+   "symbol": "GOVIN",
+   "name": "Govindah Nutrition Limited",
    "board": "SME",
    "status": "upcoming",
    "open": "2026-12-11",
@@ -538,39 +538,94 @@
    "allotment": "2026-12-16",
    "listing": "2026-12-18",
    "datesExpected": false,
-   "priceLow": null,
+   "priceLow": 169,
    "priceHigh": 178,
    "lot": 800,
-   "faceValue": null,
-   "issueShares": null,
+   "faceValue": 10,
+   "issueShares": 4049600,
    "issueSizeCr": 72.08,
-   "issueType": null,
+   "issueType": "Book Building",
    "maxRetailAmount": null,
    "issueDetail": null,
    "upiCutoff": null,
    "bids": {
+    "qib": null,
+    "nii": null,
+    "bnii": null,
+    "snii": null,
+    "retail": null,
+    "employee": null,
+    "shareholders": null,
+    "other": null,
     "total": null
    },
-   "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-09T22:24:06.093Z",
+   "bidsSource": "NSE bid table",
+   "subsAsOn": "2026-12-09T22:44:38.381Z",
    "subsAsOnSource": "fetched",
-   "applyAs": null,
+   "applyAs": [
+    {
+     "category": "Regular",
+     "priceLow": 169,
+     "priceHigh": 178,
+     "maxAmount": null,
+     "minAmount": null,
+     "lot": 800,
+     "note": "Retail individual investors"
+    }
+   ],
    "minInvestment": null,
    "minInvestmentLots": null,
-   "contacts": null,
+   "contacts": {
+    "company": null,
+    "registrar": {
+     "name": "BIGSHARE SERVICES PRIVATE LIMITED",
+     "address": "S6-,6th floor, Pinnacle Business Park, Mahakali Caves Road, Next to Ahura Centre, Andheri East, Mumbai-400093, Maharashtra, India.",
+     "phone": null,
+     "email": "ipo@bigshareonline.com",
+     "contactPerson": "ipo@bigshareonline.com",
+     "website": null
+    },
+    "source": "NSE issue info"
+   },
    "anchorSummary": null,
+   "bidSplit": null,
+   "nseInfo": {
+    "tickSize": null,
+    "discount": null,
+    "faceValue": "Rs. 10 per Equity Share",
+    "bidLot": null,
+    "maxBidQib": null,
+    "maxBidNib": null,
+    "marketTimings": null,
+    "upiSubCategories": null,
+    "categories": null,
+    "remark": null
+   },
    "anchorInvestors": null,
    "demand": null,
    "registrar": {
-    "name": null,
-    "address": null,
-    "contact": null
+    "name": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "address": "S6-,6th floor, Pinnacle Business Park, Mahakali Caves Road, Next to Ahura Centre, Andheri East, Mumbai-400093, Maharashtra, India.",
+    "contact": "ipo@bigshareonline.com"
    },
-   "leadManagers": null,
-   "leadManagersList": null,
-   "sponsorBank": null,
-   "docs": {},
+   "leadManagers": "CORPWIS ADVISORS PRIVATE LIMITED",
+   "leadManagersList": [
+    "CORPWIS ADVISORS PRIVATE LIMITED"
+   ],
+   "sponsorBank": "KOTAK BANK",
+   "docs": {
+    "rhp": null,
+    "anchor": null
+   },
+   "logo": null,
    "documents": [
+    {
+     "label": "Price band advertisement",
+     "url": "https://listing.bseindia.com/Download/E:/inetpub/LISTING/RTA/DocumentsSMEiPO/289545/Price_Band_Advertisement_Price_Band_Upload.pdf",
+     "source": "BSE",
+     "kind": "pdf-link",
+     "group": "Price band & basis"
+    },
     {
      "label": "GMP & schedule page",
      "url": "https://www.investorgain.com/gmp/govindah-nutrition-ipo/2002/",
@@ -583,14 +638,33 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": null,
-   "checks": [],
+   "checks": [
+    {
+     "field": "Lot size",
+     "nse": 800,
+     "other": 800,
+     "ok": true
+    },
+    {
+     "field": "Cap price",
+     "nse": 178,
+     "other": 178,
+     "ok": true
+    },
+    {
+     "field": "Close date",
+     "nse": "2026-12-15",
+     "other": "2026-12-15",
+     "ok": true
+    }
+   ],
    "fundamentals": null,
-   "fetchedAt": "2026-12-09T22:24:06.093Z",
-   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
+   "verification": null,
+   "fetchedAt": "2026-12-09T22:44:38.381Z"
   },
   {
-   "symbol": "IG-2381",
-   "name": "Atomberg Technologies",
+   "symbol": "ATOMBERG",
+   "name": "Atomberg Technologies Limited",
    "board": "Mainboard",
    "status": "upcoming",
    "open": "2026-12-11",
@@ -606,39 +680,108 @@
    "allotment": "2026-12-16",
    "listing": "2026-12-18",
    "datesExpected": false,
-   "priceLow": null,
+   "priceLow": 120,
    "priceHigh": 127,
    "lot": 118,
-   "faceValue": null,
-   "issueShares": null,
-   "issueSizeCr": 1329.57,
-   "issueType": null,
+   "faceValue": 10,
+   "issueShares": 106650971,
+   "issueSizeCr": 1354.47,
+   "issueType": "Book Building",
    "maxRetailAmount": null,
    "issueDetail": null,
    "upiCutoff": null,
    "bids": {
+    "qib": null,
+    "nii": null,
+    "bnii": null,
+    "snii": null,
+    "retail": null,
+    "employee": null,
+    "shareholders": null,
+    "other": null,
     "total": null
    },
-   "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-09T22:24:06.093Z",
+   "bidsSource": "NSE bid table",
+   "subsAsOn": "2026-12-09T22:44:39.105Z",
    "subsAsOnSource": "fetched",
-   "applyAs": null,
-   "minInvestment": null,
-   "minInvestmentLots": null,
-   "contacts": null,
+   "applyAs": [
+    {
+     "category": "Regular",
+     "priceLow": 120,
+     "priceHigh": 127,
+     "maxAmount": null,
+     "minAmount": null,
+     "lot": 118,
+     "note": "Retail individual investors"
+    }
+   ],
+   "minInvestment": 14986,
+   "minInvestmentLots": 1,
+   "contacts": {
+    "company": null,
+    "registrar": {
+     "name": "MUFG Intime India Private Limited (Formerly Link Intime India Private Limited)",
+     "address": "C-101, Embassy 247 L.B.S. Marg, Vikhroli (West) Mumbai 400 083 Maharashtra, India Tel. No.: +91 81081",
+     "phone": null,
+     "email": "atomberg.ipo@in.mpms.mufg.com",
+     "contactPerson": "atomberg.ipo@in.mpms.mufg.com",
+     "website": null
+    },
+    "source": "NSE issue info"
+   },
    "anchorSummary": null,
+   "bidSplit": null,
+   "nseInfo": {
+    "tickSize": null,
+    "discount": null,
+    "faceValue": "Rs. 10 per Equity Share",
+    "bidLot": null,
+    "maxBidQib": null,
+    "maxBidNib": null,
+    "marketTimings": null,
+    "upiSubCategories": null,
+    "categories": null,
+    "remark": null
+   },
    "anchorInvestors": null,
    "demand": null,
    "registrar": {
-    "name": null,
-    "address": null,
-    "contact": null
+    "name": "MUFG Intime India Private Limited (Formerly Link Intime India Private Limited)",
+    "address": "C-101, Embassy 247 L.B.S. Marg, Vikhroli (West) Mumbai 400 083 Maharashtra, India Tel. No.: +91 81081",
+    "contact": "atomberg.ipo@in.mpms.mufg.com"
    },
-   "leadManagers": null,
-   "leadManagersList": null,
-   "sponsorBank": null,
-   "docs": {},
+   "leadManagers": "ICICI Securities Limited",
+   "leadManagersList": [
+    "ICICI Securities Limited"
+   ],
+   "sponsorBank": "HDFC BANK",
+   "docs": {
+    "rhp": null,
+    "anchor": null
+   },
+   "logo": null,
    "documents": [
+    {
+     "label": "Prospectus / RHP with GID (zip from BSE)",
+     "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/PROSPECTUS_20261209193059.zip",
+     "source": "BSE",
+     "kind": "zip",
+     "group": "Offer document"
+    },
+    {
+     "label": "Price band advertisement",
+     "url": "https://listing.bseindia.com/Download//PreAnchor/AtombergPBad_20261209163940.zip",
+     "source": "BSE",
+     "kind": "pdf-link",
+     "group": "Price band & basis"
+    },
+    {
+     "label": "RHP — SEBI copy",
+     "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796617177892.pdf",
+     "source": "SEBI",
+     "kind": "pdf-link",
+     "group": "Offer document"
+    },
     {
      "label": "GMP & schedule page",
      "url": "https://www.investorgain.com/gmp/atomberg-technologies-ipo/2381/",
@@ -677,10 +820,29 @@
    },
    "subHistory": [],
    "listingPerf": null,
-   "checks": [],
+   "checks": [
+    {
+     "field": "Lot size",
+     "nse": 118,
+     "other": 118,
+     "ok": true
+    },
+    {
+     "field": "Cap price",
+     "nse": 127,
+     "other": 127,
+     "ok": true
+    },
+    {
+     "field": "Close date",
+     "nse": "2026-12-15",
+     "other": "2026-12-15",
+     "ok": true
+    }
+   ],
    "fundamentals": null,
-   "fetchedAt": "2026-12-09T22:24:06.093Z",
-   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
+   "verification": null,
+   "fetchedAt": "2026-12-09T22:44:39.105Z"
   },
   {
    "symbol": "IG-2095",
@@ -714,7 +876,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-09T22:24:06.114Z",
+   "subsAsOn": "2026-12-09T22:44:45.950Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -777,7 +939,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-09T22:24:06.114Z",
+   "fetchedAt": "2026-12-09T22:44:45.950Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -1937,7 +2099,7 @@
    },
    "subHistory": [
     {
-     "at": "2026-12-09T22:25:32.081Z",
+     "at": "2026-12-09T22:47:33.248Z",
      "date": "2026-12-09",
      "qib": 0,
      "bnii": 0.03869343698830219,
@@ -2320,7 +2482,7 @@
    },
    "subHistory": [
     {
-     "at": "2026-12-09T22:25:32.081Z",
+     "at": "2026-12-09T22:47:33.248Z",
      "date": "2026-12-09",
      "qib": 0.12466771588815864,
      "bnii": 0.004905144419757306,
@@ -2644,7 +2806,7 @@
    },
    "subHistory": [
     {
-     "at": "2026-12-09T22:25:32.082Z",
+     "at": "2026-12-09T22:47:33.249Z",
      "date": "2026-12-09",
      "qib": null,
      "bnii": null,
@@ -2721,7 +2883,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-09T22:24:06.114Z",
+   "subsAsOn": "2026-12-09T22:44:45.950Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -2776,7 +2938,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-09T22:24:06.114Z",
+   "fetchedAt": "2026-12-09T22:44:45.950Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -3180,7 +3342,7 @@
      "total": 1.2790082424886997
     },
     {
-     "at": "2026-12-09T22:25:32.079Z",
+     "at": "2026-12-09T22:47:33.246Z",
      "date": "2026-12-09",
      "qib": 1.5509560229445507,
      "bnii": 8.753154875717017,
@@ -3870,7 +4032,7 @@
      "total": 0.16457333524310247
     },
     {
-     "at": "2026-12-09T22:25:32.080Z",
+     "at": "2026-12-09T22:47:33.247Z",
      "date": "2026-12-09",
      "qib": 0.5094757947802921,
      "bnii": 0.012846545865016696,
@@ -3912,8 +4074,8 @@
    "fetchedAt": "2026-12-09T09:48:06.191Z"
   },
   {
-   "symbol": "IG-2068",
-   "name": "Mother Agri Food",
+   "symbol": "MOTHERAGRI",
+   "name": "Mother Agri Food Limited",
    "board": "SME",
    "status": "live",
    "open": "2026-12-08",
@@ -3929,43 +4091,121 @@
    "allotment": "2026-12-11",
    "listing": "2026-12-15",
    "datesExpected": false,
-   "priceLow": null,
+   "priceLow": 40,
    "priceHigh": 42,
    "lot": 3000,
-   "faceValue": null,
-   "issueShares": null,
-   "issueSizeCr": 26.57,
-   "issueType": null,
+   "faceValue": 10,
+   "issueShares": 4545000,
+   "issueSizeCr": 19.09,
+   "issueType": "Book Building",
    "maxRetailAmount": null,
    "issueDetail": null,
    "upiCutoff": null,
    "bids": {
+    "qib": null,
+    "nii": null,
+    "bnii": null,
+    "snii": null,
+    "retail": null,
+    "employee": null,
+    "shareholders": null,
+    "other": null,
     "total": {
      "offered": null,
      "bid": null,
      "times": 0.63
     }
    },
-   "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-09T22:24:06.114Z",
+   "bidsSource": "NSE bid table",
+   "subsAsOn": "2026-12-09T22:44:35.694Z",
    "subsAsOnSource": "fetched",
-   "applyAs": null,
+   "applyAs": [
+    {
+     "category": "Regular",
+     "priceLow": 40,
+     "priceHigh": 42,
+     "maxAmount": null,
+     "minAmount": null,
+     "lot": 3000,
+     "note": "Retail individual investors"
+    }
+   ],
    "minInvestment": null,
    "minInvestmentLots": null,
-   "contacts": null,
-   "anchorSummary": null,
-   "anchorInvestors": null,
-   "demand": null,
-   "registrar": {
-    "name": null,
-    "address": null,
-    "contact": null
+   "contacts": {
+    "company": null,
+    "registrar": {
+     "name": "Purva Sharegistry India Private Limited",
+     "address": "Mumbai, Maharashtra",
+     "phone": null,
+     "email": "newissue@purvashare.com",
+     "contactPerson": "newissue@purvashare.com",
+     "website": null
+    },
+    "source": "NSE issue info"
    },
-   "leadManagers": null,
-   "leadManagersList": null,
-   "sponsorBank": null,
-   "docs": {},
+   "anchorSummary": null,
+   "bidSplit": null,
+   "nseInfo": {
+    "tickSize": null,
+    "discount": null,
+    "faceValue": "Rs. 10 per Equity Share",
+    "bidLot": null,
+    "maxBidQib": null,
+    "maxBidNib": null,
+    "marketTimings": null,
+    "upiSubCategories": null,
+    "categories": null,
+    "remark": null
+   },
+   "anchorInvestors": null,
+   "demand": {
+    "asOn": "Wednesday, December 09 ,  2026  5:02:30 PM",
+    "totalBids": 2985000,
+    "timesSubscribed": null,
+    "byPrice": {
+     "40": 2985000,
+     "41": 2979000,
+     "42": 2973000
+    }
+   },
+   "registrar": {
+    "name": "Purva Sharegistry India Private Limited",
+    "address": "Mumbai, Maharashtra",
+    "contact": "newissue@purvashare.com"
+   },
+   "leadManagers": "Finshore Management Services Limited",
+   "leadManagersList": [
+    "Finshore Management Services Limited"
+   ],
+   "sponsorBank": "AXIS BANK",
+   "docs": {
+    "rhp": null,
+    "anchor": null
+   },
+   "logo": "data/logos/MOTHERAGRI.png",
    "documents": [
+    {
+     "label": "Prospectus / RHP with GID (zip from BSE)",
+     "url": "https://www.bseindia.com/downloads/ipo/RHP&GID_071220261931.zip",
+     "source": "BSE",
+     "kind": "zip",
+     "group": "Offer document"
+    },
+    {
+     "label": "Price band advertisement",
+     "url": "https://www.bseindia.com/downloads/ipo/Price%20Band%20Advertisment_071220261931.pdf",
+     "source": "BSE",
+     "kind": "pdf-link",
+     "group": "Price band & basis"
+    },
+    {
+     "label": "Anchor allocation notice",
+     "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261207-35/20261207-35.pdf",
+     "source": "BSE",
+     "kind": "pdf-link",
+     "group": "Anchor investors"
+    },
     {
      "label": "GMP & schedule page",
      "url": "https://www.investorgain.com/gmp/mother-agri-food-ipo/2068/",
@@ -3976,12 +4216,52 @@
    ],
    "anchor": true,
    "gmp": null,
-   "subHistory": [],
+   "subHistory": [
+    {
+     "at": "2026-12-08T23:45:24.340Z",
+     "date": "2026-12-08",
+     "qib": null,
+     "bnii": null,
+     "snii": null,
+     "nii": null,
+     "retail": null,
+     "total": 0.09
+    },
+    {
+     "at": "2026-12-09T22:47:33.283Z",
+     "date": "2026-12-09",
+     "qib": null,
+     "bnii": null,
+     "snii": null,
+     "nii": null,
+     "retail": null,
+     "total": 0.63
+    }
+   ],
    "listingPerf": null,
-   "checks": [],
+   "checks": [
+    {
+     "field": "Lot size",
+     "nse": 3000,
+     "other": 3000,
+     "ok": true
+    },
+    {
+     "field": "Cap price",
+     "nse": 42,
+     "other": 42,
+     "ok": true
+    },
+    {
+     "field": "Close date",
+     "nse": "2026-12-10",
+     "other": "2026-12-10",
+     "ok": true
+    }
+   ],
    "fundamentals": null,
-   "fetchedAt": "2026-12-09T22:24:06.114Z",
-   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
+   "verification": null,
+   "fetchedAt": "2026-12-09T22:44:35.694Z"
   },
   {
    "symbol": "GUJVICTORY",
@@ -4303,7 +4583,7 @@
      "total": 1.2507902702702702
     },
     {
-     "at": "2026-12-09T22:25:32.076Z",
+     "at": "2026-12-09T22:47:33.241Z",
      "date": "2026-12-09",
      "qib": 1.3531151351351351,
      "bnii": 5.4488,
@@ -4653,7 +4933,7 @@
      "total": 2.3
     },
     {
-     "at": "2026-12-09T22:25:32.078Z",
+     "at": "2026-12-09T22:47:33.244Z",
      "date": "2026-12-09",
      "qib": null,
      "bnii": null,
@@ -4972,7 +5252,7 @@
      "total": 0.38
     },
     {
-     "at": "2026-12-09T22:25:32.079Z",
+     "at": "2026-12-09T22:47:33.245Z",
      "date": "2026-12-09",
      "qib": null,
      "bnii": null,
@@ -5049,7 +5329,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-09T22:24:06.114Z",
+   "subsAsOn": "2026-12-09T22:44:45.950Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -5082,7 +5362,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-09T22:24:06.114Z",
+   "fetchedAt": "2026-12-09T22:44:45.950Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -5121,7 +5401,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-09T22:24:06.114Z",
+   "subsAsOn": "2026-12-09T22:44:45.950Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -5204,7 +5484,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-09T22:24:06.114Z",
+   "fetchedAt": "2026-12-09T22:44:45.950Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -8429,7 +8709,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-09T22:24:06.114Z",
+   "subsAsOn": "2026-12-09T22:44:45.950Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -8528,7 +8808,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-09T22:24:06.114Z",
+   "fetchedAt": "2026-12-09T22:44:45.950Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -17758,12 +18038,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 82.37000274658203,
+    "dayOpen": 91,
     "ltp": 81.12,
     "exchange": "NSE",
-    "listDate": "2026-12-09",
+    "listDate": "2026-11-05",
     "asOf": "2026-12-09",
-    "dayOpenGainPct": 0.45,
+    "dayOpenGainPct": 10.98,
     "ltpGainPct": -1.07
    },
    "checks": [
@@ -19089,12 +19369,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 473.45001220703125,
+    "dayOpen": 355.1000061035156,
     "ltp": 444.85,
     "exchange": "NSE",
-    "listDate": "2026-12-09",
+    "listDate": "2026-11-03",
     "asOf": "2026-12-09",
-    "dayOpenGainPct": 43.47,
+    "dayOpenGainPct": 7.61,
     "ltpGainPct": 34.8
    },
    "checks": [],
@@ -22514,12 +22794,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 1495,
+    "dayOpen": 1160,
     "ltp": 1546.2,
     "exchange": "NSE",
-    "listDate": "2026-12-09",
+    "listDate": "2026-10-23",
     "asOf": "2026-12-09",
-    "dayOpenGainPct": 113.57,
+    "dayOpenGainPct": 65.71,
     "ltpGainPct": 120.89
    },
    "checks": [],
@@ -23196,12 +23476,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 773.4500122070312,
+    "dayOpen": 586,
     "ltp": 774.15,
     "exchange": "NSE",
-    "listDate": "2026-12-09",
+    "listDate": "2026-10-23",
     "asOf": "2026-12-09",
-    "dayOpenGainPct": 31.99,
+    "dayOpenGainPct": 0,
     "ltpGainPct": 32.11
    },
    "checks": [],
@@ -23908,12 +24188,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 540,
+    "dayOpen": 371.1499938964844,
     "ltp": 528.1,
     "exchange": "NSE",
-    "listDate": "2026-12-09",
+    "listDate": "2026-10-23",
     "asOf": "2026-12-09",
-    "dayOpenGainPct": 56.98,
+    "dayOpenGainPct": 7.89,
     "ltpGainPct": 53.52
    },
    "checks": [],
@@ -24595,12 +24875,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 196.5,
+    "dayOpen": 159.25,
     "ltp": 196.24,
     "exchange": "NSE",
-    "listDate": "2026-12-09",
+    "listDate": "2026-10-23",
     "asOf": "2026-12-09",
-    "dayOpenGainPct": 30.13,
+    "dayOpenGainPct": 5.46,
     "ltpGainPct": 29.96
    },
    "checks": [],
@@ -25780,12 +26060,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 262.1499938964844,
+    "dayOpen": 305,
     "ltp": 256.55,
     "exchange": "NSE",
-    "listDate": "2026-12-09",
+    "listDate": "2026-10-22",
     "asOf": "2026-12-09",
-    "dayOpenGainPct": -9.29,
+    "dayOpenGainPct": 5.54,
     "ltpGainPct": -11.23
    },
    "checks": [],
@@ -28321,12 +28601,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 112.43000030517578,
+    "dayOpen": 215,
     "ltp": 112.62,
     "exchange": "NSE",
-    "listDate": "2026-12-09",
+    "listDate": "2026-10-08",
     "asOf": "2026-12-09",
-    "dayOpenGainPct": -48.9,
+    "dayOpenGainPct": -2.27,
     "ltpGainPct": -48.81
    },
    "checks": [],
@@ -28941,12 +29221,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 63,
+    "dayOpen": 80,
     "ltp": 62.99,
     "exchange": "NSE",
-    "listDate": "2026-12-09",
+    "listDate": "2026-10-08",
     "asOf": "2026-12-09",
-    "dayOpenGainPct": -16,
+    "dayOpenGainPct": 6.67,
     "ltpGainPct": -16.01
    },
    "checks": [],
@@ -31972,12 +32252,12 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 354.95001220703125,
+    "dayOpen": 450,
     "ltp": 352.6,
     "exchange": "NSE",
-    "listDate": "2026-12-09",
+    "listDate": "2026-10-05",
     "asOf": "2026-12-09",
-    "dayOpenGainPct": 30.5,
+    "dayOpenGainPct": 65.44,
     "ltpGainPct": 29.63
    },
    "checks": [],
@@ -33352,12 +33632,12 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 108.86000061035156,
+    "dayOpen": 142,
     "ltp": 108.62,
     "exchange": "NSE",
-    "listDate": "2026-12-09",
+    "listDate": "2026-10-05",
     "asOf": "2026-12-09",
-    "dayOpenGainPct": -21.68,
+    "dayOpenGainPct": 2.16,
     "ltpGainPct": -21.86
    },
    "checks": [],
@@ -33999,12 +34279,12 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 18.399999618530273,
+    "dayOpen": 28.31999969482422,
     "ltp": 18.33,
     "exchange": "NSE",
-    "listDate": "2026-12-09",
+    "listDate": "2026-10-05",
     "asOf": "2026-12-09",
-    "dayOpenGainPct": -42.5,
+    "dayOpenGainPct": -11.5,
     "ltpGainPct": -42.72
    },
    "checks": [],
@@ -36384,12 +36664,12 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 564.5,
+    "dayOpen": 455,
     "ltp": 557.25,
     "exchange": "NSE",
-    "listDate": "2026-12-09",
+    "listDate": "2026-10-01",
     "asOf": "2026-12-09",
-    "dayOpenGainPct": 39.38,
+    "dayOpenGainPct": 12.35,
     "ltpGainPct": 37.59
    },
    "checks": [],
@@ -38285,12 +38565,12 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 305.70001220703125,
+    "dayOpen": 355.1000061035156,
     "ltp": 303.3,
     "exchange": "NSE",
-    "listDate": "2026-12-09",
+    "listDate": "2026-09-30",
     "asOf": "2026-12-09",
-    "dayOpenGainPct": -15.55,
+    "dayOpenGainPct": -1.91,
     "ltpGainPct": -16.22
    },
    "checks": [],
@@ -39506,12 +39786,12 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 190.1999969482422,
+    "dayOpen": 200,
     "ltp": 187.08,
     "exchange": "NSE",
-    "listDate": "2026-12-09",
+    "listDate": "2026-09-30",
     "asOf": "2026-12-09",
-    "dayOpenGainPct": 2.81,
+    "dayOpenGainPct": 8.11,
     "ltpGainPct": 1.12
    },
    "checks": [],
@@ -40382,7 +40662,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-09T22:24:06.093Z",
+   "subsAsOn": "2026-12-09T22:44:45.937Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -40415,7 +40695,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-09T22:24:06.093Z",
+   "fetchedAt": "2026-12-09T22:44:45.937Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   }
  ],
