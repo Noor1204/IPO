@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T03:50:04.418Z",
+ "generatedAt": "2026-12-10T03:50:05.191Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
@@ -718,16 +718,22 @@
    "minInvestment": 14986,
    "minInvestmentLots": 1,
    "contacts": {
-    "company": null,
+    "company": {
+     "address": "3rd Floor, Tower B, 247 Embassy Park, LBS Marg, Vikhroli West, Mumbai 400 083, Maharashtra, India",
+     "phone": null,
+     "email": null,
+     "website": "https://atomberg.com",
+     "contactPerson": null
+    },
     "registrar": {
      "name": "MUFG Intime India Private Limited (Formerly Link Intime India Private Limited)",
      "address": "C-101, Embassy 247 L.B.S. Marg, Vikhroli (West) Mumbai 400 083 Maharashtra, India Tel. No.: +91 81081",
-     "phone": null,
+     "phone": "+91 81081 14949",
      "email": "atomberg.ipo@in.mpms.mufg.com",
      "contactPerson": "atomberg.ipo@in.mpms.mufg.com",
-     "website": null
+     "website": "https://in.mpms.mufg.com"
     },
-    "source": "NSE issue info"
+    "source": "NSE issue info + offer document (company website from offer document cover)"
    },
    "anchorSummary": null,
    "bidSplit": null,
@@ -752,14 +758,16 @@
    },
    "leadManagers": "ICICI Securities Limited",
    "leadManagersList": [
-    "ICICI Securities Limited"
+    "ICICI Securities Limited",
+    "Avendus Capital Private Limited",
+    "IIFL Capital Services Limited"
    ],
    "sponsorBank": "HDFC BANK",
    "docs": {
     "rhp": null,
     "anchor": null
    },
-   "logo": null,
+   "logo": "data/logos/ATOMBERG.png",
    "documents": [
     {
      "label": "Prospectus / RHP with GID (zip from BSE)",
@@ -844,8 +852,264 @@
      "ok": true
     }
    ],
-   "fundamentals": null,
-   "verification": null,
+   "fundamentals": {
+    "company": "Atomberg Technologies Limited",
+    "basis": "Consolidated",
+    "about": "Atomberg Technologies Limited is an R&D-led technology company that manufactures next-generation consumer appliances such as BLDC fans, mixer grinders, and water purifiers under the 'Atomberg' brand. It also designs and supplies proprietary components like motors and controllers to enterprise OEM customers. Founded in 2012 at IIT Bombay, the company operates integrated manufacturing and R&D facilities located in Pune, Maharashtra.",
+    "sector": "Consumer Electricals",
+    "headquarters": "Mumbai, Maharashtra",
+    "founded_year": 2012,
+    "periods": [
+     "Mar-24",
+     "Mar-25",
+     "Mar-26"
+    ],
+    "financials": {
+     "total_assets": [
+      844.97,
+      951.13,
+      1194.64
+     ],
+     "revenue": [
+      796.98,
+      959.51,
+      1293.77
+     ],
+     "other_income": [
+      28.95,
+      41.14,
+      30.27
+     ],
+     "ebitda": [
+      -152.07,
+      -51.35,
+      -37.12
+     ],
+     "pbt": [
+      -199.08,
+      -117.41,
+      -148.88
+     ],
+     "pat": [
+      -199.08,
+      -117.41,
+      -148.88
+     ],
+     "net_worth": [
+      201.37,
+      94.71,
+      186.15
+     ],
+     "reserves": [
+      183.89,
+      90.35,
+      204.37
+     ],
+     "borrowings": [
+      159.6,
+      176.31,
+      257.53
+     ],
+     "cash_and_bank": [
+      29.71,
+      27.6,
+      40.75
+     ],
+     "operating_cash_flow": [
+      -78.2,
+      12.53,
+      -248.36
+     ]
+    },
+    "kpi": {
+     "roce": null,
+     "ronw": [
+      -98.83,
+      -108.8,
+      -67.05
+     ],
+     "roe": null,
+     "eps_basic": [
+      -5.07,
+      -2.62,
+      -3.09
+     ],
+     "eps_diluted": [
+      -5.07,
+      -2.62,
+      -3.09
+     ],
+     "pat_margin": [
+      -24.98,
+      -12.24,
+      -11.51
+     ],
+     "ebitda_margin": [
+      -19.08,
+      -5.35,
+      -2.87
+     ],
+     "debt_equity": null,
+     "current_ratio": null,
+     "nav_per_share": 5.21,
+     "pe_pre_ipo": null,
+     "pe_post_ipo": null,
+     "weighted_avg_eps": -3.26,
+     "other": [
+      {
+       "name": "Product margin %",
+       "unit": "%",
+       "values": [
+        43.78,
+        44.22,
+        42.97
+       ]
+      },
+      {
+       "name": "R&D expense as % of revenue",
+       "unit": "%",
+       "values": [
+        4.97,
+        6.85,
+        6.71
+       ]
+      },
+      {
+       "name": "Revenue growth",
+       "unit": "%",
+       "values": [
+        null,
+        20.39,
+        34.84
+       ]
+      },
+      {
+       "name": "Net working capital",
+       "unit": "days Sales",
+       "values": [
+        75.59,
+        36.43,
+        75.51
+       ]
+      }
+     ]
+    },
+    "peers": [],
+    "issue": {
+     "price_low": null,
+     "price_high": null,
+     "total_issue_cr": null,
+     "fresh_issue_cr": 425,
+     "ofs_cr": null,
+     "fresh_issue_shares": null,
+     "ofs_shares": 71225656,
+     "pre_issue_shares": null,
+     "post_issue_shares": null,
+     "face_value": 10,
+     "objects": [
+      {
+       "purpose": "Repayment / prepayment, in full or in part, of certain borrowings availed by our Company",
+       "amount_cr": 90
+      },
+      {
+       "purpose": "Brand awareness and performance marketing activities",
+       "amount_cr": 130
+      },
+      {
+       "purpose": "Investment in research and development",
+       "amount_cr": 100
+      },
+      {
+       "purpose": "General corporate purposes",
+       "amount_cr": null
+      }
+     ],
+     "reservation_pct": {
+      "anchor": null,
+      "qib": null,
+      "nii": null,
+      "retail": null,
+      "employee": null
+     }
+    },
+    "promoters": {
+     "names": [
+      "Manoj Kumar Meena",
+      "Sibabrata Das"
+     ],
+     "holding_pre_pct": null,
+     "holding_post_pct": null,
+     "background": "Manoj Kumar Meena is the Managing Director and Chairman, and Sibabrata Das is the CEO and Director. Both are IIT Bombay alumni who founded the company in 2012."
+    },
+    "concentration": {
+     "top_customers_pct": null,
+     "govt_share_pct": null,
+     "note": "A significant portion of revenue is concentrated in the Home Appliances segment, which contributed ₹1,157.98 crore (89.50% of revenue) in FY26."
+    },
+    "order_book_cr": null,
+    "litigation_note": "Contingent liabilities as of September 30, 2026 include ₹393.81 crore in indirect tax/GST show cause notices (145.06% of Net Worth) and a legal claim contingency of ₹0.93 crore.",
+    "strengths": [
+     "Proprietary R&D-led technology platform spanning motors, electronics, embedded software, and design.",
+     "Highest market share of 46.08% in India's premium fans segment for FY26.",
+     "Integrated manufacturing footprint in Pune with India's largest BLDC fan manufacturing facility by annual capacity.",
+     "Omni-channel distribution network with 621 distributors and 51,378 retail touchpoints across India.",
+     "Service-led support network covering over 18,000 Indian pin codes.",
+     "Successful playbook replication into kitchen appliances and enterprise proprietary component manufacturing."
+    ],
+    "risks": [
+     {
+      "title": "History of net losses and negative cash flows",
+      "detail": "The company has incurred net losses in FY24 (₹199.08 cr), FY25 (₹117.41 cr), and FY26 (₹148.88 cr), with negative operating cash flows of ₹248.36 cr in FY26.",
+      "severity": "high"
+     },
+     {
+      "title": "Substantial indirect tax contingent liabilities",
+      "detail": "Show cause notices from GST authorities aggregate to ₹393.81 crore as of September 30, 2026, representing 145.06% of net worth.",
+      "severity": "high"
+     },
+     {
+      "title": "Revenue concentration in Home Appliances",
+      "detail": "Revenues are substantially dependent on the Home Appliances segment (fans and smart locks); any fall in demand will adversely affect operations.",
+      "severity": "high"
+     },
+     {
+      "title": "Pledged promoter shares",
+      "detail": "A portion of the pre-Offer share capital held by promoters Manoj Kumar Meena and Sibabrata Das has been pledged to secure borrowings.",
+      "severity": "high"
+     },
+     {
+      "title": "Past breaches of debt financial covenants",
+      "detail": "The company has breached financial covenants under its debt financing arrangements in the past, though lenders subsequently granted waivers.",
+      "severity": "medium"
+     },
+     {
+      "title": "Uncertain returns on Fresh Issue deployment",
+      "detail": "₹230.00 crore (54.12% of Fresh Issue) is proposed for marketing and R&D without creating tangible assets or independent appraisal.",
+      "severity": "medium"
+     },
+     {
+      "title": "Auditor report modifications and CARO qualifications",
+      "detail": "Joint Statutory Auditors' audit reports for the past three Financial Years contained CARO modifications and an emphasis of matter for FY24.",
+      "severity": "medium"
+     },
+     {
+      "title": "Geographical concentration of facilities in Pune",
+      "detail": "All manufacturing facilities and R&D centers are concentrated in and around Pune, Maharashtra, exposing business to local operational disruptions.",
+      "severity": "medium"
+     }
+    ],
+    "source_doc": "RHP",
+    "notes": "Financial figures represent restated consolidated numbers in ₹ crore. Stub periods for six months ended September 30, 2025 and September 30, 2026 are excluded from the financial arrays. Profit in H1 FY27 was due to exceptional items."
+   },
+   "verification": {
+    "status": "warn",
+    "checked": 49,
+    "notFound": 0,
+    "issues": [
+     "no peer companies extracted"
+    ],
+    "sourceDoc": "RHP"
+   },
    "fetchedAt": "2026-12-10T03:47:26.628Z"
   },
   {
@@ -2129,7 +2393,7 @@
      "total": 0.03080842135623435
     },
     {
-     "at": "2026-12-10T03:50:04.388Z",
+     "at": "2026-12-10T03:50:05.162Z",
      "date": "2026-12-10",
      "qib": 0,
      "bnii": 0.03869343698830219,
@@ -2526,7 +2790,7 @@
      "total": 0.04874045669580294
     },
     {
-     "at": "2026-12-10T03:50:04.389Z",
+     "at": "2026-12-10T03:50:05.162Z",
      "date": "2026-12-10",
      "qib": 0.12466771588815864,
      "bnii": 0.004905144419757306,
@@ -2864,7 +3128,7 @@
      "total": 0.28
     },
     {
-     "at": "2026-12-10T03:50:04.389Z",
+     "at": "2026-12-10T03:50:05.162Z",
      "date": "2026-12-10",
      "qib": null,
      "bnii": null,
@@ -3418,7 +3682,7 @@
      "total": 4.359319329965435
     },
     {
-     "at": "2026-12-10T03:50:04.387Z",
+     "at": "2026-12-10T03:50:05.160Z",
      "date": "2026-12-10",
      "qib": 1.5509560229445507,
      "bnii": 8.753154875717017,
@@ -4122,7 +4386,7 @@
      "total": 0.19474677045538502
     },
     {
-     "at": "2026-12-10T03:50:04.388Z",
+     "at": "2026-12-10T03:50:05.161Z",
      "date": "2026-12-10",
      "qib": 0.5094757947802921,
      "bnii": 0.012846545865016696,
@@ -4319,7 +4583,7 @@
      "total": 0.63
     },
     {
-     "at": "2026-12-10T03:50:04.411Z",
+     "at": "2026-12-10T03:50:05.184Z",
      "date": "2026-12-10",
      "qib": null,
      "bnii": null,
@@ -7236,16 +7500,22 @@
    "minInvestment": 14663,
    "minInvestmentLots": 1,
    "contacts": {
-    "company": null,
+    "company": {
+     "address": "1st Floor, Metro Tower LSC, M.O.R Land, New Rajinder Nagar, New Delhi, 110 060, Delhi, India",
+     "phone": null,
+     "email": null,
+     "website": null,
+     "contactPerson": null
+    },
     "registrar": {
      "name": "KFin Technologies Limited",
      "address": "301, The Centrium, 3rd Floor, Lal Bahadur Shastri Road, Nav Pada, Kurla (west), Kurla, Mumbai 400 070 Maharashtra, India",
      "phone": "+91 406716 2222",
      "email": "integris.ipo@kfintech.com",
      "contactPerson": "Williams R",
-     "website": null
+     "website": "https://www.kfintech.com"
     },
-    "source": "NSE issue info"
+    "source": "NSE issue info + offer document"
    },
    "anchorSummary": null,
    "bidSplit": [
@@ -7389,7 +7659,7 @@
     "ICICI Securities Limited",
     "Axis Capital Limited",
     "Citigroup Global Markets India Private Limited",
-    "IIFL Capital Services Limited"
+    "Iifl Capital Services Limited"
    ],
    "sponsorBank": "ICICI Bank Limited and HDFC Bank Limited",
    "docs": {
@@ -7612,8 +7882,312 @@
      "ok": true
     }
    ],
-   "fundamentals": null,
-   "verification": null,
+   "fundamentals": {
+    "company": "Integris Medtech Limited",
+    "basis": "Consolidated",
+    "about": "Integris Medtech Limited is an India-based global medical technology company operating across cardiovascular devices, clinical diagnostics, and scientific laboratory solutions. It is the second largest Indian-headquartered MedTech platform by revenue and the second largest coronary stent manufacturer in India by volume. The company operates manufacturing facilities across India, Germany, and the Netherlands, serving customers across more than 68 international markets.",
+    "sector": "Medical Devices & Technology",
+    "headquarters": "Gurugram",
+    "founded_year": 2008,
+    "periods": [
+     "Mar-24",
+     "Mar-25",
+     "Mar-26"
+    ],
+    "financials": {
+     "total_assets": [
+      2989.2,
+      3641.34,
+      4196.89
+     ],
+     "revenue": [
+      1553.38,
+      1902.47,
+      2578.6
+     ],
+     "other_income": [
+      28.88,
+      57.12,
+      78.16
+     ],
+     "ebitda": [
+      190.45,
+      309.4,
+      412.38
+     ],
+     "pbt": [
+      25.62,
+      114.55,
+      353.61
+     ],
+     "pat": [
+      -4.88,
+      70.68,
+      291.65
+     ],
+     "net_worth": [
+      1572.14,
+      1321.32,
+      2308.46
+     ],
+     "reserves": [
+      1135.71,
+      1150.74,
+      2262.72
+     ],
+     "borrowings": [
+      813.1,
+      1729.46,
+      832.46
+     ],
+     "cash_and_bank": [
+      295.93,
+      490.04,
+      342.41
+     ],
+     "operating_cash_flow": [
+      null,
+      null,
+      null
+     ]
+    },
+    "kpi": {
+     "roce": [
+      8.56,
+      14.54,
+      19.94
+     ],
+     "ronw": [
+      -0.44,
+      1.84,
+      7.47
+     ],
+     "roe": [
+      -0.31,
+      5.35,
+      12.63
+     ],
+     "eps_basic": [
+      -1.38,
+      5.82,
+      27.16
+     ],
+     "eps_diluted": [
+      -1.38,
+      5.73,
+      27.03
+     ],
+     "pat_margin": [
+      -0.31,
+      3.72,
+      11.31
+     ],
+     "ebitda_margin": [
+      12.26,
+      16.26,
+      15.99
+     ],
+     "debt_equity": [
+      0.52,
+      1.31,
+      0.36
+     ],
+     "current_ratio": [
+      1.29,
+      1.05,
+      1.65
+     ],
+     "nav_per_share": 363.77,
+     "pe_pre_ipo": 17.42,
+     "pe_post_ipo": 17.5,
+     "weighted_avg_eps": 15.29,
+     "other": [
+      {
+       "name": "Gross Margin",
+       "unit": "%",
+       "values": [
+        43.29,
+        43.95,
+        43.77
+       ]
+      },
+      {
+       "name": "Net Working Capital Days",
+       "unit": "Days",
+       "values": [
+        141,
+        124,
+        125
+       ]
+      },
+      {
+       "name": "Net Debt to EBITDA",
+       "unit": "Times",
+       "values": [
+        2.88,
+        3.11,
+        1.03
+       ]
+      },
+      {
+       "name": "Interest Coverage Ratio",
+       "unit": "Times",
+       "values": [
+        1.36,
+        2.55,
+        3.45
+       ]
+      },
+      {
+       "name": "Manufacturing Capacity Utilization",
+       "unit": "%",
+       "values": [
+        88.99,
+        86.39,
+        86.75
+       ]
+      },
+      {
+       "name": "Number of Sales Team Members",
+       "unit": "Number",
+       "values": [
+        367,
+        363,
+        581
+       ]
+      }
+     ]
+    },
+    "peers": [
+     {
+      "name": "Poly Medicure Limited",
+      "revenue_cr": 1875.26,
+      "face_value": 5,
+      "cmp": 1640.2,
+      "eps_basic": 31.79,
+      "eps_diluted": 31.75,
+      "nav": 300.8,
+      "pe": 51.66,
+      "ronw": 10.57
+     },
+     {
+      "name": "Laxmi Dental Limited",
+      "revenue_cr": 277.86,
+      "face_value": 2,
+      "cmp": 187.36,
+      "eps_basic": 5.27,
+      "eps_diluted": 5.26,
+      "nav": 43.95,
+      "pe": 36.62,
+      "ronw": 12
+     }
+    ],
+    "issue": {
+     "price_low": 450,
+     "price_high": 473,
+     "total_issue_cr": 1112.6,
+     "fresh_issue_cr": 600,
+     "ofs_cr": 512.6,
+     "fresh_issue_shares": 12684989,
+     "ofs_shares": 10837266,
+     "pre_issue_shares": null,
+     "post_issue_shares": null,
+     "face_value": 1,
+     "objects": [
+      {
+       "purpose": "Repayment/prepayment of outstanding borrowings availed by wholly-owned and step-down subsidiaries",
+       "amount_cr": 509.85
+      },
+      {
+       "purpose": "General corporate purposes",
+       "amount_cr": 26.91
+      }
+     ],
+     "reservation_pct": {
+      "anchor": null,
+      "qib": null,
+      "nii": null,
+      "retail": null,
+      "employee": null
+     }
+    },
+    "promoters": {
+     "names": [
+      "Evercure Holdings Pte. Ltd."
+     ],
+     "holding_pre_pct": null,
+     "holding_post_pct": null,
+     "background": "Evercure Holdings Pte. Ltd. is an investment vehicle sponsored by private equity investor Everstone Capital. The operating business was co-founded by Gurmit Singh Chugh and Punita Sharma."
+    },
+    "concentration": {
+     "top_customers_pct": 14.11,
+     "govt_share_pct": null,
+     "note": "Top 10 customers accounted for 14.11% of revenue from operations in FY26 (16.33% in FY25, 12.64% in FY24). Revenue from outside India comprised 71.44% in FY26."
+    },
+    "order_book_cr": null,
+    "litigation_note": "Certain historical FEMA procedural non-compliances regarding downstream investments were compounded by the RBI as of the date of the Prospectus.",
+    "strengths": [
+     "Second largest Indian-headquartered MedTech platform by revenue, with an integrated presence across cardiovascular and lab solutions.",
+     "India's second largest coronary stent manufacturer by volume, holding approximately 25% domestic market share in drug-eluting stents.",
+     "World's first company to possess two DES platforms supported by ten-year clinical safety and efficacy data across 15,000+ patients.",
+     "Extensive product portfolio exceeding 22,000 SKUs across cardiovascular devices and clinical diagnostic products representing over 200 brands.",
+     "Diversified global manufacturing presence across India, Germany, and the Netherlands with EU-MDR and ISO 13485 quality certifications.",
+     "Global commercial presence spanning 68 countries, generating over 71% of operational revenues from international markets in FY26.",
+     "Proven build-partner-acquire strategy with 17 successful acquisitions expanding geographic access and proprietary technology.",
+     "Experienced leadership team led by CEO Probir Das, backed by institutional investor Everstone Capital."
+    ],
+    "risks": [
+     {
+      "title": "Historical net loss and profit reliance on exceptional gain",
+      "detail": "The company incurred a restated loss of ₹48.84 million in FY24. FY26 profit of ₹2,916.48 million was largely driven by an exceptional gain of ₹1,695.01 million; adjusted profit was ₹1,221.47 million.",
+      "severity": "high"
+     },
+     {
+      "title": "Heavy reliance on international markets",
+      "detail": "The company derived 71.44% of FY26, 64.91% of FY25, and 60.40% of FY24 revenue from markets outside India, exposing it to international trade, regulatory, and geopolitical risks.",
+      "severity": "high"
+     },
+     {
+      "title": "Product concentration in cardiovascular segment",
+      "detail": "A substantial portion of cardiovascular revenue depends on a narrow portfolio of products, particularly drug-eluting stents and balloons, magnifying the impact of adverse market shifts.",
+      "severity": "high"
+     },
+     {
+      "title": "Expiration or delay in material regulatory approvals",
+      "detail": "Certain material approvals have expired, and failure to renew or obtain necessary statutory and international permits may severely restrict manufacturing and sales.",
+      "severity": "high"
+     },
+     {
+      "title": "Government-mandated price controls and caps",
+      "detail": "Cardiovascular stents and devices are subject to price ceilings by India's NPPA and international authorities, which can compress gross margins and profitability.",
+      "severity": "medium"
+     },
+     {
+      "title": "M&A execution and post-acquisition integration risks",
+      "detail": "The company has completed 17 acquisitions to fuel growth; inability to successfully integrate operations, realize anticipated synergies, or manage liabilities could harm financial performance.",
+      "severity": "medium"
+     },
+     {
+      "title": "Stringent medical device regulations and EUDAMED compliance",
+      "detail": "Compliance with strict high-risk medical device standards and mandatory EUDAMED requirements from May 28, 2026 may increase operational expenses and risk market disruptions.",
+      "severity": "medium"
+     },
+     {
+      "title": "Promoter loan facilities agreement obligations",
+      "detail": "Corporate Promoters are subject to terms under a facilities agreement requiring obligations over shares and the company, which could affect governance stability if breached.",
+      "severity": "medium"
+     }
+    ],
+    "source_doc": "Prospectus",
+    "notes": "Audited restated consolidated figures reported for FY24, FY25, and FY26. Interim stub periods ended June 30, 2025 and June 30, 2026 are excluded from financial arrays per guidelines."
+   },
+   "verification": {
+    "status": "ok",
+    "checked": 67,
+    "notFound": 0,
+    "issues": [],
+    "sourceDoc": "Prospectus"
+   },
    "fetchedAt": "2026-12-08T11:35:07.971Z"
   },
   {
@@ -40582,7 +41156,7 @@
    "gmpUpdated": null,
    "open": null,
    "close": null,
-   "logo": null
+   "logo": "data/logos/F-phonepe-limited.png"
   },
   {
    "company": "Razorpay Software Limited",
