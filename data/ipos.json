@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-11T01:15:03.240Z",
+ "generatedAt": "2026-12-11T01:24:26.973Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
-   "fetchedAt": "2026-12-11T01:14:41.282Z"
+   "fetchedAt": "2026-12-11T01:23:32.560Z"
   },
   {
    "name": "RHP documents via NSE (official): financials, KPI, peers, risks",
@@ -11,11 +11,11 @@
   },
   {
    "name": "SEBI public issues (official): DRHP / RHP filings",
-   "fetchedAt": "2026-12-11T01:14:48.662Z"
+   "fetchedAt": "2026-12-11T01:23:40.086Z"
   },
   {
    "name": "ipowatch.in + investorgain.com: GMP (unofficial, rumour data)",
-   "fetchedAt": "2026-12-11T01:14:43.207Z"
+   "fetchedAt": "2026-12-11T01:23:33.305Z"
   },
   {
    "name": "Yahoo Finance: post-listing prices",
@@ -23,6 +23,185 @@
   }
  ],
  "ipos": [
+  {
+   "symbol": "DASRA",
+   "name": "Dasra Healthcare Limited",
+   "board": "SME",
+   "status": "upcoming",
+   "open": "2026-12-15",
+   "close": "2026-12-17",
+   "timeline": {
+    "open": "2026-12-15",
+    "close": "2026-12-17",
+    "allotment": "2026-12-18",
+    "refund": "2026-12-21",
+    "demat": "2026-12-21",
+    "listing": "2026-12-22"
+   },
+   "allotment": "2026-12-18",
+   "listing": "2026-12-22",
+   "datesExpected": false,
+   "priceLow": 184,
+   "priceHigh": 194,
+   "lot": 600,
+   "faceValue": 10,
+   "issueShares": 3750000,
+   "issueSizeCr": 72.75,
+   "issueType": "Book Building",
+   "maxRetailAmount": null,
+   "issueDetail": "Initial Public Offer comprising of fresh issue of up to 37,50,000 Equity Shares (including Market Maker portion of 1,89,000 Equity Shares)",
+   "upiCutoff": "17-Dec-2026 (upto 5:00 PM) The cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate.",
+   "bids": {
+    "qib": null,
+    "nii": null,
+    "bnii": null,
+    "snii": null,
+    "retail": null,
+    "employee": null,
+    "shareholders": null,
+    "other": null,
+    "total": {
+     "offered": 0,
+     "bid": 0,
+     "times": null
+    }
+   },
+   "bidsSource": "NSE bid table",
+   "subsAsOn": "2026-12-11T01:23:24.788Z",
+   "subsAsOnSource": "fetched",
+   "applyAs": [
+    {
+     "category": "Regular",
+     "priceLow": 184,
+     "priceHigh": 194,
+     "maxAmount": null,
+     "minAmount": null,
+     "lot": 600,
+     "note": "Retail individual investors"
+    }
+   ],
+   "minInvestment": null,
+   "minInvestmentLots": null,
+   "contacts": {
+    "company": null,
+    "registrar": {
+     "name": "Bigshare Services Private Limited",
+     "address": "Office No. S6 2, 6th Floor, Pinnacle Business Park, Next to Ahura Centre, Mahakali Caves Road, Andheri (East), Mumbai 400093",
+     "phone": "+91 22 6263 8200",
+     "email": "ipo@bigshareonline.com",
+     "contactPerson": "Asif Sayyed",
+     "website": null
+    },
+    "source": "NSE issue info"
+   },
+   "anchorSummary": null,
+   "bidSplit": null,
+   "nseInfo": {
+    "tickSize": "Re.1",
+    "discount": null,
+    "faceValue": "Rs.10 per Equity Share",
+    "bidLot": null,
+    "maxBidQib": null,
+    "maxBidNib": null,
+    "marketTimings": "10.00 a.m. to 5.00 p.m. (Bidding Timings on Issue Closure upto 4:00 P.M.)",
+    "upiSubCategories": "IND (Up to Rs. 5,00,000)",
+    "categories": "FI, IC, MF, FII, OTH, CO, IND and NOH",
+    "remark": null
+   },
+   "anchorInvestors": null,
+   "demand": {
+    "totalBids": null,
+    "timesSubscribed": null,
+    "byPrice": {
+     "-": "-"
+    }
+   },
+   "registrar": {
+    "name": "Bigshare Services Private Limited",
+    "address": "Office No. S6 2, 6th Floor, Pinnacle Business Park, Next to Ahura Centre, Mahakali Caves Road, Andheri (East), Mumbai 400093",
+    "contact": "Asif Sayyed , +91 22 6263 8200 , ipo@bigshareonline.com"
+   },
+   "leadManagers": "Mark Corporate Advisors Private Limited",
+   "leadManagersList": [
+    "Mark Corporate Advisors Private Limited"
+   ],
+   "sponsorBank": "Axis Bank Limited",
+   "docs": {
+    "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_DASRA.zip",
+    "anchor": null
+   },
+   "logo": null,
+   "documents": [
+    {
+     "label": "Red Herring Prospectus (RHP) (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/RHP_DASRA.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Offer document"
+    },
+    {
+     "label": "Price band ad / basis for issue price (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/RATIOS_DASRA.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Price band & basis"
+    },
+    {
+     "label": "Application form (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/FORMS_DASRA.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Application forms & centres"
+    },
+    {
+     "label": "Security parameters (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/LIVE_PARAMETERS_DASRA.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Anchor investors"
+    },
+    {
+     "label": "GMP & schedule page",
+     "url": "https://www.investorgain.com/gmp/dasra-healthcare-ipo/1680/",
+     "source": "InvestorGain",
+     "kind": "link",
+     "group": "Links"
+    }
+   ],
+   "anchor": false,
+   "gmp": null,
+   "subHistory": [],
+   "listingPerf": null,
+   "checks": [
+    {
+     "field": "Issue size (Cr)",
+     "nse": 72.75,
+     "other": 72.75,
+     "ok": true
+    },
+    {
+     "field": "Lot size",
+     "nse": 600,
+     "other": 600,
+     "ok": true
+    },
+    {
+     "field": "Cap price",
+     "nse": 194,
+     "other": 194,
+     "ok": true
+    },
+    {
+     "field": "Close date",
+     "nse": "2026-12-17",
+     "other": "2026-12-17",
+     "ok": true
+    }
+   ],
+   "fundamentals": null,
+   "verification": null,
+   "fetchedAt": "2026-12-11T01:23:24.788Z"
+  },
   {
    "symbol": "IG-2514",
    "name": "Alps Digital Devices",
@@ -55,7 +234,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-11T01:14:43.195Z",
+   "subsAsOn": "2026-12-11T01:23:33.097Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -88,7 +267,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-11T01:14:43.195Z",
+   "fetchedAt": "2026-12-11T01:23:33.097Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -123,7 +302,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-11T01:14:43.195Z",
+   "subsAsOn": "2026-12-11T01:23:33.097Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -156,75 +335,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-11T01:14:43.195Z",
-   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
-  },
-  {
-   "symbol": "IG-1680",
-   "name": "Dasra Healthcare",
-   "board": "SME",
-   "status": "upcoming",
-   "open": "2026-12-15",
-   "close": "2026-12-17",
-   "timeline": {
-    "open": "2026-12-15",
-    "close": "2026-12-17",
-    "allotment": "2026-12-18",
-    "refund": "2026-12-21",
-    "demat": "2026-12-21",
-    "listing": "2026-12-22"
-   },
-   "allotment": "2026-12-18",
-   "listing": "2026-12-22",
-   "datesExpected": false,
-   "priceLow": null,
-   "priceHigh": 194,
-   "lot": 600,
-   "faceValue": null,
-   "issueShares": null,
-   "issueSizeCr": 72.75,
-   "issueType": null,
-   "maxRetailAmount": null,
-   "issueDetail": null,
-   "upiCutoff": null,
-   "bids": {
-    "total": null
-   },
-   "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-11T01:14:43.195Z",
-   "subsAsOnSource": "fetched",
-   "applyAs": null,
-   "minInvestment": null,
-   "minInvestmentLots": null,
-   "contacts": null,
-   "anchorSummary": null,
-   "anchorInvestors": null,
-   "demand": null,
-   "registrar": {
-    "name": null,
-    "address": null,
-    "contact": null
-   },
-   "leadManagers": null,
-   "leadManagersList": null,
-   "sponsorBank": null,
-   "docs": {},
-   "documents": [
-    {
-     "label": "GMP & schedule page",
-     "url": "https://www.investorgain.com/gmp/dasra-healthcare-ipo/1680/",
-     "source": "InvestorGain",
-     "kind": "link",
-     "group": "Links"
-    }
-   ],
-   "anchor": false,
-   "gmp": null,
-   "subHistory": [],
-   "listingPerf": null,
-   "checks": [],
-   "fundamentals": null,
-   "fetchedAt": "2026-12-11T01:14:43.195Z",
+   "fetchedAt": "2026-12-11T01:23:33.097Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -253,7 +364,7 @@
    "issueSizeCr": 1329.57,
    "issueType": "Book Building",
    "maxRetailAmount": 200000,
-   "issueDetail": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 4,250 million and Offer for Sale of up to 7,12,25,656 Equity Shares (Including Eligible Employee Reservation portion aggregating up to Rs. 40 million)",
+   "issueDetail": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 4,250 million and Offer for Sale of up to 7,12,25,656 Equity Shares (Including Eligible Employee Reservation portion aggregating up to Rs. 40 million and Anchor reservation portion of 4,69,61,517 Equity Shares)",
    "upiCutoff": "15-Dec-2026 (upto 5:00 PM) The new cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence, investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate.",
    "bids": {
     "qib": null,
@@ -268,10 +379,15 @@
      "offered": 0,
      "bid": 0,
      "times": null
+    },
+    "anchor": {
+     "offered": 46961517,
+     "bid": 46961517,
+     "times": null
     }
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-10T05:53:34.031Z",
+   "subsAsOn": "2026-12-11T01:23:13.607Z",
    "subsAsOnSource": "fetched",
    "applyAs": [
     {
@@ -322,15 +438,20 @@
     },
     "source": "NSE issue info + offer document (company website from offer document cover)"
    },
-   "anchorSummary": null,
+   "anchorSummary": {
+    "bidDate": "2026-12-10",
+    "price": 127,
+    "totalShares": 46961517,
+    "totalAmountCr": 596.41
+   },
    "bidSplit": null,
    "nseInfo": {
     "tickSize": "Re. 1",
     "discount": "Rs. 9 per equity share to Eligible Employees",
     "faceValue": "Rs. 10 per Equity Share",
     "bidLot": "118 Equity Shares and in multiples thereof",
-    "maxBidQib": null,
-    "maxBidNib": null,
+    "maxBidQib": "5,73,97,324 Equity Shares in multiple of 118 Equity Shares",
+    "maxBidNib": "2,60,89,682 Equity Shares in multiple of 118 Equity Shares",
     "marketTimings": "10.00 a.m. to 5.00 p.m.",
     "upiSubCategories": "IND and EMP (upto 5 Lakhs)",
     "categories": "FI, IC, MF, FII, OTH, CO, IND, NOH and EMP",
@@ -358,7 +479,7 @@
    "sponsorBank": "HDFC Bank Limited and ICICI Bank Limited",
    "docs": {
     "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_ATOMBERG.zip",
-    "anchor": null
+    "anchor": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_ATOMBERG.zip"
    },
    "logo": "data/logos/ATOMBERG.png",
    "documents": [
@@ -393,6 +514,20 @@
     {
      "label": "Security parameters (before anchor) (zip from NSE)",
      "url": "https://nsearchives.nseindia.com/content/ipo/PREANCHOR_PARAMETERS_ATOMBERG.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Anchor investors"
+    },
+    {
+     "label": "Security parameters (after anchor) (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/POSTANCHOR_PARAMETERS_ATOMBERG.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Anchor investors"
+    },
+    {
+     "label": "Anchor investors allocation (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_ATOMBERG.zip",
      "source": "NSE",
      "kind": "zip",
      "group": "Anchor investors"
@@ -734,7 +869,7 @@
     ],
     "sourceDoc": "RHP"
    },
-   "fetchedAt": "2026-12-10T05:53:34.031Z"
+   "fetchedAt": "2026-12-11T01:23:13.607Z"
   },
   {
    "symbol": "PRISMOYO",
@@ -762,7 +897,7 @@
    "issueSizeCr": 3350,
    "issueType": "Book Building",
    "maxRetailAmount": 200000,
-   "issueDetail": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 33,500 million (Including Eligible Employee Reservation portion aggregating up to Rs.10 million)",
+   "issueDetail": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 33,500 million (Including Eligible Employee Reservation portion aggregating up to Rs. 10 million and Anchor Allocation portion of 1,15,92,69,231 Equity Shares)",
    "upiCutoff": "15-Dec-2026 (upto 5:00 PM) The new cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence, investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate.",
    "bids": {
     "qib": null,
@@ -780,7 +915,7 @@
     }
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-10T05:53:40.143Z",
+   "subsAsOn": "2026-12-11T01:23:19.259Z",
    "subsAsOnSource": "fetched",
    "applyAs": [
     {
@@ -832,8 +967,8 @@
     "discount": "Re. 1 per equity share to Eligible Employees",
     "faceValue": "Re. 1 per Equity Share",
     "bidLot": "1153 Equity Shares and in multiples thereof",
-    "maxBidQib": null,
-    "maxBidNib": null,
+    "maxBidQib": "1,53,49,57,769 Equity Shares in multiple of 1153 Equity Shares",
+    "maxBidNib": "69,77,07,972 Equity Shares in multiple of 1153 Equity Shares",
     "marketTimings": "10.00 a.m. to 5.00 p.m.",
     "upiSubCategories": "IND and EMP (upto 5 Lakhs)",
     "categories": "FI, IC, MF, FII, OTH, CO, IND, NOH and EMP",
@@ -866,7 +1001,7 @@
    "sponsorBank": "Axis Bank Limited and ICICI Bank Limited",
    "docs": {
     "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_PRISMOYO.zip",
-    "anchor": null
+    "anchor": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_PRISMOYO.zip"
    },
    "logo": null,
    "documents": [
@@ -901,6 +1036,20 @@
     {
      "label": "Security parameters (before anchor) (zip from NSE)",
      "url": "https://nsearchives.nseindia.com/content/ipo/PREANCHOR_PARAMETERS_PRISMOYO.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Anchor investors"
+    },
+    {
+     "label": "Security parameters (after anchor) (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/POSTANCHOR_PARAMETERS_PRISMOYO.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Anchor investors"
+    },
+    {
+     "label": "Anchor investors allocation (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_PRISMOYO.zip",
      "source": "NSE",
      "kind": "zip",
      "group": "Anchor investors"
@@ -1231,7 +1380,7 @@
     "issues": [],
     "sourceDoc": "RHP"
    },
-   "fetchedAt": "2026-12-10T05:53:40.143Z"
+   "fetchedAt": "2026-12-11T01:23:19.259Z"
   },
   {
    "symbol": "GOVIN",
@@ -1273,7 +1422,7 @@
     "total": null
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-11T01:14:41.282Z",
+   "subsAsOn": "2026-12-11T01:23:32.560Z",
    "subsAsOnSource": "fetched",
    "applyAs": [
     {
@@ -1406,7 +1555,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-11T01:14:41.282Z"
+   "fetchedAt": "2026-12-11T01:23:32.560Z"
   },
   {
    "symbol": "IG-2095",
@@ -1440,7 +1589,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-11T01:14:43.195Z",
+   "subsAsOn": "2026-12-11T01:23:33.097Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -1511,7 +1660,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-11T01:14:43.195Z",
+   "fetchedAt": "2026-12-11T01:23:33.097Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -1545,44 +1694,44 @@
    "bids": {
     "qib": {
      "offered": 15651497,
-     "bid": 0,
-     "times": 0
+     "bid": 16480978,
+     "times": 1.0529969114136495
     },
     "nii": {
      "offered": 12183413,
-     "bid": 25066,
-     "times": 0.0020573873675627675
+     "bid": 159775,
+     "times": 0.013114141332974593
     },
     "bnii": {
      "offered": 8122276,
-     "bid": 0,
-     "times": 0
+     "bid": 61918,
+     "times": 0.007623232699799908
     },
     "snii": {
      "offered": 4061137,
-     "bid": 25066,
-     "times": 0.006172163115895869
+     "bid": 97857,
+     "times": 0.02409596130344778
     },
     "retail": {
      "offered": 28427964,
-     "bid": 427699,
-     "times": 0.015045009906442825
+     "bid": 935327,
+     "times": 0.032901652752902036
     },
     "employee": {
      "offered": 261437,
-     "bid": 80842,
-     "times": 0.3092217245454928
+     "bid": 206753,
+     "times": 0.7908329731445817
     },
     "shareholders": null,
     "other": null,
     "total": {
      "offered": 56524311,
-     "bid": 533607,
-     "times": 0.009440309674893694
+     "bid": 17782833,
+     "times": 0.3146050378216906
     }
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-10T11:21:00+05:30",
+   "subsAsOn": "2026-12-10T17:00:00+05:30",
    "subsAsOnSource": "exchange",
    "applyAs": [
     {
@@ -1633,7 +1782,7 @@
      "id": "1(a)",
      "label": "Foreign Institutional Investors(FIIs)",
      "offered": null,
-     "bid": 0,
+     "bid": 15936498,
      "times": null
     },
     {
@@ -1647,7 +1796,7 @@
      "id": "1(c)",
      "label": "Mutual funds",
      "offered": null,
-     "bid": 0,
+     "bid": 544480,
      "times": null
     },
     {
@@ -1668,7 +1817,7 @@
      "id": "2.1(b)",
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 0,
+     "bid": 61918,
      "times": null
     },
     {
@@ -1682,49 +1831,49 @@
      "id": "2.2(a)",
      "label": "Corporates",
      "offered": null,
-     "bid": 0,
+     "bid": 2324,
      "times": null
     },
     {
      "id": "2.2(b)",
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 23904,
+     "bid": 92047,
      "times": null
     },
     {
      "id": "2.2(c)",
      "label": "Others",
      "offered": null,
-     "bid": 1162,
+     "bid": 3486,
      "times": null
     },
     {
      "id": "3(a)",
      "label": "Cut Off",
      "offered": null,
-     "bid": 405123,
+     "bid": 877725,
      "times": null
     },
     {
      "id": "3(b)",
      "label": "Price bids",
      "offered": null,
-     "bid": 22576,
+     "bid": 57602,
      "times": null
     },
     {
      "id": "4(a)",
      "label": "Cut Off",
      "offered": null,
-     "bid": 65736,
+     "bid": 155874,
      "times": null
     },
     {
      "id": "4(b)",
      "label": "Price Bids",
      "offered": null,
-     "bid": 15106,
+     "bid": 50879,
      "times": null
     }
    ],
@@ -1742,19 +1891,21 @@
    },
    "anchorInvestors": null,
    "demand": {
-    "asOn": "As on 10-Dec-2026 11:18:00 IST",
-    "totalBids": 519414,
-    "timesSubscribed": 0.01,
+    "asOn": "As on 10-Dec-2026 17:00:00 IST",
+    "totalBids": 17784078,
+    "timesSubscribed": 0.31,
     "byPrice": {
-     "170": "5,19,414",
-     "171": "5,14,351",
-     "172": "5,14,102",
-     "174": "5,13,770",
-     "175": "5,13,687",
-     "177": "5,11,778",
-     "178": "5,11,612",
-     "179": "5,11,446",
-     "Cut-Off": "4,59,654"
+     "170": "1,77,84,078",
+     "171": "1,77,74,865",
+     "172": "1,77,73,703",
+     "173": "1,77,73,205",
+     "174": "1,77,73,039",
+     "175": "1,77,72,375",
+     "176": "1,77,68,059",
+     "177": "1,77,67,893",
+     "178": "1,77,67,395",
+     "179": "1,77,66,980",
+     "Cut-Off": "10,34,180"
     }
    },
    "registrar": {
@@ -1892,14 +2043,14 @@
      "total": 0.009440309674893694
     },
     {
-     "at": "2026-12-11T01:15:03.206Z",
+     "at": "2026-12-11T01:24:26.940Z",
      "date": "2026-12-11",
-     "qib": 0,
-     "bnii": 0,
-     "snii": 0.006172163115895869,
-     "nii": 0.0020573873675627675,
-     "retail": 0.015045009906442825,
-     "total": 0.009440309674893694
+     "qib": 1.0529969114136495,
+     "bnii": 0.007623232699799908,
+     "snii": 0.02409596130344778,
+     "nii": 0.013114141332974593,
+     "retail": 0.032901652752902036,
+     "total": 0.3146050378216906
     }
    ],
    "listingPerf": null,
@@ -2251,7 +2402,7 @@
     ],
     "sourceDoc": "RHP"
    },
-   "fetchedAt": "2026-12-10T05:53:25.948Z"
+   "fetchedAt": "2026-12-11T01:23:05.098Z"
   },
   {
    "symbol": "LALBABA",
@@ -2284,40 +2435,40 @@
    "bids": {
     "qib": {
      "offered": 4835002,
-     "bid": 0,
-     "times": 0
+     "bid": 312340,
+     "times": 0.06459976645304387
     },
     "nii": {
      "offered": 3626250,
-     "bid": 361515,
-     "times": 0.09969389865563599
+     "bid": 2219105,
+     "times": 0.6119558772836953
     },
     "bnii": {
      "offered": 2417500,
-     "bid": 159915,
-     "times": 0.06614891416752844
+     "bid": 1233785,
+     "times": 0.5103557394002068
     },
     "snii": {
      "offered": 1208750,
-     "bid": 201600,
-     "times": 0.16678386763185107
+     "bid": 985320,
+     "times": 0.8151561530506721
     },
     "retail": {
      "offered": 8461250,
-     "bid": 1117410,
-     "times": 0.13206204756980353
+     "bid": 4077920,
+     "times": 0.481952430196484
     },
     "employee": null,
     "shareholders": null,
     "other": null,
     "total": {
      "offered": 16922502,
-     "bid": 1478925,
-     "times": 0.08739399173951937
+     "bid": 6609365,
+     "times": 0.39056665497808774
     }
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-10T11:21:00+05:30",
+   "subsAsOn": "2026-12-10T17:00:00+05:30",
    "subsAsOnSource": "exchange",
    "applyAs": [
     {
@@ -2366,77 +2517,77 @@
      "id": "1(b)",
      "label": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
      "offered": null,
-     "bid": 0,
+     "bid": 490,
      "times": null
     },
     {
      "id": "1(c)",
      "label": "Mutual funds",
      "offered": null,
-     "bid": 0,
+     "bid": 238140,
      "times": null
     },
     {
      "id": "1(d)",
      "label": "Others",
      "offered": null,
-     "bid": 0,
+     "bid": 73710,
      "times": null
     },
     {
      "id": "2.1(a)",
      "label": "Corporates",
      "offered": null,
-     "bid": 9520,
+     "bid": 38115,
      "times": null
     },
     {
      "id": "2.1(b)",
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 150395,
+     "bid": 1179010,
      "times": null
     },
     {
      "id": "2.1(c)",
      "label": "Others",
      "offered": null,
-     "bid": 0,
+     "bid": 16660,
      "times": null
     },
     {
      "id": "2.2(a)",
      "label": "Corporates",
      "offered": null,
-     "bid": 490,
+     "bid": 6475,
      "times": null
     },
     {
      "id": "2.2(b)",
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 197680,
+     "bid": 960225,
      "times": null
     },
     {
      "id": "2.2(c)",
      "label": "Others",
      "offered": null,
-     "bid": 3430,
+     "bid": 18620,
      "times": null
     },
     {
      "id": "3(a)",
      "label": "Cut Off",
      "offered": null,
-     "bid": 1012760,
+     "bid": 3447290,
      "times": null
     },
     {
      "id": "3(b)",
      "label": "Price bids",
      "offered": null,
-     "bid": 104650,
+     "bid": 630630,
      "times": null
     }
    ],
@@ -2454,26 +2605,27 @@
    },
    "anchorInvestors": null,
    "demand": {
-    "asOn": "As on 10-Dec-2026 11:18:00 IST",
-    "totalBids": 1427405,
-    "timesSubscribed": 0.08,
+    "asOn": "As on 10-Dec-2026 17:00:00 IST",
+    "totalBids": 6619550,
+    "timesSubscribed": 0.39,
     "byPrice": {
-     "400": "14,27,405",
-     "401": "14,25,200",
-     "402": "14,25,060",
-     "405": "14,24,955",
-     "406": "14,24,885",
-     "407": "14,24,850",
-     "410": "14,24,815",
-     "412": "14,24,150",
-     "414": "14,24,045",
-     "415": "14,24,010",
-     "416": "14,23,940",
-     "418": "14,23,905",
-     "420": "14,23,870",
-     "421": "14,23,415",
-     "422": "14,23,380",
-     "Cut-Off": "9,78,565"
+     "400": "66,19,550",
+     "401": "66,13,390",
+     "402": "66,13,005",
+     "405": "66,12,900",
+     "406": "66,12,690",
+     "407": "66,12,655",
+     "410": "66,12,620",
+     "411": "66,10,975",
+     "412": "66,10,660",
+     "414": "66,10,450",
+     "415": "66,10,310",
+     "416": "66,09,855",
+     "418": "66,09,785",
+     "420": "66,09,575",
+     "421": "66,07,440",
+     "422": "66,07,195",
+     "Cut-Off": "34,51,770"
     }
    },
    "registrar": {
@@ -2603,14 +2755,14 @@
      "total": 0.08739399173951937
     },
     {
-     "at": "2026-12-11T01:15:03.207Z",
+     "at": "2026-12-11T01:24:26.941Z",
      "date": "2026-12-11",
-     "qib": 0,
-     "bnii": 0.06614891416752844,
-     "snii": 0.16678386763185107,
-     "nii": 0.09969389865563599,
-     "retail": 0.13206204756980353,
-     "total": 0.08739399173951937
+     "qib": 0.06459976645304387,
+     "bnii": 0.5103557394002068,
+     "snii": 0.8151561530506721,
+     "nii": 0.6119558772836953,
+     "retail": 0.481952430196484,
+     "total": 0.39056665497808774
     }
    ],
    "listingPerf": null,
@@ -2642,7 +2794,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-10T05:53:26.901Z"
+   "fetchedAt": "2026-12-11T01:23:06.926Z"
   },
   {
    "symbol": "INCRDFIN",
@@ -2675,44 +2827,44 @@
    "bids": {
     "qib": {
      "offered": 22502257,
-     "bid": 49140420,
-     "times": 2.1837996073016144
+     "bid": 49308435,
+     "times": 2.191266191653575
     },
     "nii": {
      "offered": 17609575,
-     "bid": 1075135,
-     "times": 0.06105400045145894
+     "bid": 2491705,
+     "times": 0.14149716844387217
     },
     "bnii": {
      "offered": 11739717,
-     "bid": 606740,
-     "times": 0.051682676848172744
+     "bid": 1656575,
+     "times": 0.14110859742189696
     },
     "snii": {
      "offered": 5869858,
-     "bid": 468395,
-     "times": 0.07979664925454756
+     "bid": 835130,
+     "times": 0.1422743105540202
     },
     "retail": {
      "offered": 41089008,
-     "bid": 3228280,
-     "times": 0.07856797126861763
+     "bid": 4877725,
+     "times": 0.11871118913359992
     },
     "employee": {
      "offered": 900900,
-     "bid": 172615,
-     "times": 0.1916028416028416
+     "bid": 253805,
+     "times": 0.2817238317238317
     },
     "shareholders": null,
     "other": null,
     "total": {
      "offered": 82101740,
-     "bid": 53616450,
-     "times": 0.6530488878798427
+     "bid": 56931670,
+     "times": 0.6934283000579525
     }
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-10T11:21:00+05:30",
+   "subsAsOn": "2026-12-10T17:00:00+05:30",
    "subsAsOnSource": "exchange",
    "applyAs": [
     {
@@ -2763,7 +2915,7 @@
      "id": "1(a)",
      "label": "Foreign Institutional Investors(FIIs)",
      "offered": null,
-     "bid": 10677290,
+     "bid": 10829895,
      "times": null
     },
     {
@@ -2784,77 +2936,77 @@
      "id": "1(d)",
      "label": "Others",
      "offered": null,
-     "bid": 1610,
+     "bid": 17020,
      "times": null
     },
     {
      "id": "2.1(a)",
      "label": "Corporates",
      "offered": null,
-     "bid": 0,
+     "bid": 192165,
      "times": null
     },
     {
      "id": "2.1(b)",
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 599035,
+     "bid": 1436120,
      "times": null
     },
     {
      "id": "2.1(c)",
      "label": "Others",
      "offered": null,
-     "bid": 7705,
+     "bid": 28290,
      "times": null
     },
     {
      "id": "2.2(a)",
      "label": "Corporates",
      "offered": null,
-     "bid": 7130,
+     "bid": 19090,
      "times": null
     },
     {
      "id": "2.2(b)",
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 456435,
+     "bid": 809600,
      "times": null
     },
     {
      "id": "2.2(c)",
      "label": "Others",
      "offered": null,
-     "bid": 4830,
+     "bid": 6440,
      "times": null
     },
     {
      "id": "3(a)",
      "label": "Cut Off",
      "offered": null,
-     "bid": 3034735,
+     "bid": 4506850,
      "times": null
     },
     {
      "id": "3(b)",
      "label": "Price bids",
      "offered": null,
-     "bid": 193545,
+     "bid": 370875,
      "times": null
     },
     {
      "id": "4(a)",
      "label": "Cut Off",
      "offered": null,
-     "bid": 139840,
+     "bid": 201825,
      "times": null
     },
     {
      "id": "4(b)",
      "label": "Price Bids",
      "offered": null,
-     "bid": 32775,
+     "bid": 51980,
      "times": null
     }
    ],
@@ -2872,19 +3024,19 @@
    },
    "anchorInvestors": null,
    "demand": {
-    "asOn": "As on 10-Dec-2026 11:18:00 IST",
-    "totalBids": 53602420,
-    "timesSubscribed": 0.65,
+    "asOn": "As on 10-Dec-2026 17:00:00 IST",
+    "totalBids": 56959385,
+    "timesSubscribed": 0.69,
     "byPrice": {
-     "123": "5,36,02,420",
-     "124": "5,35,78,040",
-     "125": "5,35,75,855",
-     "126": "5,35,62,515",
-     "127": "5,35,54,810",
-     "128": "5,35,53,085",
-     "129": "5,35,47,795",
-     "130": "5,35,44,805",
-     "Cut-Off": "31,45,365"
+     "123": "5,69,59,385",
+     "124": "5,69,20,745",
+     "125": "5,69,17,640",
+     "126": "5,68,97,170",
+     "127": "5,68,86,705",
+     "128": "5,68,82,795",
+     "129": "5,68,74,860",
+     "130": "5,68,71,295",
+     "Cut-Off": "47,09,940"
     }
    },
    "registrar": {
@@ -3038,14 +3190,14 @@
      "total": 0.6530488878798427
     },
     {
-     "at": "2026-12-11T01:15:03.204Z",
+     "at": "2026-12-11T01:24:26.937Z",
      "date": "2026-12-11",
-     "qib": 2.1837996073016144,
-     "bnii": 0.051682676848172744,
-     "snii": 0.07979664925454756,
-     "nii": 0.06105400045145894,
-     "retail": 0.07856797126861763,
-     "total": 0.6530488878798427
+     "qib": 2.191266191653575,
+     "bnii": 0.14110859742189696,
+     "snii": 0.1422743105540202,
+     "nii": 0.14149716844387217,
+     "retail": 0.11871118913359992,
+     "total": 0.6934283000579525
     }
    ],
    "listingPerf": null,
@@ -3077,7 +3229,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-10T05:53:18.049Z"
+   "fetchedAt": "2026-12-11T01:22:52.140Z"
   },
   {
    "symbol": "VERITASFIN",
@@ -3110,40 +3262,40 @@
    "bids": {
     "qib": {
      "offered": 6890188,
-     "bid": 858984,
-     "times": 0.12466771588815864
+     "bid": 6728568,
+     "times": 0.9765434557083202
     },
     "nii": {
      "offered": 5265899,
-     "bid": 112602,
-     "times": 0.021383243393008487
+     "bid": 216132,
+     "times": 0.041043704028504914
     },
     "bnii": {
      "offered": 3510600,
-     "bid": 69132,
-     "times": 0.019692360280293968
+     "bid": 143388,
+     "times": 0.04084430011963767
     },
     "snii": {
      "offered": 1755299,
-     "bid": 43470,
-     "times": 0.024765011545041613
+     "bid": 72744,
+     "times": 0.04144251207344162
     },
     "retail": {
      "offered": 12287098,
-     "bid": 497532,
-     "times": 0.04049223014254464
+     "bid": 662634,
+     "times": 0.053929251642658015
     },
     "employee": null,
     "shareholders": null,
     "other": null,
     "total": {
      "offered": 24443185,
-     "bid": 1469118,
-     "times": 0.060103378508160867
+     "bid": 7607334,
+     "times": 0.31122515335051465
     }
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-10T11:21:00+05:30",
+   "subsAsOn": "2026-12-10T17:00:00+05:30",
    "subsAsOnSource": "exchange",
    "applyAs": [
     {
@@ -3185,7 +3337,7 @@
      "id": "1(a)",
      "label": "Foreign Institutional Investors(FIIs)",
      "offered": null,
-     "bid": 0,
+     "bid": 712278,
      "times": null
     },
     {
@@ -3199,14 +3351,14 @@
      "id": "1(c)",
      "label": "Mutual funds",
      "offered": null,
-     "bid": 858984,
+     "bid": 3878952,
      "times": null
     },
     {
      "id": "1(d)",
      "label": "Others",
      "offered": null,
-     "bid": 0,
+     "bid": 2137338,
      "times": null
     },
     {
@@ -3220,7 +3372,7 @@
      "id": "2.1(b)",
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 69132,
+     "bid": 143388,
      "times": null
     },
     {
@@ -3234,14 +3386,14 @@
      "id": "2.2(a)",
      "label": "Corporates",
      "offered": null,
-     "bid": 588,
+     "bid": 2982,
      "times": null
     },
     {
      "id": "2.2(b)",
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 42294,
+     "bid": 69174,
      "times": null
     },
     {
@@ -3255,14 +3407,14 @@
      "id": "3(a)",
      "label": "Cut Off",
      "offered": null,
-     "bid": 466074,
+     "bid": 613704,
      "times": null
     },
     {
      "id": "3(b)",
      "label": "Price bids",
      "offered": null,
-     "bid": 31458,
+     "bid": 48930,
      "times": null
     }
    ],
@@ -3280,28 +3432,28 @@
    },
    "anchorInvestors": null,
    "demand": {
-    "asOn": "As on 10-Dec-2026 11:18:00 IST",
-    "totalBids": 1467900,
-    "timesSubscribed": 0.06,
+    "asOn": "As on 10-Dec-2026 17:00:00 IST",
+    "totalBids": 7608636,
+    "timesSubscribed": 0.31,
     "byPrice": {
-     "333": "14,67,900",
-     "334": "14,64,456",
-     "335": "14,64,120",
-     "336": "14,63,364",
-     "337": "14,63,322",
-     "338": "14,63,280",
-     "339": "14,62,986",
-     "340": "14,62,902",
-     "341": "14,61,516",
-     "342": "14,61,474",
-     "343": "14,61,222",
-     "345": "14,61,096",
-     "347": "14,60,424",
-     "348": "14,60,382",
-     "349": "14,60,214",
-     "350": "14,60,130",
-     "351": "14,59,794",
-     "Cut-Off": "4,63,596"
+     "333": "76,08,636",
+     "334": "76,04,058",
+     "335": "76,03,722",
+     "336": "76,02,840",
+     "337": "76,02,798",
+     "338": "76,02,168",
+     "339": "76,01,874",
+     "340": "76,01,748",
+     "341": "76,00,320",
+     "342": "76,00,236",
+     "343": "75,99,942",
+     "345": "75,99,774",
+     "347": "75,98,934",
+     "348": "75,98,850",
+     "349": "75,98,556",
+     "350": "75,98,472",
+     "351": "75,98,010",
+     "Cut-Off": "6,13,704"
     }
    },
    "registrar": {
@@ -3450,14 +3602,14 @@
      "total": 0.060103378508160867
     },
     {
-     "at": "2026-12-11T01:15:03.205Z",
+     "at": "2026-12-11T01:24:26.939Z",
      "date": "2026-12-11",
-     "qib": 0.12466771588815864,
-     "bnii": 0.019692360280293968,
-     "snii": 0.024765011545041613,
-     "nii": 0.021383243393008487,
-     "retail": 0.04049223014254464,
-     "total": 0.060103378508160867
+     "qib": 0.9765434557083202,
+     "bnii": 0.04084430011963767,
+     "snii": 0.04144251207344162,
+     "nii": 0.041043704028504914,
+     "retail": 0.053929251642658015,
+     "total": 0.31122515335051465
     }
    ],
    "listingPerf": null,
@@ -3489,7 +3641,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-10T05:53:18.974Z"
+   "fetchedAt": "2026-12-11T01:22:53.068Z"
   },
   {
    "symbol": "ACOL",
@@ -3522,33 +3674,33 @@
    "bids": {
     "qib": {
      "offered": null,
-     "bid": 328800,
+     "bid": 800400,
      "times": null,
-     "applications": 2
+     "applications": 3
     },
     "nii": {
      "offered": null,
-     "bid": 979200,
+     "bid": 1394400,
      "times": null,
-     "applications": 44
+     "applications": 73
     },
     "bnii": {
      "offered": null,
-     "bid": 932400,
+     "bid": 1244400,
      "times": null,
-     "applications": 34
+     "applications": 47
     },
     "snii": {
      "offered": null,
-     "bid": 46800,
+     "bid": 150000,
      "times": null,
-     "applications": 10
+     "applications": 26
     },
     "retail": {
      "offered": null,
-     "bid": 943200,
+     "bid": 1106400,
      "times": null,
-     "applications": 393
+     "applications": 461
     },
     "employee": null,
     "shareholders": null,
@@ -3556,12 +3708,12 @@
     "marketMaker": null,
     "total": {
      "offered": null,
-     "bid": 2251200,
-     "times": 0.49
+     "bid": 3301200,
+     "times": 0.72
     }
    },
    "bidsSource": "NSE bid details (shares bid; shares offered per category not available)",
-   "subsAsOn": "2026-12-10T11:21:00+05:30",
+   "subsAsOn": "2026-12-10T17:00:00+05:30",
    "subsAsOnSource": "exchange",
    "applyAs": [
     {
@@ -3615,21 +3767,21 @@
      "id": "1(d)",
      "label": "Others",
      "offered": null,
-     "bid": 328800,
+     "bid": 800400,
      "times": null
     },
     {
      "id": "2.1(a)",
      "label": "Corporates",
      "offered": null,
-     "bid": 310800,
+     "bid": 320400,
      "times": null
     },
     {
      "id": "2.1(b)",
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 621600,
+     "bid": 924000,
      "times": null
     },
     {
@@ -3643,21 +3795,21 @@
      "id": "2.2(a)",
      "label": "Corporates",
      "offered": null,
-     "bid": 0,
+     "bid": 3600,
      "times": null
     },
     {
      "id": "2.2(b)",
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 46800,
+     "bid": 142800,
      "times": null
     },
     {
      "id": "2.2(c)",
      "label": "Others",
      "offered": null,
-     "bid": 0,
+     "bid": 3600,
      "times": null
     }
    ],
@@ -3675,11 +3827,12 @@
    },
    "anchorInvestors": null,
    "demand": {
-    "asOn": "As on 10-Dec-2026 11:18:00 IST",
-    "totalBids": 2248800,
-    "timesSubscribed": 0.49,
+    "asOn": "As on 10-Dec-2026 17:00:00 IST",
+    "totalBids": 3301200,
+    "timesSubscribed": 0.72,
     "byPrice": {
-     "106": "22,48,800"
+     "101": "33,01,200",
+     "106": "32,98,800"
     }
    },
    "registrar": {
@@ -3802,14 +3955,14 @@
      "total": 0.49
     },
     {
-     "at": "2026-12-11T01:15:03.206Z",
+     "at": "2026-12-11T01:24:26.940Z",
      "date": "2026-12-11",
      "qib": null,
      "bnii": null,
      "snii": null,
      "nii": null,
      "retail": null,
-     "total": 0.49
+     "total": 0.72
     }
    ],
    "listingPerf": null,
@@ -3841,7 +3994,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-10T05:53:19.887Z"
+   "fetchedAt": "2026-12-11T01:22:58.565Z"
   },
   {
    "symbol": "IG-1976",
@@ -3879,7 +4032,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-11T01:14:43.207Z",
+   "subsAsOn": "2026-12-11T01:23:33.305Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -3942,7 +4095,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-11T01:14:43.207Z",
+   "fetchedAt": "2026-12-11T01:23:33.305Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -5149,7 +5302,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-11T01:14:43.207Z",
+   "subsAsOn": "2026-12-11T01:23:33.305Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -5182,7 +5335,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-11T01:14:43.207Z",
+   "fetchedAt": "2026-12-11T01:23:33.305Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -6564,7 +6717,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-11T01:14:43.207Z",
+   "subsAsOn": "2026-12-11T01:23:33.305Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -6597,7 +6750,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-11T01:14:43.207Z",
+   "fetchedAt": "2026-12-11T01:23:33.305Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -6636,7 +6789,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-11T01:14:43.207Z",
+   "subsAsOn": "2026-12-11T01:23:33.305Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -6727,7 +6880,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-11T01:14:43.207Z",
+   "fetchedAt": "2026-12-11T01:23:33.305Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -7412,6 +7565,789 @@
     "sourceDoc": "RHP"
    },
    "fetchedAt": "2026-12-08T11:35:09.281Z"
+  },
+  {
+   "symbol": "INTEGRIS",
+   "name": "Integris Medtech Limited",
+   "board": "Mainboard",
+   "status": "listed",
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "timeline": {
+    "open": "2026-12-04",
+    "close": "2026-12-08",
+    "allotment": "2026-12-09",
+    "refund": "2026-12-10",
+    "demat": "2026-12-10",
+    "listing": "2026-12-11"
+   },
+   "allotment": "2026-12-09",
+   "listing": "2026-12-11",
+   "datesExpected": false,
+   "priceLow": 450,
+   "priceHigh": 473,
+   "lot": 31,
+   "faceValue": 1,
+   "issueShares": 23522199,
+   "issueSizeCr": 1112.6,
+   "issueType": "Book Building",
+   "maxRetailAmount": 200000,
+   "issueDetail": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 6,000 million and Offer for Sale of up to 1,08,37,266 Equity Shares (including Anchor Allocation portion of 1,05,85,015 Equity Shares)",
+   "upiCutoff": "08-Dec-2026 (upto 5:00 PM) The new cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence, investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate.",
+   "bids": {
+    "qib": {
+     "offered": 7001924,
+     "bid": 10702068,
+     "times": 1.5284467526354184
+    },
+    "nii": {
+     "offered": 3625589,
+     "bid": 10062724,
+     "times": 2.7754728955764154
+    },
+    "bnii": {
+     "offered": 2417060,
+     "bid": 6398958,
+     "times": 2.647413800236651
+    },
+    "snii": {
+     "offered": 1208529,
+     "bid": 3663766,
+     "times": 3.031591298181508
+    },
+    "retail": {
+     "offered": 2417059,
+     "bid": 4705924,
+     "times": 1.9469628172088476
+    },
+    "employee": null,
+    "shareholders": null,
+    "other": null,
+    "total": {
+     "offered": 13044572,
+     "bid": 25470716,
+     "times": 1.9525911620557577
+    }
+   },
+   "bidsSource": "NSE bid table",
+   "subsAsOn": "2026-12-08T17:00:00+05:30",
+   "subsAsOnSource": "exchange",
+   "applyAs": [
+    {
+     "category": "Regular",
+     "priceLow": 450,
+     "priceHigh": 473,
+     "maxAmount": 200000,
+     "minAmount": 14663,
+     "lot": 31,
+     "note": "Retail individual investors"
+    },
+    {
+     "category": "HNI",
+     "priceLow": 450,
+     "priceHigh": 473,
+     "maxAmount": null,
+     "minAmount": 205282,
+     "lot": 31,
+     "note": "Non-institutional: bid above the retail limit"
+    }
+   ],
+   "minInvestment": 14663,
+   "minInvestmentLots": 1,
+   "contacts": {
+    "company": {
+     "address": "1st Floor, Metro Tower LSC, M.O.R Land, New Rajinder Nagar, New Delhi, 110 060, Delhi, India",
+     "phone": null,
+     "email": null,
+     "website": null,
+     "contactPerson": null
+    },
+    "registrar": {
+     "name": "KFin Technologies Limited",
+     "address": "301, The Centrium, 3rd Floor, Lal Bahadur Shastri Road, Nav Pada, Kurla (west), Kurla, Mumbai 400 070 Maharashtra, India",
+     "phone": "+91 406716 2222",
+     "email": "integris.ipo@kfintech.com",
+     "contactPerson": "Williams R",
+     "website": "https://www.kfintech.com"
+    },
+    "source": "NSE issue info + offer document"
+   },
+   "anchorSummary": null,
+   "bidSplit": [
+    {
+     "id": "1(a)",
+     "label": "Foreign Institutional Investors(FIIs)",
+     "offered": null,
+     "bid": 2541473,
+     "times": null
+    },
+    {
+     "id": "1(b)",
+     "label": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
+     "offered": null,
+     "bid": 1130353,
+     "times": null
+    },
+    {
+     "id": "1(c)",
+     "label": "Mutual funds",
+     "offered": null,
+     "bid": 6278027,
+     "times": null
+    },
+    {
+     "id": "1(d)",
+     "label": "Others",
+     "offered": null,
+     "bid": 752215,
+     "times": null
+    },
+    {
+     "id": "2.1(a)",
+     "label": "Corporates",
+     "offered": null,
+     "bid": 502200,
+     "times": null
+    },
+    {
+     "id": "2.1(b)",
+     "label": "Individuals(Other than RIIs)",
+     "offered": null,
+     "bid": 5790459,
+     "times": null
+    },
+    {
+     "id": "2.1(c)",
+     "label": "Others",
+     "offered": null,
+     "bid": 106299,
+     "times": null
+    },
+    {
+     "id": "2.2(a)",
+     "label": "Corporates",
+     "offered": null,
+     "bid": 23932,
+     "times": null
+    },
+    {
+     "id": "2.2(b)",
+     "label": "Individuals(Other than RIIs)",
+     "offered": null,
+     "bid": 3562985,
+     "times": null
+    },
+    {
+     "id": "2.2(c)",
+     "label": "Others",
+     "offered": null,
+     "bid": 76849,
+     "times": null
+    },
+    {
+     "id": "3(a)",
+     "label": "Cut Off",
+     "offered": null,
+     "bid": 4153008,
+     "times": null
+    },
+    {
+     "id": "3(b)",
+     "label": "Price bids",
+     "offered": null,
+     "bid": 552916,
+     "times": null
+    }
+   ],
+   "nseInfo": {
+    "tickSize": "Re. 1",
+    "discount": null,
+    "faceValue": "Re. 1 per Equity Share",
+    "bidLot": "31 Equity Shares and in multiples thereof",
+    "maxBidQib": "1,30,44,552 Equity Shares in multiple of 31 Equity Shares",
+    "maxBidNib": "60,42,644 Equity Shares in multiple of 31 Equity Shares",
+    "marketTimings": "10.00 a.m. to 5.00 p.m.",
+    "upiSubCategories": "IND (upto 5 Lakhs)",
+    "categories": "FI, IC, MF, FII, OTH, CO, IND, NOH",
+    "remark": "The dedicated window provided for bid modification (modification of selected fields viz. DP ID/Client ID or Pan ID, Bank code and Location code) on T+1 day (T being last day of bidding) shall not be available now. The bid modification of selected fields shall be allowed during bidding period of IPO "
+   },
+   "anchorInvestors": null,
+   "demand": {
+    "asOn": "As on 08-Dec-2026 17:00:00 IST",
+    "totalBids": 25484697,
+    "timesSubscribed": 1.95,
+    "byPrice": {
+     "450": "2,54,84,697",
+     "451": "2,54,41,483",
+     "452": "2,54,37,918",
+     "453": "2,54,36,957",
+     "454": "1,86,85,529",
+     "455": "2,54,34,322",
+     "456": "2,54,30,044",
+     "457": "1,86,82,119",
+     "458": "2,54,29,641",
+     "459": "2,54,29,207",
+     "460": "2,54,28,866",
+     "461": "2,54,23,007",
+     "462": "2,54,21,457",
+     "463": "2,54,20,961",
+     "464": "1,86,76,694",
+     "465": "2,54,20,217",
+     "466": "2,54,17,334",
+     "467": "1,86,74,927",
+     "468": "2,54,17,055",
+     "469": "2,54,16,652",
+     "470": "2,54,16,466",
+     "471": "2,54,11,382",
+     "472": "2,54,10,731",
+     "473": "2,54,10,328",
+     "Cut-Off": "41,55,922"
+    }
+   },
+   "registrar": {
+    "name": "KFin Technologies Limited",
+    "address": "301, The Centrium, 3rd Floor, Lal Bahadur Shastri Road, Nav Pada, Kurla (west), Kurla, Mumbai 400 070 Maharashtra, India",
+    "contact": "Williams R, +91 406716 2222, integris.ipo@kfintech.com"
+   },
+   "leadManagers": "ICICI Securities Limited, Axis Capital Limited, Citigroup Global Markets India Private Limited and IIFL Capital Services Limited",
+   "leadManagersList": [
+    "ICICI Securities Limited",
+    "Axis Capital Limited",
+    "Citigroup Global Markets India Private Limited",
+    "Iifl Capital Services Limited"
+   ],
+   "sponsorBank": "ICICI Bank Limited and HDFC Bank Limited",
+   "docs": {
+    "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_INTEGRIS.zip",
+    "anchor": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_INTEGRIS.zip"
+   },
+   "logo": "data/logos/INTEGRIS.png",
+   "documents": [
+    {
+     "label": "Price band ad / basis for issue price (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/RATIOS_INTEGRIS.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Price band & basis"
+    },
+    {
+     "label": "Red Herring Prospectus (RHP) (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/RHP_INTEGRIS.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Offer document"
+    },
+    {
+     "label": "Bidding centres (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/BIDDING_CENTERS_INTEGRIS.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Application forms & centres"
+    },
+    {
+     "label": "Application form (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/FORMS_INTEGRIS.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Application forms & centres"
+    },
+    {
+     "label": "Security parameters (before anchor) (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/PREANCHOR_PARAMETERS_INTEGRIS.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Anchor investors"
+    },
+    {
+     "label": "Security parameters (after anchor) (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/POSTANCHOR_PARAMETERS_INTEGRIS.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Anchor investors"
+    },
+    {
+     "label": "Anchor investors allocation (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_INTEGRIS.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Anchor investors"
+    },
+    {
+     "label": "Prospectus (final) — SEBI copy",
+     "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796811919748.pdf",
+     "source": "SEBI",
+     "kind": "pdf-link",
+     "group": "Offer document"
+    },
+    {
+     "label": "SEBI filing page (Addendum)",
+     "url": "https://www.sebi.gov.in/filings/public-issues/oct-2026/integris-medtech-limited-addendum-to-drhp_105416.html",
+     "source": "SEBI",
+     "kind": "link",
+     "group": "Links"
+    },
+    {
+     "label": "GMP & schedule page",
+     "url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
+     "source": "InvestorGain",
+     "kind": "link",
+     "group": "Links"
+    }
+   ],
+   "anchor": true,
+   "gmp": {
+    "value": 12,
+    "min": 12,
+    "max": 12,
+    "sources": [
+     {
+      "source": "investorgain.com",
+      "gmp": 12,
+      "pct": 2.54,
+      "updated": "10-Dec 23:37",
+      "seenLow": 3.75,
+      "seenHigh": 45
+     }
+    ],
+    "rating": 1,
+    "updated": "10-Dec 23:37",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "gmp": 45
+     },
+     {
+      "date": "2026-12-01",
+      "gmp": 22
+     },
+     {
+      "date": "2026-12-02",
+      "gmp": 20
+     },
+     {
+      "date": "2026-12-03",
+      "gmp": 26
+     },
+     {
+      "date": "2026-12-04",
+      "gmp": 15
+     },
+     {
+      "date": "2026-12-05",
+      "gmp": 14
+     },
+     {
+      "date": "2026-12-06",
+      "gmp": 14
+     },
+     {
+      "date": "2026-12-07",
+      "gmp": 7
+     },
+     {
+      "date": "2026-12-08",
+      "gmp": 4
+     },
+     {
+      "date": "2026-12-09",
+      "gmp": 3.75
+     },
+     {
+      "date": "2026-12-10",
+      "gmp": 14
+     },
+     {
+      "date": "2026-12-11",
+      "gmp": 12
+     }
+    ]
+   },
+   "subHistory": [
+    {
+     "at": "2026-12-04T23:57:23.287Z",
+     "date": "2026-12-04",
+     "qib": 0.00006198296353973565,
+     "bnii": 0.049596203652371065,
+     "snii": 0.11037633354267874,
+     "nii": 0.06985623577300129,
+     "retail": 0.312018862592928,
+     "total": 0.07726370784721799
+    },
+    {
+     "at": "2026-12-05T23:59:33.193Z",
+     "date": "2026-12-05",
+     "qib": 0.00006198296353973565,
+     "bnii": 0.049596203652371065,
+     "snii": 0.11037633354267874,
+     "nii": 0.06985623577300129,
+     "retail": 0.312018862592928,
+     "total": 0.07726370784721799
+    },
+    {
+     "at": "2026-12-06T23:59:45.290Z",
+     "date": "2026-12-06",
+     "qib": 0.00006198296353973565,
+     "bnii": 0.049596203652371065,
+     "snii": 0.11037633354267874,
+     "nii": 0.06985623577300129,
+     "retail": 0.312018862592928,
+     "total": 0.07726370784721799
+    },
+    {
+     "at": "2026-12-07T19:13:30.071Z",
+     "date": "2026-12-07",
+     "qib": 0.006397527308208429,
+     "bnii": 0.2484299107179797,
+     "snii": 0.3635005862498955,
+     "nii": 0.28678678140296654,
+     "retail": 0.7598213365912871,
+     "total": 0.2239321458764611
+    },
+    {
+     "at": "2026-12-08T23:45:24.320Z",
+     "date": "2026-12-08",
+     "qib": 1.5284467526354184,
+     "bnii": 2.647413800236651,
+     "snii": 3.031591298181508,
+     "nii": 2.7754728955764154,
+     "retail": 1.9469628172088476,
+     "total": 1.9525911620557577
+    }
+   ],
+   "listingPerf": null,
+   "checks": [
+    {
+     "field": "Issue size (Cr)",
+     "nse": 1112.6,
+     "other": 1112.6,
+     "ok": true
+    },
+    {
+     "field": "Lot size",
+     "nse": 31,
+     "other": 31,
+     "ok": true
+    },
+    {
+     "field": "Cap price",
+     "nse": 473,
+     "other": 473,
+     "ok": true
+    },
+    {
+     "field": "Close date",
+     "nse": "2026-12-08",
+     "other": "2026-12-08",
+     "ok": true
+    }
+   ],
+   "fundamentals": {
+    "company": "Integris Medtech Limited",
+    "basis": "Consolidated",
+    "about": "Integris Medtech Limited is an India-based global medical technology company operating across cardiovascular devices, clinical diagnostics, and scientific laboratory solutions. It is the second largest Indian-headquartered MedTech platform by revenue and the second largest coronary stent manufacturer in India by volume. The company operates manufacturing facilities across India, Germany, and the Netherlands, serving customers across more than 68 international markets.",
+    "sector": "Medical Devices & Technology",
+    "headquarters": "Gurugram",
+    "founded_year": 2008,
+    "periods": [
+     "Mar-24",
+     "Mar-25",
+     "Mar-26"
+    ],
+    "financials": {
+     "total_assets": [
+      2989.2,
+      3641.34,
+      4196.89
+     ],
+     "revenue": [
+      1553.38,
+      1902.47,
+      2578.6
+     ],
+     "other_income": [
+      28.88,
+      57.12,
+      78.16
+     ],
+     "ebitda": [
+      190.45,
+      309.4,
+      412.38
+     ],
+     "pbt": [
+      25.62,
+      114.55,
+      353.61
+     ],
+     "pat": [
+      -4.88,
+      70.68,
+      291.65
+     ],
+     "net_worth": [
+      1572.14,
+      1321.32,
+      2308.46
+     ],
+     "reserves": [
+      1135.71,
+      1150.74,
+      2262.72
+     ],
+     "borrowings": [
+      813.1,
+      1729.46,
+      832.46
+     ],
+     "cash_and_bank": [
+      295.93,
+      490.04,
+      342.41
+     ],
+     "operating_cash_flow": [
+      null,
+      null,
+      null
+     ]
+    },
+    "kpi": {
+     "roce": [
+      8.56,
+      14.54,
+      19.94
+     ],
+     "ronw": [
+      -0.44,
+      1.84,
+      7.47
+     ],
+     "roe": [
+      -0.31,
+      5.35,
+      12.63
+     ],
+     "eps_basic": [
+      -1.38,
+      5.82,
+      27.16
+     ],
+     "eps_diluted": [
+      -1.38,
+      5.73,
+      27.03
+     ],
+     "pat_margin": [
+      -0.31,
+      3.72,
+      11.31
+     ],
+     "ebitda_margin": [
+      12.26,
+      16.26,
+      15.99
+     ],
+     "debt_equity": [
+      0.52,
+      1.31,
+      0.36
+     ],
+     "current_ratio": [
+      1.29,
+      1.05,
+      1.65
+     ],
+     "nav_per_share": 363.77,
+     "pe_pre_ipo": 17.42,
+     "pe_post_ipo": 17.5,
+     "weighted_avg_eps": 15.29,
+     "other": [
+      {
+       "name": "Gross Margin",
+       "unit": "%",
+       "values": [
+        43.29,
+        43.95,
+        43.77
+       ]
+      },
+      {
+       "name": "Net Working Capital Days",
+       "unit": "Days",
+       "values": [
+        141,
+        124,
+        125
+       ]
+      },
+      {
+       "name": "Net Debt to EBITDA",
+       "unit": "Times",
+       "values": [
+        2.88,
+        3.11,
+        1.03
+       ]
+      },
+      {
+       "name": "Interest Coverage Ratio",
+       "unit": "Times",
+       "values": [
+        1.36,
+        2.55,
+        3.45
+       ]
+      },
+      {
+       "name": "Manufacturing Capacity Utilization",
+       "unit": "%",
+       "values": [
+        88.99,
+        86.39,
+        86.75
+       ]
+      },
+      {
+       "name": "Number of Sales Team Members",
+       "unit": "Number",
+       "values": [
+        367,
+        363,
+        581
+       ]
+      }
+     ]
+    },
+    "peers": [
+     {
+      "name": "Poly Medicure Limited",
+      "revenue_cr": 1875.26,
+      "face_value": 5,
+      "cmp": 1640.2,
+      "eps_basic": 31.79,
+      "eps_diluted": 31.75,
+      "nav": 300.8,
+      "pe": 51.66,
+      "ronw": 10.57
+     },
+     {
+      "name": "Laxmi Dental Limited",
+      "revenue_cr": 277.86,
+      "face_value": 2,
+      "cmp": 187.36,
+      "eps_basic": 5.27,
+      "eps_diluted": 5.26,
+      "nav": 43.95,
+      "pe": 36.62,
+      "ronw": 12
+     }
+    ],
+    "issue": {
+     "price_low": 450,
+     "price_high": 473,
+     "total_issue_cr": 1112.6,
+     "fresh_issue_cr": 600,
+     "ofs_cr": 512.6,
+     "fresh_issue_shares": 12684989,
+     "ofs_shares": 10837266,
+     "pre_issue_shares": null,
+     "post_issue_shares": null,
+     "face_value": 1,
+     "objects": [
+      {
+       "purpose": "Repayment/prepayment of outstanding borrowings availed by wholly-owned and step-down subsidiaries",
+       "amount_cr": 509.85
+      },
+      {
+       "purpose": "General corporate purposes",
+       "amount_cr": 26.91
+      }
+     ],
+     "reservation_pct": {
+      "anchor": null,
+      "qib": null,
+      "nii": null,
+      "retail": null,
+      "employee": null
+     }
+    },
+    "promoters": {
+     "names": [
+      "Evercure Holdings Pte. Ltd."
+     ],
+     "holding_pre_pct": null,
+     "holding_post_pct": null,
+     "background": "Evercure Holdings Pte. Ltd. is an investment vehicle sponsored by private equity investor Everstone Capital. The operating business was co-founded by Gurmit Singh Chugh and Punita Sharma."
+    },
+    "concentration": {
+     "top_customers_pct": 14.11,
+     "govt_share_pct": null,
+     "note": "Top 10 customers accounted for 14.11% of revenue from operations in FY26 (16.33% in FY25, 12.64% in FY24). Revenue from outside India comprised 71.44% in FY26."
+    },
+    "order_book_cr": null,
+    "litigation_note": "Certain historical FEMA procedural non-compliances regarding downstream investments were compounded by the RBI as of the date of the Prospectus.",
+    "strengths": [
+     "Second largest Indian-headquartered MedTech platform by revenue, with an integrated presence across cardiovascular and lab solutions.",
+     "India's second largest coronary stent manufacturer by volume, holding approximately 25% domestic market share in drug-eluting stents.",
+     "World's first company to possess two DES platforms supported by ten-year clinical safety and efficacy data across 15,000+ patients.",
+     "Extensive product portfolio exceeding 22,000 SKUs across cardiovascular devices and clinical diagnostic products representing over 200 brands.",
+     "Diversified global manufacturing presence across India, Germany, and the Netherlands with EU-MDR and ISO 13485 quality certifications.",
+     "Global commercial presence spanning 68 countries, generating over 71% of operational revenues from international markets in FY26.",
+     "Proven build-partner-acquire strategy with 17 successful acquisitions expanding geographic access and proprietary technology.",
+     "Experienced leadership team led by CEO Probir Das, backed by institutional investor Everstone Capital."
+    ],
+    "risks": [
+     {
+      "title": "Historical net loss and profit reliance on exceptional gain",
+      "detail": "The company incurred a restated loss of ₹48.84 million in FY24. FY26 profit of ₹2,916.48 million was largely driven by an exceptional gain of ₹1,695.01 million; adjusted profit was ₹1,221.47 million.",
+      "severity": "high"
+     },
+     {
+      "title": "Heavy reliance on international markets",
+      "detail": "The company derived 71.44% of FY26, 64.91% of FY25, and 60.40% of FY24 revenue from markets outside India, exposing it to international trade, regulatory, and geopolitical risks.",
+      "severity": "high"
+     },
+     {
+      "title": "Product concentration in cardiovascular segment",
+      "detail": "A substantial portion of cardiovascular revenue depends on a narrow portfolio of products, particularly drug-eluting stents and balloons, magnifying the impact of adverse market shifts.",
+      "severity": "high"
+     },
+     {
+      "title": "Expiration or delay in material regulatory approvals",
+      "detail": "Certain material approvals have expired, and failure to renew or obtain necessary statutory and international permits may severely restrict manufacturing and sales.",
+      "severity": "high"
+     },
+     {
+      "title": "Government-mandated price controls and caps",
+      "detail": "Cardiovascular stents and devices are subject to price ceilings by India's NPPA and international authorities, which can compress gross margins and profitability.",
+      "severity": "medium"
+     },
+     {
+      "title": "M&A execution and post-acquisition integration risks",
+      "detail": "The company has completed 17 acquisitions to fuel growth; inability to successfully integrate operations, realize anticipated synergies, or manage liabilities could harm financial performance.",
+      "severity": "medium"
+     },
+     {
+      "title": "Stringent medical device regulations and EUDAMED compliance",
+      "detail": "Compliance with strict high-risk medical device standards and mandatory EUDAMED requirements from May 28, 2026 may increase operational expenses and risk market disruptions.",
+      "severity": "medium"
+     },
+     {
+      "title": "Promoter loan facilities agreement obligations",
+      "detail": "Corporate Promoters are subject to terms under a facilities agreement requiring obligations over shares and the company, which could affect governance stability if breached.",
+      "severity": "medium"
+     }
+    ],
+    "source_doc": "Prospectus",
+    "notes": "Audited restated consolidated figures reported for FY24, FY25, and FY26. Interim stub periods ended June 30, 2025 and June 30, 2026 are excluded from financial arrays per guidelines."
+   },
+   "verification": {
+    "status": "ok",
+    "checked": 67,
+    "notFound": 0,
+    "issues": [],
+    "sourceDoc": "Prospectus"
+   },
+   "fetchedAt": "2026-12-08T11:35:07.971Z"
   },
   {
    "symbol": "TMCINDIA",
@@ -8290,789 +9226,6 @@
     "sourceDoc": "RHP"
    },
    "fetchedAt": "2026-12-08T11:35:08.628Z"
-  },
-  {
-   "symbol": "INTEGRIS",
-   "name": "Integris Medtech Limited",
-   "board": "Mainboard",
-   "status": "listed",
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "timeline": {
-    "open": "2026-12-04",
-    "close": "2026-12-08",
-    "allotment": "2026-12-09",
-    "refund": "2026-12-10",
-    "demat": "2026-12-10",
-    "listing": "2026-12-11"
-   },
-   "allotment": "2026-12-09",
-   "listing": "2026-12-11",
-   "datesExpected": false,
-   "priceLow": 450,
-   "priceHigh": 473,
-   "lot": 31,
-   "faceValue": 1,
-   "issueShares": 23522199,
-   "issueSizeCr": 1112.6,
-   "issueType": "Book Building",
-   "maxRetailAmount": 200000,
-   "issueDetail": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 6,000 million and Offer for Sale of up to 1,08,37,266 Equity Shares (including Anchor Allocation portion of 1,05,85,015 Equity Shares)",
-   "upiCutoff": "08-Dec-2026 (upto 5:00 PM) The new cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence, investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate.",
-   "bids": {
-    "qib": {
-     "offered": 7001924,
-     "bid": 10702068,
-     "times": 1.5284467526354184
-    },
-    "nii": {
-     "offered": 3625589,
-     "bid": 10062724,
-     "times": 2.7754728955764154
-    },
-    "bnii": {
-     "offered": 2417060,
-     "bid": 6398958,
-     "times": 2.647413800236651
-    },
-    "snii": {
-     "offered": 1208529,
-     "bid": 3663766,
-     "times": 3.031591298181508
-    },
-    "retail": {
-     "offered": 2417059,
-     "bid": 4705924,
-     "times": 1.9469628172088476
-    },
-    "employee": null,
-    "shareholders": null,
-    "other": null,
-    "total": {
-     "offered": 13044572,
-     "bid": 25470716,
-     "times": 1.9525911620557577
-    }
-   },
-   "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-08T17:00:00+05:30",
-   "subsAsOnSource": "exchange",
-   "applyAs": [
-    {
-     "category": "Regular",
-     "priceLow": 450,
-     "priceHigh": 473,
-     "maxAmount": 200000,
-     "minAmount": 14663,
-     "lot": 31,
-     "note": "Retail individual investors"
-    },
-    {
-     "category": "HNI",
-     "priceLow": 450,
-     "priceHigh": 473,
-     "maxAmount": null,
-     "minAmount": 205282,
-     "lot": 31,
-     "note": "Non-institutional: bid above the retail limit"
-    }
-   ],
-   "minInvestment": 14663,
-   "minInvestmentLots": 1,
-   "contacts": {
-    "company": {
-     "address": "1st Floor, Metro Tower LSC, M.O.R Land, New Rajinder Nagar, New Delhi, 110 060, Delhi, India",
-     "phone": null,
-     "email": null,
-     "website": null,
-     "contactPerson": null
-    },
-    "registrar": {
-     "name": "KFin Technologies Limited",
-     "address": "301, The Centrium, 3rd Floor, Lal Bahadur Shastri Road, Nav Pada, Kurla (west), Kurla, Mumbai 400 070 Maharashtra, India",
-     "phone": "+91 406716 2222",
-     "email": "integris.ipo@kfintech.com",
-     "contactPerson": "Williams R",
-     "website": "https://www.kfintech.com"
-    },
-    "source": "NSE issue info + offer document"
-   },
-   "anchorSummary": null,
-   "bidSplit": [
-    {
-     "id": "1(a)",
-     "label": "Foreign Institutional Investors(FIIs)",
-     "offered": null,
-     "bid": 2541473,
-     "times": null
-    },
-    {
-     "id": "1(b)",
-     "label": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
-     "offered": null,
-     "bid": 1130353,
-     "times": null
-    },
-    {
-     "id": "1(c)",
-     "label": "Mutual funds",
-     "offered": null,
-     "bid": 6278027,
-     "times": null
-    },
-    {
-     "id": "1(d)",
-     "label": "Others",
-     "offered": null,
-     "bid": 752215,
-     "times": null
-    },
-    {
-     "id": "2.1(a)",
-     "label": "Corporates",
-     "offered": null,
-     "bid": 502200,
-     "times": null
-    },
-    {
-     "id": "2.1(b)",
-     "label": "Individuals(Other than RIIs)",
-     "offered": null,
-     "bid": 5790459,
-     "times": null
-    },
-    {
-     "id": "2.1(c)",
-     "label": "Others",
-     "offered": null,
-     "bid": 106299,
-     "times": null
-    },
-    {
-     "id": "2.2(a)",
-     "label": "Corporates",
-     "offered": null,
-     "bid": 23932,
-     "times": null
-    },
-    {
-     "id": "2.2(b)",
-     "label": "Individuals(Other than RIIs)",
-     "offered": null,
-     "bid": 3562985,
-     "times": null
-    },
-    {
-     "id": "2.2(c)",
-     "label": "Others",
-     "offered": null,
-     "bid": 76849,
-     "times": null
-    },
-    {
-     "id": "3(a)",
-     "label": "Cut Off",
-     "offered": null,
-     "bid": 4153008,
-     "times": null
-    },
-    {
-     "id": "3(b)",
-     "label": "Price bids",
-     "offered": null,
-     "bid": 552916,
-     "times": null
-    }
-   ],
-   "nseInfo": {
-    "tickSize": "Re. 1",
-    "discount": null,
-    "faceValue": "Re. 1 per Equity Share",
-    "bidLot": "31 Equity Shares and in multiples thereof",
-    "maxBidQib": "1,30,44,552 Equity Shares in multiple of 31 Equity Shares",
-    "maxBidNib": "60,42,644 Equity Shares in multiple of 31 Equity Shares",
-    "marketTimings": "10.00 a.m. to 5.00 p.m.",
-    "upiSubCategories": "IND (upto 5 Lakhs)",
-    "categories": "FI, IC, MF, FII, OTH, CO, IND, NOH",
-    "remark": "The dedicated window provided for bid modification (modification of selected fields viz. DP ID/Client ID or Pan ID, Bank code and Location code) on T+1 day (T being last day of bidding) shall not be available now. The bid modification of selected fields shall be allowed during bidding period of IPO "
-   },
-   "anchorInvestors": null,
-   "demand": {
-    "asOn": "As on 08-Dec-2026 17:00:00 IST",
-    "totalBids": 25484697,
-    "timesSubscribed": 1.95,
-    "byPrice": {
-     "450": "2,54,84,697",
-     "451": "2,54,41,483",
-     "452": "2,54,37,918",
-     "453": "2,54,36,957",
-     "454": "1,86,85,529",
-     "455": "2,54,34,322",
-     "456": "2,54,30,044",
-     "457": "1,86,82,119",
-     "458": "2,54,29,641",
-     "459": "2,54,29,207",
-     "460": "2,54,28,866",
-     "461": "2,54,23,007",
-     "462": "2,54,21,457",
-     "463": "2,54,20,961",
-     "464": "1,86,76,694",
-     "465": "2,54,20,217",
-     "466": "2,54,17,334",
-     "467": "1,86,74,927",
-     "468": "2,54,17,055",
-     "469": "2,54,16,652",
-     "470": "2,54,16,466",
-     "471": "2,54,11,382",
-     "472": "2,54,10,731",
-     "473": "2,54,10,328",
-     "Cut-Off": "41,55,922"
-    }
-   },
-   "registrar": {
-    "name": "KFin Technologies Limited",
-    "address": "301, The Centrium, 3rd Floor, Lal Bahadur Shastri Road, Nav Pada, Kurla (west), Kurla, Mumbai 400 070 Maharashtra, India",
-    "contact": "Williams R, +91 406716 2222, integris.ipo@kfintech.com"
-   },
-   "leadManagers": "ICICI Securities Limited, Axis Capital Limited, Citigroup Global Markets India Private Limited and IIFL Capital Services Limited",
-   "leadManagersList": [
-    "ICICI Securities Limited",
-    "Axis Capital Limited",
-    "Citigroup Global Markets India Private Limited",
-    "Iifl Capital Services Limited"
-   ],
-   "sponsorBank": "ICICI Bank Limited and HDFC Bank Limited",
-   "docs": {
-    "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_INTEGRIS.zip",
-    "anchor": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_INTEGRIS.zip"
-   },
-   "logo": "data/logos/INTEGRIS.png",
-   "documents": [
-    {
-     "label": "Price band ad / basis for issue price (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/RATIOS_INTEGRIS.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Price band & basis"
-    },
-    {
-     "label": "Red Herring Prospectus (RHP) (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/RHP_INTEGRIS.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Offer document"
-    },
-    {
-     "label": "Bidding centres (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/BIDDING_CENTERS_INTEGRIS.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Application forms & centres"
-    },
-    {
-     "label": "Application form (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/FORMS_INTEGRIS.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Application forms & centres"
-    },
-    {
-     "label": "Security parameters (before anchor) (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/PREANCHOR_PARAMETERS_INTEGRIS.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Anchor investors"
-    },
-    {
-     "label": "Security parameters (after anchor) (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/POSTANCHOR_PARAMETERS_INTEGRIS.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Anchor investors"
-    },
-    {
-     "label": "Anchor investors allocation (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_INTEGRIS.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Anchor investors"
-    },
-    {
-     "label": "Prospectus (final) — SEBI copy",
-     "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796811919748.pdf",
-     "source": "SEBI",
-     "kind": "pdf-link",
-     "group": "Offer document"
-    },
-    {
-     "label": "SEBI filing page (Addendum)",
-     "url": "https://www.sebi.gov.in/filings/public-issues/oct-2026/integris-medtech-limited-addendum-to-drhp_105416.html",
-     "source": "SEBI",
-     "kind": "link",
-     "group": "Links"
-    },
-    {
-     "label": "GMP & schedule page",
-     "url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
-     "source": "InvestorGain",
-     "kind": "link",
-     "group": "Links"
-    }
-   ],
-   "anchor": true,
-   "gmp": {
-    "value": 12,
-    "min": 12,
-    "max": 12,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 12,
-      "pct": 2.54,
-      "updated": "10-Dec 23:37",
-      "seenLow": 3.75,
-      "seenHigh": 45
-     }
-    ],
-    "rating": 1,
-    "updated": "10-Dec 23:37",
-    "history": [
-     {
-      "date": "2026-11-30",
-      "gmp": 45
-     },
-     {
-      "date": "2026-12-01",
-      "gmp": 22
-     },
-     {
-      "date": "2026-12-02",
-      "gmp": 20
-     },
-     {
-      "date": "2026-12-03",
-      "gmp": 26
-     },
-     {
-      "date": "2026-12-04",
-      "gmp": 15
-     },
-     {
-      "date": "2026-12-05",
-      "gmp": 14
-     },
-     {
-      "date": "2026-12-06",
-      "gmp": 14
-     },
-     {
-      "date": "2026-12-07",
-      "gmp": 7
-     },
-     {
-      "date": "2026-12-08",
-      "gmp": 4
-     },
-     {
-      "date": "2026-12-09",
-      "gmp": 3.75
-     },
-     {
-      "date": "2026-12-10",
-      "gmp": 14
-     },
-     {
-      "date": "2026-12-11",
-      "gmp": 12
-     }
-    ]
-   },
-   "subHistory": [
-    {
-     "at": "2026-12-04T23:57:23.287Z",
-     "date": "2026-12-04",
-     "qib": 0.00006198296353973565,
-     "bnii": 0.049596203652371065,
-     "snii": 0.11037633354267874,
-     "nii": 0.06985623577300129,
-     "retail": 0.312018862592928,
-     "total": 0.07726370784721799
-    },
-    {
-     "at": "2026-12-05T23:59:33.193Z",
-     "date": "2026-12-05",
-     "qib": 0.00006198296353973565,
-     "bnii": 0.049596203652371065,
-     "snii": 0.11037633354267874,
-     "nii": 0.06985623577300129,
-     "retail": 0.312018862592928,
-     "total": 0.07726370784721799
-    },
-    {
-     "at": "2026-12-06T23:59:45.290Z",
-     "date": "2026-12-06",
-     "qib": 0.00006198296353973565,
-     "bnii": 0.049596203652371065,
-     "snii": 0.11037633354267874,
-     "nii": 0.06985623577300129,
-     "retail": 0.312018862592928,
-     "total": 0.07726370784721799
-    },
-    {
-     "at": "2026-12-07T19:13:30.071Z",
-     "date": "2026-12-07",
-     "qib": 0.006397527308208429,
-     "bnii": 0.2484299107179797,
-     "snii": 0.3635005862498955,
-     "nii": 0.28678678140296654,
-     "retail": 0.7598213365912871,
-     "total": 0.2239321458764611
-    },
-    {
-     "at": "2026-12-08T23:45:24.320Z",
-     "date": "2026-12-08",
-     "qib": 1.5284467526354184,
-     "bnii": 2.647413800236651,
-     "snii": 3.031591298181508,
-     "nii": 2.7754728955764154,
-     "retail": 1.9469628172088476,
-     "total": 1.9525911620557577
-    }
-   ],
-   "listingPerf": null,
-   "checks": [
-    {
-     "field": "Issue size (Cr)",
-     "nse": 1112.6,
-     "other": 1112.6,
-     "ok": true
-    },
-    {
-     "field": "Lot size",
-     "nse": 31,
-     "other": 31,
-     "ok": true
-    },
-    {
-     "field": "Cap price",
-     "nse": 473,
-     "other": 473,
-     "ok": true
-    },
-    {
-     "field": "Close date",
-     "nse": "2026-12-08",
-     "other": "2026-12-08",
-     "ok": true
-    }
-   ],
-   "fundamentals": {
-    "company": "Integris Medtech Limited",
-    "basis": "Consolidated",
-    "about": "Integris Medtech Limited is an India-based global medical technology company operating across cardiovascular devices, clinical diagnostics, and scientific laboratory solutions. It is the second largest Indian-headquartered MedTech platform by revenue and the second largest coronary stent manufacturer in India by volume. The company operates manufacturing facilities across India, Germany, and the Netherlands, serving customers across more than 68 international markets.",
-    "sector": "Medical Devices & Technology",
-    "headquarters": "Gurugram",
-    "founded_year": 2008,
-    "periods": [
-     "Mar-24",
-     "Mar-25",
-     "Mar-26"
-    ],
-    "financials": {
-     "total_assets": [
-      2989.2,
-      3641.34,
-      4196.89
-     ],
-     "revenue": [
-      1553.38,
-      1902.47,
-      2578.6
-     ],
-     "other_income": [
-      28.88,
-      57.12,
-      78.16
-     ],
-     "ebitda": [
-      190.45,
-      309.4,
-      412.38
-     ],
-     "pbt": [
-      25.62,
-      114.55,
-      353.61
-     ],
-     "pat": [
-      -4.88,
-      70.68,
-      291.65
-     ],
-     "net_worth": [
-      1572.14,
-      1321.32,
-      2308.46
-     ],
-     "reserves": [
-      1135.71,
-      1150.74,
-      2262.72
-     ],
-     "borrowings": [
-      813.1,
-      1729.46,
-      832.46
-     ],
-     "cash_and_bank": [
-      295.93,
-      490.04,
-      342.41
-     ],
-     "operating_cash_flow": [
-      null,
-      null,
-      null
-     ]
-    },
-    "kpi": {
-     "roce": [
-      8.56,
-      14.54,
-      19.94
-     ],
-     "ronw": [
-      -0.44,
-      1.84,
-      7.47
-     ],
-     "roe": [
-      -0.31,
-      5.35,
-      12.63
-     ],
-     "eps_basic": [
-      -1.38,
-      5.82,
-      27.16
-     ],
-     "eps_diluted": [
-      -1.38,
-      5.73,
-      27.03
-     ],
-     "pat_margin": [
-      -0.31,
-      3.72,
-      11.31
-     ],
-     "ebitda_margin": [
-      12.26,
-      16.26,
-      15.99
-     ],
-     "debt_equity": [
-      0.52,
-      1.31,
-      0.36
-     ],
-     "current_ratio": [
-      1.29,
-      1.05,
-      1.65
-     ],
-     "nav_per_share": 363.77,
-     "pe_pre_ipo": 17.42,
-     "pe_post_ipo": 17.5,
-     "weighted_avg_eps": 15.29,
-     "other": [
-      {
-       "name": "Gross Margin",
-       "unit": "%",
-       "values": [
-        43.29,
-        43.95,
-        43.77
-       ]
-      },
-      {
-       "name": "Net Working Capital Days",
-       "unit": "Days",
-       "values": [
-        141,
-        124,
-        125
-       ]
-      },
-      {
-       "name": "Net Debt to EBITDA",
-       "unit": "Times",
-       "values": [
-        2.88,
-        3.11,
-        1.03
-       ]
-      },
-      {
-       "name": "Interest Coverage Ratio",
-       "unit": "Times",
-       "values": [
-        1.36,
-        2.55,
-        3.45
-       ]
-      },
-      {
-       "name": "Manufacturing Capacity Utilization",
-       "unit": "%",
-       "values": [
-        88.99,
-        86.39,
-        86.75
-       ]
-      },
-      {
-       "name": "Number of Sales Team Members",
-       "unit": "Number",
-       "values": [
-        367,
-        363,
-        581
-       ]
-      }
-     ]
-    },
-    "peers": [
-     {
-      "name": "Poly Medicure Limited",
-      "revenue_cr": 1875.26,
-      "face_value": 5,
-      "cmp": 1640.2,
-      "eps_basic": 31.79,
-      "eps_diluted": 31.75,
-      "nav": 300.8,
-      "pe": 51.66,
-      "ronw": 10.57
-     },
-     {
-      "name": "Laxmi Dental Limited",
-      "revenue_cr": 277.86,
-      "face_value": 2,
-      "cmp": 187.36,
-      "eps_basic": 5.27,
-      "eps_diluted": 5.26,
-      "nav": 43.95,
-      "pe": 36.62,
-      "ronw": 12
-     }
-    ],
-    "issue": {
-     "price_low": 450,
-     "price_high": 473,
-     "total_issue_cr": 1112.6,
-     "fresh_issue_cr": 600,
-     "ofs_cr": 512.6,
-     "fresh_issue_shares": 12684989,
-     "ofs_shares": 10837266,
-     "pre_issue_shares": null,
-     "post_issue_shares": null,
-     "face_value": 1,
-     "objects": [
-      {
-       "purpose": "Repayment/prepayment of outstanding borrowings availed by wholly-owned and step-down subsidiaries",
-       "amount_cr": 509.85
-      },
-      {
-       "purpose": "General corporate purposes",
-       "amount_cr": 26.91
-      }
-     ],
-     "reservation_pct": {
-      "anchor": null,
-      "qib": null,
-      "nii": null,
-      "retail": null,
-      "employee": null
-     }
-    },
-    "promoters": {
-     "names": [
-      "Evercure Holdings Pte. Ltd."
-     ],
-     "holding_pre_pct": null,
-     "holding_post_pct": null,
-     "background": "Evercure Holdings Pte. Ltd. is an investment vehicle sponsored by private equity investor Everstone Capital. The operating business was co-founded by Gurmit Singh Chugh and Punita Sharma."
-    },
-    "concentration": {
-     "top_customers_pct": 14.11,
-     "govt_share_pct": null,
-     "note": "Top 10 customers accounted for 14.11% of revenue from operations in FY26 (16.33% in FY25, 12.64% in FY24). Revenue from outside India comprised 71.44% in FY26."
-    },
-    "order_book_cr": null,
-    "litigation_note": "Certain historical FEMA procedural non-compliances regarding downstream investments were compounded by the RBI as of the date of the Prospectus.",
-    "strengths": [
-     "Second largest Indian-headquartered MedTech platform by revenue, with an integrated presence across cardiovascular and lab solutions.",
-     "India's second largest coronary stent manufacturer by volume, holding approximately 25% domestic market share in drug-eluting stents.",
-     "World's first company to possess two DES platforms supported by ten-year clinical safety and efficacy data across 15,000+ patients.",
-     "Extensive product portfolio exceeding 22,000 SKUs across cardiovascular devices and clinical diagnostic products representing over 200 brands.",
-     "Diversified global manufacturing presence across India, Germany, and the Netherlands with EU-MDR and ISO 13485 quality certifications.",
-     "Global commercial presence spanning 68 countries, generating over 71% of operational revenues from international markets in FY26.",
-     "Proven build-partner-acquire strategy with 17 successful acquisitions expanding geographic access and proprietary technology.",
-     "Experienced leadership team led by CEO Probir Das, backed by institutional investor Everstone Capital."
-    ],
-    "risks": [
-     {
-      "title": "Historical net loss and profit reliance on exceptional gain",
-      "detail": "The company incurred a restated loss of ₹48.84 million in FY24. FY26 profit of ₹2,916.48 million was largely driven by an exceptional gain of ₹1,695.01 million; adjusted profit was ₹1,221.47 million.",
-      "severity": "high"
-     },
-     {
-      "title": "Heavy reliance on international markets",
-      "detail": "The company derived 71.44% of FY26, 64.91% of FY25, and 60.40% of FY24 revenue from markets outside India, exposing it to international trade, regulatory, and geopolitical risks.",
-      "severity": "high"
-     },
-     {
-      "title": "Product concentration in cardiovascular segment",
-      "detail": "A substantial portion of cardiovascular revenue depends on a narrow portfolio of products, particularly drug-eluting stents and balloons, magnifying the impact of adverse market shifts.",
-      "severity": "high"
-     },
-     {
-      "title": "Expiration or delay in material regulatory approvals",
-      "detail": "Certain material approvals have expired, and failure to renew or obtain necessary statutory and international permits may severely restrict manufacturing and sales.",
-      "severity": "high"
-     },
-     {
-      "title": "Government-mandated price controls and caps",
-      "detail": "Cardiovascular stents and devices are subject to price ceilings by India's NPPA and international authorities, which can compress gross margins and profitability.",
-      "severity": "medium"
-     },
-     {
-      "title": "M&A execution and post-acquisition integration risks",
-      "detail": "The company has completed 17 acquisitions to fuel growth; inability to successfully integrate operations, realize anticipated synergies, or manage liabilities could harm financial performance.",
-      "severity": "medium"
-     },
-     {
-      "title": "Stringent medical device regulations and EUDAMED compliance",
-      "detail": "Compliance with strict high-risk medical device standards and mandatory EUDAMED requirements from May 28, 2026 may increase operational expenses and risk market disruptions.",
-      "severity": "medium"
-     },
-     {
-      "title": "Promoter loan facilities agreement obligations",
-      "detail": "Corporate Promoters are subject to terms under a facilities agreement requiring obligations over shares and the company, which could affect governance stability if breached.",
-      "severity": "medium"
-     }
-    ],
-    "source_doc": "Prospectus",
-    "notes": "Audited restated consolidated figures reported for FY24, FY25, and FY26. Interim stub periods ended June 30, 2025 and June 30, 2026 are excluded from financial arrays per guidelines."
-   },
-   "verification": {
-    "status": "ok",
-    "checked": 67,
-    "notFound": 0,
-    "issues": [],
-    "sourceDoc": "Prospectus"
-   },
-   "fetchedAt": "2026-12-08T11:35:07.971Z"
   },
   {
    "symbol": "SBTAPES",
@@ -14422,6 +14575,490 @@
    "fetchedAt": "2026-11-27T09:24:32.542Z"
   },
   {
+   "symbol": "WATRANA",
+   "name": "Watrana Rentals Limited",
+   "board": "SME",
+   "status": "listed",
+   "open": "2026-11-19",
+   "close": "2026-11-23",
+   "timeline": {
+    "open": "2026-11-19",
+    "close": "2026-11-23",
+    "allotment": "2026-11-25",
+    "refund": "2026-11-26",
+    "demat": "2026-11-26",
+    "listing": "2026-11-27"
+   },
+   "allotment": "2026-11-25",
+   "listing": "2026-11-27",
+   "datesExpected": false,
+   "priceLow": 232,
+   "priceHigh": 245,
+   "lot": 600,
+   "faceValue": 10,
+   "issueShares": 4902041,
+   "issueSizeCr": 120.1,
+   "issueType": "Book Building",
+   "maxRetailAmount": null,
+   "issueDetail": "Initial Public Offer comprising of fresh issue of up to 49,02,000 Equity Shares (including Market Maker portion of 2,52,000 Equity Shares Anchor Allocation portion of 13,86,000 Equity Shares)",
+   "upiCutoff": "23-Nov-2026 (upto 5:00 PM) The cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate.",
+   "bids": {
+    "qib": {
+     "offered": null,
+     "bid": 13986600,
+     "times": null,
+     "applications": 21
+    },
+    "nii": {
+     "offered": null,
+     "bid": 49188000,
+     "times": null,
+     "applications": 13740
+    },
+    "bnii": {
+     "offered": null,
+     "bid": 40560000,
+     "times": null,
+     "applications": 9227
+    },
+    "snii": {
+     "offered": null,
+     "bid": 8628000,
+     "times": null,
+     "applications": 4513
+    },
+    "retail": {
+     "offered": null,
+     "bid": 65833200,
+     "times": null,
+     "applications": 54861
+    },
+    "employee": null,
+    "shareholders": null,
+    "other": null,
+    "marketMaker": null,
+    "total": {
+     "offered": null,
+     "bid": 129007800,
+     "times": 36.69
+    }
+   },
+   "bidsSource": "NSE bid details (shares bid; shares offered per category not available)",
+   "subsAsOn": "2026-11-23T11:48:00+05:30",
+   "subsAsOnSource": "exchange",
+   "applyAs": [
+    {
+     "category": "Regular",
+     "priceLow": 232,
+     "priceHigh": 245,
+     "maxAmount": null,
+     "minAmount": null,
+     "lot": 600,
+     "note": "Retail individual investors"
+    }
+   ],
+   "minInvestment": null,
+   "minInvestmentLots": null,
+   "contacts": {
+    "company": {
+     "address": null,
+     "phone": null,
+     "email": null,
+     "website": "https://watranarentals.com",
+     "contactPerson": null
+    },
+    "registrar": {
+     "name": "Maashitla Securities Private Limited",
+     "address": "451, Krishna Apra Business Square, Netaji Subhash Place, Pitampura, Delhi 110034",
+     "phone": "01147581432",
+     "email": "ipo@maashitla.com",
+     "contactPerson": "Mr. Mukul Agrawal",
+     "website": "https://www.maashitla.com"
+    },
+    "source": "NSE issue info + offer document (company website from offer document cover)"
+   },
+   "anchorSummary": null,
+   "bidSplit": [
+    {
+     "id": "1(a)",
+     "label": "Foreign Institutional Investors(FIIs)",
+     "offered": null,
+     "bid": 857400,
+     "times": null
+    },
+    {
+     "id": "1(b)",
+     "label": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    },
+    {
+     "id": "1(c)",
+     "label": "Mutual funds",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    },
+    {
+     "id": "1(d)",
+     "label": "Others",
+     "offered": null,
+     "bid": 13129200,
+     "times": null
+    },
+    {
+     "id": "2.1(a)",
+     "label": "Corporates",
+     "offered": null,
+     "bid": 642000,
+     "times": null
+    },
+    {
+     "id": "2.1(b)",
+     "label": "Individuals(Other than RIIs)",
+     "offered": null,
+     "bid": 39549600,
+     "times": null
+    },
+    {
+     "id": "2.1(c)",
+     "label": "Others",
+     "offered": null,
+     "bid": 368400,
+     "times": null
+    },
+    {
+     "id": "2.2(a)",
+     "label": "Corporates",
+     "offered": null,
+     "bid": 76800,
+     "times": null
+    },
+    {
+     "id": "2.2(b)",
+     "label": "Individuals(Other than RIIs)",
+     "offered": null,
+     "bid": 8500800,
+     "times": null
+    },
+    {
+     "id": "2.2(c)",
+     "label": "Others",
+     "offered": null,
+     "bid": 50400,
+     "times": null
+    }
+   ],
+   "nseInfo": {
+    "tickSize": "Re.1",
+    "discount": null,
+    "faceValue": "Rs.10 per Equity Share",
+    "bidLot": null,
+    "maxBidQib": "32,64,000 Equity shares (Calculated at Higher Price band)",
+    "maxBidNib": "23,28,000 Equity shares (Calculated at Higher Price band)",
+    "marketTimings": "10.00 a.m. to 5.00 p.m. (Bidding Timings on Issue Closure upto 4:00 P.M.)",
+    "upiSubCategories": "IND (Up to Rs. 5,00,000)",
+    "categories": "FI, IC, MF, FII, OTH, CO, IND and NOH",
+    "remark": null
+   },
+   "anchorInvestors": null,
+   "demand": {
+    "asOn": "As on 23-Nov-2026 11:48:00 IST",
+    "totalBids": 129007800,
+    "timesSubscribed": 36.69,
+    "byPrice": {
+     "232": "12,90,07,800",
+     "233": "12,88,19,400",
+     "234": "12,88,07,400",
+     "235": "12,87,99,000",
+     "238": "12,87,73,800",
+     "240": "12,87,71,400",
+     "241": "12,87,43,200",
+     "242": "12,87,39,600",
+     "243": "12,87,28,800",
+     "244": "12,87,25,200",
+     "245": "12,87,10,200"
+    }
+   },
+   "registrar": {
+    "name": "Maashitla Securities Private Limited",
+    "address": "451, Krishna Apra Business Square, Netaji Subhash Place, Pitampura, Delhi 110034",
+    "contact": "Mr. Mukul Agrawal, 01147581432, ipo@maashitla.com"
+   },
+   "leadManagers": "Oneview Corporate Advisors Private Limited",
+   "leadManagersList": [
+    "Oneview Corporate Advisors Private Limited"
+   ],
+   "sponsorBank": "Axis Bank Limited",
+   "docs": {
+    "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_WATRANA.zip",
+    "anchor": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_WATRANA.zip"
+   },
+   "logo": "data/logos/WATRANA.ico",
+   "documents": [
+    {
+     "label": "Red Herring Prospectus (RHP) (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/RHP_WATRANA.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Offer document"
+    },
+    {
+     "label": "Price band ad / basis for issue price (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/RATIOS_WATRANA.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Price band & basis"
+    },
+    {
+     "label": "Application form (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/FORMS_WATRANA.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Application forms & centres"
+    },
+    {
+     "label": "Security parameters (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/PREANCHOR_PARAMETERS_WATRANA.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Anchor investors"
+    },
+    {
+     "label": "Security parameters (after anchor) (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/POSTANCHOR_PARAMETERS_WATRANA.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Anchor investors"
+    },
+    {
+     "label": "Anchor investors allocation (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_WATRANA.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Anchor investors"
+    },
+    {
+     "label": "GMP & schedule page",
+     "url": "https://www.investorgain.com/gmp/watrana-rentals-ipo/1818/",
+     "source": "InvestorGain",
+     "kind": "link",
+     "group": "Links"
+    }
+   ],
+   "anchor": true,
+   "gmp": {
+    "value": 23,
+    "min": 23,
+    "max": 23,
+    "sources": [
+     {
+      "source": "investorgain.com",
+      "gmp": 23,
+      "pct": 9.39,
+      "updated": "27-Nov 9:37",
+      "seenLow": 16,
+      "seenHigh": 67
+     }
+    ],
+    "rating": 2,
+    "updated": "27-Nov 9:37",
+    "history": [
+     {
+      "date": "2026-11-13",
+      "gmp": 16
+     },
+     {
+      "date": "2026-11-14",
+      "gmp": 22
+     },
+     {
+      "date": "2026-11-15",
+      "gmp": 22
+     },
+     {
+      "date": "2026-11-16",
+      "gmp": 25
+     },
+     {
+      "date": "2026-11-17",
+      "gmp": 25
+     },
+     {
+      "date": "2026-11-18",
+      "gmp": 62
+     },
+     {
+      "date": "2026-11-19",
+      "gmp": 67
+     },
+     {
+      "date": "2026-11-20",
+      "gmp": 67
+     },
+     {
+      "date": "2026-11-21",
+      "gmp": 65
+     },
+     {
+      "date": "2026-11-22",
+      "gmp": 55
+     },
+     {
+      "date": "2026-11-23",
+      "gmp": 40
+     },
+     {
+      "date": "2026-11-24",
+      "gmp": 40
+     },
+     {
+      "date": "2026-11-25",
+      "gmp": 22
+     },
+     {
+      "date": "2026-11-26",
+      "gmp": 23
+     },
+     {
+      "date": "2026-11-27",
+      "gmp": 23
+     },
+     {
+      "date": "2026-11-28",
+      "gmp": 23
+     },
+     {
+      "date": "2026-11-29",
+      "gmp": 23
+     },
+     {
+      "date": "2026-11-30",
+      "gmp": 23
+     },
+     {
+      "date": "2026-12-01",
+      "gmp": 23
+     },
+     {
+      "date": "2026-12-02",
+      "gmp": 23
+     },
+     {
+      "date": "2026-12-03",
+      "gmp": 23
+     },
+     {
+      "date": "2026-12-04",
+      "gmp": 23
+     },
+     {
+      "date": "2026-12-05",
+      "gmp": 23
+     },
+     {
+      "date": "2026-12-08",
+      "gmp": 23
+     },
+     {
+      "date": "2026-12-09",
+      "gmp": 23
+     },
+     {
+      "date": "2026-12-10",
+      "gmp": 23
+     },
+     {
+      "date": "2026-12-11",
+      "gmp": 23
+     }
+    ]
+   },
+   "subHistory": [
+    {
+     "at": "2026-11-19T23:54:00.279Z",
+     "date": "2026-11-19",
+     "qib": null,
+     "bnii": null,
+     "snii": null,
+     "nii": null,
+     "retail": null,
+     "total": 3.47
+    },
+    {
+     "at": "2026-11-20T23:55:22.262Z",
+     "date": "2026-11-20",
+     "qib": null,
+     "bnii": null,
+     "snii": null,
+     "nii": null,
+     "retail": null,
+     "total": 11.1
+    },
+    {
+     "at": "2026-11-21T23:43:48.326Z",
+     "date": "2026-11-21",
+     "qib": null,
+     "bnii": null,
+     "snii": null,
+     "nii": null,
+     "retail": null,
+     "total": 11.1
+    },
+    {
+     "at": "2026-11-22T23:56:54.905Z",
+     "date": "2026-11-22",
+     "qib": null,
+     "bnii": null,
+     "snii": null,
+     "nii": null,
+     "retail": null,
+     "total": 11.1
+    },
+    {
+     "at": "2026-11-23T23:47:42.601Z",
+     "date": "2026-11-23",
+     "qib": null,
+     "bnii": null,
+     "snii": null,
+     "nii": null,
+     "retail": null,
+     "total": 36.69
+    }
+   ],
+   "listingPerf": null,
+   "checks": [
+    {
+     "field": "Issue size (Cr)",
+     "nse": 120.1,
+     "other": 120.1,
+     "ok": true
+    },
+    {
+     "field": "Lot size",
+     "nse": 600,
+     "other": 600,
+     "ok": true
+    },
+    {
+     "field": "Cap price",
+     "nse": 245,
+     "other": 245,
+     "ok": true
+    },
+    {
+     "field": "Close date",
+     "nse": "2026-11-23",
+     "other": "2026-11-23",
+     "ok": true
+    }
+   ],
+   "fundamentals": null,
+   "verification": null,
+   "fetchedAt": "2026-11-23T06:22:12.941Z"
+  },
+  {
    "symbol": "MAHACOAL",
    "name": "Mahanadi Coalfields Limited",
    "board": "Mainboard",
@@ -15311,490 +15948,6 @@
     "sourceDoc": "Prospectus"
    },
    "fetchedAt": "2026-11-23T06:22:11.972Z"
-  },
-  {
-   "symbol": "WATRANA",
-   "name": "Watrana Rentals Limited",
-   "board": "SME",
-   "status": "listed",
-   "open": "2026-11-19",
-   "close": "2026-11-23",
-   "timeline": {
-    "open": "2026-11-19",
-    "close": "2026-11-23",
-    "allotment": "2026-11-25",
-    "refund": "2026-11-26",
-    "demat": "2026-11-26",
-    "listing": "2026-11-27"
-   },
-   "allotment": "2026-11-25",
-   "listing": "2026-11-27",
-   "datesExpected": false,
-   "priceLow": 232,
-   "priceHigh": 245,
-   "lot": 600,
-   "faceValue": 10,
-   "issueShares": 4902041,
-   "issueSizeCr": 120.1,
-   "issueType": "Book Building",
-   "maxRetailAmount": null,
-   "issueDetail": "Initial Public Offer comprising of fresh issue of up to 49,02,000 Equity Shares (including Market Maker portion of 2,52,000 Equity Shares Anchor Allocation portion of 13,86,000 Equity Shares)",
-   "upiCutoff": "23-Nov-2026 (upto 5:00 PM) The cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate.",
-   "bids": {
-    "qib": {
-     "offered": null,
-     "bid": 13986600,
-     "times": null,
-     "applications": 21
-    },
-    "nii": {
-     "offered": null,
-     "bid": 49188000,
-     "times": null,
-     "applications": 13740
-    },
-    "bnii": {
-     "offered": null,
-     "bid": 40560000,
-     "times": null,
-     "applications": 9227
-    },
-    "snii": {
-     "offered": null,
-     "bid": 8628000,
-     "times": null,
-     "applications": 4513
-    },
-    "retail": {
-     "offered": null,
-     "bid": 65833200,
-     "times": null,
-     "applications": 54861
-    },
-    "employee": null,
-    "shareholders": null,
-    "other": null,
-    "marketMaker": null,
-    "total": {
-     "offered": null,
-     "bid": 129007800,
-     "times": 36.69
-    }
-   },
-   "bidsSource": "NSE bid details (shares bid; shares offered per category not available)",
-   "subsAsOn": "2026-11-23T11:48:00+05:30",
-   "subsAsOnSource": "exchange",
-   "applyAs": [
-    {
-     "category": "Regular",
-     "priceLow": 232,
-     "priceHigh": 245,
-     "maxAmount": null,
-     "minAmount": null,
-     "lot": 600,
-     "note": "Retail individual investors"
-    }
-   ],
-   "minInvestment": null,
-   "minInvestmentLots": null,
-   "contacts": {
-    "company": {
-     "address": null,
-     "phone": null,
-     "email": null,
-     "website": "https://watranarentals.com",
-     "contactPerson": null
-    },
-    "registrar": {
-     "name": "Maashitla Securities Private Limited",
-     "address": "451, Krishna Apra Business Square, Netaji Subhash Place, Pitampura, Delhi 110034",
-     "phone": "01147581432",
-     "email": "ipo@maashitla.com",
-     "contactPerson": "Mr. Mukul Agrawal",
-     "website": "https://www.maashitla.com"
-    },
-    "source": "NSE issue info + offer document (company website from offer document cover)"
-   },
-   "anchorSummary": null,
-   "bidSplit": [
-    {
-     "id": "1(a)",
-     "label": "Foreign Institutional Investors(FIIs)",
-     "offered": null,
-     "bid": 857400,
-     "times": null
-    },
-    {
-     "id": "1(b)",
-     "label": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
-     "offered": null,
-     "bid": 0,
-     "times": null
-    },
-    {
-     "id": "1(c)",
-     "label": "Mutual funds",
-     "offered": null,
-     "bid": 0,
-     "times": null
-    },
-    {
-     "id": "1(d)",
-     "label": "Others",
-     "offered": null,
-     "bid": 13129200,
-     "times": null
-    },
-    {
-     "id": "2.1(a)",
-     "label": "Corporates",
-     "offered": null,
-     "bid": 642000,
-     "times": null
-    },
-    {
-     "id": "2.1(b)",
-     "label": "Individuals(Other than RIIs)",
-     "offered": null,
-     "bid": 39549600,
-     "times": null
-    },
-    {
-     "id": "2.1(c)",
-     "label": "Others",
-     "offered": null,
-     "bid": 368400,
-     "times": null
-    },
-    {
-     "id": "2.2(a)",
-     "label": "Corporates",
-     "offered": null,
-     "bid": 76800,
-     "times": null
-    },
-    {
-     "id": "2.2(b)",
-     "label": "Individuals(Other than RIIs)",
-     "offered": null,
-     "bid": 8500800,
-     "times": null
-    },
-    {
-     "id": "2.2(c)",
-     "label": "Others",
-     "offered": null,
-     "bid": 50400,
-     "times": null
-    }
-   ],
-   "nseInfo": {
-    "tickSize": "Re.1",
-    "discount": null,
-    "faceValue": "Rs.10 per Equity Share",
-    "bidLot": null,
-    "maxBidQib": "32,64,000 Equity shares (Calculated at Higher Price band)",
-    "maxBidNib": "23,28,000 Equity shares (Calculated at Higher Price band)",
-    "marketTimings": "10.00 a.m. to 5.00 p.m. (Bidding Timings on Issue Closure upto 4:00 P.M.)",
-    "upiSubCategories": "IND (Up to Rs. 5,00,000)",
-    "categories": "FI, IC, MF, FII, OTH, CO, IND and NOH",
-    "remark": null
-   },
-   "anchorInvestors": null,
-   "demand": {
-    "asOn": "As on 23-Nov-2026 11:48:00 IST",
-    "totalBids": 129007800,
-    "timesSubscribed": 36.69,
-    "byPrice": {
-     "232": "12,90,07,800",
-     "233": "12,88,19,400",
-     "234": "12,88,07,400",
-     "235": "12,87,99,000",
-     "238": "12,87,73,800",
-     "240": "12,87,71,400",
-     "241": "12,87,43,200",
-     "242": "12,87,39,600",
-     "243": "12,87,28,800",
-     "244": "12,87,25,200",
-     "245": "12,87,10,200"
-    }
-   },
-   "registrar": {
-    "name": "Maashitla Securities Private Limited",
-    "address": "451, Krishna Apra Business Square, Netaji Subhash Place, Pitampura, Delhi 110034",
-    "contact": "Mr. Mukul Agrawal, 01147581432, ipo@maashitla.com"
-   },
-   "leadManagers": "Oneview Corporate Advisors Private Limited",
-   "leadManagersList": [
-    "Oneview Corporate Advisors Private Limited"
-   ],
-   "sponsorBank": "Axis Bank Limited",
-   "docs": {
-    "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_WATRANA.zip",
-    "anchor": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_WATRANA.zip"
-   },
-   "logo": "data/logos/WATRANA.ico",
-   "documents": [
-    {
-     "label": "Red Herring Prospectus (RHP) (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/RHP_WATRANA.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Offer document"
-    },
-    {
-     "label": "Price band ad / basis for issue price (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/RATIOS_WATRANA.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Price band & basis"
-    },
-    {
-     "label": "Application form (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/FORMS_WATRANA.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Application forms & centres"
-    },
-    {
-     "label": "Security parameters (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/PREANCHOR_PARAMETERS_WATRANA.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Anchor investors"
-    },
-    {
-     "label": "Security parameters (after anchor) (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/POSTANCHOR_PARAMETERS_WATRANA.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Anchor investors"
-    },
-    {
-     "label": "Anchor investors allocation (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_WATRANA.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Anchor investors"
-    },
-    {
-     "label": "GMP & schedule page",
-     "url": "https://www.investorgain.com/gmp/watrana-rentals-ipo/1818/",
-     "source": "InvestorGain",
-     "kind": "link",
-     "group": "Links"
-    }
-   ],
-   "anchor": true,
-   "gmp": {
-    "value": 23,
-    "min": 23,
-    "max": 23,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 23,
-      "pct": 9.39,
-      "updated": "27-Nov 9:37",
-      "seenLow": 16,
-      "seenHigh": 67
-     }
-    ],
-    "rating": 2,
-    "updated": "27-Nov 9:37",
-    "history": [
-     {
-      "date": "2026-11-13",
-      "gmp": 16
-     },
-     {
-      "date": "2026-11-14",
-      "gmp": 22
-     },
-     {
-      "date": "2026-11-15",
-      "gmp": 22
-     },
-     {
-      "date": "2026-11-16",
-      "gmp": 25
-     },
-     {
-      "date": "2026-11-17",
-      "gmp": 25
-     },
-     {
-      "date": "2026-11-18",
-      "gmp": 62
-     },
-     {
-      "date": "2026-11-19",
-      "gmp": 67
-     },
-     {
-      "date": "2026-11-20",
-      "gmp": 67
-     },
-     {
-      "date": "2026-11-21",
-      "gmp": 65
-     },
-     {
-      "date": "2026-11-22",
-      "gmp": 55
-     },
-     {
-      "date": "2026-11-23",
-      "gmp": 40
-     },
-     {
-      "date": "2026-11-24",
-      "gmp": 40
-     },
-     {
-      "date": "2026-11-25",
-      "gmp": 22
-     },
-     {
-      "date": "2026-11-26",
-      "gmp": 23
-     },
-     {
-      "date": "2026-11-27",
-      "gmp": 23
-     },
-     {
-      "date": "2026-11-28",
-      "gmp": 23
-     },
-     {
-      "date": "2026-11-29",
-      "gmp": 23
-     },
-     {
-      "date": "2026-11-30",
-      "gmp": 23
-     },
-     {
-      "date": "2026-12-01",
-      "gmp": 23
-     },
-     {
-      "date": "2026-12-02",
-      "gmp": 23
-     },
-     {
-      "date": "2026-12-03",
-      "gmp": 23
-     },
-     {
-      "date": "2026-12-04",
-      "gmp": 23
-     },
-     {
-      "date": "2026-12-05",
-      "gmp": 23
-     },
-     {
-      "date": "2026-12-08",
-      "gmp": 23
-     },
-     {
-      "date": "2026-12-09",
-      "gmp": 23
-     },
-     {
-      "date": "2026-12-10",
-      "gmp": 23
-     },
-     {
-      "date": "2026-12-11",
-      "gmp": 23
-     }
-    ]
-   },
-   "subHistory": [
-    {
-     "at": "2026-11-19T23:54:00.279Z",
-     "date": "2026-11-19",
-     "qib": null,
-     "bnii": null,
-     "snii": null,
-     "nii": null,
-     "retail": null,
-     "total": 3.47
-    },
-    {
-     "at": "2026-11-20T23:55:22.262Z",
-     "date": "2026-11-20",
-     "qib": null,
-     "bnii": null,
-     "snii": null,
-     "nii": null,
-     "retail": null,
-     "total": 11.1
-    },
-    {
-     "at": "2026-11-21T23:43:48.326Z",
-     "date": "2026-11-21",
-     "qib": null,
-     "bnii": null,
-     "snii": null,
-     "nii": null,
-     "retail": null,
-     "total": 11.1
-    },
-    {
-     "at": "2026-11-22T23:56:54.905Z",
-     "date": "2026-11-22",
-     "qib": null,
-     "bnii": null,
-     "snii": null,
-     "nii": null,
-     "retail": null,
-     "total": 11.1
-    },
-    {
-     "at": "2026-11-23T23:47:42.601Z",
-     "date": "2026-11-23",
-     "qib": null,
-     "bnii": null,
-     "snii": null,
-     "nii": null,
-     "retail": null,
-     "total": 36.69
-    }
-   ],
-   "listingPerf": null,
-   "checks": [
-    {
-     "field": "Issue size (Cr)",
-     "nse": 120.1,
-     "other": 120.1,
-     "ok": true
-    },
-    {
-     "field": "Lot size",
-     "nse": 600,
-     "other": 600,
-     "ok": true
-    },
-    {
-     "field": "Cap price",
-     "nse": 245,
-     "other": 245,
-     "ok": true
-    },
-    {
-     "field": "Close date",
-     "nse": "2026-11-23",
-     "other": "2026-11-23",
-     "ok": true
-    }
-   ],
-   "fundamentals": null,
-   "verification": null,
-   "fetchedAt": "2026-11-23T06:22:12.941Z"
   },
   {
    "symbol": "CRYSTALCP",
@@ -41758,7 +41911,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-11T01:14:43.195Z",
+   "subsAsOn": "2026-12-11T01:23:33.097Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -41791,7 +41944,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-11T01:14:43.195Z",
+   "fetchedAt": "2026-12-11T01:23:33.097Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   }
  ],
