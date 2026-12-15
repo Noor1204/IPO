@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T02:55:58.084Z",
+ "generatedAt": "2026-12-15T02:55:58.783Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
@@ -763,7 +763,13 @@
    "minInvestment": 14976,
    "minInvestmentLots": 1,
    "contacts": {
-    "company": null,
+    "company": {
+     "address": null,
+     "phone": null,
+     "email": null,
+     "website": "https://sillvertonindustries.com",
+     "contactPerson": null
+    },
     "registrar": {
      "name": "Bigshare Services Private Limited",
      "address": "S6 2, 6th Floor, Pinnacle Business Park, Mahakali Caves Road, next to Ahura Centre, Andheri East, Mumbai 400093, Maharashtra, India",
@@ -772,7 +778,7 @@
      "contactPerson": "Babu Rapheal",
      "website": null
     },
-    "source": "NSE issue info"
+    "source": "NSE issue info (company website from offer document cover)"
    },
    "anchorSummary": null,
    "bidSplit": null,
@@ -810,7 +816,7 @@
     "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_SILLVERTON.zip",
     "anchor": null
    },
-   "logo": null,
+   "logo": "data/logos/SILLVERTON.png",
    "documents": [
     {
      "label": "Price band ad / basis for issue price (zip from NSE)",
@@ -937,8 +943,311 @@
      "ok": true
     }
    ],
-   "fundamentals": null,
-   "verification": null,
+   "fundamentals": {
+    "company": "Sillverton Industries Limited",
+    "basis": "Standalone",
+    "about": "Sillverton Industries Limited is an eco-friendly specialty paper manufacturer based in Muzaffarnagar, Uttar Pradesh, with an aggregate installed paper manufacturing capacity of 360,000 MTPA. Its product portfolio spans writing and printing paper, kraft paper, cupstock paper, and other specialty grade papers for packaging. Additionally, the company has diversified into packaged drinking water and bottle closures manufacturing.",
+    "sector": "Paper & Packaging",
+    "headquarters": "Muzaffarnagar, Uttar Pradesh",
+    "founded_year": null,
+    "periods": [
+     "Mar-24",
+     "Mar-25",
+     "Mar-26"
+    ],
+    "financials": {
+     "total_assets": [
+      642.42,
+      786.08,
+      1227
+     ],
+     "revenue": [
+      879.59,
+      998.4,
+      1036.21
+     ],
+     "other_income": [
+      10.5,
+      9.87,
+      12.19
+     ],
+     "ebitda": [
+      120.05,
+      158.23,
+      167.15
+     ],
+     "pbt": [
+      105.24,
+      139.37,
+      142.5
+     ],
+     "pat": [
+      88.62,
+      103.81,
+      101.57
+     ],
+     "net_worth": [
+      331.37,
+      435.05,
+      536.91
+     ],
+     "reserves": [
+      323.7,
+      427.38,
+      414.18
+     ],
+     "borrowings": [
+      186.21,
+      204.82,
+      500.7
+     ],
+     "cash_and_bank": [
+      136.27,
+      148.41,
+      105.27
+     ],
+     "operating_cash_flow": [
+      -24.06,
+      138.41,
+      33.11
+     ]
+    },
+    "kpi": {
+     "roce": [
+      26.93,
+      28.1,
+      15.28
+     ],
+     "ronw": [
+      26.74,
+      23.86,
+      18.92
+     ],
+     "roe": [
+      26.74,
+      23.86,
+      18.92
+     ],
+     "eps_basic": [
+      3.61,
+      4.23,
+      4.14
+     ],
+     "eps_diluted": [
+      3.61,
+      4.23,
+      4.14
+     ],
+     "pat_margin": [
+      10.08,
+      10.4,
+      9.8
+     ],
+     "ebitda_margin": [
+      13.65,
+      15.85,
+      16.13
+     ],
+     "debt_equity": [
+      0.56,
+      0.47,
+      0.93
+     ],
+     "current_ratio": null,
+     "nav_per_share": 21.87,
+     "pe_pre_ipo": null,
+     "pe_post_ipo": null,
+     "weighted_avg_eps": 4.08,
+     "other": [
+      {
+       "name": "Inventory Days",
+       "unit": "Days",
+       "values": [
+        67,
+        53,
+        120
+       ]
+      },
+      {
+       "name": "Paper Manufacturing Capacity",
+       "unit": "MTPA",
+       "values": [
+        270000,
+        270000,
+        360000
+       ]
+      }
+     ]
+    },
+    "peers": [
+     {
+      "name": "JK Paper Limited",
+      "revenue_cr": 7076.03,
+      "face_value": 10,
+      "cmp": 348.1,
+      "eps_basic": 14.66,
+      "eps_diluted": 14.66,
+      "nav": 304.47,
+      "pe": 23.74,
+      "ronw": 4.92
+     },
+     {
+      "name": "Kuantum Papers Limited",
+      "revenue_cr": 1093.16,
+      "face_value": 1,
+      "cmp": 63.18,
+      "eps_basic": 4.81,
+      "eps_diluted": 4.81,
+      "nav": 140.76,
+      "pe": 13.14,
+      "ronw": 3.42
+     },
+     {
+      "name": "Seshasayee Paper and Boards Limited",
+      "revenue_cr": 1710.45,
+      "face_value": 2,
+      "cmp": 217.73,
+      "eps_basic": 13.7,
+      "eps_diluted": 13.7,
+      "nav": 323.77,
+      "pe": 15.89,
+      "ronw": 4.04
+     },
+     {
+      "name": "West Coast Paper Mills Limited",
+      "revenue_cr": 4278.79,
+      "face_value": 2,
+      "cmp": 630.85,
+      "eps_basic": 22.8,
+      "eps_diluted": 22.8,
+      "nav": 546.23,
+      "pe": 27.67,
+      "ronw": 4.32
+     },
+     {
+      "name": "N R Agarwal Industries Limited",
+      "revenue_cr": 2145.45,
+      "face_value": 10,
+      "cmp": 601.05,
+      "eps_basic": 25.68,
+      "eps_diluted": 25.68,
+      "nav": 479.11,
+      "pe": 23.41,
+      "ronw": 5.36
+     }
+    ],
+    "issue": {
+     "price_low": null,
+     "price_high": null,
+     "total_issue_cr": null,
+     "fresh_issue_cr": 255.8,
+     "ofs_cr": null,
+     "fresh_issue_shares": null,
+     "ofs_shares": 23500000,
+     "pre_issue_shares": null,
+     "post_issue_shares": null,
+     "face_value": 5,
+     "objects": [
+      {
+       "purpose": "Capital expenditure for sustainability initiatives (Captive Power Plant, CBG Plant, rewinder/sheeter, warehouses) and bridge loan repayment",
+       "amount_cr": 132.92
+      },
+      {
+       "purpose": "Repayment and/or pre-payment, in part or full, of certain borrowings availed by the Company",
+       "amount_cr": 60
+      },
+      {
+       "purpose": "General corporate purposes",
+       "amount_cr": null
+      }
+     ],
+     "reservation_pct": {
+      "anchor": null,
+      "qib": null,
+      "nii": null,
+      "retail": null,
+      "employee": null
+     }
+    },
+    "promoters": {
+     "names": [
+      "Rajeev Jain",
+      "Rajesh Jain",
+      "Akshay Jain",
+      "Sanjeev Jain",
+      "Monica Jain"
+     ],
+     "holding_pre_pct": null,
+     "holding_post_pct": null,
+     "background": "Rajeev Jain and Rajesh Jain possess nearly three decades of experience in paper manufacturing; Akshay Jain and Sanjeev Jain have over two decades, and Monica Jain has over 19 years in administration and HR."
+    },
+    "concentration": {
+     "top_customers_pct": null,
+     "govt_share_pct": null,
+     "note": "Top three states (Uttar Pradesh, Delhi, Madhya Pradesh) contributed 71.58% of revenue from operations in FY26 and 83.96% in 6M FY27."
+    },
+    "order_book_cr": null,
+    "litigation_note": "Total contingent liabilities were ₹18.94 crore in FY26 (3.53% of net worth), including ₹1.63 crore UPPCB environmental compensation notice. CCI conducted a search operation at registered and corporate office in June 2025.",
+    "strengths": [
+     "Diversified and expanding paper-based product portfolio serving packaging, retail, F&B, stationery, and pharmaceutical end-use industries.",
+     "Comprehensive distribution network of 221 dealers across North India and pan-India sales footprint covering 22 states.",
+     "Strategically located integrated facility in Muzaffarnagar with 360,000 MTPA capacity and 17.68 acres of land available for expansion.",
+     "Focus on sustainability and circular economy with captive waste-to-energy power plants and high reliance on recycled waste paper.",
+     "Experienced promoters with two to three decades of paper manufacturing and management expertise.",
+     "Demonstrated financial stability with highest RoE of 18.92% among peers in FY26 and PAT CAGR of 7.06% from FY24 to FY26."
+    ],
+    "risks": [
+     {
+      "title": "Search operation by the Competition Commission of India",
+      "detail": "CCI conducted a search operation at the corporate office in June 2025 in connection with an investigation under Section 26(1) of the Competition Act, 2002.",
+      "severity": "high"
+     },
+     {
+      "title": "High product concentration in writing and printing paper",
+      "detail": "Sale of writing and printing paper contributed between 39.32% and 58.41% of revenue; increasing digitization could reduce physical paper demand.",
+      "severity": "high"
+     },
+     {
+      "title": "Significant indebtedness and restrictive covenants",
+      "detail": "As of November 20, 2026, the Company had total outstanding borrowings of ₹529.19 crore and its subsidiary had ₹17.20 crore.",
+      "severity": "high"
+     },
+     {
+      "title": "Historical negative cash flows from operations and investments",
+      "detail": "The company reported negative operating cash flows of ₹24.06 crore in FY24 and negative cash flows from investing activities across all periods.",
+      "severity": "high"
+     },
+     {
+      "title": "Dependence on subsidiary for leased assets and approvals",
+      "detail": "Cupstock paper manufacturing operates on land and machinery leased from subsidiary Garg Duplex under an 11-month unregistered lease deed.",
+      "severity": "medium"
+     },
+     {
+      "title": "Geographical revenue concentration in northern states",
+      "detail": "Uttar Pradesh, New Delhi, and Madhya Pradesh collectively accounted for 71.58% of revenue in FY26 and 83.96% in the six months ended September 30, 2026.",
+      "severity": "medium"
+     },
+     {
+      "title": "Raw material supplier concentration without long-term agreements",
+      "detail": "Dependent on top ten suppliers for waste paper and pulp without long-term contracts, exposing the company to raw material price volatility.",
+      "severity": "medium"
+     },
+     {
+      "title": "Single manufacturing facility concentration risk",
+      "detail": "Entire manufacturing operations are located at a single site in Muzaffarnagar, Uttar Pradesh, exposing business to local operational disruptions.",
+      "severity": "medium"
+     }
+    ],
+    "source_doc": "RHP",
+    "notes": "Financials are restated standalone; stub period for six months ended September 30, 2026 ignored in financial arrays."
+   },
+   "verification": {
+    "status": "ok",
+    "checked": 87,
+    "notFound": 0,
+    "issues": [],
+    "sourceDoc": "RHP"
+   },
    "fetchedAt": "2026-12-14T14:15:42.641Z"
   },
   {
@@ -1019,16 +1328,22 @@
    "minInvestment": 14960,
    "minInvestmentLots": 1,
    "contacts": {
-    "company": null,
+    "company": {
+     "address": null,
+     "phone": null,
+     "email": null,
+     "website": "https://svatantramicrofin.com",
+     "contactPerson": null
+    },
     "registrar": {
      "name": "MUFG Intime India Private Limited",
      "address": "C 101, Embassy 247, L B S Marg, Vikhroli West, Mumbai 400 083, Maharashtra, India",
      "phone": "+91 810 811 4949",
      "email": "svatantra.ipo@in.mpms.mufg.com",
      "contactPerson": "Shanti Gopalkrishnan",
-     "website": null
+     "website": "https://www.in.mpms.mufg.com"
     },
-    "source": "NSE issue info"
+    "source": "NSE issue info + offer document (company website from offer document cover)"
    },
    "anchorSummary": null,
    "bidSplit": null,
@@ -1070,7 +1385,7 @@
     "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_SVATANTRA.zip",
     "anchor": null
    },
-   "logo": null,
+   "logo": "data/logos/SVATANTRA.png",
    "documents": [
     {
      "label": "Price band ad / basis for issue price (zip from NSE)",
@@ -1190,8 +1505,320 @@
      "ok": true
     }
    ],
-   "fundamentals": null,
-   "verification": null,
+   "fundamentals": {
+    "company": "Svatantra Microfin Limited",
+    "basis": "Consolidated",
+    "about": "Svatantra Microfin Limited is an inclusion-focused NBFC-MFI providing microfinance credit solutions primarily to women entrepreneurs in rural and semi-urban India. The company also offers secured affordable housing finance and loans against property through its wholly owned subsidiary. As of September 30, 2026, it operated 2,410 branches across 23 states and union territories, serving approximately 4.42 million active borrowers.",
+    "sector": "Financial Services / Microfinance",
+    "headquarters": "Mumbai, Maharashtra",
+    "founded_year": 2011,
+    "periods": [
+     "Mar-24",
+     "Mar-25",
+     "Mar-26"
+    ],
+    "financials": {
+     "total_assets": [
+      15681.68,
+      15933.83,
+      23837.38
+     ],
+     "revenue": [
+      2429.23,
+      3441.02,
+      4120.91
+     ],
+     "other_income": [
+      35.97,
+      52.99,
+      67.93
+     ],
+     "ebitda": [
+      null,
+      null,
+      null
+     ],
+     "pbt": [
+      453.04,
+      585.16,
+      854.33
+     ],
+     "pat": [
+      345.14,
+      445.38,
+      649.4
+     ],
+     "net_worth": [
+      2369.81,
+      3569.72,
+      4738.01
+     ],
+     "reserves": [
+      847.63,
+      2861.88,
+      3934.93
+     ],
+     "borrowings": [
+      12917.28,
+      11988.37,
+      18613.26
+     ],
+     "cash_and_bank": [
+      1556.6,
+      880.19,
+      2447.84
+     ],
+     "operating_cash_flow": [
+      -1149.25,
+      -427.8,
+      -5392.61
+     ]
+    },
+    "kpi": {
+     "roce": [
+      null,
+      null,
+      null
+     ],
+     "ronw": [
+      18.12,
+      15,
+      15.63
+     ],
+     "roe": [
+      18.12,
+      15,
+      15.63
+     ],
+     "eps_basic": [
+      7.21,
+      8.18,
+      9.17
+     ],
+     "eps_diluted": [
+      7.17,
+      8.15,
+      9.13
+     ],
+     "pat_margin": [
+      null,
+      null,
+      null
+     ],
+     "ebitda_margin": [
+      null,
+      null,
+      null
+     ],
+     "debt_equity": [
+      5.45,
+      3.36,
+      3.93
+     ],
+     "current_ratio": [
+      null,
+      null,
+      null
+     ],
+     "nav_per_share": 58.82,
+     "pe_pre_ipo": null,
+     "pe_post_ipo": null,
+     "weighted_avg_eps": 8.51,
+     "other": [
+      {
+       "name": "AUM",
+       "unit": "₹ crore",
+       "values": [
+        16471.61,
+        17174.46,
+        23817.78
+       ]
+      },
+      {
+       "name": "Gross Stage 3 Ratio",
+       "unit": "%",
+       "values": [
+        2,
+        2.34,
+        1.37
+       ]
+      },
+      {
+       "name": "Net Stage 3 Ratio",
+       "unit": "%",
+       "values": [
+        0.42,
+        0.67,
+        0.48
+       ]
+      },
+      {
+       "name": "Active Borrowers",
+       "unit": "count",
+       "values": [
+        4138471,
+        4074503,
+        4311956
+       ]
+      },
+      {
+       "name": "Branch Network",
+       "unit": "count",
+       "values": [
+        1840,
+        2065,
+        2253
+       ]
+      },
+      {
+       "name": "Net Interest Income as % of Average AUM",
+       "unit": "%",
+       "values": [
+        9.75,
+        11.41,
+        12.18
+       ]
+      }
+     ]
+    },
+    "peers": [
+     {
+      "name": "CreditAccess Grameen Limited",
+      "revenue_cr": 6062.54,
+      "face_value": 10,
+      "cmp": 972.35,
+      "eps_basic": 48.63,
+      "eps_diluted": 48.44,
+      "nav": 481.79,
+      "pe": 20.07,
+      "ronw": 10.58
+     },
+     {
+      "name": "Muthoot Microfin Limited",
+      "revenue_cr": 2380.7,
+      "face_value": 10,
+      "cmp": 156.83,
+      "eps_basic": 10.16,
+      "eps_diluted": 10.15,
+      "nav": 167.42,
+      "pe": 15.45,
+      "ronw": 6.21
+     },
+     {
+      "name": "Satin Creditcare Network Limited",
+      "revenue_cr": 3160.87,
+      "face_value": 10,
+      "cmp": 242.87,
+      "eps_basic": 30.2,
+      "eps_diluted": 30.2,
+      "nav": 259.2,
+      "pe": 8.04,
+      "ronw": 12.29
+     }
+    ],
+    "issue": {
+     "price_low": null,
+     "price_high": null,
+     "total_issue_cr": null,
+     "fresh_issue_cr": 1365,
+     "ofs_cr": null,
+     "fresh_issue_shares": null,
+     "ofs_shares": null,
+     "pre_issue_shares": null,
+     "post_issue_shares": null,
+     "face_value": 10,
+     "objects": [
+      {
+       "purpose": "Augmenting Tier I capital base to meet future capital requirements including onward lending",
+       "amount_cr": null
+      }
+     ],
+     "reservation_pct": {
+      "anchor": null,
+      "qib": null,
+      "nii": null,
+      "retail": null,
+      "employee": null
+     }
+    },
+    "promoters": {
+     "names": [
+      "Ananya Birla",
+      "Antimatter Media Private Limited"
+     ],
+     "holding_pre_pct": 60.23,
+     "holding_post_pct": null,
+     "background": "Ananya Birla is the Individual Promoter, Chairperson and Non-Executive Director, representing the next generation of the Aditya Birla Group's legacy."
+    },
+    "concentration": {
+     "top_customers_pct": null,
+     "govt_share_pct": null,
+     "note": "Microfinance borrower base is granular; no single district contributed over 2.74% of AUM-MFI, though top 5 states contributed 67.24% of total AUM as of September 30, 2026."
+    },
+    "order_book_cr": null,
+    "litigation_note": "Contingent liabilities totaled ₹27.16 crore as of September 30, 2026, comprising ₹3.96 crore income tax appeals, ₹1.45 crore GST appeals, and ₹21.75 crore bank guarantees to NHB.",
+    "strengths": [
+     "Second largest and fastest growing NBFC-MFI in India with MFI AUM growing at 20.87% CAGR between FY24 and FY26.",
+     "Granular, geographically diversified network of 2,267 microfinance branches across 20 states and 416 districts as of September 30, 2026.",
+     "Superior asset quality reporting lowest Gross Stage 3 ratio among MFI peers at 1.19% in FY26 and 0.92% in H1FY27.",
+     "Lowest cost of borrowings among peers supported by AA/Stable credit ratings from CRISIL and CareEdge Ratings.",
+     "Resilient profitability delivering peer-leading return on average AUM of 3.57% and return on equity of 15.00% in FY26.",
+     "100% cashless loan disbursements directly into borrower bank accounts since inception, mitigating cash-handling risks.",
+     "Diversified lending franchise complementing microfinance with growing secured affordable housing finance and LAP portfolios.",
+     "Strong backing from institutional investors including Advent International affiliate Violicina and Multiples PE."
+    ],
+    "risks": [
+     {
+      "title": "Persistent negative operating cash flows",
+      "detail": "Operating cash flow was negative at ₹(5,392.61) crore in FY26 and ₹(1,690.18) crore in H1FY27 due to ongoing loan disbursement expansion.",
+      "severity": "high"
+     },
+     {
+      "title": "Substantial indebtedness and debt covenants",
+      "detail": "Total borrowings stood at ₹19,122.32 crore as of September 30, 2026, exposing the company to restrictive covenants and loan recall risks.",
+      "severity": "high"
+     },
+     {
+      "title": "Vulnerability of microfinance borrower segment",
+      "detail": "Microfinance represents 88.13% of AUM, serving low-income borrowers vulnerable to external economic shocks, leverage stress, and potential loan waivers.",
+      "severity": "high"
+     },
+     {
+      "title": "State-level geographic concentration",
+      "detail": "Five states (Bihar, Uttar Pradesh, Maharashtra, Karnataka, and West Bengal) accounted for 67.24% of total AUM as of September 30, 2026.",
+      "severity": "medium"
+     },
+     {
+      "title": "High dependence on interest income",
+      "detail": "Interest income comprised 90.82% of revenue in FY26 and 95.34% in H1FY27, making profitability sensitive to interest rate volatility and margin compression.",
+      "severity": "medium"
+     },
+     {
+      "title": "Integration and operational risks from merger",
+      "detail": "Acquisition and subsequent amalgamation of CIFCPL in March 2026 carry risks of failing to cohesively integrate systems, teams, and operations.",
+      "severity": "medium"
+     },
+     {
+      "title": "Stringent regulatory oversight and inspections",
+      "detail": "Company and housing subsidiary are subject to periodic inspections by RBI and NHB; non-compliance could lead to penalties or operational curbs.",
+      "severity": "medium"
+     },
+     {
+      "title": "Unprovided contingent liabilities",
+      "detail": "The company had contingent liabilities of ₹27.16 crore as of September 30, 2026, which are not provided for in financial statements.",
+      "severity": "low"
+     }
+    ],
+    "source_doc": "RHP",
+    "notes": "Financial figures are restated consolidated. Stub periods ended September 30, 2026 and September 30, 2025 have been excluded from the financial arrays."
+   },
+   "verification": {
+    "status": "ok",
+    "checked": 61,
+    "notFound": 0,
+    "issues": [],
+    "sourceDoc": "RHP"
+   },
    "fetchedAt": "2026-12-14T14:15:48.561Z"
   },
   {
@@ -2245,7 +2872,7 @@
      "total": 16.78749520752873
     },
     {
-     "at": "2026-12-15T02:55:58.045Z",
+     "at": "2026-12-15T02:55:58.745Z",
      "date": "2026-12-15",
      "qib": 1.0777089544070002,
      "bnii": 39.628815054812755,
@@ -2910,7 +3537,7 @@
      "total": 0.8011076394847836
     },
     {
-     "at": "2026-12-15T02:55:58.046Z",
+     "at": "2026-12-15T02:55:58.746Z",
      "date": "2026-12-15",
      "qib": 0.8171337509704389,
      "bnii": 0.31886423328619196,
@@ -3455,7 +4082,7 @@
      "total": 0.66
     },
     {
-     "at": "2026-12-15T02:55:58.075Z",
+     "at": "2026-12-15T02:55:58.774Z",
      "date": "2026-12-15",
      "qib": null,
      "bnii": null,
@@ -5659,9 +6286,9 @@
      "phone": "+91 81081 14949",
      "email": "incredholdings.ipo@in.mpms.mufg.com",
      "contactPerson": "Shanti Gopalkrishnan",
-     "website": null
+     "website": "https://www.in.mpms.mufg.com"
     },
-    "source": "NSE issue info"
+    "source": "NSE issue info + offer document"
    },
    "anchorSummary": null,
    "bidSplit": [
@@ -6004,8 +6631,341 @@
      "ok": true
     }
    ],
-   "fundamentals": null,
-   "verification": null,
+   "fundamentals": {
+    "company": "InCred Holdings Limited",
+    "basis": "Consolidated",
+    "about": "InCred Holdings Limited is an Indian financial services company that operates primarily through its material subsidiary, InCred Financial Services Limited (IFSL), a retail-focused, diversified non-banking financial company. The company provides personal loans, student loans, secured business loans, specialised MSME loans, and lending to financial institutions across India. As of September 30, 2026, it operated 178 branches across 22 states and union territories, serving over 620,000 active customers.",
+    "sector": "Non-Banking Financial Company (NBFC) / Financial Services",
+    "headquarters": "Mumbai",
+    "founded_year": 2011,
+    "periods": [
+     "Mar-24",
+     "Mar-25",
+     "Mar-26"
+    ],
+    "financials": {
+     "total_assets": [
+      8767.62,
+      12500.53,
+      15720.14
+     ],
+     "revenue": [
+      1272.7,
+      1873.62,
+      2549.93
+     ],
+     "other_income": [
+      23.43,
+      20.15,
+      22.8
+     ],
+     "ebitda": null,
+     "pbt": [
+      399.54,
+      507.4,
+      573.35
+     ],
+     "pat": [
+      309.04,
+      373.15,
+      415.73
+     ],
+     "net_worth": [
+      3386.77,
+      3803.27,
+      4348.98
+     ],
+     "reserves": [
+      2744.96,
+      3155.75,
+      3693.04
+     ],
+     "borrowings": [
+      5017.15,
+      8358.51,
+      10968.13
+     ],
+     "cash_and_bank": [
+      168.21,
+      841.71,
+      826.43
+     ],
+     "operating_cash_flow": [
+      -1372.56,
+      -2815.75,
+      -2687.44
+     ]
+    },
+    "kpi": {
+     "roce": null,
+     "ronw": [
+      10.41,
+      10.38,
+      10.2
+     ],
+     "roe": [
+      10.41,
+      10.38,
+      10.2
+     ],
+     "eps_basic": [
+      5.07,
+      5.81,
+      6.37
+     ],
+     "eps_diluted": [
+      4.87,
+      5.58,
+      6.21
+     ],
+     "pat_margin": null,
+     "ebitda_margin": null,
+     "debt_equity": [
+      1.48,
+      2.2,
+      2.52
+     ],
+     "current_ratio": null,
+     "nav_per_share": 66.3,
+     "pe_pre_ipo": 20.41,
+     "pe_post_ipo": null,
+     "weighted_avg_eps": 5.97,
+     "other": [
+      {
+       "name": "Assets Under Management (AUM)",
+       "unit": "₹ crore",
+       "values": [
+        9038.75,
+        12585.07,
+        15880.99
+       ]
+      },
+      {
+       "name": "Disbursements",
+       "unit": "₹ crore",
+       "values": [
+        6712.83,
+        8298.62,
+        9953.53
+       ]
+      },
+      {
+       "name": "Net Interest Margin",
+       "unit": "%",
+       "values": [
+        9.8,
+        9.85,
+        9.91
+       ]
+      },
+      {
+       "name": "Gross Stage 3 Loans Ratio",
+       "unit": "%",
+       "values": [
+        2.14,
+        1.94,
+        2.1
+       ]
+      },
+      {
+       "name": "Provision Coverage Ratio (Stage 3)",
+       "unit": "%",
+       "values": [
+        60.71,
+        63.02,
+        63.75
+       ]
+      },
+      {
+       "name": "CRAR (IFSL)",
+       "unit": "%",
+       "values": [
+        30.44,
+        25.73,
+        24.9
+       ]
+      }
+     ]
+    },
+    "peers": [
+     {
+      "name": "Bajaj Finance Limited",
+      "revenue_cr": 81982.38,
+      "face_value": 1,
+      "cmp": 1131.35,
+      "eps_basic": 30.6,
+      "eps_diluted": 30.51,
+      "nav": 186.45,
+      "pe": 37.08,
+      "ronw": 18.05
+     },
+     {
+      "name": "HDB Financial Services Limited",
+      "revenue_cr": 18429.67,
+      "face_value": 10,
+      "cmp": 557.85,
+      "eps_basic": 30.97,
+      "eps_diluted": 30.88,
+      "nav": 247.56,
+      "pe": 18.07,
+      "ronw": 13.94
+     },
+     {
+      "name": "Aditya Birla Capital Limited",
+      "revenue_cr": 45508.98,
+      "face_value": 10,
+      "cmp": 422,
+      "eps_basic": 14.41,
+      "eps_diluted": 14.24,
+      "nav": 138.11,
+      "pe": 29.63,
+      "ronw": 15.1
+     },
+     {
+      "name": "Poonawalla Fincorp Limited",
+      "revenue_cr": 6790.18,
+      "face_value": 2,
+      "cmp": 513.45,
+      "eps_basic": 6.84,
+      "eps_diluted": 6.82,
+      "nav": 123.26,
+      "pe": 75.29,
+      "ronw": 5.91
+     },
+     {
+      "name": "SBI Cards & Payment Service Limited",
+      "revenue_cr": 19899.63,
+      "face_value": 10,
+      "cmp": 589,
+      "eps_basic": 22.77,
+      "eps_diluted": 22.77,
+      "nav": 165.18,
+      "pe": 25.87,
+      "ronw": 14.6
+     },
+     {
+      "name": "Five-Star Business Finance Limited",
+      "revenue_cr": 3218.12,
+      "face_value": 1,
+      "cmp": 426,
+      "eps_basic": 37.31,
+      "eps_diluted": 37.25,
+      "nav": 248.32,
+      "pe": 11.44,
+      "ronw": 16.06
+     },
+     {
+      "name": "SBFC Limited",
+      "revenue_cr": 1678.82,
+      "face_value": 10,
+      "cmp": 85.4,
+      "eps_basic": 4.13,
+      "eps_diluted": 4.1,
+      "nav": 32.73,
+      "pe": 20.83,
+      "ronw": 14.18
+     }
+    ],
+    "issue": {
+     "price_low": 123,
+     "price_high": 130,
+     "total_issue_cr": 1494.05,
+     "fresh_issue_cr": 750,
+     "ofs_cr": 744.05,
+     "fresh_issue_shares": 57770533,
+     "ofs_shares": 57234563,
+     "pre_issue_shares": null,
+     "post_issue_shares": null,
+     "face_value": 10,
+     "objects": [
+      {
+       "purpose": "Investment in wholly owned subsidiary InCred Financial Services Limited for augmenting its Tier-I capital base, onward lending and CRAR",
+       "amount_cr": 706.66
+      }
+     ],
+     "reservation_pct": {
+      "anchor": null,
+      "qib": null,
+      "nii": null,
+      "retail": null,
+      "employee": null
+     }
+    },
+    "promoters": {
+     "names": [
+      "Bhupinder Singh"
+     ],
+     "holding_pre_pct": null,
+     "holding_post_pct": null,
+     "background": "Bhupinder Singh is the Promoter, Chairman, Whole-Time Director and CEO, with over two decades of experience in financial services, previously heading Deutsche Bank's APAC fixed income and corporate finance."
+    },
+    "concentration": {
+     "top_customers_pct": null,
+     "govt_share_pct": null,
+     "note": "Top 10 channel partners contributed 36.59% of AUM as of March 31, 2026. Material subsidiary IFSL contributed 99.85% of FY26 consolidated revenue from operations."
+    },
+    "order_book_cr": null,
+    "litigation_note": "The company and subsidiaries face ongoing litigation and regulatory scrutiny, including multiple complaints filed on SEBI's SCORES portal regarding loan assignments and disclosure matters.",
+    "strengths": [
+     "Recognized as India's second fastest-growing diversified NBFC by PAT and AUM CAGR between FY24 and FY26.",
+     "Diversified retail-focused loan book covering personal, student, MSME, secured business, and institutional loans.",
+     "Risk-first credit approach achieving low credit costs and healthy net stage 3 loans ratio of 0.77% in FY26.",
+     "Proprietary in-house technology platform integrated with AI and machine learning across the lending lifecycle.",
+     "Extensive multi-channel distribution covering over 18,000 pin codes nationwide with 178 branches.",
+     "Diversified funding base across 55 lenders with strong credit ratings of CRISIL AA-/Stable and ICRA AA-/Stable."
+    ],
+    "risks": [
+     {
+      "title": "Extreme revenue dependence on subsidiary IFSL",
+      "detail": "Material subsidiary IFSL contributed 99.85%, 99.91% and 99.72% of consolidated revenue from operations in FY26, FY25 and FY24 respectively.",
+      "severity": "high"
+     },
+     {
+      "title": "High exposure to unsecured lending",
+      "detail": "Unsecured loans comprised 75.87%, 74.28% and 67.48% of gross loans as of March 31, 2026, 2025 and 2024 respectively, increasing credit risk.",
+      "severity": "high"
+     },
+     {
+      "title": "Persistent negative operating cash flows",
+      "detail": "Net cash used in operating activities was ₹(2,687.44) crore, ₹(2,815.75) crore and ₹(1,372.56) crore in FY26, FY25 and FY24 respectively.",
+      "severity": "high"
+     },
+     {
+      "title": "High product concentration in personal loans",
+      "detail": "Personal loans accounted for 56.09%, 49.05% and 43.33% of total AUM as of March 31, 2026, 2025 and 2024 respectively.",
+      "severity": "high"
+     },
+     {
+      "title": "Sourcing concentration from top channel partners",
+      "detail": "Top 10 channel partners sourced 36.59%, 34.32% and 30.56% of total AUM in FY26, FY25 and FY24 respectively.",
+      "severity": "medium"
+     },
+     {
+      "title": "Geographic concentration of student loans in the US",
+      "detail": "US-focused student loans accounted for 36.41%, 69.68% and 82.33% of student loan disbursements in FY26, FY25 and FY24 respectively.",
+      "severity": "medium"
+     },
+     {
+      "title": "Working capital demand loans recallable on demand",
+      "detail": "The company has borrowings from banks in the form of working capital demand loans that are recallable on demand.",
+      "severity": "medium"
+     },
+     {
+      "title": "Periodic RBI inspections and regulatory compliance risk",
+      "detail": "Material subsidiary IFSL is subject to periodic RBI inspections where non-compliance could lead to penalties, restrictions, or license cancellation.",
+      "severity": "medium"
+     }
+    ],
+    "source_doc": "Prospectus",
+    "notes": "Audited consolidated figures for FY24, FY25, and FY26. Interim stub periods for six months ended September 30, 2026 (Revenue ₹1,607.45 cr, PAT ₹320.50 cr) and September 30, 2025 are excluded from financial arrays."
+   },
+   "verification": {
+    "status": "ok",
+    "checked": 86,
+    "notFound": 0,
+    "issues": [],
+    "sourceDoc": "Prospectus"
+   },
    "fetchedAt": "2026-12-11T17:36:49.976Z"
   },
   {
@@ -10438,8 +11398,8 @@
    "fundamentals": {
     "company": "TMC Transformers (India) Limited",
     "basis": "Consolidated",
-    "about": "TMC Transformers (India) Limited is an Indian manufacturer of oil-filled and dry-type transformers and compact sub-stations. The company operates manufacturing facilities at Vadodara, Gujarat with backward integration into CRGO electrical steel processing through its wholly-owned subsidiary. It supplies transformers up to 160 MVA / 220 kV class across sectors including railways, renewables, metro rail, DISCOMs, and industrial infrastructure.",
-    "sector": "Heavy Electrical Equipment",
+    "about": "TMC Transformers (India) Limited is an Indian transformer manufacturer operating an integrated, design-led manufacturing model. The company produces oil-filled transformers up to 160 MVA / 220 kV, dry-type transformers up to 20 MVA / 36 kV, and compact substations up to 3 MVA / 36 kV. It caters to critical infrastructure sectors including railways, renewables, metro rail, and power utilities from its manufacturing setup in Vadodara, Gujarat.",
+    "sector": "Electrical Equipment",
     "headquarters": "Vadodara, Gujarat",
     "founded_year": 2009,
     "periods": [
@@ -10547,9 +11507,9 @@
      ],
      "current_ratio": null,
      "nav_per_share": 26.27,
-     "pe_pre_ipo": null,
+     "pe_pre_ipo": 45.69,
      "pe_post_ipo": null,
-     "weighted_avg_eps": 9.72,
+     "weighted_avg_eps": 9.69,
      "other": [
       {
        "name": "Installed Capacity",
@@ -10579,15 +11539,6 @@
        ]
       },
       {
-       "name": "MVA per Transformer Sold",
-       "unit": "MVA",
-       "values": [
-        3.78,
-        4.46,
-        7.54
-       ]
-      },
-      {
        "name": "Order Book",
        "unit": "₹ crore",
        "values": [
@@ -10603,6 +11554,15 @@
         18.76,
         38.57,
         43.01
+       ]
+      },
+      {
+       "name": "Net Working Capital Days",
+       "unit": "Days",
+       "values": [
+        24,
+        59,
+        136
        ]
       }
      ]
@@ -10698,28 +11658,28 @@
      }
     ],
     "issue": {
-     "price_low": null,
-     "price_high": null,
+     "price_low": 611,
+     "price_high": 642,
      "total_issue_cr": 550,
      "fresh_issue_cr": 550,
-     "ofs_cr": null,
-     "fresh_issue_shares": null,
-     "ofs_shares": null,
+     "ofs_cr": 0,
+     "fresh_issue_shares": 8570248,
+     "ofs_shares": 0,
      "pre_issue_shares": null,
      "post_issue_shares": null,
      "face_value": 10,
      "objects": [
       {
-       "purpose": "Funding capital expenditure towards setting up a greenfield EHV transformer manufacturing facility at Halol, Gujarat",
+       "purpose": "Funding capital expenditure towards setting up the Proposed Facility",
        "amount_cr": 243.4
       },
       {
-       "purpose": "Part funding of incremental working capital requirements",
+       "purpose": "Part funding of the incremental working capital requirements of our Company",
        "amount_cr": 165.95
       },
       {
        "purpose": "General corporate purposes",
-       "amount_cr": null
+       "amount_cr": 102.05
       }
      ],
      "reservation_pct": {
@@ -10736,79 +11696,78 @@
      ],
      "holding_pre_pct": null,
      "holding_post_pct": null,
-     "background": "Hriday Narayan R Shukla has over 24 years of experience in electrical insulation and transformer manufacturing industry."
+     "background": "Hriday Narayan R Shukla has over 24 years of experience in electrical insulation and transformer manufacturing."
     },
     "concentration": {
      "top_customers_pct": 74.65,
      "govt_share_pct": null,
-     "note": "Top 10 customers accounted for 74.65% of revenue in FY26 (96.71% in Q1 FY27). Railways sector accounted for 42.19% of revenue in FY26."
+     "note": "Top 10 customers contributed 74.65% in FY26 and 96.71% in Q1FY27. Railways sector contributed 42.19% of revenue in FY26."
     },
     "order_book_cr": 1063.77,
     "litigation_note": null,
     "strengths": [
-     "Established transformer manufacturer transitioning towards higher MVA and kV classes with capabilities up to 160 MVA / 220 kV class.",
-     "Sole transformer manufacturer in India certified by RDSO for all transformer classes required for 2x25 kV railway traction substations.",
-     "Integrated manufacturing capabilities with backward integration into CRGO steel processing meeting 100% of internal requirements.",
-     "In-house design and engineering capabilities supported by NABL-accredited testing laboratory and CESI international certifications.",
-     "Strong revenue growth at 29.83% CAGR (FY24-FY26) with peer-leading gross profit margin of 43.01% in FY26.",
-     "Robust unexecuted order book of ₹1,063.77 crore as of September 30, 2026 providing medium-term revenue visibility.",
-     "Experienced leadership team with extensive technical and domain expertise in transformer design and manufacturing."
+     "Demonstrated transition towards higher MVA/kV class transformers with gross profit margin expanding to 43.01% in Fiscal 2026.",
+     "Only transformer manufacturer in India certified by RDSO for all transformer classes required for 2x25 kV railway traction substations.",
+     "One of only two Indian manufacturers certified by RDSO to manufacture 100 MVA / 220 kV Scott-connected traction transformers.",
+     "Integrated manufacturing capabilities with backward integration into CRGO steel processing through subsidiary ATS meeting 100% of internal requirements.",
+     "In-house design and engineering capabilities backed by NABL-accredited testing lab and international E2, C2, and F1 CESI certifications.",
+     "Order book of ₹1,063.77 crore as of September 30, 2026, growing at a 121.30% CAGR between FY24 and FY26."
     ],
     "risks": [
      {
-      "title": "High revenue concentration in railways sector",
-      "detail": "Derived 42.19% (₹176.05 crore) of revenue in FY26 and 36.35% in Q1 FY27 from railways; exposed to railway capex cuts or tendering delays.",
+      "title": "Customer Concentration",
+      "detail": "Top 10 customers contributed 74.65% of revenue in Fiscal 2026 and 96.71% in Q1FY27, exposing the company to client loss or payment delays.",
       "severity": "high"
      },
      {
-      "title": "Substantial customer concentration",
-      "detail": "Top 10 customers accounted for 74.65% (₹311.45 crore) of revenue in FY26 and 96.71% in Q1 FY27; loss of key clients could severely hurt business.",
+      "title": "Railways Sector Dependency",
+      "detail": "Railways accounted for 42.19% of revenue in FY26 and 36.35% in Q1FY27, making results dependent on railway capex and procurement.",
       "severity": "high"
      },
      {
-      "title": "Negative operating cash flows and working capital intensity",
-      "detail": "Operating cash flow was negative at ₹(9.82) crore in FY26 and ₹(41.71) crore in Q1 FY27, with net working capital days expanding to 136 days.",
+      "title": "Supplier Concentration",
+      "detail": "Top 10 suppliers accounted for 79.92% of COGS in FY26, without long-term supply arrangements.",
+      "severity": "medium"
+     },
+     {
+      "title": "Working Capital Requirements and Negative Operating Cash Flows",
+      "detail": "Business is working-capital intensive with working capital days rising to 136 days in FY26 and negative operating cash flow of ₹9.82 crore in FY26.",
       "severity": "high"
      },
      {
-      "title": "High supplier concentration",
-      "detail": "Top 10 suppliers contributed 79.92% (₹190.01 crore) of cost of goods sold in FY26, without long-term supply agreements.",
+      "title": "Capacity Utilization and Greenfield EHV Expansion",
+      "detail": "Existing utilization was 57.88% in FY26; entering the unfamiliar 78,000 MVA EHV transformer segment poses execution and commercialization risks.",
       "severity": "medium"
      },
      {
-      "title": "Execution risks in greenfield EHV facility expansion",
-      "detail": "Capex to set up 78,000 MVA greenfield facility at Halol enters high-voltage class where the company has limited operating experience.",
+      "title": "Lease Arrangements with Promoter Group",
+      "detail": "Registered office and manufacturing facility are situated on premises leased from promoter group entity United Insulation Industries.",
       "severity": "medium"
      },
      {
-      "title": "Premises leased from promoter entity",
-      "detail": "Registered office and manufacturing facility are located on premises leased from promoter-owned entity United Insulation Industries.",
+      "title": "Valuation Premium",
+      "detail": "Company P/E of 45.69 at cap price is at a premium to peer average P/E of 40.21.",
       "severity": "medium"
      },
      {
-      "title": "Outstanding borrowings and repayment delays",
-      "detail": "Total borrowings stood at ₹117.42 crore in FY26 with outstanding loans of ₹47.02 crore as of September 30, 2026, including two past delayed vehicle loan instalments.",
-      "severity": "medium"
-     },
-     {
-      "title": "Capacity utilization risks",
-      "detail": "Transformer facility utilization was 57.88% in FY26 and 50.08% in H1 FY27; under-utilization could negatively impact fixed cost absorption.",
+      "title": "Subsidiary Inter-Company Dependence",
+      "detail": "Subsidiary Anshuman Transpower System derives majority of revenues from selling processed CRGO electrical steel to the company.",
       "severity": "low"
      }
     ],
-    "source_doc": "RHP",
-    "notes": "Financial figures converted from ₹ million to ₹ crore. FY24, FY25, and FY26 audited restated consolidated numbers extracted; Q1 FY27 (three-month period ended June 30, 2026) stub period excluded from financial arrays."
+    "source_doc": "Prospectus",
+    "notes": "Restated consolidated financial statements used. FY24, FY25, and FY26 are audited. Three-month period ended June 30, 2026 stub ignored in financial arrays. Negative operating cash flow reported in FY26."
    },
    "verification": {
     "status": "warn",
-    "checked": 105,
+    "checked": 106,
     "notFound": 0,
     "issues": [
      "Mar-24: reported debt/equity 0.04 vs borrowings/net worth 0.79 (RHP debt may include leases)",
      "Mar-25: reported debt/equity -0.12 vs borrowings/net worth 0.27 (RHP debt may include leases)",
      "Mar-26: reported debt/equity 0.13 vs borrowings/net worth 0.66 (RHP debt may include leases)"
     ],
-    "sourceDoc": "RHP"
+    "sourceDoc": "Prospectus"
    },
    "fetchedAt": "2026-12-08T11:35:08.628Z"
   },
