@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-15T23:57:33.869Z",
+ "generatedAt": "2026-12-16T00:20:45.725Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
-   "fetchedAt": "2026-12-15T23:54:48.852Z"
+   "fetchedAt": "2026-12-16T00:20:13.002Z"
   },
   {
    "name": "RHP documents via NSE (official): financials, KPI, peers, risks",
@@ -11,11 +11,11 @@
   },
   {
    "name": "SEBI public issues (official): DRHP / RHP filings",
-   "fetchedAt": "2026-12-15T23:55:04.659Z"
+   "fetchedAt": "2026-12-16T00:20:25.414Z"
   },
   {
    "name": "ipowatch.in + investorgain.com: GMP (unofficial, rumour data)",
-   "fetchedAt": "2026-12-15T23:54:56.522Z"
+   "fetchedAt": "2026-12-16T00:20:18.811Z"
   },
   {
    "name": "Yahoo Finance: post-listing prices",
@@ -55,7 +55,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-15T23:54:56.512Z",
+   "subsAsOn": "2026-12-16T00:20:18.641Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -107,6 +107,10 @@
      {
       "date": "2026-12-15",
       "gmp": 295
+     },
+     {
+      "date": "2026-12-16",
+      "gmp": 295
      }
     ]
    },
@@ -114,7 +118,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-15T23:54:56.512Z",
+   "fetchedAt": "2026-12-16T00:20:18.641Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -149,7 +153,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-15T23:54:56.522Z",
+   "subsAsOn": "2026-12-16T00:20:18.810Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -182,7 +186,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-15T23:54:56.522Z",
+   "fetchedAt": "2026-12-16T00:20:18.810Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -217,7 +221,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-15T23:54:56.522Z",
+   "subsAsOn": "2026-12-16T00:20:18.810Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -250,7 +254,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-15T23:54:56.522Z",
+   "fetchedAt": "2026-12-16T00:20:18.810Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -322,16 +326,22 @@
    "minInvestment": 14742,
    "minInvestmentLots": 1,
    "contacts": {
-    "company": null,
+    "company": {
+     "address": null,
+     "phone": null,
+     "email": null,
+     "website": "https://applcontainers.com",
+     "contactPerson": null
+    },
     "registrar": {
      "name": "Bigshare Services Private Limited",
      "address": "Office No. S6-2, 6th Floor, Pinnacle Business Park, Next to Ahura Center, Mahakali Caves Road, Andheri East, Mumbai - 400093",
      "phone": "+91 22 6263 8200",
      "email": "ipo@bigshareonline.com",
      "contactPerson": "Mr. Sagar Pathare",
-     "website": null
+     "website": "https://www.bigshareonline.com"
     },
-    "source": "NSE issue info"
+    "source": "NSE issue info + offer document (company website from offer document cover)"
    },
    "anchorSummary": null,
    "bidSplit": null,
@@ -370,7 +380,7 @@
     "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_APPLCONTNR.zip",
     "anchor": null
    },
-   "logo": null,
+   "logo": "data/logos/APPLCONTNR.webp",
    "documents": [
     {
      "label": "Price band ad / basis for issue price (zip from NSE)",
@@ -455,6 +465,10 @@
      {
       "date": "2026-12-15",
       "gmp": 24
+     },
+     {
+      "date": "2026-12-16",
+      "gmp": 24
      }
     ]
    },
@@ -486,8 +500,295 @@
      "ok": true
     }
    ],
-   "fundamentals": null,
-   "verification": null,
+   "fundamentals": {
+    "company": "APPL Containers Limited",
+    "basis": "Consolidated",
+    "about": "APPL Containers Limited is an Indian manufacturer of standard and specialized shipping containers with operations based in Bhavnagar, Gujarat. In Fiscal 2026, the company diversified into container leasing services. Through its wholly owned subsidiary, Aawadkrupa Plastomech Private Limited, it also designs and manufactures plastic extrusion plants and rope-making machinery.",
+    "sector": "Container Manufacturing & Logistics Infrastructure",
+    "headquarters": "Bhavnagar, Gujarat",
+    "founded_year": 2021,
+    "periods": [
+     "Mar-24",
+     "Mar-25",
+     "Mar-26"
+    ],
+    "financials": {
+     "total_assets": [
+      96.59,
+      135.02,
+      134.85
+     ],
+     "revenue": [
+      243.94,
+      325.82,
+      117.56
+     ],
+     "other_income": [
+      0.83,
+      3.12,
+      3.67
+     ],
+     "ebitda": [
+      39.88,
+      71.54,
+      22.77
+     ],
+     "pbt": [
+      32.85,
+      65.36,
+      20.44
+     ],
+     "pat": [
+      26.19,
+      51.92,
+      15.74
+     ],
+     "net_worth": [
+      -27.38,
+      24.53,
+      93.48
+     ],
+     "reserves": [
+      -29.88,
+      22.03,
+      79.75
+     ],
+     "borrowings": [
+      36.03,
+      23.11,
+      24.22
+     ],
+     "cash_and_bank": [
+      2.31,
+      3.11,
+      0.53
+     ],
+     "operating_cash_flow": [
+      26.73,
+      61.6,
+      14.32
+     ]
+    },
+    "kpi": {
+     "roce": [
+      -361.02,
+      162.17,
+      17.77
+     ],
+     "ronw": [
+      -95.66,
+      211.6,
+      16.84
+     ],
+     "roe": [
+      -64.71,
+      -3646.43,
+      26.67
+     ],
+     "eps_basic": [
+      20.96,
+      41.53,
+      11.74
+     ],
+     "eps_diluted": [
+      20.96,
+      41.53,
+      11.74
+     ],
+     "pat_margin": [
+      10.7,
+      15.78,
+      12.98
+     ],
+     "ebitda_margin": [
+      16.35,
+      21.96,
+      19.37
+     ],
+     "debt_equity": [
+      -1.32,
+      0.94,
+      0.26
+     ],
+     "current_ratio": [
+      1.35,
+      0.95,
+      2.57
+     ],
+     "nav_per_share": 69.74,
+     "pe_pre_ipo": null,
+     "pe_post_ipo": null,
+     "weighted_avg_eps": 23.21,
+     "other": [
+      {
+       "name": "No. of containers sold",
+       "unit": "TEU",
+       "values": [
+        5250,
+        7343,
+        3037
+       ]
+      },
+      {
+       "name": "Gross Profit Margin",
+       "unit": "%",
+       "values": [
+        26.41,
+        30.99,
+        37.26
+       ]
+      },
+      {
+       "name": "Net Fixed Asset Turnover",
+       "unit": "Times",
+       "values": [
+        5.61,
+        7.53,
+        1.97
+       ]
+      },
+      {
+       "name": "Net Working Capital Days",
+       "unit": "Days",
+       "values": [
+        20,
+        -5,
+        132
+       ]
+      }
+     ]
+    },
+    "peers": [
+     {
+      "name": "Jupiter Wagons Limited",
+      "revenue_cr": 2915.7,
+      "face_value": 10,
+      "cmp": 195.55,
+      "eps_basic": 4.02,
+      "eps_diluted": 4.02,
+      "nav": 70.03,
+      "pe": 48.64,
+      "ronw": 5.74
+     },
+     {
+      "name": "Kalyani Cast-Tech Limited",
+      "revenue_cr": 149.95,
+      "face_value": 10,
+      "cmp": 978.1,
+      "eps_basic": 23.89,
+      "eps_diluted": 23.89,
+      "nav": 113.75,
+      "pe": 40.94,
+      "ronw": 20.91
+     }
+    ],
+    "issue": {
+     "price_low": null,
+     "price_high": null,
+     "total_issue_cr": null,
+     "fresh_issue_cr": null,
+     "ofs_cr": null,
+     "fresh_issue_shares": 1230000,
+     "ofs_shares": 2515000,
+     "pre_issue_shares": null,
+     "post_issue_shares": null,
+     "face_value": 10,
+     "objects": [
+      {
+       "purpose": "Funding of incremental working capital requirements of the Company",
+       "amount_cr": 55
+      },
+      {
+       "purpose": "Pre-payment or re-payment, in full or in part, of all or a portion of certain outstanding borrowings availed by our Company",
+       "amount_cr": 16
+      },
+      {
+       "purpose": "General corporate purposes",
+       "amount_cr": null
+      }
+     ],
+     "reservation_pct": {
+      "anchor": null,
+      "qib": null,
+      "nii": null,
+      "retail": null,
+      "employee": null
+     }
+    },
+    "promoters": {
+     "names": [
+      "Hasmukhbhai Meghjibhai Viradiya",
+      "Vallabhbhai Meghjibhai Viradiya"
+     ],
+     "holding_pre_pct": null,
+     "holding_post_pct": null,
+     "background": "Hasmukhbhai Meghjibhai Viradiya (Managing Director) and Vallabhbhai Meghjibhai Viradiya (Whole-time Director) each possess over 21 years of experience in the fabrication and manufacturing industry."
+    },
+    "concentration": {
+     "top_customers_pct": 69.87,
+     "govt_share_pct": null,
+     "note": "Top 10 customers accounted for 69.87% of revenue in FY26, 92.19% in FY25, and 90.18% in FY24."
+    },
+    "order_book_cr": 287.3,
+    "litigation_note": "Outstanding proceedings include civil cases filed against promoters by My Money Solutions, a motor accident claim against subsidiary in Gujarat High Court, and ₹0.97 crore in disputed GST demands under appeal.",
+    "strengths": [
+     "Experienced promoters and senior management team with over 21 years of industry experience.",
+     "Bhavnagar manufacturing plant with 15,000 annual container capacity and automated fabrication using 16 robots.",
+     "Beneficiary of Make in India initiative and government support for Bhavnagar container manufacturing cluster.",
+     "Integrated operations spanning standard containers, specialized containers, leasing, and machinery manufacturing."
+    ],
+    "risks": [
+     {
+      "title": "High Customer Concentration",
+      "detail": "Top ten customers contributed 69.87% (₹82.14 crore) in FY26, 92.19% in FY25, and 90.18% in FY24; loss of key clients could severely harm business.",
+      "severity": "high"
+     },
+     {
+      "title": "Severe Revenue Contraction",
+      "detail": "Revenue from operations dropped 63.92% from ₹325.82 crore in FY25 to ₹117.56 crore in FY26 due to transition from job work to direct bidding.",
+      "severity": "high"
+     },
+     {
+      "title": "Past Negative Net Worth",
+      "detail": "Net worth was negative at ₹-27.38 crore in FY24 due to acquisition liability of subsidiary Aawadkrupa Plastomech Private Limited.",
+      "severity": "high"
+     },
+     {
+      "title": "Outstanding Debt and Restrictive Covenants",
+      "detail": "Total borrowings stood at ₹24.22 crore in FY26 with covenants that could trigger accelerated repayments or restrictions on operational flexibility.",
+      "severity": "medium"
+     },
+     {
+      "title": "Unfulfilled Export Obligations",
+      "detail": "Inability to meet ₹2.02 crore (₹201.93 lakhs FOB) export obligation under Advance Authorization Licenses could trigger customs duty and interest penalties.",
+      "severity": "medium"
+     },
+     {
+      "title": "Extensive Related-Party Transactions",
+      "detail": "Substantial dealings with promoters, including ₹16.25 crore in property purchases, large loans, and acquisition payments in FY26.",
+      "severity": "medium"
+     },
+     {
+      "title": "Delays in Environmental Approvals",
+      "detail": "Past delays in securing regulatory environmental approvals for manufacturing units pose risks of penalties or operational stoppages.",
+      "severity": "medium"
+     },
+     {
+      "title": "Outstanding Litigations",
+      "detail": "Company faces litigation including promoter cases by My Money Solutions, an MACT claim against subsidiary, and ₹0.97 crore GST demand under appeal.",
+      "severity": "low"
+     }
+    ],
+    "source_doc": "RHP",
+    "notes": "FY24, FY25, and FY26 financials are derived from Restated Consolidated Financial Information; Q1 FY27 stub period ended June 30, 2026 is excluded from financial arrays. Order book includes ₹235.76 crore direct/manufacturing orders and ₹51.54 crore lease orders as of October 31, 2026."
+   },
+   "verification": {
+    "status": "ok",
+    "checked": 69,
+    "notFound": 0,
+    "issues": [],
+    "sourceDoc": "RHP"
+   },
    "fetchedAt": "2026-12-15T19:01:15.301Z"
   },
   {
@@ -559,16 +860,22 @@
    "minInvestment": 14875,
    "minInvestmentLots": 1,
    "contacts": {
-    "company": null,
+    "company": {
+     "address": "Commercial Complex, D4 Saket, New Delhi - 110 017, India",
+     "phone": null,
+     "email": null,
+     "website": "https://carlsbergindia.com",
+     "contactPerson": null
+    },
     "registrar": {
      "name": "MUFG Intime India Private Limited",
      "address": "C 101, Embassy 247 L.B.S. Marg, Vikhroli (West) Mumbai 400 083, Maharashtra, India",
      "phone": "+91 810 811 4949",
      "email": "carlsberg.ipo@in.mpms.mufg.com",
      "contactPerson": "Shanti Gopalkrishnan",
-     "website": null
+     "website": "https://www.in.mpms.mufg.com"
     },
-    "source": "NSE issue info"
+    "source": "NSE issue info + offer document (company website from offer document cover)"
    },
    "anchorSummary": null,
    "bidSplit": null,
@@ -608,7 +915,7 @@
     "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_CARLINDIA.zip",
     "anchor": null
    },
-   "logo": null,
+   "logo": "data/logos/CARLINDIA.ico",
    "documents": [
     {
      "label": "Price band ad / basis for issue price (zip from NSE)",
@@ -700,6 +1007,10 @@
      {
       "date": "2026-12-15",
       "gmp": 101
+     },
+     {
+      "date": "2026-12-16",
+      "gmp": 101
      }
     ]
    },
@@ -731,8 +1042,290 @@
      "ok": true
     }
    ],
-   "fundamentals": null,
-   "verification": null,
+   "fundamentals": {
+    "company": "Carlsberg India Limited",
+    "basis": "Consolidated",
+    "about": "Carlsberg India Limited is an alcoholic beverage company offering a portfolio of internationally recognized beer brands including Carlsberg, Tuborg, and 1664 Blanc. It is a subsidiary of the Carlsberg Group and operates seven owned active breweries and multiple co-manufacturing partnerships across India. The company held an estimated 19.00% to 20.00% market share in the mainstream beer segment in India in FY2026.",
+    "sector": "Alcoholic Beverages",
+    "headquarters": null,
+    "founded_year": 2006,
+    "periods": [
+     "Mar-24",
+     "Mar-25",
+     "Mar-26"
+    ],
+    "financials": {
+     "total_assets": null,
+     "revenue": [
+      2961.94,
+      3438.26,
+      3891.96
+     ],
+     "other_income": null,
+     "ebitda": [
+      501.89,
+      682.55,
+      813.25
+     ],
+     "pbt": null,
+     "pat": [
+      321.03,
+      437.94,
+      534.51
+     ],
+     "net_worth": null,
+     "reserves": null,
+     "borrowings": null,
+     "cash_and_bank": null,
+     "operating_cash_flow": null
+    },
+    "kpi": {
+     "roce": [
+      46.9,
+      79.42,
+      61.7
+     ],
+     "ronw": [
+      17.61,
+      19.37,
+      24.87
+     ],
+     "roe": null,
+     "eps_basic": [
+      5.57,
+      7.6,
+      9.28
+     ],
+     "eps_diluted": [
+      3.91,
+      5.44,
+      6.75
+     ],
+     "pat_margin": [
+      10.84,
+      12.74,
+      13.73
+     ],
+     "ebitda_margin": [
+      16.94,
+      19.85,
+      20.9
+     ],
+     "debt_equity": null,
+     "current_ratio": null,
+     "nav_per_share": 37.31,
+     "pe_pre_ipo": null,
+     "pe_post_ipo": null,
+     "weighted_avg_eps": 8.1,
+     "other": [
+      {
+       "name": "Gross Profit Margin",
+       "unit": "%",
+       "values": [
+        47.18,
+        49.49,
+        50.03
+       ]
+      },
+      {
+       "name": "Sales Volume",
+       "unit": "kHL",
+       "values": [
+        5216.15,
+        5880.62,
+        6374.86
+       ]
+      },
+      {
+       "name": "Sales Volume",
+       "unit": "million cases",
+       "values": [
+        59.72,
+        66.8,
+        71.2
+       ]
+      },
+      {
+       "name": "Contribution of Premium and Super-Premium price tiers",
+       "unit": "%",
+       "values": [
+        21.3,
+        23.86,
+        24.72
+       ]
+      },
+      {
+       "name": "Realisation per HL",
+       "unit": "₹",
+       "values": [
+        5557.78,
+        5735.45,
+        6011.15
+       ]
+      },
+      {
+       "name": "Trade Working Capital as % of Net Revenue",
+       "unit": "%",
+       "values": [
+        15.61,
+        11.93,
+        11.39
+       ]
+      }
+     ]
+    },
+    "peers": [
+     {
+      "name": "United Breweries Limited",
+      "revenue_cr": 17463.49,
+      "face_value": 1,
+      "cmp": 1302.1,
+      "eps_basic": 15.63,
+      "eps_diluted": 15.63,
+      "nav": 171.03,
+      "pe": 83.31,
+      "ronw": 9.14
+     },
+     {
+      "name": "United Spirits Limited",
+      "revenue_cr": 27816,
+      "face_value": 2,
+      "cmp": 1440,
+      "eps_basic": 24.07,
+      "eps_diluted": 24.07,
+      "nav": 116.3,
+      "pe": 59.83,
+      "ronw": 21.73
+     },
+     {
+      "name": "Radico Khaitan Limited",
+      "revenue_cr": 20976.39,
+      "face_value": 2,
+      "cmp": 4680,
+      "eps_basic": 45.16,
+      "eps_diluted": 45.12,
+      "nav": 247.63,
+      "pe": 103.72,
+      "ronw": 18.23
+     },
+     {
+      "name": "Allied Blenders and Distillers Limited",
+      "revenue_cr": 7571.35,
+      "face_value": 2,
+      "cmp": 829.55,
+      "eps_basic": 8.16,
+      "eps_diluted": 8.16,
+      "nav": 59.41,
+      "pe": 101.66,
+      "ronw": 13.25
+     }
+    ],
+    "issue": {
+     "price_low": null,
+     "price_high": null,
+     "total_issue_cr": null,
+     "fresh_issue_cr": 0,
+     "ofs_cr": null,
+     "fresh_issue_shares": 0,
+     "ofs_shares": 86418887,
+     "pre_issue_shares": null,
+     "post_issue_shares": null,
+     "face_value": 1,
+     "objects": [
+      {
+       "purpose": "Achieve the benefits of listing the Equity Shares on the Stock Exchanges",
+       "amount_cr": null
+      },
+      {
+       "purpose": "Carry out the Offer for Sale of up to 86,418,887 Equity Shares by the Promoter Selling Shareholder",
+       "amount_cr": null
+      }
+     ],
+     "reservation_pct": {
+      "anchor": null,
+      "qib": null,
+      "nii": null,
+      "retail": null,
+      "employee": null
+     }
+    },
+    "promoters": {
+     "names": [
+      "Carlsberg A/S"
+     ],
+     "holding_pre_pct": null,
+     "holding_post_pct": null,
+     "background": "Carlsberg A/S is the listed ultimate holding company of the Carlsberg Group, possessing a 178-year heritage with operations across more than 120 global markets."
+    },
+    "concentration": {
+     "top_customers_pct": null,
+     "govt_share_pct": null,
+     "note": "Tuborg Strong accounted for 72.60% of Gross Sales in FY2026. Seven states accounted for 91.34% of FY2026 Gross Sales. Top 10 suppliers accounted for 68.64% of total purchases in FY2026."
+    },
+    "order_book_cr": null,
+    "litigation_note": "Includes ₹139.06 crore impairment provision on Bihar plant following prohibition, along with title and lease deed disputes for freehold and leasehold land plots pending in various courts.",
+    "strengths": [
+     "Portfolio of leading international brands including Carlsberg, Tuborg, and 1664 Blanc across Super-Premium, Premium, and Mainstream price tiers.",
+     "Strategic cluster-based targeting across Indian states and union territories ensuring focused resource allocation and commercial reach.",
+     "Robust go-to-market approach and innovative brand-building initiatives driving brand awareness and high customer recall.",
+     "Strategically located network of seven owned breweries complemented by co-manufacturers, covering key demand centers in India.",
+     "Experienced and tenured management team backed by global operational best practices of the Carlsberg Group.",
+     "Strong track record of execution delivering 14.63% Net Revenue CAGR from FY2024 to FY2026 alongside healthy operating margins."
+    ],
+    "risks": [
+     {
+      "title": "Dependence on Carlsberg Group",
+      "detail": "The company relies heavily on Carlsberg Group entities for product development, raw material procurement, brand licensing, IT systems, and technical know-how.",
+      "severity": "high"
+     },
+     {
+      "title": "Extensive licensing and fragmented regulatory regime",
+      "detail": "The alcobev industry is subject to complex, state-level regulations covering pricing, taxation, prohibition, inter-state distribution, and licensing.",
+      "severity": "high"
+     },
+     {
+      "title": "Inability to freely adjust product sales prices",
+      "detail": "Product pricing is tightly controlled by state and union territory governments, limiting the ability to pass on cost increases to consumers.",
+      "severity": "high"
+     },
+     {
+      "title": "High product revenue concentration",
+      "detail": "Sale of Tuborg Strong accounted for 72.60% of Gross Sales in FY2026 (73.82% in FY2025 and 76.54% in FY2024).",
+      "severity": "high"
+     },
+     {
+      "title": "Geographic concentration across seven key states",
+      "detail": "Maharashtra, Rajasthan, Karnataka, Uttar Pradesh, Haryana, West Bengal, and Odisha contributed 91.34% of Gross Sales in FY2026.",
+      "severity": "medium"
+     },
+     {
+      "title": "Heavy reliance on top suppliers",
+      "detail": "The top 10 raw and packaging material suppliers accounted for 68.64% of total purchases in FY2026.",
+      "severity": "medium"
+     },
+     {
+      "title": "Advertising restrictions on alcobev products",
+      "detail": "Strict legal restrictions on direct advertising under Indian laws constrain marketing strategies and brand promotion capabilities.",
+      "severity": "medium"
+     },
+     {
+      "title": "Excise collection mechanism changes",
+      "detail": "Regulatory changes in excise duty collection mechanisms in Uttar Pradesh since December 2024 impact comparability of duties and operational processes.",
+      "severity": "low"
+     }
+    ],
+    "source_doc": "RHP",
+    "notes": "Financial figures represent Restated Consolidated Financial Information. Revenue reflects Net Revenue as defined by the company (gross of excise duty is ₹8,708.79 crore for FY2026). Six-month stub periods ended September 30, 2025 and September 30, 2026 are excluded from historical arrays. The Offer consists entirely of an Offer for Sale with no fresh issue proceeds received by the company."
+   },
+   "verification": {
+    "status": "fail",
+    "checked": 52,
+    "notFound": 0,
+    "issues": [
+     "MISSING core field financials.net_worth"
+    ],
+    "sourceDoc": "RHP"
+   },
    "fetchedAt": "2026-12-15T19:01:21.066Z"
   },
   {
@@ -804,16 +1397,22 @@
    "minInvestment": 14740,
    "minInvestmentLots": 1,
    "contacts": {
-    "company": null,
+    "company": {
+     "address": null,
+     "phone": null,
+     "email": null,
+     "website": "https://polohotelsandresorts.com",
+     "contactPerson": null
+    },
     "registrar": {
      "name": "MUFG Intime India Private Limited",
      "address": "C 101, Embassy 247, L.B.S. Marg Vikhroli West, Mumbai 400 083 Maharashtra, India",
      "phone": "+91 81081 14949",
      "email": "hotelpolo.ipo@in.mpms.mufg.com",
      "contactPerson": "Shanti Gopalkrishnan",
-     "website": null
+     "website": "https://www.in.mpms.mufg.com"
     },
-    "source": "NSE issue info"
+    "source": "NSE issue info + offer document (company website from offer document cover)"
    },
    "anchorSummary": null,
    "bidSplit": null,
@@ -852,7 +1451,7 @@
     "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_HOTELPOLO.zip",
     "anchor": null
    },
-   "logo": null,
+   "logo": "data/logos/HOTELPOLO.png",
    "documents": [
     {
      "label": "Price band ad / basis for issue price (zip from NSE)",
@@ -934,8 +1533,361 @@
      "ok": true
     }
    ],
-   "fundamentals": null,
-   "verification": null,
+   "fundamentals": {
+    "company": "Hotel Polo Towers Limited",
+    "basis": "Consolidated",
+    "about": "Hotel Polo Towers Limited develops, owns, operates, and manages upscale and midscale hotels and resorts in Northeast, East, and North India under the 'Polo' and 'Max' brands. The company operates eight hotels and resorts with 459 keys alongside 16 on-premise restaurants and five standalone outlets. It is the largest hotel group in the Seven Sister States of Northeast India by number of hotels.",
+    "sector": "Hospitality / Hotels & Resorts",
+    "headquarters": "Shillong, Meghalaya",
+    "founded_year": 1986,
+    "periods": [
+     "Mar-24",
+     "Mar-25",
+     "Mar-26"
+    ],
+    "financials": {
+     "total_assets": [
+      250.47,
+      269.38,
+      307.23
+     ],
+     "revenue": [
+      89.93,
+      117.97,
+      131.26
+     ],
+     "other_income": [
+      6.84,
+      5.64,
+      5.88
+     ],
+     "ebitda": [
+      35.8,
+      55.14,
+      57.75
+     ],
+     "pbt": [
+      15.9,
+      28.44,
+      30.9
+     ],
+     "pat": [
+      12,
+      22.09,
+      21.67
+     ],
+     "net_worth": [
+      103.23,
+      113,
+      129.82
+     ],
+     "reserves": [
+      97.86,
+      111.72,
+      115.6
+     ],
+     "borrowings": [
+      56.77,
+      48.33,
+      71.15
+     ],
+     "cash_and_bank": [
+      3.98,
+      5.9,
+      7.58
+     ],
+     "operating_cash_flow": [
+      30.73,
+      59.63,
+      29.4
+     ]
+    },
+    "kpi": {
+     "roce": [
+      11.13,
+      15.9,
+      15
+     ],
+     "ronw": [
+      11.8,
+      19.7,
+      16.61
+     ],
+     "roe": null,
+     "eps_basic": [
+      2.01,
+      3.47,
+      3.4
+     ],
+     "eps_diluted": [
+      2.01,
+      3.47,
+      3.4
+     ],
+     "pat_margin": [
+      12.4,
+      17.87,
+      15.8
+     ],
+     "ebitda_margin": [
+      36.99,
+      44.6,
+      42.11
+     ],
+     "debt_equity": null,
+     "current_ratio": null,
+     "nav_per_share": 22.55,
+     "pe_pre_ipo": null,
+     "pe_post_ipo": null,
+     "weighted_avg_eps": 3.19,
+     "other": [
+      {
+       "name": "Average Room Rate",
+       "unit": "₹",
+       "values": [
+        4798.32,
+        5251.95,
+        5684.69
+       ]
+      },
+      {
+       "name": "Average Occupancy",
+       "unit": "%",
+       "values": [
+        69.12,
+        69.63,
+        68.34
+       ]
+      },
+      {
+       "name": "TRevPAR",
+       "unit": "₹",
+       "values": [
+        6540.38,
+        7257.44,
+        7511.72
+       ]
+      },
+      {
+       "name": "Inventory / Keys",
+       "unit": "Keys",
+       "values": [
+        391,
+        425,
+        411
+       ]
+      },
+      {
+       "name": "Number of Operational Hotels",
+       "unit": "Hotels",
+       "values": [
+        9,
+        9,
+        8
+       ]
+      },
+      {
+       "name": "F&B Contribution to Revenue",
+       "unit": "%",
+       "values": [
+        46.7,
+        45.3,
+        39.81
+       ]
+      }
+     ]
+    },
+    "peers": [
+     {
+      "name": "The Indian Hotels Company Limited",
+      "revenue_cr": 9689.22,
+      "face_value": 1,
+      "cmp": null,
+      "eps_basic": 14.64,
+      "eps_diluted": 14.64,
+      "nav": 104.95,
+      "pe": 62.3,
+      "ronw": 15.04
+     },
+     {
+      "name": "ITC Hotels Limited",
+      "revenue_cr": 4139.4,
+      "face_value": 1,
+      "cmp": null,
+      "eps_basic": 3.92,
+      "eps_diluted": 3.92,
+      "nav": 56.16,
+      "pe": 47,
+      "ronw": 7.02
+     },
+     {
+      "name": "EIH Limited",
+      "revenue_cr": 2939.63,
+      "face_value": 2,
+      "cmp": null,
+      "eps_basic": 10.05,
+      "eps_diluted": 10.05,
+      "nav": 86.5,
+      "pe": 33.25,
+      "ronw": 12.15
+     },
+     {
+      "name": "Lemon Tree Hotels Limited",
+      "revenue_cr": 1444.5,
+      "face_value": 10,
+      "cmp": null,
+      "eps_basic": 2.87,
+      "eps_diluted": 2.87,
+      "nav": 26.26,
+      "pe": 44.44,
+      "ronw": 13.87
+     },
+     {
+      "name": "Leela Palaces Hotels & Resorts Limited",
+      "revenue_cr": 1527.29,
+      "face_value": 10,
+      "cmp": null,
+      "eps_basic": 12.43,
+      "eps_diluted": 12.43,
+      "nav": 193.22,
+      "pe": 56.16,
+      "ronw": 6.25
+     },
+     {
+      "name": "Apeejay Surrendra Park Hotels Limited",
+      "revenue_cr": 707.28,
+      "face_value": 1,
+      "cmp": null,
+      "eps_basic": 3.08,
+      "eps_diluted": 3.08,
+      "nav": 62.9,
+      "pe": 33.15,
+      "ronw": 4.9
+     }
+    ],
+    "issue": {
+     "price_low": null,
+     "price_high": null,
+     "total_issue_cr": null,
+     "fresh_issue_cr": 250,
+     "ofs_cr": null,
+     "fresh_issue_shares": null,
+     "ofs_shares": null,
+     "pre_issue_shares": 57875000,
+     "post_issue_shares": null,
+     "face_value": 2,
+     "objects": [
+      {
+       "purpose": "Part-financing for establishment, expansion and upgradation of Lakeside Resort and Dimapur Project",
+       "amount_cr": 62.88
+      },
+      {
+       "purpose": "Financing capital expenditure requirements of the Company for Shillong and Aizawl properties",
+       "amount_cr": 28.41
+      },
+      {
+       "purpose": "Investment in Subsidiaries for capital expenditure requirements (Woodstock, Manor Floatel, HPT Orchid)",
+       "amount_cr": 21.7
+      },
+      {
+       "purpose": "Pre-payment/re-payment of certain outstanding borrowings availed by the Company",
+       "amount_cr": 29.3
+      },
+      {
+       "purpose": "Investment in Subsidiary HPT Orchid Resort for repayment/prepayment of borrowings",
+       "amount_cr": 12.1
+      },
+      {
+       "purpose": "Funding inorganic growth through unidentified acquisitions and general corporate purposes",
+       "amount_cr": null
+      }
+     ],
+     "reservation_pct": {
+      "anchor": null,
+      "qib": null,
+      "nii": null,
+      "retail": null,
+      "employee": null
+     }
+    },
+    "promoters": {
+     "names": [
+      "Kishan Tibrewalla",
+      "Deval Tibrewalla",
+      "Prem Tibrewalla",
+      "Kishan Tibrewalla HUF"
+     ],
+     "holding_pre_pct": 99.99,
+     "holding_post_pct": null,
+     "background": "Kishan Tibrewalla founded the company with over four decades of entrepreneurial experience. Deval Tibrewalla holds a hospitality diploma from École Hôtelière de Lausanne and leads operational scaling."
+    },
+    "concentration": {
+     "top_customers_pct": null,
+     "govt_share_pct": null,
+     "note": "A significant portion of operational revenues is concentrated in Northeast India, where five out of eight operational hotels are situated."
+    },
+    "order_book_cr": null,
+    "litigation_note": "Total contingent liabilities of ₹33.53 crore as of June 30, 2026, including claims of ₹17.57 crore against subsidiary Manor Floatel by Kolkata Port Trust. Notices and summons received from SFIO, ED, and CBI regarding Rose Valley transactions.",
+    "strengths": [
+     "Largest hotel group in the Seven Sister States of Northeast India by number of hotels, positioned to harness regional tourism growth.",
+     "Strategically located upscale and midscale properties offering curated guest experiences rooted in local culture and natural heritage.",
+     "Diversified revenue base supported by robust food and beverage operations, contributing 39.81% of operating revenue in Fiscal 2026.",
+     "Strong development pipeline with over 1,200 keys planned across state capitals and strategic destinations in Northeast India.",
+     "Consistent financial track record delivering an EBITDA margin of 42.11% in Fiscal 2026.",
+     "Experienced multi-generational promoter leadership with over 35 years of deep regional hospitality expertise."
+    ],
+    "risks": [
+     {
+      "title": "Regulatory and investigative summons regarding Rose Valley transactions",
+      "detail": "The company, promoters, and promoter group entities have received notices/summons from SFIO, ED under PMLA, and CBI regarding Rose Valley transactions.",
+      "severity": "high"
+     },
+     {
+      "title": "Past SEBI adjudication order and penalty",
+      "detail": "SEBI previously passed an adjudication order imposing a monetary penalty on the company for violation of fraudulent and unfair trade practice regulations.",
+      "severity": "high"
+     },
+     {
+      "title": "Substantial contingent liabilities of ₹33.53 crore",
+      "detail": "As of June 30, 2026, contingent liabilities stand at ₹33.53 crore, including ₹17.57 crore in claims against subsidiary Manor Floatel and disputed taxes.",
+      "severity": "high"
+     },
+     {
+      "title": "Significant outstanding indebtedness of ₹78.34 crore",
+      "detail": "As of August 31, 2026, consolidated borrowings stood at ₹78.34 crore, requiring substantial cash flow generation for debt servicing.",
+      "severity": "high"
+     },
+     {
+      "title": "Geographical concentration in Northeast India",
+      "detail": "Five of the company's eight operational hotels and most F&B outlets are in Northeast India, exposing it to regional disruptions and unrest.",
+      "severity": "medium"
+     },
+     {
+      "title": "Legal dispute between Manor Floatel and Kolkata Port Trust",
+      "detail": "Subsidiary Manor Floatel is involved in litigation with Syama Prasad Mookerjee Port regarding alleged dues and lease rentals for the floating hotel premises.",
+      "severity": "medium"
+     },
+     {
+      "title": "Execution risks and unappraised deployment for expansion projects",
+      "detail": "Capital expenditure for greenfield Dimapur and Lakeside Resort projects has not been independently appraised, exposing them to potential cost and time overruns.",
+      "severity": "medium"
+     },
+     {
+      "title": "Lease and concession agreement renewal risks",
+      "detail": "Hotels and restaurant properties are located on premises held under lease, license, or concession agreements subject to non-renewal or termination.",
+      "severity": "medium"
+     }
+    ],
+    "source_doc": "RHP",
+    "notes": "Financial figures are consolidated. The stub period for the three months ended June 30, 2026 is ignored in the arrays and mentioned in notes. Stock split (to ₹2) and 3:1 bonus issue were executed in June 2025."
+   },
+   "verification": {
+    "status": "ok",
+    "checked": 84,
+    "notFound": 0,
+    "issues": [],
+    "sourceDoc": "RHP"
+   },
    "fetchedAt": "2026-12-15T19:01:26.808Z"
   },
   {
@@ -1007,16 +1959,22 @@
    "minInvestment": 13770,
    "minInvestmentLots": 1,
    "contacts": {
-    "company": null,
+    "company": {
+     "address": null,
+     "phone": null,
+     "email": null,
+     "website": "https://ujinpharma.com",
+     "contactPerson": null
+    },
     "registrar": {
      "name": "KFin Technologies Limited",
      "address": "301, The Centrium, 3rd Floor, 57, Lal Bahadur Shastri Road, Nav Pada, Kurla (West), Mumbai- 400 070, Maharashtra, India",
      "phone": "+91 40 6716 2222",
      "email": "ujinpharma.ipo@kfintech.com",
      "contactPerson": "Willam R",
-     "website": null
+     "website": "https://www.kfintech.com"
     },
-    "source": "NSE issue info"
+    "source": "NSE issue info + offer document (company website from offer document cover)"
    },
    "anchorSummary": null,
    "bidSplit": null,
@@ -1055,7 +2013,7 @@
     "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_UJINPHARMA.zip",
     "anchor": null
    },
-   "logo": null,
+   "logo": "data/logos/UJINPHARMA.ico",
    "documents": [
     {
      "label": "Price band ad / basis for issue price (zip from NSE)",
@@ -1132,6 +2090,10 @@
      {
       "date": "2026-12-15",
       "gmp": 5
+     },
+     {
+      "date": "2026-12-16",
+      "gmp": 5
      }
     ]
    },
@@ -1163,8 +2125,321 @@
      "ok": true
     }
    ],
-   "fundamentals": null,
-   "verification": null,
+   "fundamentals": {
+    "company": "Ujin Pharma Limited",
+    "basis": "Consolidated",
+    "about": "Ujin Pharma Limited is engaged in the distribution and supply of a diversified portfolio of solvents, specialty chemicals, acids, monomers, pharmaceutical raw materials, and nutraceuticals. It operates distribution infrastructure in Maharashtra and Gujarat, serving customers across India and select international markets. Through its subsidiary SSOPL, the company also engages in value-added chemical processing including solvent recycling and recovery.",
+    "sector": "Chemical Distribution & Specialty Chemicals",
+    "headquarters": "Mumbai, Maharashtra",
+    "founded_year": 2005,
+    "periods": [
+     "Mar-24",
+     "Mar-25",
+     "Mar-26"
+    ],
+    "financials": {
+     "total_assets": [
+      483.5,
+      616.29,
+      853.41
+     ],
+     "revenue": [
+      1490.9,
+      1628.83,
+      2194.33
+     ],
+     "other_income": [
+      6.43,
+      7.24,
+      16.93
+     ],
+     "ebitda": [
+      29.62,
+      35.45,
+      72.92
+     ],
+     "pbt": [
+      19.73,
+      18.06,
+      56.41
+     ],
+     "pat": [
+      16.01,
+      14.29,
+      45.16
+     ],
+     "net_worth": [
+      108.58,
+      132.29,
+      177.46
+     ],
+     "reserves": [
+      108.58,
+      114.52,
+      157.49
+     ],
+     "borrowings": [
+      147.22,
+      207.68,
+      288.78
+     ],
+     "cash_and_bank": [
+      71.62,
+      87.66,
+      116.17
+     ],
+     "operating_cash_flow": [
+      -42.89,
+      36.78,
+      -25.15
+     ]
+    },
+    "kpi": {
+     "roce": [
+      14.05,
+      12.54,
+      19.05
+     ],
+     "ronw": [
+      15.85,
+      11.87,
+      29.16
+     ],
+     "roe": [
+      15.85,
+      12.15,
+      30.28
+     ],
+     "eps_basic": [
+      3.2,
+      2.51,
+      6.64
+     ],
+     "eps_diluted": [
+      3.2,
+      2.51,
+      6.64
+     ],
+     "pat_margin": [
+      1.07,
+      0.87,
+      2.04
+     ],
+     "ebitda_margin": [
+      1.99,
+      2.18,
+      3.32
+     ],
+     "debt_equity": [
+      1.36,
+      1.57,
+      1.63
+     ],
+     "current_ratio": null,
+     "nav_per_share": 27.42,
+     "pe_pre_ipo": null,
+     "pe_post_ipo": null,
+     "weighted_avg_eps": 4.69,
+     "other": [
+      {
+       "name": "Quantity Sold",
+       "unit": "MT",
+       "values": [
+        192941.73,
+        208133.43,
+        385079.87
+       ]
+      },
+      {
+       "name": "Number of Customers",
+       "unit": "Actual",
+       "values": [
+        795,
+        721,
+        931
+       ]
+      },
+      {
+       "name": "Number of Suppliers",
+       "unit": "Actual",
+       "values": [
+        318,
+        319,
+        475
+       ]
+      },
+      {
+       "name": "Net Debt",
+       "unit": "₹ crore",
+       "values": [
+        75.6,
+        120.09,
+        172.66
+       ]
+      }
+     ]
+    },
+    "peers": [
+     {
+      "name": "Shiv Texchem Limited",
+      "revenue_cr": 2776.07,
+      "face_value": 10,
+      "cmp": 119.55,
+      "eps_basic": 49.61,
+      "eps_diluted": 49.61,
+      "nav": 177.22,
+      "pe": 2.41,
+      "ronw": 20.93
+     },
+     {
+      "name": "Deepak Nitrite Limited",
+      "revenue_cr": 7887.07,
+      "face_value": 2,
+      "cmp": 1589.05,
+      "eps_basic": 40.36,
+      "eps_diluted": 40.36,
+      "nav": 430.3,
+      "pe": 39.37,
+      "ronw": 10.67
+     },
+     {
+      "name": "Balaji Amines Limited",
+      "revenue_cr": 1415.69,
+      "face_value": 2,
+      "cmp": 1822.45,
+      "eps_basic": 51.6,
+      "eps_diluted": 51.6,
+      "nav": 664.09,
+      "pe": 35.32,
+      "ronw": 8.64
+     },
+     {
+      "name": "Alkyl Amines Chemicals Limited",
+      "revenue_cr": 1535.85,
+      "face_value": 2,
+      "cmp": 1614.3,
+      "eps_basic": 35.2,
+      "eps_diluted": 35.15,
+      "nav": 299.52,
+      "pe": 45.93,
+      "ronw": 13.48
+     }
+    ],
+    "issue": {
+     "price_low": null,
+     "price_high": null,
+     "total_issue_cr": null,
+     "fresh_issue_cr": null,
+     "ofs_cr": null,
+     "fresh_issue_shares": 11869100,
+     "ofs_shares": 7282300,
+     "pre_issue_shares": 64705883,
+     "post_issue_shares": null,
+     "face_value": 10,
+     "objects": [
+      {
+       "purpose": "Investment in Altra Agro-Chem Private Limited by subscription to equity shares to make it a subsidiary",
+       "amount_cr": 61.72
+      },
+      {
+       "purpose": "Investment in Altra Pharma-Chem Private Limited by subscription to equity shares to make it a subsidiary",
+       "amount_cr": 21.64
+      },
+      {
+       "purpose": "Repayment or pre-payment in part or full of certain borrowings availed by the Company",
+       "amount_cr": 32
+      },
+      {
+       "purpose": "General Corporate Purposes",
+       "amount_cr": null
+      }
+     ],
+     "reservation_pct": {
+      "anchor": null,
+      "qib": null,
+      "nii": null,
+      "retail": null,
+      "employee": null
+     }
+    },
+    "promoters": {
+     "names": [
+      "Jinesh Rasiklal Sheth",
+      "Umang Ketan Mehta"
+     ],
+     "holding_pre_pct": null,
+     "holding_post_pct": null,
+     "background": "Both promoters individually possess over two decades of experience in the chemical and pharmaceutical sectors."
+    },
+    "concentration": {
+     "top_customers_pct": null,
+     "govt_share_pct": null,
+     "note": "Top 10 suppliers contributed 41.06% of total purchases in Fiscal 2026. Domestic sales in Maharashtra and Gujarat accounted for 84.66% of revenue in Fiscal 2026."
+    },
+    "order_book_cr": null,
+    "litigation_note": "Disputed income tax demands and sales tax/GST matters aggregated to ₹11.23 crore as of March 31, 2026 (₹11.25 crore as of June 30, 2026), along with outstanding letters of credit not acknowledged as debts.",
+    "strengths": [
+     "Efficient sourcing network with 251 suppliers across 18 countries supporting distribution and chemical processing operations.",
+     "Diversified portfolio of over 100 chemical products catering to multiple end-use industries.",
+     "Established customer network supplying products across 22 Indian States/UTs and 15 export countries.",
+     "Expansion into value-added chemical processing and solvent recycling through subsidiary SSOPL.",
+     "Well-located warehousing and storage capabilities across Bhiwandi, Maharashtra and Kandla, Gujarat.",
+     "Substantial revenue scale expanding from ₹1,490.90 crore in Fiscal 2024 to ₹2,194.33 crore in Fiscal 2026.",
+     "Strategic expansion into complementary agrochemical and pharmaceutical intermediates via associate companies.",
+     "Experienced promoter-led management team with over two decades of industry expertise."
+    ],
+    "risks": [
+     {
+      "title": "Substantial revenue concentration in distribution operations",
+      "detail": "Distribution business generated 95.92% of product sales in Fiscal 2026 and 97.91% in Q1 FY27, leaving the business vulnerable to demand and price shocks.",
+      "severity": "high"
+     },
+     {
+      "title": "Historical negative operating cash flows",
+      "detail": "Incurred negative cash flows from operating activities of ₹25.15 crore in Fiscal 2026, ₹42.89 crore in Fiscal 2024, and ₹0.18 crore in Q1 FY27.",
+      "severity": "high"
+     },
+     {
+      "title": "High reliance on international chemical imports",
+      "detail": "Imports constituted 29.64% of total purchases in Fiscal 2026 and 44.18% in Q1 FY27, exposing operations to geopolitical tensions and shipping disruptions.",
+      "severity": "high"
+     },
+     {
+      "title": "Significant supplier concentration",
+      "detail": "Top 10 suppliers accounted for 41.06% of total purchases in Fiscal 2026 and 45.35% in Q1 FY27.",
+      "severity": "medium"
+     },
+     {
+      "title": "Geographic concentration in Maharashtra and Gujarat",
+      "detail": "Customers located in Maharashtra and Gujarat accounted for 84.66% of revenue in Fiscal 2026 and 86.56% in Q1 FY27.",
+      "severity": "medium"
+     },
+     {
+      "title": "Risks related to proposed investments in Associate Companies",
+      "detail": "Allocating ₹61.72 crore and ₹21.64 crore of Net Proceeds into Altra Agro and Altra Pharma, entities which have previously incurred losses.",
+      "severity": "medium"
+     },
+     {
+      "title": "Outstanding contingent tax liabilities",
+      "detail": "Disputed income tax and sales tax/GST demands aggregated to ₹11.23 crore as of March 31, 2026 and ₹11.25 crore as of June 30, 2026.",
+      "severity": "medium"
+     },
+     {
+      "title": "Key premises operating under lease agreements",
+      "detail": "Registered office, SSOPL manufacturing facility, warehouses, and storage facilities operate from leased or rented properties subject to renewal risks.",
+      "severity": "low"
+     }
+    ],
+    "source_doc": "RHP",
+    "notes": "Fiscal 2024 financials are presented on a standalone basis as SSOPL was acquired in Fiscal 2025; Fiscal 2025 and Fiscal 2026 are consolidated. Three-month stub ended June 30, 2026 ignored in financial arrays."
+   },
+   "verification": {
+    "status": "ok",
+    "checked": 82,
+    "notFound": 0,
+    "issues": [],
+    "sourceDoc": "RHP"
+   },
    "fetchedAt": "2026-12-15T19:01:32.334Z"
   },
   {
@@ -1199,7 +2474,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-15T23:54:56.522Z",
+   "subsAsOn": "2026-12-16T00:20:18.810Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -1232,14 +2507,14 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-15T23:54:56.522Z",
+   "fetchedAt": "2026-12-16T00:20:18.810Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
    "symbol": "SILLVERTON",
    "name": "Sillverton Industries Limited",
    "board": "Mainboard",
-   "status": "upcoming",
+   "status": "live",
    "open": "2026-12-16",
    "close": "2026-12-18",
    "timeline": {
@@ -1466,6 +2741,10 @@
      },
      {
       "date": "2026-12-15",
+      "gmp": 10
+     },
+     {
+      "date": "2026-12-16",
       "gmp": 10
      }
     ]
@@ -1809,7 +3088,7 @@
    "symbol": "SVATANTRA",
    "name": "Svatantra Microfin Limited",
    "board": "Mainboard",
-   "status": "upcoming",
+   "status": "live",
    "open": "2026-12-16",
    "close": "2026-12-18",
    "timeline": {
@@ -2042,6 +3321,10 @@
      },
      {
       "date": "2026-12-15",
+      "gmp": 2
+     },
+     {
+      "date": "2026-12-16",
       "gmp": 2
      }
     ]
@@ -2662,6 +3945,16 @@
      "nii": null,
      "retail": null,
      "total": 1.33
+    },
+    {
+     "at": "2026-12-16T00:20:45.686Z",
+     "date": "2026-12-16",
+     "qib": null,
+     "bnii": null,
+     "snii": null,
+     "nii": null,
+     "retail": null,
+     "total": 1.33
     }
    ],
    "listingPerf": null,
@@ -2969,6 +4262,10 @@
      {
       "date": "2026-12-15",
       "gmp": 25
+     },
+     {
+      "date": "2026-12-16",
+      "gmp": 25
      }
     ]
    },
@@ -2976,6 +4273,16 @@
     {
      "at": "2026-12-15T23:57:33.836Z",
      "date": "2026-12-15",
+     "qib": null,
+     "bnii": null,
+     "snii": null,
+     "nii": null,
+     "retail": null,
+     "total": 0.33
+    },
+    {
+     "at": "2026-12-16T00:20:45.688Z",
+     "date": "2026-12-16",
      "qib": null,
      "bnii": null,
      "snii": null,
@@ -3059,7 +4366,7 @@
     }
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-15T23:54:48.852Z",
+   "subsAsOn": "2026-12-16T00:20:13.002Z",
    "subsAsOnSource": "fetched",
    "applyAs": [
     {
@@ -3159,6 +4466,16 @@
      "nii": null,
      "retail": null,
      "total": 0.68
+    },
+    {
+     "at": "2026-12-16T00:20:45.718Z",
+     "date": "2026-12-16",
+     "qib": null,
+     "bnii": null,
+     "snii": null,
+     "nii": null,
+     "retail": null,
+     "total": 0.68
     }
    ],
    "listingPerf": null,
@@ -3184,7 +4501,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-15T23:54:48.852Z"
+   "fetchedAt": "2026-12-16T00:20:13.002Z"
   },
   {
    "symbol": "IG-2363",
@@ -3222,7 +4539,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-15T23:54:56.522Z",
+   "subsAsOn": "2026-12-16T00:20:18.811Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -3270,6 +4587,10 @@
      {
       "date": "2026-12-15",
       "gmp": 8
+     },
+     {
+      "date": "2026-12-16",
+      "gmp": 8
      }
     ]
    },
@@ -3277,14 +4598,14 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-15T23:54:56.522Z",
+   "fetchedAt": "2026-12-16T00:20:18.811Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
    "symbol": "PRISMOYO",
    "name": "Oravel Stays Limited",
    "board": "Mainboard",
-   "status": "live",
+   "status": "listed",
    "open": "2026-12-11",
    "close": "2026-12-15",
    "timeline": {
@@ -3972,7 +5293,7 @@
    "symbol": "ATOMBERG",
    "name": "Atomberg Technologies Limited",
    "board": "Mainboard",
-   "status": "live",
+   "status": "listed",
    "open": "2026-12-11",
    "close": "2026-12-15",
    "timeline": {
@@ -4358,6 +5679,10 @@
      {
       "date": "2026-12-15",
       "gmp": 57
+     },
+     {
+      "date": "2026-12-16",
+      "gmp": 57
      }
     ]
    },
@@ -4704,7 +6029,7 @@
    "symbol": "IG-2002",
    "name": "Govindah Nutrition",
    "board": "SME",
-   "status": "live",
+   "status": "listed",
    "open": "2026-12-11",
    "close": "2026-12-15",
    "timeline": {
@@ -4736,7 +6061,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-15T23:54:56.522Z",
+   "subsAsOn": "2026-12-16T00:20:18.811Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -4804,6 +6129,10 @@
      {
       "date": "2026-12-15",
       "gmp": 1
+     },
+     {
+      "date": "2026-12-16",
+      "gmp": 1
      }
     ]
    },
@@ -4811,14 +6140,14 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-15T23:54:56.522Z",
+   "fetchedAt": "2026-12-16T00:20:18.811Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
    "symbol": "IG-2095",
    "name": "OYO",
    "board": "Mainboard",
-   "status": "live",
+   "status": "listed",
    "open": "2026-12-11",
    "close": "2026-12-15",
    "timeline": {
@@ -4850,7 +6179,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-15T23:54:56.522Z",
+   "subsAsOn": "2026-12-16T00:20:18.811Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -4930,6 +6259,10 @@
      {
       "date": "2026-12-15",
       "gmp": 0.05
+     },
+     {
+      "date": "2026-12-16",
+      "gmp": 0.05
      }
     ]
    },
@@ -4937,7 +6270,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-15T23:54:56.522Z",
+   "fetchedAt": "2026-12-16T00:20:18.811Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -5298,6 +6631,10 @@
      },
      {
       "date": "2026-12-15",
+      "gmp": 97
+     },
+     {
+      "date": "2026-12-16",
       "gmp": 97
      }
     ]
@@ -5765,6 +7102,10 @@
      },
      {
       "date": "2026-12-15",
+      "gmp": 1.5
+     },
+     {
+      "date": "2026-12-16",
       "gmp": 1.5
      }
     ]
@@ -7266,6 +8607,10 @@
      {
       "date": "2026-12-15",
       "gmp": -3
+     },
+     {
+      "date": "2026-12-16",
+      "gmp": -3
      }
     ]
    },
@@ -8109,6 +9454,10 @@
      {
       "date": "2026-12-15",
       "gmp": 0.5
+     },
+     {
+      "date": "2026-12-16",
+      "gmp": 0.5
      }
     ]
    },
@@ -8211,7 +9560,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-15T23:54:56.522Z",
+   "subsAsOn": "2026-12-16T00:20:18.811Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -8283,6 +9632,10 @@
      {
       "date": "2026-12-15",
       "gmp": 1
+     },
+     {
+      "date": "2026-12-16",
+      "gmp": 1
      }
     ]
    },
@@ -8290,7 +9643,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-15T23:54:56.522Z",
+   "fetchedAt": "2026-12-16T00:20:18.811Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -8702,6 +10055,10 @@
      },
      {
       "date": "2026-12-15",
+      "gmp": 26
+     },
+     {
+      "date": "2026-12-16",
       "gmp": 26
      }
     ]
@@ -9434,6 +10791,10 @@
      },
      {
       "date": "2026-12-15",
+      "gmp": 6
+     },
+     {
+      "date": "2026-12-16",
       "gmp": 6
      }
     ]
@@ -10483,6 +11844,10 @@
      {
       "date": "2026-12-15",
       "gmp": 3
+     },
+     {
+      "date": "2026-12-16",
+      "gmp": 3
      }
     ]
    },
@@ -10825,6 +12190,10 @@
      },
      {
       "date": "2026-12-15",
+      "gmp": 1
+     },
+     {
+      "date": "2026-12-16",
       "gmp": 1
      }
     ]
@@ -11300,6 +12669,10 @@
      },
      {
       "date": "2026-12-15",
+      "gmp": 12
+     },
+     {
+      "date": "2026-12-16",
       "gmp": 12
      }
     ]
@@ -12133,6 +13506,10 @@
      },
      {
       "date": "2026-12-15",
+      "gmp": 14
+     },
+     {
+      "date": "2026-12-16",
       "gmp": 14
      }
     ]
@@ -14035,6 +15412,10 @@
      {
       "date": "2026-12-15",
       "gmp": 213
+     },
+     {
+      "date": "2026-12-16",
+      "gmp": 213
      }
     ]
    },
@@ -14904,6 +16285,10 @@
      {
       "date": "2026-12-15",
       "gmp": 12.75
+     },
+     {
+      "date": "2026-12-16",
+      "gmp": 12.75
      }
     ]
    },
@@ -15719,6 +17104,10 @@
      {
       "date": "2026-12-15",
       "gmp": 1.3
+     },
+     {
+      "date": "2026-12-16",
+      "gmp": 1.3
      }
     ]
    },
@@ -16436,6 +17825,10 @@
      {
       "date": "2026-12-15",
       "gmp": 13
+     },
+     {
+      "date": "2026-12-16",
+      "gmp": 13
      }
     ]
    },
@@ -16896,6 +18289,10 @@
      },
      {
       "date": "2026-12-15",
+      "gmp": 13
+     },
+     {
+      "date": "2026-12-16",
       "gmp": 13
      }
     ]
