@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-17T01:13:11.402Z",
+ "generatedAt": "2026-12-17T01:36:24.387Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
-   "fetchedAt": "2026-12-17T01:12:42.599Z"
+   "fetchedAt": "2026-12-17T01:35:51.353Z"
   },
   {
    "name": "RHP documents via NSE (official): financials, KPI, peers, risks",
@@ -11,11 +11,11 @@
   },
   {
    "name": "SEBI public issues (official): DRHP / RHP filings",
-   "fetchedAt": "2026-12-17T01:12:57.530Z"
+   "fetchedAt": "2026-12-17T01:36:04.324Z"
   },
   {
    "name": "ipowatch.in + investorgain.com: GMP (unofficial, rumour data)",
-   "fetchedAt": "2026-12-17T01:12:47.072Z"
+   "fetchedAt": "2026-12-17T01:35:56.659Z"
   },
   {
    "name": "Yahoo Finance: post-listing prices",
@@ -23,6 +23,74 @@
   }
  ],
  "ipos": [
+  {
+   "symbol": "IG-2091",
+   "name": "Krishna Buildspace",
+   "board": "Mainboard",
+   "status": "upcoming",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "timeline": {
+    "open": "2026-12-22",
+    "close": "2026-12-24",
+    "allotment": "2026-12-28",
+    "refund": "2026-12-29",
+    "demat": "2026-12-29",
+    "listing": "2026-12-30"
+   },
+   "allotment": "2026-12-28",
+   "listing": "2026-12-30",
+   "datesExpected": false,
+   "priceLow": null,
+   "priceHigh": null,
+   "lot": null,
+   "faceValue": null,
+   "issueShares": null,
+   "issueSizeCr": null,
+   "issueType": null,
+   "maxRetailAmount": null,
+   "issueDetail": null,
+   "upiCutoff": null,
+   "bids": {
+    "total": null
+   },
+   "bidsSource": "InvestorGain (unofficial)",
+   "subsAsOn": "2026-12-17T01:35:56.658Z",
+   "subsAsOnSource": "fetched",
+   "applyAs": null,
+   "minInvestment": null,
+   "minInvestmentLots": null,
+   "contacts": null,
+   "anchorSummary": null,
+   "anchorInvestors": null,
+   "demand": null,
+   "registrar": {
+    "name": null,
+    "address": null,
+    "contact": null
+   },
+   "leadManagers": null,
+   "leadManagersList": null,
+   "sponsorBank": null,
+   "docs": {},
+   "documents": [
+    {
+     "label": "GMP & schedule page",
+     "url": "https://www.investorgain.com/gmp/krishna-buildspace-ipo/2091/",
+     "source": "InvestorGain",
+     "kind": "link",
+     "group": "Links"
+    }
+   ],
+   "anchor": true,
+   "gmp": null,
+   "subHistory": [],
+   "listingPerf": null,
+   "checks": [],
+   "fundamentals": null,
+   "fetchedAt": "2026-12-17T01:35:56.658Z",
+   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
+  },
   {
    "symbol": "IG-2387",
    "name": "Sagar Defence Engineering",
@@ -55,7 +123,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-17T01:12:47.050Z",
+   "subsAsOn": "2026-12-17T01:35:56.658Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -99,13 +167,13 @@
       "source": "investorgain.com",
       "gmp": 27,
       "pct": null,
-      "updated": "16-Dec 23:37",
+      "updated": "17-Dec 6:37",
       "seenLow": 27,
       "seenHigh": 27
      }
     ],
     "rating": 1,
-    "updated": "16-Dec 23:37",
+    "updated": "17-Dec 6:37",
     "history": [
      {
       "date": "2026-12-16",
@@ -121,7 +189,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-17T01:12:47.050Z",
+   "fetchedAt": "2026-12-17T01:35:56.658Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -156,7 +224,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-17T01:12:47.072Z",
+   "subsAsOn": "2026-12-17T01:35:56.658Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -189,75 +257,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-17T01:12:47.072Z",
-   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
-  },
-  {
-   "symbol": "IG-2091",
-   "name": "Krishna Buildspace",
-   "board": "Mainboard",
-   "status": "upcoming",
-   "open": "2026-12-22",
-   "close": "2026-12-24",
-   "timeline": {
-    "open": "2026-12-22",
-    "close": "2026-12-24",
-    "allotment": "2026-12-28",
-    "refund": "2026-12-29",
-    "demat": "2026-12-29",
-    "listing": "2026-12-30"
-   },
-   "allotment": "2026-12-28",
-   "listing": "2026-12-30",
-   "datesExpected": false,
-   "priceLow": null,
-   "priceHigh": null,
-   "lot": null,
-   "faceValue": null,
-   "issueShares": null,
-   "issueSizeCr": null,
-   "issueType": null,
-   "maxRetailAmount": null,
-   "issueDetail": null,
-   "upiCutoff": null,
-   "bids": {
-    "total": null
-   },
-   "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-17T01:12:47.072Z",
-   "subsAsOnSource": "fetched",
-   "applyAs": null,
-   "minInvestment": null,
-   "minInvestmentLots": null,
-   "contacts": null,
-   "anchorSummary": null,
-   "anchorInvestors": null,
-   "demand": null,
-   "registrar": {
-    "name": null,
-    "address": null,
-    "contact": null
-   },
-   "leadManagers": null,
-   "leadManagersList": null,
-   "sponsorBank": null,
-   "docs": {},
-   "documents": [
-    {
-     "label": "GMP & schedule page",
-     "url": "https://www.investorgain.com/gmp/krishna-buildspace-ipo/2091/",
-     "source": "InvestorGain",
-     "kind": "link",
-     "group": "Links"
-    }
-   ],
-   "anchor": true,
-   "gmp": null,
-   "subHistory": [],
-   "listingPerf": null,
-   "checks": [],
-   "fundamentals": null,
-   "fetchedAt": "2026-12-17T01:12:47.072Z",
+   "fetchedAt": "2026-12-17T01:35:56.658Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -292,7 +292,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-17T01:12:47.072Z",
+   "subsAsOn": "2026-12-17T01:35:56.658Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -325,7 +325,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-17T01:12:47.072Z",
+   "fetchedAt": "2026-12-17T01:35:56.658Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -360,7 +360,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-17T01:12:47.072Z",
+   "subsAsOn": "2026-12-17T01:35:56.658Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -393,7 +393,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-17T01:12:47.072Z",
+   "fetchedAt": "2026-12-17T01:35:56.658Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -581,13 +581,13 @@
       "source": "investorgain.com",
       "gmp": 303,
       "pct": 56.22,
-      "updated": "16-Dec 23:37",
+      "updated": "17-Dec 6:37",
       "seenLow": 210,
       "seenHigh": 303
      }
     ],
     "rating": 5,
-    "updated": "16-Dec 23:37",
+    "updated": "17-Dec 6:37",
     "history": [
      {
       "date": "2026-12-14",
@@ -1147,7 +1147,7 @@
     "total": null
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-17T01:12:42.599Z",
+   "subsAsOn": "2026-12-17T01:35:51.353Z",
    "subsAsOnSource": "fetched",
    "applyAs": [
     {
@@ -1261,7 +1261,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-17T01:12:42.599Z"
+   "fetchedAt": "2026-12-17T01:35:51.353Z"
   },
   {
    "symbol": "APPLCONTNR",
@@ -1462,13 +1462,13 @@
       "source": "investorgain.com",
       "gmp": 26,
       "pct": 3.17,
-      "updated": "16-Dec 23:37",
+      "updated": "17-Dec 6:37",
       "seenLow": 18,
       "seenHigh": 26
      }
     ],
     "rating": 1,
-    "updated": "16-Dec 23:37",
+    "updated": "17-Dec 6:37",
     "history": [
      {
       "date": "2026-12-12",
@@ -2032,13 +2032,13 @@
       "source": "investorgain.com",
       "gmp": 90,
       "pct": 21.18,
-      "updated": "16-Dec 23:37",
+      "updated": "17-Dec 6:37",
       "seenLow": 90,
       "seenHigh": 120
      }
     ],
     "rating": 4,
-    "updated": "16-Dec 23:37",
+    "updated": "17-Dec 6:37",
     "history": [
      {
       "date": "2026-12-12",
@@ -3155,13 +3155,13 @@
       "source": "investorgain.com",
       "gmp": 5,
       "pct": 3.27,
-      "updated": "16-Dec 23:37",
+      "updated": "17-Dec 6:37",
       "seenLow": 5,
       "seenHigh": 5
      }
     ],
     "rating": 1,
-    "updated": "16-Dec 23:37",
+    "updated": "17-Dec 6:37",
     "history": [
      {
       "date": "2026-12-14",
@@ -4021,13 +4021,13 @@
       "source": "investorgain.com",
       "gmp": 6,
       "pct": 8.33,
-      "updated": "16-Dec 23:37",
+      "updated": "17-Dec 6:37",
       "seenLow": 6,
       "seenHigh": 10
      }
     ],
     "rating": 2,
-    "updated": "16-Dec 23:37",
+    "updated": "17-Dec 6:37",
     "history": [
      {
       "date": "2026-12-11",
@@ -4071,7 +4071,7 @@
      "total": 1.0579377925345301
     },
     {
-     "at": "2026-12-17T01:13:11.348Z",
+     "at": "2026-12-17T01:36:24.335Z",
      "date": "2026-12-17",
      "qib": 0.7532428930470039,
      "bnii": 3.2568969427167205,
@@ -4757,13 +4757,13 @@
       "source": "investorgain.com",
       "gmp": 1,
       "pct": 0.91,
-      "updated": "16-Dec 23:37",
+      "updated": "17-Dec 6:37",
       "seenLow": 1,
       "seenHigh": 9
      }
     ],
     "rating": 1,
-    "updated": "16-Dec 23:37",
+    "updated": "17-Dec 6:37",
     "history": [
      {
       "date": "2026-12-11",
@@ -4807,7 +4807,7 @@
      "total": 0.3710981145523972
     },
     {
-     "at": "2026-12-17T01:13:11.349Z",
+     "at": "2026-12-17T01:36:24.336Z",
      "date": "2026-12-17",
      "qib": 1.0678555376724415,
      "bnii": 0.03139000856173868,
@@ -5444,7 +5444,7 @@
      "total": 1.46
     },
     {
-     "at": "2026-12-17T01:13:11.345Z",
+     "at": "2026-12-17T01:36:24.332Z",
      "date": "2026-12-17",
      "qib": null,
      "bnii": null,
@@ -5738,21 +5738,21 @@
    ],
    "anchor": false,
    "gmp": {
-    "value": 25,
-    "min": 25,
-    "max": 25,
+    "value": 35,
+    "min": 35,
+    "max": 35,
     "sources": [
      {
       "source": "investorgain.com",
-      "gmp": 25,
-      "pct": 12.89,
-      "updated": "16-Dec 23:37",
+      "gmp": 35,
+      "pct": 18.04,
+      "updated": "17-Dec 6:37",
       "seenLow": 25,
-      "seenHigh": 25
+      "seenHigh": 35
      }
     ],
     "rating": 3,
-    "updated": "16-Dec 23:37",
+    "updated": "17-Dec 6:37",
     "history": [
      {
       "date": "2026-12-14",
@@ -5768,7 +5768,7 @@
      },
      {
       "date": "2026-12-17",
-      "gmp": 25
+      "gmp": 35
      }
     ]
    },
@@ -5794,7 +5794,7 @@
      "total": 0.46
     },
     {
-     "at": "2026-12-17T01:13:11.348Z",
+     "at": "2026-12-17T01:36:24.334Z",
      "date": "2026-12-17",
      "qib": null,
      "bnii": null,
@@ -5879,7 +5879,7 @@
     }
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-17T01:12:39.830Z",
+   "subsAsOn": "2026-12-17T01:35:48.731Z",
    "subsAsOnSource": "fetched",
    "applyAs": [
     {
@@ -5993,7 +5993,7 @@
      "total": 0.9
     },
     {
-     "at": "2026-12-17T01:13:11.391Z",
+     "at": "2026-12-17T01:36:24.377Z",
      "date": "2026-12-17",
      "qib": null,
      "bnii": null,
@@ -6026,7 +6026,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-17T01:12:39.830Z"
+   "fetchedAt": "2026-12-17T01:35:48.731Z"
   },
   {
    "symbol": "IG-2363",
@@ -6064,7 +6064,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-17T01:12:47.072Z",
+   "subsAsOn": "2026-12-17T01:35:56.659Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -6101,13 +6101,13 @@
       "source": "investorgain.com",
       "gmp": 8,
       "pct": 10.39,
-      "updated": "16-Dec 23:37",
+      "updated": "17-Dec 6:37",
       "seenLow": 8,
       "seenHigh": 8
      }
     ],
     "rating": 3,
-    "updated": "16-Dec 23:37",
+    "updated": "17-Dec 6:37",
     "history": [
      {
       "date": "2026-12-15",
@@ -6127,7 +6127,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-17T01:12:47.072Z",
+   "fetchedAt": "2026-12-17T01:35:56.659Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -7169,13 +7169,13 @@
       "source": "investorgain.com",
       "gmp": 49,
       "pct": 38.58,
-      "updated": "16-Dec 23:37",
+      "updated": "17-Dec 6:37",
       "seenLow": 25.5,
       "seenHigh": 65
      }
     ],
     "rating": 4,
-    "updated": "16-Dec 23:37",
+    "updated": "17-Dec 6:37",
     "history": [
      {
       "date": "2026-12-08",
@@ -7559,6 +7559,78 @@
    "fetchedAt": "2026-12-15T06:28:47.913Z"
   },
   {
+   "symbol": "IG-2095",
+   "name": "OYO",
+   "board": "Mainboard",
+   "status": "listed",
+   "open": "2026-12-11",
+   "close": "2026-12-15",
+   "timeline": {
+    "open": "2026-12-11",
+    "close": "2026-12-15",
+    "allotment": "2026-12-16",
+    "refund": "2026-12-17",
+    "demat": "2026-12-17",
+    "listing": "2026-12-18"
+   },
+   "allotment": "2026-12-16",
+   "listing": "2026-12-18",
+   "datesExpected": false,
+   "priceLow": null,
+   "priceHigh": 13,
+   "lot": 1153,
+   "faceValue": null,
+   "issueShares": null,
+   "issueSizeCr": 3350,
+   "issueType": null,
+   "maxRetailAmount": null,
+   "issueDetail": null,
+   "upiCutoff": null,
+   "bids": {
+    "total": {
+     "offered": null,
+     "bid": null,
+     "times": 1.89
+    }
+   },
+   "bidsSource": "InvestorGain (unofficial)",
+   "subsAsOn": "2026-12-17T01:35:56.659Z",
+   "subsAsOnSource": "fetched",
+   "applyAs": null,
+   "minInvestment": null,
+   "minInvestmentLots": null,
+   "contacts": null,
+   "anchorSummary": null,
+   "anchorInvestors": null,
+   "demand": null,
+   "registrar": {
+    "name": null,
+    "address": null,
+    "contact": null
+   },
+   "leadManagers": null,
+   "leadManagersList": null,
+   "sponsorBank": null,
+   "docs": {},
+   "documents": [
+    {
+     "label": "GMP & schedule page",
+     "url": "https://www.investorgain.com/gmp/oyo-ipo/2095/",
+     "source": "InvestorGain",
+     "kind": "link",
+     "group": "Links"
+    }
+   ],
+   "anchor": true,
+   "gmp": null,
+   "subHistory": [],
+   "listingPerf": null,
+   "checks": [],
+   "fundamentals": null,
+   "fetchedAt": "2026-12-17T01:35:56.659Z",
+   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
+  },
+  {
    "symbol": "IG-2002",
    "name": "Govindah Nutrition",
    "board": "SME",
@@ -7594,7 +7666,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-17T01:12:47.072Z",
+   "subsAsOn": "2026-12-17T01:35:56.659Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -7631,13 +7703,13 @@
       "source": "investorgain.com",
       "gmp": 1,
       "pct": 0.56,
-      "updated": "16-Dec 23:37",
+      "updated": "17-Dec 6:37",
       "seenLow": 1,
       "seenHigh": 34
      }
     ],
     "rating": 1,
-    "updated": "16-Dec 23:37",
+    "updated": "17-Dec 6:37",
     "history": [
      {
       "date": "2026-12-10",
@@ -7677,79 +7749,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-17T01:12:47.072Z",
-   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
-  },
-  {
-   "symbol": "IG-2095",
-   "name": "OYO",
-   "board": "Mainboard",
-   "status": "listed",
-   "open": "2026-12-11",
-   "close": "2026-12-15",
-   "timeline": {
-    "open": "2026-12-11",
-    "close": "2026-12-15",
-    "allotment": "2026-12-16",
-    "refund": "2026-12-17",
-    "demat": "2026-12-17",
-    "listing": "2026-12-18"
-   },
-   "allotment": "2026-12-16",
-   "listing": "2026-12-18",
-   "datesExpected": false,
-   "priceLow": null,
-   "priceHigh": 13,
-   "lot": 1153,
-   "faceValue": null,
-   "issueShares": null,
-   "issueSizeCr": 3350,
-   "issueType": null,
-   "maxRetailAmount": null,
-   "issueDetail": null,
-   "upiCutoff": null,
-   "bids": {
-    "total": {
-     "offered": null,
-     "bid": null,
-     "times": 1.89
-    }
-   },
-   "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-17T01:12:47.072Z",
-   "subsAsOnSource": "fetched",
-   "applyAs": null,
-   "minInvestment": null,
-   "minInvestmentLots": null,
-   "contacts": null,
-   "anchorSummary": null,
-   "anchorInvestors": null,
-   "demand": null,
-   "registrar": {
-    "name": null,
-    "address": null,
-    "contact": null
-   },
-   "leadManagers": null,
-   "leadManagersList": null,
-   "sponsorBank": null,
-   "docs": {},
-   "documents": [
-    {
-     "label": "GMP & schedule page",
-     "url": "https://www.investorgain.com/gmp/oyo-ipo/2095/",
-     "source": "InvestorGain",
-     "kind": "link",
-     "group": "Links"
-    }
-   ],
-   "anchor": true,
-   "gmp": null,
-   "subHistory": [],
-   "listingPerf": null,
-   "checks": [],
-   "fundamentals": null,
-   "fetchedAt": "2026-12-17T01:12:47.072Z",
+   "fetchedAt": "2026-12-17T01:35:56.659Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -8090,13 +8090,13 @@
       "source": "investorgain.com",
       "gmp": 3,
       "pct": 1.68,
-      "updated": "16-Dec 23:37",
+      "updated": "17-Dec 6:37",
       "seenLow": 1.5,
       "seenHigh": 8
      }
     ],
     "rating": 1,
-    "updated": "16-Dec 23:37",
+    "updated": "17-Dec 6:37",
     "history": [
      {
       "date": "2026-12-07",
@@ -8863,13 +8863,13 @@
       "source": "investorgain.com",
       "gmp": 114,
       "pct": 27.01,
-      "updated": "16-Dec 23:37",
+      "updated": "17-Dec 6:37",
       "seenLow": 29,
       "seenHigh": 114
      }
     ],
     "rating": 4,
-    "updated": "16-Dec 23:37",
+    "updated": "17-Dec 6:37",
     "history": [
      {
       "date": "2026-12-07",
@@ -11042,6 +11042,132 @@
    "fundamentals": null,
    "verification": null,
    "fetchedAt": "2026-12-11T17:37:07.340Z"
+  },
+  {
+   "symbol": "IG-1976",
+   "name": "Sobo Films Holdings",
+   "board": "SME",
+   "status": "listed",
+   "open": "2026-12-09",
+   "close": "2026-12-11",
+   "timeline": {
+    "open": "2026-12-09",
+    "close": "2026-12-11",
+    "allotment": "2026-12-14",
+    "refund": "2026-12-15",
+    "demat": "2026-12-15",
+    "listing": "2026-12-16"
+   },
+   "allotment": "2026-12-14",
+   "listing": "2026-12-16",
+   "datesExpected": false,
+   "priceLow": null,
+   "priceHigh": 81,
+   "lot": 1600,
+   "faceValue": null,
+   "issueShares": null,
+   "issueSizeCr": 27.8,
+   "issueType": null,
+   "maxRetailAmount": null,
+   "issueDetail": null,
+   "upiCutoff": null,
+   "bids": {
+    "total": {
+     "offered": null,
+     "bid": null,
+     "times": 1.44
+    }
+   },
+   "bidsSource": "InvestorGain (unofficial)",
+   "subsAsOn": "2026-12-17T01:35:56.659Z",
+   "subsAsOnSource": "fetched",
+   "applyAs": null,
+   "minInvestment": null,
+   "minInvestmentLots": null,
+   "contacts": null,
+   "anchorSummary": null,
+   "anchorInvestors": null,
+   "demand": null,
+   "registrar": {
+    "name": null,
+    "address": null,
+    "contact": null
+   },
+   "leadManagers": null,
+   "leadManagersList": null,
+   "sponsorBank": null,
+   "docs": {},
+   "documents": [
+    {
+     "label": "GMP & schedule page",
+     "url": "https://www.investorgain.com/gmp/sobo-films-holdings-ipo/1976/",
+     "source": "InvestorGain",
+     "kind": "link",
+     "group": "Links"
+    }
+   ],
+   "anchor": false,
+   "gmp": {
+    "value": 1,
+    "min": 1,
+    "max": 1,
+    "sources": [
+     {
+      "source": "investorgain.com",
+      "gmp": 1,
+      "pct": 1.23,
+      "updated": "17-Dec 5:55",
+      "seenLow": 1,
+      "seenHigh": 11
+     }
+    ],
+    "rating": 1,
+    "updated": "17-Dec 5:55",
+    "history": [
+     {
+      "date": "2026-12-09",
+      "gmp": 7
+     },
+     {
+      "date": "2026-12-10",
+      "gmp": 11
+     },
+     {
+      "date": "2026-12-11",
+      "gmp": 1
+     },
+     {
+      "date": "2026-12-12",
+      "gmp": 1
+     },
+     {
+      "date": "2026-12-13",
+      "gmp": 1
+     },
+     {
+      "date": "2026-12-14",
+      "gmp": 1
+     },
+     {
+      "date": "2026-12-15",
+      "gmp": 1
+     },
+     {
+      "date": "2026-12-16",
+      "gmp": 1
+     },
+     {
+      "date": "2026-12-17",
+      "gmp": 1
+     }
+    ]
+   },
+   "subHistory": [],
+   "listingPerf": null,
+   "checks": [],
+   "fundamentals": null,
+   "fetchedAt": "2026-12-17T01:35:56.659Z",
+   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
    "symbol": "MEHTAHITEC",
@@ -47012,7 +47138,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-17T01:12:47.071Z",
+   "subsAsOn": "2026-12-17T01:35:56.503Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -47049,13 +47175,13 @@
       "source": "investorgain.com",
       "gmp": 7,
       "pct": null,
-      "updated": "16-Dec 23:37",
+      "updated": "17-Dec 6:37",
       "seenLow": 7,
       "seenHigh": 7
      }
     ],
     "rating": 1,
-    "updated": "16-Dec 23:37",
+    "updated": "17-Dec 6:37",
     "history": [
      {
       "date": "2026-12-16",
@@ -47071,7 +47197,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-17T01:12:47.071Z",
+   "fetchedAt": "2026-12-17T01:35:56.503Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   }
  ],
