@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-17T05:05:07.008Z",
+ "generatedAt": "2026-12-17T05:24:35.314Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
-   "fetchedAt": "2026-12-17T05:04:35.238Z"
+   "fetchedAt": "2026-12-17T05:23:59.465Z"
   },
   {
    "name": "RHP documents via NSE (official): financials, KPI, peers, risks",
@@ -11,11 +11,11 @@
   },
   {
    "name": "SEBI public issues (official): DRHP / RHP filings",
-   "fetchedAt": "2026-12-17T05:04:47.828Z"
+   "fetchedAt": "2026-12-17T05:24:10.524Z"
   },
   {
    "name": "ipowatch.in + investorgain.com: GMP (unofficial, rumour data)",
-   "fetchedAt": "2026-12-17T05:04:39.213Z"
+   "fetchedAt": "2026-12-17T05:24:03.950Z"
   },
   {
    "name": "Yahoo Finance: post-listing prices",
@@ -24,38 +24,114 @@
  ],
  "ipos": [
   {
-   "symbol": "IG-2091",
-   "name": "Krishna Buildspace",
+   "symbol": "IG-2417",
+   "name": "Maharaja Polyfab",
    "board": "Mainboard",
    "status": "upcoming",
-   "open": "2026-12-22",
-   "close": "2026-12-24",
+   "open": "2026-12-24",
+   "close": "2026-12-28",
    "timeline": {
-    "open": "2026-12-22",
-    "close": "2026-12-24",
-    "allotment": "2026-12-28",
-    "refund": "2026-12-29",
-    "demat": "2026-12-29",
-    "listing": "2026-12-30"
+    "open": "2026-12-24",
+    "close": "2026-12-28",
+    "allotment": "2026-12-30",
+    "refund": "2026-12-31",
+    "demat": "2026-12-31",
+    "listing": null
    },
-   "allotment": "2026-12-28",
-   "listing": "2026-12-30",
-   "datesExpected": false,
+   "allotment": "2026-12-30",
+   "listing": null,
+   "datesExpected": true,
    "priceLow": null,
-   "priceHigh": null,
-   "lot": null,
+   "priceHigh": 47.47,
+   "lot": 22,
    "faceValue": null,
    "issueShares": null,
-   "issueSizeCr": null,
+   "issueSizeCr": 1600,
    "issueType": null,
    "maxRetailAmount": null,
    "issueDetail": null,
    "upiCutoff": null,
    "bids": {
-    "total": null
+    "total": {
+     "offered": null,
+     "bid": null,
+     "times": 84
+    }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-17T03:36:08.684Z",
+   "subsAsOn": "2026-12-17T05:24:03.949Z",
+   "subsAsOnSource": "fetched",
+   "applyAs": null,
+   "minInvestment": null,
+   "minInvestmentLots": null,
+   "contacts": null,
+   "anchorSummary": null,
+   "anchorInvestors": null,
+   "demand": null,
+   "registrar": {
+    "name": null,
+    "address": null,
+    "contact": null
+   },
+   "leadManagers": null,
+   "leadManagersList": null,
+   "sponsorBank": null,
+   "docs": {},
+   "documents": [
+    {
+     "label": "GMP & schedule page",
+     "url": "https://www.investorgain.com/gmp/maharaja-polyfab-ipo/2417/",
+     "source": "InvestorGain",
+     "kind": "link",
+     "group": "Links"
+    }
+   ],
+   "anchor": null,
+   "gmp": null,
+   "subHistory": [],
+   "listingPerf": null,
+   "checks": [],
+   "fundamentals": null,
+   "fetchedAt": "2026-12-17T05:24:03.949Z",
+   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
+  },
+  {
+   "symbol": "IG-2091",
+   "name": "Krishna Buildspace",
+   "board": "Mainboard",
+   "status": "upcoming",
+   "open": "2026-12-24",
+   "close": "2026-12-28",
+   "timeline": {
+    "open": "2026-12-24",
+    "close": "2026-12-28",
+    "allotment": "2026-12-30",
+    "refund": "2026-12-31",
+    "demat": "2026-12-31",
+    "listing": "2026-12-17"
+   },
+   "allotment": "2026-12-30",
+   "listing": "2026-12-17",
+   "datesExpected": false,
+   "priceLow": null,
+   "priceHigh": 134.64,
+   "lot": 22,
+   "faceValue": null,
+   "issueShares": null,
+   "issueSizeCr": 110,
+   "issueType": null,
+   "maxRetailAmount": null,
+   "issueDetail": null,
+   "upiCutoff": null,
+   "bids": {
+    "total": {
+     "offered": null,
+     "bid": null,
+     "times": 136
+    }
+   },
+   "bidsSource": "InvestorGain (unofficial)",
+   "subsAsOn": "2026-12-17T05:24:03.949Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -82,13 +158,13 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
+   "anchor": null,
    "gmp": null,
    "subHistory": [],
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-17T03:36:08.684Z",
+   "fetchedAt": "2026-12-17T05:24:03.949Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -96,34 +172,38 @@
    "name": "Sagar Defence Engineering",
    "board": "Mainboard",
    "status": "upcoming",
-   "open": "2026-12-22",
-   "close": "2026-12-24",
+   "open": "2026-12-24",
+   "close": "2026-12-28",
    "timeline": {
-    "open": "2026-12-22",
-    "close": "2026-12-24",
-    "allotment": "2026-12-28",
-    "refund": "2026-12-29",
-    "demat": "2026-12-29",
-    "listing": "2026-12-30"
+    "open": "2026-12-24",
+    "close": "2026-12-28",
+    "allotment": "2026-12-30",
+    "refund": "2026-12-31",
+    "demat": "2026-12-31",
+    "listing": "2026-12-17"
    },
-   "allotment": "2026-12-28",
-   "listing": "2026-12-30",
+   "allotment": "2026-12-30",
+   "listing": "2026-12-17",
    "datesExpected": false,
    "priceLow": null,
-   "priceHigh": null,
-   "lot": null,
+   "priceHigh": 3409.29,
+   "lot": 22,
    "faceValue": null,
    "issueShares": null,
-   "issueSizeCr": 3409.5,
+   "issueSizeCr": 153,
    "issueType": null,
    "maxRetailAmount": null,
    "issueDetail": null,
    "upiCutoff": null,
    "bids": {
-    "total": null
+    "total": {
+     "offered": null,
+     "bid": null,
+     "times": 98
+    }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-17T03:36:08.684Z",
+   "subsAsOn": "2026-12-17T05:24:03.950Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -157,39 +237,13 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
-   "gmp": {
-    "value": 27,
-    "min": 27,
-    "max": 27,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 27,
-      "pct": null,
-      "updated": "17-Dec 7:37",
-      "seenLow": 27,
-      "seenHigh": 27
-     }
-    ],
-    "rating": 1,
-    "updated": "17-Dec 7:37",
-    "history": [
-     {
-      "date": "2026-12-16",
-      "gmp": 27
-     },
-     {
-      "date": "2026-12-17",
-      "gmp": 27
-     }
-    ]
-   },
+   "anchor": null,
+   "gmp": null,
    "subHistory": [],
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-17T03:36:08.684Z",
+   "fetchedAt": "2026-12-17T05:24:03.950Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -197,34 +251,38 @@
    "name": "Supreet Chemicals",
    "board": "Mainboard",
    "status": "upcoming",
-   "open": "2026-12-22",
-   "close": "2026-12-24",
+   "open": "2026-12-24",
+   "close": "2026-12-28",
    "timeline": {
-    "open": "2026-12-22",
-    "close": "2026-12-24",
-    "allotment": "2026-12-28",
-    "refund": "2026-12-29",
-    "demat": "2026-12-29",
-    "listing": "2026-12-30"
+    "open": "2026-12-24",
+    "close": "2026-12-28",
+    "allotment": "2026-12-30",
+    "refund": "2026-12-31",
+    "demat": "2026-12-31",
+    "listing": "2026-12-17"
    },
-   "allotment": "2026-12-28",
-   "listing": "2026-12-30",
+   "allotment": "2026-12-30",
+   "listing": "2026-12-17",
    "datesExpected": false,
    "priceLow": null,
-   "priceHigh": null,
-   "lot": null,
+   "priceHigh": 400,
+   "lot": 22,
    "faceValue": null,
    "issueShares": null,
-   "issueSizeCr": 400,
+   "issueSizeCr": 105,
    "issueType": null,
    "maxRetailAmount": null,
    "issueDetail": null,
    "upiCutoff": null,
    "bids": {
-    "total": null
+    "total": {
+     "offered": null,
+     "bid": null,
+     "times": 142
+    }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-17T03:36:08.684Z",
+   "subsAsOn": "2026-12-17T05:24:03.950Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -251,116 +309,52 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
+   "anchor": null,
    "gmp": null,
    "subHistory": [],
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-17T03:36:08.684Z",
-   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
-  },
-  {
-   "symbol": "IG-1629",
-   "name": "Neptune Holidays",
-   "board": "SME",
-   "status": "upcoming",
-   "open": "2026-12-21",
-   "close": "2026-12-23",
-   "timeline": {
-    "open": "2026-12-21",
-    "close": "2026-12-23",
-    "allotment": "2026-12-24",
-    "refund": "2026-12-25",
-    "demat": "2026-12-25",
-    "listing": "2026-12-29"
-   },
-   "allotment": "2026-12-24",
-   "listing": "2026-12-29",
-   "datesExpected": false,
-   "priceLow": null,
-   "priceHigh": 72,
-   "lot": 1600,
-   "faceValue": null,
-   "issueShares": null,
-   "issueSizeCr": 33.18,
-   "issueType": null,
-   "maxRetailAmount": null,
-   "issueDetail": null,
-   "upiCutoff": null,
-   "bids": {
-    "total": null
-   },
-   "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-17T03:36:08.684Z",
-   "subsAsOnSource": "fetched",
-   "applyAs": null,
-   "minInvestment": null,
-   "minInvestmentLots": null,
-   "contacts": null,
-   "anchorSummary": null,
-   "anchorInvestors": null,
-   "demand": null,
-   "registrar": {
-    "name": null,
-    "address": null,
-    "contact": null
-   },
-   "leadManagers": null,
-   "leadManagersList": null,
-   "sponsorBank": null,
-   "docs": {},
-   "documents": [
-    {
-     "label": "GMP & schedule page",
-     "url": "https://www.investorgain.com/gmp/neptune-holidays-ipo/1629/",
-     "source": "InvestorGain",
-     "kind": "link",
-     "group": "Links"
-    }
-   ],
-   "anchor": false,
-   "gmp": null,
-   "subHistory": [],
-   "listingPerf": null,
-   "checks": [],
-   "fundamentals": null,
-   "fetchedAt": "2026-12-17T03:36:08.684Z",
+   "fetchedAt": "2026-12-17T05:24:03.950Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
    "symbol": "IG-1634",
    "name": "Ecofuel Systems India",
-   "board": "SME",
+   "board": "Mainboard",
    "status": "upcoming",
-   "open": "2026-12-21",
-   "close": "2026-12-23",
+   "open": "2026-12-23",
+   "close": "2026-12-24",
    "timeline": {
-    "open": "2026-12-21",
-    "close": "2026-12-23",
-    "allotment": "2026-12-24",
-    "refund": "2026-12-25",
-    "demat": "2026-12-25",
-    "listing": "2026-12-29"
+    "open": "2026-12-23",
+    "close": "2026-12-24",
+    "allotment": "2026-12-29",
+    "refund": "2026-12-30",
+    "demat": "2026-12-30",
+    "listing": "2026-12-17"
    },
-   "allotment": "2026-12-24",
-   "listing": "2026-12-29",
+   "allotment": "2026-12-29",
+   "listing": "2026-12-17",
    "datesExpected": false,
    "priceLow": null,
-   "priceHigh": 108,
-   "lot": 1200,
+   "priceHigh": 64.83,
+   "lot": 21,
    "faceValue": null,
    "issueShares": null,
-   "issueSizeCr": 64.83,
+   "issueSizeCr": 1200,
    "issueType": null,
    "maxRetailAmount": null,
    "issueDetail": null,
    "upiCutoff": null,
    "bids": {
-    "total": null
+    "total": {
+     "offered": null,
+     "bid": null,
+     "times": 108
+    }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-17T03:36:08.684Z",
+   "subsAsOn": "2026-12-17T05:24:03.950Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -387,13 +381,85 @@
      "group": "Links"
     }
    ],
-   "anchor": false,
+   "anchor": null,
    "gmp": null,
    "subHistory": [],
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-17T03:36:08.684Z",
+   "fetchedAt": "2026-12-17T05:24:03.950Z",
+   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
+  },
+  {
+   "symbol": "IG-1629",
+   "name": "Neptune Holidays",
+   "board": "Mainboard",
+   "status": "upcoming",
+   "open": "2026-12-23",
+   "close": "2026-12-24",
+   "timeline": {
+    "open": "2026-12-23",
+    "close": "2026-12-24",
+    "allotment": "2026-12-29",
+    "refund": "2026-12-30",
+    "demat": "2026-12-30",
+    "listing": "2026-12-17"
+   },
+   "allotment": "2026-12-29",
+   "listing": "2026-12-17",
+   "datesExpected": false,
+   "priceLow": null,
+   "priceHigh": 33.18,
+   "lot": 21,
+   "faceValue": null,
+   "issueShares": null,
+   "issueSizeCr": 1600,
+   "issueType": null,
+   "maxRetailAmount": null,
+   "issueDetail": null,
+   "upiCutoff": null,
+   "bids": {
+    "total": {
+     "offered": null,
+     "bid": null,
+     "times": 72
+    }
+   },
+   "bidsSource": "InvestorGain (unofficial)",
+   "subsAsOn": "2026-12-17T05:24:03.950Z",
+   "subsAsOnSource": "fetched",
+   "applyAs": null,
+   "minInvestment": null,
+   "minInvestmentLots": null,
+   "contacts": null,
+   "anchorSummary": null,
+   "anchorInvestors": null,
+   "demand": null,
+   "registrar": {
+    "name": null,
+    "address": null,
+    "contact": null
+   },
+   "leadManagers": null,
+   "leadManagersList": null,
+   "sponsorBank": null,
+   "docs": {},
+   "documents": [
+    {
+     "label": "GMP & schedule page",
+     "url": "https://www.investorgain.com/gmp/neptune-holidays-ipo/1629/",
+     "source": "InvestorGain",
+     "kind": "link",
+     "group": "Links"
+    }
+   ],
+   "anchor": null,
+   "gmp": null,
+   "subHistory": [],
+   "listingPerf": null,
+   "checks": [],
+   "fundamentals": null,
+   "fetchedAt": "2026-12-17T05:24:03.950Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -406,13 +472,13 @@
    "timeline": {
     "open": "2026-12-18",
     "close": "2026-12-22",
-    "allotment": "2026-12-23",
-    "refund": "2026-12-24",
-    "demat": "2026-12-24",
-    "listing": "2026-12-28"
+    "allotment": "2026-12-28",
+    "refund": "2026-12-29",
+    "demat": "2026-12-29",
+    "listing": "2026-12-17"
    },
-   "allotment": "2026-12-23",
-   "listing": "2026-12-28",
+   "allotment": "2026-12-28",
+   "listing": "2026-12-17",
    "datesExpected": false,
    "priceLow": 512,
    "priceHigh": 539,
@@ -571,68 +637,34 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
-   "gmp": {
-    "value": 303,
-    "min": 303,
-    "max": 303,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 303,
-      "pct": 56.22,
-      "updated": "17-Dec 7:37",
-      "seenLow": 210,
-      "seenHigh": 303
-     }
-    ],
-    "rating": 5,
-    "updated": "17-Dec 7:37",
-    "history": [
-     {
-      "date": "2026-12-14",
-      "gmp": 210
-     },
-     {
-      "date": "2026-12-15",
-      "gmp": 295
-     },
-     {
-      "date": "2026-12-16",
-      "gmp": 303
-     },
-     {
-      "date": "2026-12-17",
-      "gmp": 303
-     }
-    ]
-   },
+   "anchor": null,
+   "gmp": null,
    "subHistory": [],
    "listingPerf": null,
    "checks": [
     {
      "field": "Issue size (Cr)",
      "nse": 1100,
-     "other": 1100,
-     "ok": true
+     "other": 27,
+     "ok": false
     },
     {
      "field": "Lot size",
      "nse": 27,
-     "other": 27,
-     "ok": true
+     "other": 18,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 539,
-     "other": 539,
-     "ok": true
+     "other": 1100,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-22",
-     "other": "2026-12-22",
-     "ok": true
+     "other": "2026-12-23",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -929,13 +961,13 @@
    "timeline": {
     "open": "2026-12-18",
     "close": "2026-12-22",
-    "allotment": "2026-12-28",
-    "refund": "2026-12-29",
-    "demat": "2026-12-29",
-    "listing": "2026-12-31"
+    "allotment": "2026-12-31",
+    "refund": "2027-01-01",
+    "demat": "2027-01-01",
+    "listing": "2026-12-17"
    },
-   "allotment": "2026-12-28",
-   "listing": "2026-12-31",
+   "allotment": "2026-12-31",
+   "listing": "2026-12-17",
    "datesExpected": false,
    "priceLow": 144,
    "priceHigh": 145,
@@ -1073,7 +1105,7 @@
      "group": "Links"
     }
    ],
-   "anchor": false,
+   "anchor": null,
    "gmp": null,
    "subHistory": [],
    "listingPerf": null,
@@ -1081,26 +1113,26 @@
     {
      "field": "Issue size (Cr)",
      "nse": 750,
-     "other": 750,
-     "ok": true
+     "other": 103,
+     "ok": false
     },
     {
      "field": "Lot size",
      "nse": 103,
-     "other": 103,
-     "ok": true
+     "other": 18,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 145,
-     "other": 145,
-     "ok": true
+     "other": 750,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-22",
-     "other": "2026-12-22",
-     "ok": true
+     "other": "2026-12-28",
+     "ok": false
     }
    ],
    "fundamentals": null,
@@ -1117,13 +1149,13 @@
    "timeline": {
     "open": "2026-12-18",
     "close": "2026-12-22",
-    "allotment": "2026-12-23",
-    "refund": "2026-12-24",
-    "demat": "2026-12-24",
-    "listing": "2026-12-28"
+    "allotment": "2026-12-28",
+    "refund": "2026-12-29",
+    "demat": "2026-12-29",
+    "listing": "2026-12-17"
    },
-   "allotment": "2026-12-23",
-   "listing": "2026-12-28",
+   "allotment": "2026-12-28",
+   "listing": "2026-12-17",
    "datesExpected": false,
    "priceLow": 71,
    "priceHigh": 75,
@@ -1147,7 +1179,7 @@
     "total": null
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-17T05:04:35.238Z",
+   "subsAsOn": "2026-12-17T05:23:59.465Z",
    "subsAsOnSource": "fetched",
    "applyAs": [
     {
@@ -1235,7 +1267,7 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
+   "anchor": null,
    "gmp": null,
    "subHistory": [],
    "listingPerf": null,
@@ -1243,25 +1275,25 @@
     {
      "field": "Lot size",
      "nse": 1600,
-     "other": 1600,
-     "ok": true
+     "other": 18,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 75,
-     "other": 75,
-     "ok": true
+     "other": 18.8,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-22",
-     "other": "2026-12-22",
-     "ok": true
+     "other": "2026-12-23",
+     "ok": false
     }
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-17T05:04:35.238Z"
+   "fetchedAt": "2026-12-17T05:23:59.465Z"
   },
   {
    "symbol": "APPLCONTNR",
@@ -1273,13 +1305,13 @@
    "timeline": {
     "open": "2026-12-17",
     "close": "2026-12-21",
-    "allotment": "2026-12-22",
-    "refund": "2026-12-23",
-    "demat": "2026-12-23",
-    "listing": "2026-12-24"
+    "allotment": "2026-12-24",
+    "refund": "2026-12-25",
+    "demat": "2026-12-25",
+    "listing": "2026-12-17"
    },
-   "allotment": "2026-12-22",
-   "listing": "2026-12-24",
+   "allotment": "2026-12-24",
+   "listing": "2026-12-17",
    "datesExpected": false,
    "priceLow": 774,
    "priceHigh": 819,
@@ -1452,76 +1484,34 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
-   "gmp": {
-    "value": 26,
-    "min": 26,
-    "max": 26,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 26,
-      "pct": 3.17,
-      "updated": "17-Dec 7:37",
-      "seenLow": 18,
-      "seenHigh": 26
-     }
-    ],
-    "rating": 1,
-    "updated": "17-Dec 7:37",
-    "history": [
-     {
-      "date": "2026-12-12",
-      "gmp": 18
-     },
-     {
-      "date": "2026-12-13",
-      "gmp": 18
-     },
-     {
-      "date": "2026-12-14",
-      "gmp": 24
-     },
-     {
-      "date": "2026-12-15",
-      "gmp": 24
-     },
-     {
-      "date": "2026-12-16",
-      "gmp": 26
-     },
-     {
-      "date": "2026-12-17",
-      "gmp": 26
-     }
-    ]
-   },
+   "anchor": null,
+   "gmp": null,
    "subHistory": [],
    "listingPerf": null,
    "checks": [
     {
      "field": "Issue size (Cr)",
      "nse": 306.72,
-     "other": 306.72,
-     "ok": true
+     "other": 18,
+     "ok": false
     },
     {
      "field": "Lot size",
      "nse": 18,
-     "other": 18,
-     "ok": true
+     "other": 17,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 819,
-     "other": 819,
-     "ok": true
+     "other": 306.72,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-21",
-     "other": "2026-12-21",
-     "ok": true
+     "other": "2026-12-22",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -1825,13 +1815,13 @@
    "timeline": {
     "open": "2026-12-17",
     "close": "2026-12-21",
-    "allotment": "2026-12-22",
-    "refund": "2026-12-23",
-    "demat": "2026-12-23",
-    "listing": "2026-12-24"
+    "allotment": "2026-12-24",
+    "refund": "2026-12-25",
+    "demat": "2026-12-25",
+    "listing": "2026-12-17"
    },
-   "allotment": "2026-12-22",
-   "listing": "2026-12-24",
+   "allotment": "2026-12-24",
+   "listing": "2026-12-17",
    "datesExpected": false,
    "priceLow": 404,
    "priceHigh": 425,
@@ -2022,76 +2012,34 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
-   "gmp": {
-    "value": 90,
-    "min": 90,
-    "max": 90,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 90,
-      "pct": 21.18,
-      "updated": "17-Dec 7:37",
-      "seenLow": 90,
-      "seenHigh": 120
-     }
-    ],
-    "rating": 4,
-    "updated": "17-Dec 7:37",
-    "history": [
-     {
-      "date": "2026-12-12",
-      "gmp": 111
-     },
-     {
-      "date": "2026-12-13",
-      "gmp": 120
-     },
-     {
-      "date": "2026-12-14",
-      "gmp": 99
-     },
-     {
-      "date": "2026-12-15",
-      "gmp": 101
-     },
-     {
-      "date": "2026-12-16",
-      "gmp": 90
-     },
-     {
-      "date": "2026-12-17",
-      "gmp": 90
-     }
-    ]
-   },
+   "anchor": null,
+   "gmp": null,
    "subHistory": [],
    "listingPerf": null,
    "checks": [
     {
      "field": "Issue size (Cr)",
      "nse": 3672.8,
-     "other": 3672.8,
-     "ok": true
+     "other": 35,
+     "ok": false
     },
     {
      "field": "Lot size",
      "nse": 35,
-     "other": 35,
-     "ok": true
+     "other": 17,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 425,
-     "other": 425,
-     "ok": true
+     "other": 3672.8,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-21",
-     "other": "2026-12-21",
-     "ok": true
+     "other": "2026-12-22",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -2390,13 +2338,13 @@
    "timeline": {
     "open": "2026-12-17",
     "close": "2026-12-21",
-    "allotment": "2026-12-22",
-    "refund": "2026-12-23",
-    "demat": "2026-12-23",
-    "listing": "2026-12-24"
+    "allotment": "2026-12-24",
+    "refund": "2026-12-25",
+    "demat": "2026-12-25",
+    "listing": "2026-12-17"
    },
-   "allotment": "2026-12-22",
-   "listing": "2026-12-24",
+   "allotment": "2026-12-24",
+   "listing": "2026-12-17",
    "datesExpected": false,
    "priceLow": 255,
    "priceHigh": 268,
@@ -2569,7 +2517,7 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
+   "anchor": null,
    "gmp": null,
    "subHistory": [],
    "listingPerf": null,
@@ -2577,26 +2525,26 @@
     {
      "field": "Issue size (Cr)",
      "nse": 418,
-     "other": 418,
-     "ok": true
+     "other": 55,
+     "ok": false
     },
     {
      "field": "Lot size",
      "nse": 55,
-     "other": 55,
-     "ok": true
+     "other": 17,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 268,
-     "other": 268,
-     "ok": true
+     "other": 418,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-21",
-     "other": "2026-12-21",
-     "ok": true
+     "other": "2026-12-22",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -2966,13 +2914,13 @@
    "timeline": {
     "open": "2026-12-17",
     "close": "2026-12-21",
-    "allotment": "2026-12-22",
-    "refund": "2026-12-23",
-    "demat": "2026-12-23",
-    "listing": "2026-12-24"
+    "allotment": "2026-12-24",
+    "refund": "2026-12-25",
+    "demat": "2026-12-25",
+    "listing": "2026-12-17"
    },
-   "allotment": "2026-12-22",
-   "listing": "2026-12-24",
+   "allotment": "2026-12-24",
+   "listing": "2026-12-17",
    "datesExpected": false,
    "priceLow": 145,
    "priceHigh": 153,
@@ -3145,68 +3093,34 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
-   "gmp": {
-    "value": 5,
-    "min": 5,
-    "max": 5,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 5,
-      "pct": 3.27,
-      "updated": "17-Dec 7:37",
-      "seenLow": 5,
-      "seenHigh": 5
-     }
-    ],
-    "rating": 1,
-    "updated": "17-Dec 7:37",
-    "history": [
-     {
-      "date": "2026-12-14",
-      "gmp": 5
-     },
-     {
-      "date": "2026-12-15",
-      "gmp": 5
-     },
-     {
-      "date": "2026-12-16",
-      "gmp": 5
-     },
-     {
-      "date": "2026-12-17",
-      "gmp": 5
-     }
-    ]
-   },
+   "anchor": null,
+   "gmp": null,
    "subHistory": [],
    "listingPerf": null,
    "checks": [
     {
      "field": "Issue size (Cr)",
      "nse": 293.02,
-     "other": 293.02,
-     "ok": true
+     "other": 90,
+     "ok": false
     },
     {
      "field": "Lot size",
      "nse": 90,
-     "other": 90,
-     "ok": true
+     "other": 17,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 153,
-     "other": 153,
-     "ok": true
+     "other": 293.02,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-21",
-     "other": "2026-12-21",
-     "ok": true
+     "other": "2026-12-22",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -3536,13 +3450,13 @@
    "timeline": {
     "open": "2026-12-17",
     "close": "2026-12-21",
-    "allotment": "2026-12-22",
-    "refund": "2026-12-23",
-    "demat": "2026-12-23",
-    "listing": "2026-12-24"
+    "allotment": "2026-12-24",
+    "refund": "2026-12-25",
+    "demat": "2026-12-25",
+    "listing": "2026-12-17"
    },
-   "allotment": "2026-12-22",
-   "listing": "2026-12-24",
+   "allotment": "2026-12-24",
+   "listing": "2026-12-17",
    "datesExpected": false,
    "priceLow": 114,
    "priceHigh": 120,
@@ -3671,7 +3585,7 @@
      "group": "Links"
     }
    ],
-   "anchor": false,
+   "anchor": null,
    "gmp": null,
    "subHistory": [],
    "listingPerf": null,
@@ -3679,31 +3593,103 @@
     {
      "field": "Issue size (Cr)",
      "nse": 70,
-     "other": 70,
-     "ok": true
+     "other": 1200,
+     "ok": false
     },
     {
      "field": "Lot size",
      "nse": 1200,
-     "other": 1200,
-     "ok": true
+     "other": 17,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 120,
-     "other": 120,
-     "ok": true
+     "other": 70,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-21",
-     "other": "2026-12-21",
-     "ok": true
+     "other": "2026-12-22",
+     "ok": false
     }
    ],
    "fundamentals": null,
    "verification": null,
    "fetchedAt": "2026-12-16T23:43:24.844Z"
+  },
+  {
+   "symbol": "IG-2363",
+   "name": "Meta Tech Ventures",
+   "board": "Mainboard",
+   "status": "live",
+   "open": "2026-12-17",
+   "close": "2026-12-18",
+   "timeline": {
+    "open": "2026-12-17",
+    "close": "2026-12-18",
+    "allotment": "2026-12-22",
+    "refund": "2026-12-23",
+    "demat": "2026-12-23",
+    "listing": "2026-12-17"
+   },
+   "allotment": "2026-12-22",
+   "listing": "2026-12-17",
+   "datesExpected": false,
+   "priceLow": null,
+   "priceHigh": 16.18,
+   "lot": 15,
+   "faceValue": null,
+   "issueShares": null,
+   "issueSizeCr": 1600,
+   "issueType": null,
+   "maxRetailAmount": null,
+   "issueDetail": null,
+   "upiCutoff": null,
+   "bids": {
+    "total": {
+     "offered": null,
+     "bid": null,
+     "times": 77
+    }
+   },
+   "bidsSource": "InvestorGain (unofficial)",
+   "subsAsOn": "2026-12-17T05:24:03.950Z",
+   "subsAsOnSource": "fetched",
+   "applyAs": null,
+   "minInvestment": null,
+   "minInvestmentLots": null,
+   "contacts": null,
+   "anchorSummary": null,
+   "anchorInvestors": null,
+   "demand": null,
+   "registrar": {
+    "name": null,
+    "address": null,
+    "contact": null
+   },
+   "leadManagers": null,
+   "leadManagersList": null,
+   "sponsorBank": null,
+   "docs": {},
+   "documents": [
+    {
+     "label": "GMP & schedule page",
+     "url": "https://www.investorgain.com/gmp/meta-tech-ventures-ipo/2363/",
+     "source": "InvestorGain",
+     "kind": "link",
+     "group": "Links"
+    }
+   ],
+   "anchor": null,
+   "gmp": null,
+   "subHistory": [],
+   "listingPerf": null,
+   "checks": [],
+   "fundamentals": null,
+   "fetchedAt": "2026-12-17T05:24:03.950Z",
+   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
    "symbol": "SILLVERTON",
@@ -3715,13 +3701,13 @@
    "timeline": {
     "open": "2026-12-16",
     "close": "2026-12-18",
-    "allotment": "2026-12-21",
-    "refund": "2026-12-22",
-    "demat": "2026-12-22",
-    "listing": "2026-12-23"
+    "allotment": "2026-12-23",
+    "refund": "2026-12-24",
+    "demat": "2026-12-24",
+    "listing": "2026-12-17"
    },
-   "allotment": "2026-12-21",
-   "listing": "2026-12-23",
+   "allotment": "2026-12-23",
+   "listing": "2026-12-17",
    "datesExpected": false,
    "priceLow": 68,
    "priceHigh": 72,
@@ -4011,54 +3997,8 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
-   "gmp": {
-    "value": 6,
-    "min": 6,
-    "max": 6,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 6,
-      "pct": 8.33,
-      "updated": "17-Dec 7:37",
-      "seenLow": 6,
-      "seenHigh": 10
-     }
-    ],
-    "rating": 2,
-    "updated": "17-Dec 7:37",
-    "history": [
-     {
-      "date": "2026-12-11",
-      "gmp": 10
-     },
-     {
-      "date": "2026-12-12",
-      "gmp": 7
-     },
-     {
-      "date": "2026-12-13",
-      "gmp": 7
-     },
-     {
-      "date": "2026-12-14",
-      "gmp": 9
-     },
-     {
-      "date": "2026-12-15",
-      "gmp": 10
-     },
-     {
-      "date": "2026-12-16",
-      "gmp": 6
-     },
-     {
-      "date": "2026-12-17",
-      "gmp": 6
-     }
-    ]
-   },
+   "anchor": null,
+   "gmp": null,
    "subHistory": [
     {
      "at": "2026-12-16T23:44:34.900Z",
@@ -4071,7 +4011,7 @@
      "total": 1.0579377925345301
     },
     {
-     "at": "2026-12-17T05:05:06.958Z",
+     "at": "2026-12-17T05:24:35.259Z",
      "date": "2026-12-17",
      "qib": 0.7532428930470039,
      "bnii": 3.2568969427167205,
@@ -4086,26 +4026,26 @@
     {
      "field": "Issue size (Cr)",
      "nse": 425,
-     "other": 425,
-     "ok": true
+     "other": 208,
+     "ok": false
     },
     {
      "field": "Lot size",
      "nse": 208,
-     "other": 208,
-     "ok": true
+     "other": 16,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 72,
-     "other": 72,
-     "ok": true
+     "other": 425,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-18",
-     "other": "2026-12-18",
-     "ok": true
+     "other": "2026-12-21",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -4425,13 +4365,13 @@
    "timeline": {
     "open": "2026-12-16",
     "close": "2026-12-18",
-    "allotment": "2026-12-21",
-    "refund": "2026-12-22",
-    "demat": "2026-12-22",
-    "listing": "2026-12-23"
+    "allotment": "2026-12-23",
+    "refund": "2026-12-24",
+    "demat": "2026-12-24",
+    "listing": "2026-12-17"
    },
-   "allotment": "2026-12-21",
-   "listing": "2026-12-23",
+   "allotment": "2026-12-23",
+   "listing": "2026-12-17",
    "datesExpected": false,
    "priceLow": 104,
    "priceHigh": 110,
@@ -4747,54 +4687,8 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
-   "gmp": {
-    "value": 1,
-    "min": 1,
-    "max": 1,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 1,
-      "pct": 0.91,
-      "updated": "17-Dec 7:37",
-      "seenLow": 1,
-      "seenHigh": 9
-     }
-    ],
-    "rating": 1,
-    "updated": "17-Dec 7:37",
-    "history": [
-     {
-      "date": "2026-12-11",
-      "gmp": 6
-     },
-     {
-      "date": "2026-12-12",
-      "gmp": 5
-     },
-     {
-      "date": "2026-12-13",
-      "gmp": 9
-     },
-     {
-      "date": "2026-12-14",
-      "gmp": 5
-     },
-     {
-      "date": "2026-12-15",
-      "gmp": 2
-     },
-     {
-      "date": "2026-12-16",
-      "gmp": 1
-     },
-     {
-      "date": "2026-12-17",
-      "gmp": 1
-     }
-    ]
-   },
+   "anchor": null,
+   "gmp": null,
    "subHistory": [
     {
      "at": "2026-12-16T23:44:34.901Z",
@@ -4807,7 +4701,7 @@
      "total": 0.3710981145523972
     },
     {
-     "at": "2026-12-17T05:05:06.959Z",
+     "at": "2026-12-17T05:24:35.260Z",
      "date": "2026-12-17",
      "qib": 1.0678555376724415,
      "bnii": 0.03139000856173868,
@@ -4822,26 +4716,26 @@
     {
      "field": "Issue size (Cr)",
      "nse": 2115,
-     "other": 2115,
-     "ok": true
+     "other": 136,
+     "ok": false
     },
     {
      "field": "Lot size",
      "nse": 136,
-     "other": 136,
-     "ok": true
+     "other": 16,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 110,
-     "other": 110,
-     "ok": true
+     "other": 2115,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-18",
-     "other": "2026-12-18",
-     "ok": true
+     "other": "2026-12-21",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -5170,13 +5064,13 @@
    "timeline": {
     "open": "2026-12-15",
     "close": "2026-12-17",
-    "allotment": "2026-12-18",
-    "refund": "2026-12-21",
-    "demat": "2026-12-21",
-    "listing": "2026-12-22"
+    "allotment": "2026-12-22",
+    "refund": "2026-12-23",
+    "demat": "2026-12-23",
+    "listing": "2026-12-17"
    },
-   "allotment": "2026-12-18",
-   "listing": "2026-12-22",
+   "allotment": "2026-12-22",
+   "listing": "2026-12-17",
    "datesExpected": false,
    "priceLow": 112,
    "priceHigh": 118,
@@ -5420,7 +5314,7 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
+   "anchor": null,
    "gmp": null,
    "subHistory": [
     {
@@ -5444,7 +5338,7 @@
      "total": 1.46
     },
     {
-     "at": "2026-12-17T05:05:06.954Z",
+     "at": "2026-12-17T05:24:35.255Z",
      "date": "2026-12-17",
      "qib": null,
      "bnii": null,
@@ -5459,26 +5353,26 @@
     {
      "field": "Issue size (Cr)",
      "nse": 56.75,
-     "other": 56.75,
-     "ok": true
+     "other": 1200,
+     "ok": false
     },
     {
      "field": "Lot size",
      "nse": 1200,
-     "other": 1200,
-     "ok": true
+     "other": 15,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 118,
-     "other": 118,
-     "ok": true
+     "other": 56.75,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-17",
-     "other": "2026-12-17",
-     "ok": true
+     "other": "2026-12-18",
+     "ok": false
     }
    ],
    "fundamentals": null,
@@ -5495,13 +5389,13 @@
    "timeline": {
     "open": "2026-12-15",
     "close": "2026-12-17",
-    "allotment": "2026-12-18",
-    "refund": "2026-12-21",
-    "demat": "2026-12-21",
-    "listing": "2026-12-22"
+    "allotment": "2026-12-22",
+    "refund": "2026-12-23",
+    "demat": "2026-12-23",
+    "listing": "2026-12-17"
    },
-   "allotment": "2026-12-18",
-   "listing": "2026-12-22",
+   "allotment": "2026-12-22",
+   "listing": "2026-12-17",
    "datesExpected": false,
    "priceLow": 184,
    "priceHigh": 194,
@@ -5736,42 +5630,8 @@
      "group": "Links"
     }
    ],
-   "anchor": false,
-   "gmp": {
-    "value": 35,
-    "min": 35,
-    "max": 35,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 35,
-      "pct": 18.04,
-      "updated": "17-Dec 7:37",
-      "seenLow": 25,
-      "seenHigh": 35
-     }
-    ],
-    "rating": 3,
-    "updated": "17-Dec 7:37",
-    "history": [
-     {
-      "date": "2026-12-14",
-      "gmp": 25
-     },
-     {
-      "date": "2026-12-15",
-      "gmp": 25
-     },
-     {
-      "date": "2026-12-16",
-      "gmp": 25
-     },
-     {
-      "date": "2026-12-17",
-      "gmp": 35
-     }
-    ]
-   },
+   "anchor": null,
+   "gmp": null,
    "subHistory": [
     {
      "at": "2026-12-15T23:57:33.836Z",
@@ -5794,7 +5654,7 @@
      "total": 0.46
     },
     {
-     "at": "2026-12-17T05:05:06.957Z",
+     "at": "2026-12-17T05:24:35.258Z",
      "date": "2026-12-17",
      "qib": null,
      "bnii": null,
@@ -5809,26 +5669,26 @@
     {
      "field": "Issue size (Cr)",
      "nse": 72.75,
-     "other": 72.75,
-     "ok": true
+     "other": 600,
+     "ok": false
     },
     {
      "field": "Lot size",
      "nse": 600,
-     "other": 600,
-     "ok": true
+     "other": 15,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 194,
-     "other": 194,
-     "ok": true
+     "other": 72.75,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-17",
-     "other": "2026-12-17",
-     "ok": true
+     "other": "2026-12-18",
+     "ok": false
     }
    ],
    "fundamentals": null,
@@ -5845,13 +5705,13 @@
    "timeline": {
     "open": "2026-12-15",
     "close": "2026-12-17",
-    "allotment": "2026-12-18",
-    "refund": "2026-12-21",
-    "demat": "2026-12-21",
-    "listing": "2026-12-22"
+    "allotment": "2026-12-22",
+    "refund": "2026-12-23",
+    "demat": "2026-12-23",
+    "listing": "2026-12-17"
    },
-   "allotment": "2026-12-18",
-   "listing": "2026-12-22",
+   "allotment": "2026-12-22",
+   "listing": "2026-12-17",
    "datesExpected": false,
    "priceLow": 95,
    "priceHigh": 100,
@@ -5875,11 +5735,11 @@
     "total": {
      "offered": null,
      "bid": null,
-     "times": 0.9
+     "times": 100
     }
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-17T05:04:32.683Z",
+   "subsAsOn": "2026-12-17T05:23:56.672Z",
    "subsAsOnSource": "fetched",
    "applyAs": [
     {
@@ -5922,13 +5782,13 @@
    },
    "anchorInvestors": null,
    "demand": {
-    "asOn": "Thursday, December 17 ,  2026 10:34:09 AM",
-    "totalBids": 3796800,
+    "asOn": "Thursday, December 17 ,  2026 10:52:16 AM",
+    "totalBids": 3799200,
     "timesSubscribed": null,
     "byPrice": {
-     "95": 3796800,
-     "96": 3784800,
-     "100": 3782400
+     "95": 3799200,
+     "96": 3787200,
+     "100": 3784800
     }
    },
    "registrar": {
@@ -5969,7 +5829,7 @@
      "group": "Links"
     }
    ],
-   "anchor": false,
+   "anchor": null,
    "gmp": null,
    "subHistory": [
     {
@@ -5993,14 +5853,14 @@
      "total": 0.9
     },
     {
-     "at": "2026-12-17T05:05:06.998Z",
+     "at": "2026-12-17T05:24:35.300Z",
      "date": "2026-12-17",
      "qib": null,
      "bnii": null,
      "snii": null,
      "nii": null,
      "retail": null,
-     "total": 0.9
+     "total": 100
     }
    ],
    "listingPerf": null,
@@ -6008,50 +5868,50 @@
     {
      "field": "Lot size",
      "nse": 1200,
-     "other": 1200,
-     "ok": true
+     "other": 15,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 100,
-     "other": 100,
-     "ok": true
+     "other": 39.96,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-17",
-     "other": "2026-12-17",
-     "ok": true
+     "other": "2026-12-18",
+     "ok": false
     }
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-17T05:04:32.683Z"
+   "fetchedAt": "2026-12-17T05:23:56.672Z"
   },
   {
-   "symbol": "IG-2363",
-   "name": "Meta Tech Ventures",
-   "board": "SME",
-   "status": "live",
+   "symbol": "IG-2002",
+   "name": "Govindah Nutrition",
+   "board": "Mainboard",
+   "status": "listed",
    "open": "2026-12-15",
-   "close": "2026-12-17",
+   "close": "2026-12-16",
    "timeline": {
     "open": "2026-12-15",
-    "close": "2026-12-17",
+    "close": "2026-12-16",
     "allotment": "2026-12-18",
     "refund": "2026-12-21",
     "demat": "2026-12-21",
-    "listing": "2026-12-22"
+    "listing": "2026-12-17"
    },
    "allotment": "2026-12-18",
-   "listing": "2026-12-22",
+   "listing": "2026-12-17",
    "datesExpected": false,
    "priceLow": null,
-   "priceHigh": 77,
-   "lot": 1600,
+   "priceHigh": 72.08,
+   "lot": 11,
    "faceValue": null,
    "issueShares": null,
-   "issueSizeCr": 16.18,
+   "issueSizeCr": 800,
    "issueType": null,
    "maxRetailAmount": null,
    "issueDetail": null,
@@ -6060,11 +5920,11 @@
     "total": {
      "offered": null,
      "bid": null,
-     "times": 4.68
+     "times": 178
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-17T03:36:08.684Z",
+   "subsAsOn": "2026-12-17T05:24:03.950Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -6085,49 +5945,91 @@
    "documents": [
     {
      "label": "GMP & schedule page",
-     "url": "https://www.investorgain.com/gmp/meta-tech-ventures-ipo/2363/",
+     "url": "https://www.investorgain.com/gmp/govindah-nutrition-ipo/2002/",
      "source": "InvestorGain",
      "kind": "link",
      "group": "Links"
     }
    ],
-   "anchor": false,
-   "gmp": {
-    "value": 8,
-    "min": 8,
-    "max": 8,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 8,
-      "pct": 10.39,
-      "updated": "17-Dec 7:37",
-      "seenLow": 8,
-      "seenHigh": 8
-     }
-    ],
-    "rating": 3,
-    "updated": "17-Dec 7:37",
-    "history": [
-     {
-      "date": "2026-12-15",
-      "gmp": 8
-     },
-     {
-      "date": "2026-12-16",
-      "gmp": 8
-     },
-     {
-      "date": "2026-12-17",
-      "gmp": 8
-     }
-    ]
-   },
+   "anchor": null,
+   "gmp": null,
    "subHistory": [],
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-17T03:36:08.684Z",
+   "fetchedAt": "2026-12-17T05:24:03.950Z",
+   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
+  },
+  {
+   "symbol": "IG-2095",
+   "name": "OYO",
+   "board": "Mainboard",
+   "status": "listed",
+   "open": "2026-12-15",
+   "close": "2026-12-16",
+   "timeline": {
+    "open": "2026-12-15",
+    "close": "2026-12-16",
+    "allotment": "2026-12-18",
+    "refund": "2026-12-21",
+    "demat": "2026-12-21",
+    "listing": "2026-12-17"
+   },
+   "allotment": "2026-12-18",
+   "listing": "2026-12-17",
+   "datesExpected": false,
+   "priceLow": null,
+   "priceHigh": 3350,
+   "lot": 11,
+   "faceValue": null,
+   "issueShares": null,
+   "issueSizeCr": 1153,
+   "issueType": null,
+   "maxRetailAmount": null,
+   "issueDetail": null,
+   "upiCutoff": null,
+   "bids": {
+    "total": {
+     "offered": null,
+     "bid": null,
+     "times": 13
+    }
+   },
+   "bidsSource": "InvestorGain (unofficial)",
+   "subsAsOn": "2026-12-17T05:24:03.950Z",
+   "subsAsOnSource": "fetched",
+   "applyAs": null,
+   "minInvestment": null,
+   "minInvestmentLots": null,
+   "contacts": null,
+   "anchorSummary": null,
+   "anchorInvestors": null,
+   "demand": null,
+   "registrar": {
+    "name": null,
+    "address": null,
+    "contact": null
+   },
+   "leadManagers": null,
+   "leadManagersList": null,
+   "sponsorBank": null,
+   "docs": {},
+   "documents": [
+    {
+     "label": "GMP & schedule page",
+     "url": "https://www.investorgain.com/gmp/oyo-ipo/2095/",
+     "source": "InvestorGain",
+     "kind": "link",
+     "group": "Links"
+    }
+   ],
+   "anchor": null,
+   "gmp": null,
+   "subHistory": [],
+   "listingPerf": null,
+   "checks": [],
+   "fundamentals": null,
+   "fetchedAt": "2026-12-17T05:24:03.950Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -6828,13 +6730,13 @@
    "timeline": {
     "open": "2026-12-11",
     "close": "2026-12-15",
-    "allotment": "2026-12-16",
-    "refund": "2026-12-17",
-    "demat": "2026-12-17",
-    "listing": "2026-12-18"
+    "allotment": "2026-12-18",
+    "refund": "2026-12-21",
+    "demat": "2026-12-21",
+    "listing": "2026-12-17"
    },
-   "allotment": "2026-12-16",
-   "listing": "2026-12-18",
+   "allotment": "2026-12-18",
+   "listing": "2026-12-17",
    "datesExpected": false,
    "priceLow": 120,
    "priceHigh": 127,
@@ -7159,66 +7061,8 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
-   "gmp": {
-    "value": 49,
-    "min": 49,
-    "max": 49,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 49,
-      "pct": 38.58,
-      "updated": "17-Dec 7:37",
-      "seenLow": 25.5,
-      "seenHigh": 65
-     }
-    ],
-    "rating": 4,
-    "updated": "17-Dec 7:37",
-    "history": [
-     {
-      "date": "2026-12-08",
-      "gmp": 25.5
-     },
-     {
-      "date": "2026-12-09",
-      "gmp": 29
-     },
-     {
-      "date": "2026-12-10",
-      "gmp": 36
-     },
-     {
-      "date": "2026-12-11",
-      "gmp": 50
-     },
-     {
-      "date": "2026-12-12",
-      "gmp": 60
-     },
-     {
-      "date": "2026-12-13",
-      "gmp": 65
-     },
-     {
-      "date": "2026-12-14",
-      "gmp": 52
-     },
-     {
-      "date": "2026-12-15",
-      "gmp": 57
-     },
-     {
-      "date": "2026-12-16",
-      "gmp": 49
-     },
-     {
-      "date": "2026-12-17",
-      "gmp": 49
-     }
-    ]
-   },
+   "anchor": null,
+   "gmp": null,
    "subHistory": [
     {
      "at": "2026-12-11T23:50:44.237Z",
@@ -7276,26 +7120,26 @@
     {
      "field": "Issue size (Cr)",
      "nse": 1329.57,
-     "other": 1329.36,
-     "ok": true
+     "other": 118,
+     "ok": false
     },
     {
      "field": "Lot size",
      "nse": 118,
-     "other": 118,
-     "ok": true
+     "other": 11,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 127,
-     "other": 127,
-     "ok": true
+     "other": 1329.36,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-15",
-     "other": "2026-12-15",
-     "ok": true
+     "other": "2026-12-16",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -7559,29 +7403,29 @@
    "fetchedAt": "2026-12-15T06:28:47.913Z"
   },
   {
-   "symbol": "IG-2095",
-   "name": "OYO",
+   "symbol": "IG-1976",
+   "name": "Sobo Films Holdings",
    "board": "Mainboard",
    "status": "listed",
    "open": "2026-12-11",
-   "close": "2026-12-15",
+   "close": "2026-12-14",
    "timeline": {
     "open": "2026-12-11",
-    "close": "2026-12-15",
+    "close": "2026-12-14",
     "allotment": "2026-12-16",
     "refund": "2026-12-17",
     "demat": "2026-12-17",
-    "listing": "2026-12-18"
+    "listing": "2026-12-17"
    },
    "allotment": "2026-12-16",
-   "listing": "2026-12-18",
+   "listing": "2026-12-17",
    "datesExpected": false,
    "priceLow": null,
-   "priceHigh": 13,
-   "lot": 1153,
+   "priceHigh": 27.8,
+   "lot": 9,
    "faceValue": null,
    "issueShares": null,
-   "issueSizeCr": 3350,
+   "issueSizeCr": 1600,
    "issueType": null,
    "maxRetailAmount": null,
    "issueDetail": null,
@@ -7590,11 +7434,11 @@
     "total": {
      "offered": null,
      "bid": null,
-     "times": 1.89
+     "times": 81
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-17T03:36:08.684Z",
+   "subsAsOn": "2026-12-17T05:24:03.950Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -7615,141 +7459,19 @@
    "documents": [
     {
      "label": "GMP & schedule page",
-     "url": "https://www.investorgain.com/gmp/oyo-ipo/2095/",
+     "url": "https://www.investorgain.com/gmp/sobo-films-holdings-ipo/1976/",
      "source": "InvestorGain",
      "kind": "link",
      "group": "Links"
     }
    ],
-   "anchor": true,
+   "anchor": null,
    "gmp": null,
    "subHistory": [],
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-17T03:36:08.684Z",
-   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
-  },
-  {
-   "symbol": "IG-2002",
-   "name": "Govindah Nutrition",
-   "board": "SME",
-   "status": "listed",
-   "open": "2026-12-11",
-   "close": "2026-12-15",
-   "timeline": {
-    "open": "2026-12-11",
-    "close": "2026-12-15",
-    "allotment": "2026-12-16",
-    "refund": "2026-12-17",
-    "demat": "2026-12-17",
-    "listing": "2026-12-18"
-   },
-   "allotment": "2026-12-16",
-   "listing": "2026-12-18",
-   "datesExpected": false,
-   "priceLow": null,
-   "priceHigh": 178,
-   "lot": 800,
-   "faceValue": null,
-   "issueShares": null,
-   "issueSizeCr": 72.08,
-   "issueType": null,
-   "maxRetailAmount": null,
-   "issueDetail": null,
-   "upiCutoff": null,
-   "bids": {
-    "total": {
-     "offered": null,
-     "bid": null,
-     "times": 2.18
-    }
-   },
-   "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-17T03:36:08.685Z",
-   "subsAsOnSource": "fetched",
-   "applyAs": null,
-   "minInvestment": null,
-   "minInvestmentLots": null,
-   "contacts": null,
-   "anchorSummary": null,
-   "anchorInvestors": null,
-   "demand": null,
-   "registrar": {
-    "name": null,
-    "address": null,
-    "contact": null
-   },
-   "leadManagers": null,
-   "leadManagersList": null,
-   "sponsorBank": null,
-   "docs": {},
-   "documents": [
-    {
-     "label": "GMP & schedule page",
-     "url": "https://www.investorgain.com/gmp/govindah-nutrition-ipo/2002/",
-     "source": "InvestorGain",
-     "kind": "link",
-     "group": "Links"
-    }
-   ],
-   "anchor": false,
-   "gmp": {
-    "value": 1,
-    "min": 1,
-    "max": 1,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 1,
-      "pct": 0.56,
-      "updated": "17-Dec 7:37",
-      "seenLow": 1,
-      "seenHigh": 34
-     }
-    ],
-    "rating": 1,
-    "updated": "17-Dec 7:37",
-    "history": [
-     {
-      "date": "2026-12-10",
-      "gmp": 10
-     },
-     {
-      "date": "2026-12-11",
-      "gmp": 20
-     },
-     {
-      "date": "2026-12-12",
-      "gmp": 20
-     },
-     {
-      "date": "2026-12-13",
-      "gmp": 34
-     },
-     {
-      "date": "2026-12-14",
-      "gmp": 34
-     },
-     {
-      "date": "2026-12-15",
-      "gmp": 1
-     },
-     {
-      "date": "2026-12-16",
-      "gmp": 1
-     },
-     {
-      "date": "2026-12-17",
-      "gmp": 1
-     }
-    ]
-   },
-   "subHistory": [],
-   "listingPerf": null,
-   "checks": [],
-   "fundamentals": null,
-   "fetchedAt": "2026-12-17T03:36:08.685Z",
+   "fetchedAt": "2026-12-17T05:24:03.950Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -7762,12 +7484,12 @@
    "timeline": {
     "open": "2026-12-10",
     "close": "2026-12-14",
-    "allotment": "2026-12-15",
-    "refund": "2026-12-16",
-    "demat": "2026-12-16",
+    "allotment": "2026-12-17",
+    "refund": "2026-12-18",
+    "demat": "2026-12-18",
     "listing": "2026-12-17"
    },
-   "allotment": "2026-12-15",
+   "allotment": "2026-12-17",
    "listing": "2026-12-17",
    "datesExpected": false,
    "priceLow": 170,
@@ -8080,70 +7802,8 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
-   "gmp": {
-    "value": 3,
-    "min": 3,
-    "max": 3,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 3,
-      "pct": 1.68,
-      "updated": "17-Dec 7:37",
-      "seenLow": 1.5,
-      "seenHigh": 8
-     }
-    ],
-    "rating": 1,
-    "updated": "17-Dec 7:37",
-    "history": [
-     {
-      "date": "2026-12-07",
-      "gmp": 8
-     },
-     {
-      "date": "2026-12-08",
-      "gmp": 7
-     },
-     {
-      "date": "2026-12-09",
-      "gmp": 7
-     },
-     {
-      "date": "2026-12-10",
-      "gmp": 2
-     },
-     {
-      "date": "2026-12-11",
-      "gmp": 4
-     },
-     {
-      "date": "2026-12-12",
-      "gmp": 4.5
-     },
-     {
-      "date": "2026-12-13",
-      "gmp": 6
-     },
-     {
-      "date": "2026-12-14",
-      "gmp": 2.25
-     },
-     {
-      "date": "2026-12-15",
-      "gmp": 1.5
-     },
-     {
-      "date": "2026-12-16",
-      "gmp": 3
-     },
-     {
-      "date": "2026-12-17",
-      "gmp": 3
-     }
-    ]
-   },
+   "anchor": null,
+   "gmp": null,
    "subHistory": [
     {
      "at": "2026-12-10T15:40:20.004Z",
@@ -8198,37 +7858,37 @@
    ],
    "listingPerf": {
     "dayOpen": 177.9499969482422,
-    "ltp": 185.25,
+    "ltp": 186.4,
     "exchange": "NSE",
     "listDate": "2026-12-17",
     "asOf": "2026-12-17",
     "dayOpenGainPct": -0.59,
-    "ltpGainPct": 3.49
+    "ltpGainPct": 4.13
    },
    "checks": [
     {
      "field": "Issue size (Cr)",
      "nse": 1418.39,
-     "other": 1418.39,
-     "ok": true
+     "other": 83,
+     "ok": false
     },
     {
      "field": "Lot size",
      "nse": 83,
-     "other": 83,
-     "ok": true
+     "other": 10,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 179,
-     "other": 179,
-     "ok": true
+     "other": 1418.39,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-14",
-     "other": "2026-12-14",
-     "ok": true
+     "other": "2026-12-15",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -8565,12 +8225,12 @@
    "timeline": {
     "open": "2026-12-10",
     "close": "2026-12-14",
-    "allotment": "2026-12-15",
-    "refund": "2026-12-16",
-    "demat": "2026-12-16",
+    "allotment": "2026-12-17",
+    "refund": "2026-12-18",
+    "demat": "2026-12-18",
     "listing": "2026-12-17"
    },
-   "allotment": "2026-12-15",
+   "allotment": "2026-12-17",
    "listing": "2026-12-17",
    "datesExpected": false,
    "priceLow": 400,
@@ -8861,70 +8521,8 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
-   "gmp": {
-    "value": 114,
-    "min": 114,
-    "max": 114,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 114,
-      "pct": 27.01,
-      "updated": "17-Dec 7:37",
-      "seenLow": 29,
-      "seenHigh": 114
-     }
-    ],
-    "rating": 4,
-    "updated": "17-Dec 7:37",
-    "history": [
-     {
-      "date": "2026-12-07",
-      "gmp": 29
-     },
-     {
-      "date": "2026-12-08",
-      "gmp": 50.5
-     },
-     {
-      "date": "2026-12-09",
-      "gmp": 65
-     },
-     {
-      "date": "2026-12-10",
-      "gmp": 77
-     },
-     {
-      "date": "2026-12-11",
-      "gmp": 80
-     },
-     {
-      "date": "2026-12-12",
-      "gmp": 83
-     },
-     {
-      "date": "2026-12-13",
-      "gmp": 82
-     },
-     {
-      "date": "2026-12-14",
-      "gmp": 97
-     },
-     {
-      "date": "2026-12-15",
-      "gmp": 97
-     },
-     {
-      "date": "2026-12-16",
-      "gmp": 114
-     },
-     {
-      "date": "2026-12-17",
-      "gmp": 114
-     }
-    ]
-   },
+   "anchor": null,
+   "gmp": null,
    "subHistory": [
     {
      "at": "2026-12-10T15:40:20.004Z",
@@ -8979,37 +8577,37 @@
    ],
    "listingPerf": {
     "dayOpen": 530.0499877929688,
-    "ltp": 548.8,
+    "ltp": 546.3,
     "exchange": "NSE",
     "listDate": "2026-12-17",
     "asOf": "2026-12-17",
     "dayOpenGainPct": 25.6,
-    "ltpGainPct": 30.05
+    "ltpGainPct": 29.45
    },
    "checks": [
     {
      "field": "Issue size (Cr)",
      "nse": 967,
-     "other": 967,
-     "ok": true
+     "other": 35,
+     "ok": false
     },
     {
      "field": "Lot size",
      "nse": 35,
-     "other": 35,
-     "ok": true
+     "other": 10,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 422,
-     "other": 422,
-     "ok": true
+     "other": 967,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-14",
-     "other": "2026-12-14",
-     "ok": true
+     "other": "2026-12-15",
+     "ok": false
     }
    ],
    "fundamentals": null,
@@ -9026,12 +8624,12 @@
    "timeline": {
     "open": "2026-12-09",
     "close": "2026-12-11",
-    "allotment": "2026-12-14",
-    "refund": "2026-12-15",
-    "demat": "2026-12-15",
+    "allotment": "2026-12-16",
+    "refund": "2026-12-17",
+    "demat": "2026-12-17",
     "listing": "2026-12-16"
    },
-   "allotment": "2026-12-14",
+   "allotment": "2026-12-16",
    "listing": "2026-12-16",
    "datesExpected": false,
    "priceLow": 123,
@@ -9343,7 +8941,7 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
+   "anchor": null,
    "gmp": null,
    "subHistory": [
     {
@@ -9379,37 +8977,37 @@
    ],
    "listingPerf": {
     "dayOpen": 149.50999450683594,
-    "ltp": 152.68,
+    "ltp": 150.27,
     "exchange": "NSE",
     "listDate": "2026-12-17",
     "asOf": "2026-12-17",
     "dayOpenGainPct": 15.01,
-    "ltpGainPct": 17.45
+    "ltpGainPct": 15.59
    },
    "checks": [
     {
      "field": "Issue size (Cr)",
      "nse": 1494.05,
-     "other": 1494.05,
-     "ok": true
+     "other": 115,
+     "ok": false
     },
     {
      "field": "Lot size",
      "nse": 115,
-     "other": 115,
-     "ok": true
+     "other": 9,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 130,
-     "other": 130,
-     "ok": true
+     "other": 1494.05,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-11",
-     "other": "2026-12-11",
-     "ok": true
+     "other": "2026-12-14",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -9759,12 +9357,12 @@
    "timeline": {
     "open": "2026-12-09",
     "close": "2026-12-11",
-    "allotment": "2026-12-14",
-    "refund": "2026-12-15",
-    "demat": "2026-12-15",
+    "allotment": "2026-12-16",
+    "refund": "2026-12-17",
+    "demat": "2026-12-17",
     "listing": "2026-12-16"
    },
-   "allotment": "2026-12-14",
+   "allotment": "2026-12-16",
    "listing": "2026-12-16",
    "datesExpected": false,
    "priceLow": 333,
@@ -10057,7 +9655,7 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
+   "anchor": null,
    "gmp": null,
    "subHistory": [
     {
@@ -10093,37 +9691,37 @@
    ],
    "listingPerf": {
     "dayOpen": 316,
-    "ltp": 305.55,
+    "ltp": 304,
     "exchange": "NSE",
     "listDate": "2026-12-17",
     "asOf": "2026-12-17",
     "dayOpenGainPct": -9.97,
-    "ltpGainPct": -12.95
+    "ltpGainPct": -13.39
    },
    "checks": [
     {
      "field": "Issue size (Cr)",
      "nse": 1183.57,
-     "other": 1183.57,
-     "ok": true
+     "other": 42,
+     "ok": false
     },
     {
      "field": "Lot size",
      "nse": 42,
-     "other": 42,
-     "ok": true
+     "other": 9,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 351,
-     "other": 351,
-     "ok": true
+     "other": 1183.57,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-11",
-     "other": "2026-12-11",
-     "ok": true
+     "other": "2026-12-14",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -10551,12 +10149,12 @@
    "timeline": {
     "open": "2026-12-09",
     "close": "2026-12-11",
-    "allotment": "2026-12-14",
-    "refund": "2026-12-15",
-    "demat": "2026-12-15",
+    "allotment": "2026-12-16",
+    "refund": "2026-12-17",
+    "demat": "2026-12-17",
     "listing": "2026-12-16"
    },
-   "allotment": "2026-12-14",
+   "allotment": "2026-12-16",
    "listing": "2026-12-16",
    "datesExpected": false,
    "priceLow": 101,
@@ -10800,62 +10398,8 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
-   "gmp": {
-    "value": 0.5,
-    "min": 0.5,
-    "max": 0.5,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 0.5,
-      "pct": 0.47,
-      "updated": "16-Dec 9:37",
-      "seenLow": 0.5,
-      "seenHigh": 2
-     }
-    ],
-    "rating": 1,
-    "updated": "16-Dec 9:37",
-    "history": [
-     {
-      "date": "2026-12-09",
-      "gmp": 2
-     },
-     {
-      "date": "2026-12-10",
-      "gmp": 2
-     },
-     {
-      "date": "2026-12-11",
-      "gmp": 0.5
-     },
-     {
-      "date": "2026-12-12",
-      "gmp": 0.5
-     },
-     {
-      "date": "2026-12-13",
-      "gmp": 0.5
-     },
-     {
-      "date": "2026-12-14",
-      "gmp": 0.5
-     },
-     {
-      "date": "2026-12-15",
-      "gmp": 0.5
-     },
-     {
-      "date": "2026-12-16",
-      "gmp": 0.5
-     },
-     {
-      "date": "2026-12-17",
-      "gmp": 0.5
-     }
-    ]
-   },
+   "anchor": null,
+   "gmp": null,
    "subHistory": [
     {
      "at": "2026-12-09T23:59:00.261Z",
@@ -10893,26 +10437,26 @@
     {
      "field": "Issue size (Cr)",
      "nse": 55.08,
-     "other": 55.08,
-     "ok": true
+     "other": 1200,
+     "ok": false
     },
     {
      "field": "Lot size",
      "nse": 1200,
-     "other": 1200,
-     "ok": true
+     "other": 9,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 106,
-     "other": 106,
-     "ok": true
+     "other": 55.08,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-11",
-     "other": "2026-12-11",
-     "ok": true
+     "other": "2026-12-14",
+     "ok": false
     }
    ],
    "fundamentals": null,
@@ -11060,132 +10604,6 @@
    "fetchedAt": "2026-12-11T17:37:07.340Z"
   },
   {
-   "symbol": "IG-1976",
-   "name": "Sobo Films Holdings",
-   "board": "SME",
-   "status": "listed",
-   "open": "2026-12-09",
-   "close": "2026-12-11",
-   "timeline": {
-    "open": "2026-12-09",
-    "close": "2026-12-11",
-    "allotment": "2026-12-14",
-    "refund": "2026-12-15",
-    "demat": "2026-12-15",
-    "listing": "2026-12-16"
-   },
-   "allotment": "2026-12-14",
-   "listing": "2026-12-16",
-   "datesExpected": false,
-   "priceLow": null,
-   "priceHigh": 81,
-   "lot": 1600,
-   "faceValue": null,
-   "issueShares": null,
-   "issueSizeCr": 27.8,
-   "issueType": null,
-   "maxRetailAmount": null,
-   "issueDetail": null,
-   "upiCutoff": null,
-   "bids": {
-    "total": {
-     "offered": null,
-     "bid": null,
-     "times": 1.44
-    }
-   },
-   "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-17T03:36:08.685Z",
-   "subsAsOnSource": "fetched",
-   "applyAs": null,
-   "minInvestment": null,
-   "minInvestmentLots": null,
-   "contacts": null,
-   "anchorSummary": null,
-   "anchorInvestors": null,
-   "demand": null,
-   "registrar": {
-    "name": null,
-    "address": null,
-    "contact": null
-   },
-   "leadManagers": null,
-   "leadManagersList": null,
-   "sponsorBank": null,
-   "docs": {},
-   "documents": [
-    {
-     "label": "GMP & schedule page",
-     "url": "https://www.investorgain.com/gmp/sobo-films-holdings-ipo/1976/",
-     "source": "InvestorGain",
-     "kind": "link",
-     "group": "Links"
-    }
-   ],
-   "anchor": false,
-   "gmp": {
-    "value": 1,
-    "min": 1,
-    "max": 1,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 1,
-      "pct": 1.23,
-      "updated": "17-Dec 5:55",
-      "seenLow": 1,
-      "seenHigh": 11
-     }
-    ],
-    "rating": 1,
-    "updated": "17-Dec 5:55",
-    "history": [
-     {
-      "date": "2026-12-09",
-      "gmp": 7
-     },
-     {
-      "date": "2026-12-10",
-      "gmp": 11
-     },
-     {
-      "date": "2026-12-11",
-      "gmp": 1
-     },
-     {
-      "date": "2026-12-12",
-      "gmp": 1
-     },
-     {
-      "date": "2026-12-13",
-      "gmp": 1
-     },
-     {
-      "date": "2026-12-14",
-      "gmp": 1
-     },
-     {
-      "date": "2026-12-15",
-      "gmp": 1
-     },
-     {
-      "date": "2026-12-16",
-      "gmp": 1
-     },
-     {
-      "date": "2026-12-17",
-      "gmp": 1
-     }
-    ]
-   },
-   "subHistory": [],
-   "listingPerf": null,
-   "checks": [],
-   "fundamentals": null,
-   "fetchedAt": "2026-12-17T03:36:08.685Z",
-   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
-  },
-  {
    "symbol": "MEHTAHITEC",
    "name": "Mehta Hitech Industries Limited",
    "board": "Mainboard",
@@ -11195,12 +10613,12 @@
    "timeline": {
     "open": "2026-12-08",
     "close": "2026-12-10",
-    "allotment": "2026-12-11",
-    "refund": "2026-12-14",
-    "demat": "2026-12-14",
+    "allotment": "2026-12-15",
+    "refund": "2026-12-16",
+    "demat": "2026-12-16",
     "listing": "2026-12-15"
    },
-   "allotment": "2026-12-11",
+   "allotment": "2026-12-15",
    "listing": "2026-12-15",
    "datesExpected": false,
    "priceLow": 225,
@@ -11522,90 +10940,8 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
-   "gmp": {
-    "value": 26,
-    "min": 26,
-    "max": 26,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 26,
-      "pct": 10.83,
-      "updated": "15-Dec 9:37",
-      "seenLow": 21,
-      "seenHigh": 30
-     }
-    ],
-    "rating": 3,
-    "updated": "15-Dec 9:37",
-    "history": [
-     {
-      "date": "2026-12-02",
-      "gmp": 24
-     },
-     {
-      "date": "2026-12-03",
-      "gmp": 28
-     },
-     {
-      "date": "2026-12-04",
-      "gmp": 30
-     },
-     {
-      "date": "2026-12-05",
-      "gmp": 29
-     },
-     {
-      "date": "2026-12-06",
-      "gmp": 29
-     },
-     {
-      "date": "2026-12-07",
-      "gmp": 28.5
-     },
-     {
-      "date": "2026-12-08",
-      "gmp": 23
-     },
-     {
-      "date": "2026-12-09",
-      "gmp": 24
-     },
-     {
-      "date": "2026-12-10",
-      "gmp": 21
-     },
-     {
-      "date": "2026-12-11",
-      "gmp": 24
-     },
-     {
-      "date": "2026-12-12",
-      "gmp": 25
-     },
-     {
-      "date": "2026-12-13",
-      "gmp": 25
-     },
-     {
-      "date": "2026-12-14",
-      "gmp": 26
-     },
-     {
-      "date": "2026-12-15",
-      "gmp": 26
-     },
-     {
-      "date": "2026-12-16",
-      "gmp": 26
-     },
-     {
-      "date": "2026-12-17",
-      "gmp": 26
-     }
-    ]
-   },
+   "anchor": null,
+   "gmp": null,
    "subHistory": [
     {
      "at": "2026-12-08T23:45:24.315Z",
@@ -11640,37 +10976,37 @@
    ],
    "listingPerf": {
     "dayOpen": 250.5,
-    "ltp": 243.62,
+    "ltp": 243.61,
     "exchange": "NSE",
     "listDate": "2026-12-17",
     "asOf": "2026-12-17",
     "dayOpenGainPct": 4.37,
-    "ltpGainPct": 1.51
+    "ltpGainPct": 1.5
    },
    "checks": [
     {
      "field": "Issue size (Cr)",
      "nse": 153.5,
-     "other": 153.24,
-     "ok": true
+     "other": 60,
+     "ok": false
     },
     {
      "field": "Lot size",
      "nse": 60,
-     "other": 60,
-     "ok": true
+     "other": 8,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 240,
-     "other": 240,
-     "ok": true
+     "other": 153.24,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-10",
-     "other": "2026-12-10",
-     "ok": true
+     "other": "2026-12-11",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -11981,12 +11317,12 @@
    "timeline": {
     "open": "2026-12-08",
     "close": "2026-12-10",
-    "allotment": "2026-12-11",
-    "refund": "2026-12-14",
-    "demat": "2026-12-14",
+    "allotment": "2026-12-15",
+    "refund": "2026-12-16",
+    "demat": "2026-12-16",
     "listing": "2026-12-15"
    },
-   "allotment": "2026-12-11",
+   "allotment": "2026-12-15",
    "listing": "2026-12-15",
    "datesExpected": false,
    "priceLow": 211,
@@ -12266,86 +11602,8 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
-   "gmp": {
-    "value": 6,
-    "min": 6,
-    "max": 6,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 6,
-      "pct": 2.7,
-      "updated": "15-Dec 9:37",
-      "seenLow": 0.5,
-      "seenHigh": 20
-     }
-    ],
-    "rating": 1,
-    "updated": "15-Dec 9:37",
-    "history": [
-     {
-      "date": "2026-12-03",
-      "gmp": 20
-     },
-     {
-      "date": "2026-12-04",
-      "gmp": 10
-     },
-     {
-      "date": "2026-12-05",
-      "gmp": 4
-     },
-     {
-      "date": "2026-12-06",
-      "gmp": 4
-     },
-     {
-      "date": "2026-12-07",
-      "gmp": 5
-     },
-     {
-      "date": "2026-12-08",
-      "gmp": 5
-     },
-     {
-      "date": "2026-12-09",
-      "gmp": 5
-     },
-     {
-      "date": "2026-12-10",
-      "gmp": 1
-     },
-     {
-      "date": "2026-12-11",
-      "gmp": 0.5
-     },
-     {
-      "date": "2026-12-12",
-      "gmp": 2
-     },
-     {
-      "date": "2026-12-13",
-      "gmp": 8
-     },
-     {
-      "date": "2026-12-14",
-      "gmp": 6
-     },
-     {
-      "date": "2026-12-15",
-      "gmp": 6
-     },
-     {
-      "date": "2026-12-16",
-      "gmp": 6
-     },
-     {
-      "date": "2026-12-17",
-      "gmp": 6
-     }
-    ]
-   },
+   "anchor": null,
+   "gmp": null,
    "subHistory": [
     {
      "at": "2026-12-08T23:45:24.315Z",
@@ -12380,37 +11638,37 @@
    ],
    "listingPerf": {
     "dayOpen": 222,
-    "ltp": 220.34,
+    "ltp": 217.38,
     "exchange": "NSE",
     "listDate": "2026-12-17",
     "asOf": "2026-12-17",
     "dayOpenGainPct": 0,
-    "ltpGainPct": -0.75
+    "ltpGainPct": -2.08
    },
    "checks": [
     {
      "field": "Issue size (Cr)",
      "nse": 975,
-     "other": 975,
-     "ok": true
+     "other": 67,
+     "ok": false
     },
     {
      "field": "Lot size",
      "nse": 67,
-     "other": 67,
-     "ok": true
+     "other": 8,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 222,
-     "other": 222,
-     "ok": true
+     "other": 975,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-10",
-     "other": "2026-12-10",
-     "ok": true
+     "other": "2026-12-11",
+     "ok": false
     }
    ],
    "fundamentals": null,
@@ -12762,12 +12020,12 @@
    ],
    "listingPerf": {
     "dayOpen": 147.47999572753906,
-    "ltp": 148.74,
+    "ltp": 153.62,
     "exchange": "NSE",
     "listDate": "2026-12-17",
     "asOf": "2026-12-17",
     "dayOpenGainPct": -2.97,
-    "ltpGainPct": -2.14
+    "ltpGainPct": 1.07
    },
    "checks": [],
    "fundamentals": {
@@ -13068,12 +12326,12 @@
    "timeline": {
     "open": "2026-12-07",
     "close": "2026-12-09",
-    "allotment": "2026-12-10",
-    "refund": "2026-12-11",
-    "demat": "2026-12-11",
+    "allotment": "2026-12-14",
+    "refund": "2026-12-15",
+    "demat": "2026-12-15",
     "listing": "2026-12-14"
    },
-   "allotment": "2026-12-10",
+   "allotment": "2026-12-14",
    "listing": "2026-12-14",
    "datesExpected": false,
    "priceLow": 66,
@@ -13318,90 +12576,8 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
-   "gmp": {
-    "value": 3,
-    "min": 3,
-    "max": 3,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 3,
-      "pct": 4.29,
-      "updated": "14-Dec 9:37",
-      "seenLow": 2,
-      "seenHigh": 3
-     }
-    ],
-    "rating": 1,
-    "updated": "14-Dec 9:37",
-    "history": [
-     {
-      "date": "2026-12-02",
-      "gmp": 3
-     },
-     {
-      "date": "2026-12-03",
-      "gmp": 3
-     },
-     {
-      "date": "2026-12-04",
-      "gmp": 2
-     },
-     {
-      "date": "2026-12-05",
-      "gmp": 2
-     },
-     {
-      "date": "2026-12-06",
-      "gmp": 2
-     },
-     {
-      "date": "2026-12-07",
-      "gmp": 3
-     },
-     {
-      "date": "2026-12-08",
-      "gmp": 3
-     },
-     {
-      "date": "2026-12-09",
-      "gmp": 3
-     },
-     {
-      "date": "2026-12-10",
-      "gmp": 3
-     },
-     {
-      "date": "2026-12-11",
-      "gmp": 2
-     },
-     {
-      "date": "2026-12-12",
-      "gmp": 3
-     },
-     {
-      "date": "2026-12-13",
-      "gmp": 3
-     },
-     {
-      "date": "2026-12-14",
-      "gmp": 3
-     },
-     {
-      "date": "2026-12-15",
-      "gmp": 3
-     },
-     {
-      "date": "2026-12-16",
-      "gmp": 3
-     },
-     {
-      "date": "2026-12-17",
-      "gmp": 3
-     }
-    ]
-   },
+   "anchor": null,
+   "gmp": null,
    "subHistory": [
     {
      "at": "2026-12-07T19:13:30.074Z",
@@ -13439,26 +12615,26 @@
     {
      "field": "Issue size (Cr)",
      "nse": 40.4,
-     "other": 40.4,
-     "ok": true
+     "other": 2000,
+     "ok": false
     },
     {
      "field": "Lot size",
      "nse": 2000,
-     "other": 2000,
-     "ok": true
+     "other": 7,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 70,
-     "other": 70,
-     "ok": true
+     "other": 40.4,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-09",
-     "other": "2026-12-09",
-     "ok": true
+     "other": "2026-12-10",
+     "ok": false
     }
    ],
    "fundamentals": null,
@@ -13475,20 +12651,20 @@
    "timeline": {
     "open": "2026-12-07",
     "close": "2026-12-09",
-    "allotment": "2026-12-10",
-    "refund": "2026-12-11",
-    "demat": "2026-12-11",
+    "allotment": "2026-12-14",
+    "refund": "2026-12-15",
+    "demat": "2026-12-15",
     "listing": "2026-12-14"
    },
-   "allotment": "2026-12-10",
+   "allotment": "2026-12-14",
    "listing": "2026-12-14",
    "datesExpected": false,
    "priceLow": null,
-   "priceHigh": 81,
+   "priceHigh": 52.73,
    "lot": 1600,
    "faceValue": 10,
-   "issueShares": 6509877,
-   "issueSizeCr": 52.73,
+   "issueShares": 6510525,
+   "issueSizeCr": 34.33,
    "issueType": "Fixed Price",
    "maxRetailAmount": null,
    "issueDetail": "Initial Public Offer comprising of Fresh Issue of up to 65,10,400 Equity Shares (Including Market Maker portion of 3,34,400 Equity Shares)",
@@ -13531,7 +12707,7 @@
     {
      "category": "Regular",
      "priceLow": null,
-     "priceHigh": 81,
+     "priceHigh": 52.73,
      "maxAmount": null,
      "minAmount": null,
      "lot": 1600,
@@ -13677,82 +12853,8 @@
      "group": "Links"
     }
    ],
-   "anchor": false,
-   "gmp": {
-    "value": 1,
-    "min": 1,
-    "max": 1,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 1,
-      "pct": 1.23,
-      "updated": "14-Dec 9:37",
-      "seenLow": 1,
-      "seenHigh": 15
-     }
-    ],
-    "rating": 1,
-    "updated": "14-Dec 9:37",
-    "history": [
-     {
-      "date": "2026-12-04",
-      "gmp": 4
-     },
-     {
-      "date": "2026-12-05",
-      "gmp": 4
-     },
-     {
-      "date": "2026-12-06",
-      "gmp": 8
-     },
-     {
-      "date": "2026-12-07",
-      "gmp": 15
-     },
-     {
-      "date": "2026-12-08",
-      "gmp": 14
-     },
-     {
-      "date": "2026-12-09",
-      "gmp": 1
-     },
-     {
-      "date": "2026-12-10",
-      "gmp": 1
-     },
-     {
-      "date": "2026-12-11",
-      "gmp": 1
-     },
-     {
-      "date": "2026-12-12",
-      "gmp": 1
-     },
-     {
-      "date": "2026-12-13",
-      "gmp": 1
-     },
-     {
-      "date": "2026-12-14",
-      "gmp": 1
-     },
-     {
-      "date": "2026-12-15",
-      "gmp": 1
-     },
-     {
-      "date": "2026-12-16",
-      "gmp": 1
-     },
-     {
-      "date": "2026-12-17",
-      "gmp": 1
-     }
-    ]
-   },
+   "anchor": null,
+   "gmp": null,
    "subHistory": [
     {
      "at": "2026-12-07T19:13:30.074Z",
@@ -13789,27 +12891,27 @@
    "checks": [
     {
      "field": "Issue size (Cr)",
+     "nse": 34.33,
+     "other": 1600,
+     "ok": false
+    },
+    {
+     "field": "Lot size",
+     "nse": 1600,
+     "other": 7,
+     "ok": false
+    },
+    {
+     "field": "Cap price",
      "nse": 52.73,
      "other": 52.73,
      "ok": true
     },
     {
-     "field": "Lot size",
-     "nse": 1600,
-     "other": 1600,
-     "ok": true
-    },
-    {
-     "field": "Cap price",
-     "nse": 81,
-     "other": 81,
-     "ok": true
-    },
-    {
      "field": "Close date",
      "nse": "2026-12-09",
-     "other": "2026-12-09",
-     "ok": true
+     "other": "2026-12-10",
+     "ok": false
     }
    ],
    "fundamentals": null,
@@ -13826,12 +12928,12 @@
    "timeline": {
     "open": "2026-12-04",
     "close": "2026-12-08",
-    "allotment": "2026-12-09",
-    "refund": "2026-12-10",
-    "demat": "2026-12-10",
+    "allotment": "2026-12-11",
+    "refund": "2026-12-14",
+    "demat": "2026-12-14",
     "listing": "2026-12-11"
    },
-   "allotment": "2026-12-09",
+   "allotment": "2026-12-11",
    "listing": "2026-12-11",
    "datesExpected": false,
    "priceLow": 450,
@@ -14144,98 +13246,8 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
-   "gmp": {
-    "value": 12,
-    "min": 12,
-    "max": 12,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 12,
-      "pct": 2.54,
-      "updated": "11-Dec 9:37",
-      "seenLow": 3.75,
-      "seenHigh": 45
-     }
-    ],
-    "rating": 1,
-    "updated": "11-Dec 9:37",
-    "history": [
-     {
-      "date": "2026-11-30",
-      "gmp": 45
-     },
-     {
-      "date": "2026-12-01",
-      "gmp": 22
-     },
-     {
-      "date": "2026-12-02",
-      "gmp": 20
-     },
-     {
-      "date": "2026-12-03",
-      "gmp": 26
-     },
-     {
-      "date": "2026-12-04",
-      "gmp": 15
-     },
-     {
-      "date": "2026-12-05",
-      "gmp": 14
-     },
-     {
-      "date": "2026-12-06",
-      "gmp": 14
-     },
-     {
-      "date": "2026-12-07",
-      "gmp": 7
-     },
-     {
-      "date": "2026-12-08",
-      "gmp": 4
-     },
-     {
-      "date": "2026-12-09",
-      "gmp": 3.75
-     },
-     {
-      "date": "2026-12-10",
-      "gmp": 14
-     },
-     {
-      "date": "2026-12-11",
-      "gmp": 12
-     },
-     {
-      "date": "2026-12-12",
-      "gmp": 12
-     },
-     {
-      "date": "2026-12-13",
-      "gmp": 12
-     },
-     {
-      "date": "2026-12-14",
-      "gmp": 12
-     },
-     {
-      "date": "2026-12-15",
-      "gmp": 12
-     },
-     {
-      "date": "2026-12-16",
-      "gmp": 12
-     },
-     {
-      "date": "2026-12-17",
-      "gmp": 12
-     }
-    ]
-   },
+   "anchor": null,
+   "gmp": null,
    "subHistory": [
     {
      "at": "2026-12-04T23:57:23.287Z",
@@ -14290,37 +13302,37 @@
    ],
    "listingPerf": {
     "dayOpen": 494,
-    "ltp": 495,
+    "ltp": 492.45,
     "exchange": "NSE",
     "listDate": "2026-12-17",
     "asOf": "2026-12-17",
     "dayOpenGainPct": 4.44,
-    "ltpGainPct": 4.65
+    "ltpGainPct": 4.11
    },
    "checks": [
     {
      "field": "Issue size (Cr)",
      "nse": 1112.6,
-     "other": 1112.6,
-     "ok": true
+     "other": 31,
+     "ok": false
     },
     {
      "field": "Lot size",
      "nse": 31,
-     "other": 31,
-     "ok": true
+     "other": 4,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 473,
-     "other": 473,
-     "ok": true
+     "other": 1112.6,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-08",
-     "other": "2026-12-08",
-     "ok": true
+     "other": "2026-12-09",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -14641,12 +13653,12 @@
    "timeline": {
     "open": "2026-12-04",
     "close": "2026-12-08",
-    "allotment": "2026-12-09",
-    "refund": "2026-12-10",
-    "demat": "2026-12-10",
+    "allotment": "2026-12-11",
+    "refund": "2026-12-14",
+    "demat": "2026-12-14",
     "listing": "2026-12-11"
    },
-   "allotment": "2026-12-09",
+   "allotment": "2026-12-11",
    "listing": "2026-12-11",
    "datesExpected": false,
    "priceLow": 611,
@@ -14985,98 +13997,8 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
-   "gmp": {
-    "value": 14,
-    "min": 14,
-    "max": 14,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 14,
-      "pct": 2.18,
-      "updated": "11-Dec 9:37",
-      "seenLow": 5,
-      "seenHigh": 80
-     }
-    ],
-    "rating": 1,
-    "updated": "11-Dec 9:37",
-    "history": [
-     {
-      "date": "2026-11-30",
-      "gmp": 80
-     },
-     {
-      "date": "2026-12-01",
-      "gmp": 25
-     },
-     {
-      "date": "2026-12-02",
-      "gmp": 40
-     },
-     {
-      "date": "2026-12-03",
-      "gmp": 35
-     },
-     {
-      "date": "2026-12-04",
-      "gmp": 28
-     },
-     {
-      "date": "2026-12-05",
-      "gmp": 32
-     },
-     {
-      "date": "2026-12-06",
-      "gmp": 32
-     },
-     {
-      "date": "2026-12-07",
-      "gmp": 14
-     },
-     {
-      "date": "2026-12-08",
-      "gmp": 5
-     },
-     {
-      "date": "2026-12-09",
-      "gmp": 5
-     },
-     {
-      "date": "2026-12-10",
-      "gmp": 14
-     },
-     {
-      "date": "2026-12-11",
-      "gmp": 14
-     },
-     {
-      "date": "2026-12-12",
-      "gmp": 14
-     },
-     {
-      "date": "2026-12-13",
-      "gmp": 14
-     },
-     {
-      "date": "2026-12-14",
-      "gmp": 14
-     },
-     {
-      "date": "2026-12-15",
-      "gmp": 14
-     },
-     {
-      "date": "2026-12-16",
-      "gmp": 14
-     },
-     {
-      "date": "2026-12-17",
-      "gmp": 14
-     }
-    ]
-   },
+   "anchor": null,
+   "gmp": null,
    "subHistory": [
     {
      "at": "2026-12-04T23:57:23.288Z",
@@ -15131,37 +14053,37 @@
    ],
    "listingPerf": {
     "dayOpen": 796,
-    "ltp": 787.7,
+    "ltp": 793.8,
     "exchange": "NSE",
     "listDate": "2026-12-14",
     "asOf": "2026-12-17",
     "dayOpenGainPct": 23.99,
-    "ltpGainPct": 22.69
+    "ltpGainPct": 23.64
    },
    "checks": [
     {
      "field": "Issue size (Cr)",
      "nse": 550,
-     "other": 550,
-     "ok": true
+     "other": 23,
+     "ok": false
     },
     {
      "field": "Lot size",
      "nse": 23,
-     "other": 23,
-     "ok": true
+     "other": 4,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 642,
-     "other": 642,
-     "ok": true
+     "other": 550,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-08",
-     "other": "2026-12-08",
-     "ok": true
+     "other": "2026-12-09",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -15550,12 +14472,12 @@
    "timeline": {
     "open": "2026-12-04",
     "close": "2026-12-08",
-    "allotment": "2026-12-09",
-    "refund": "2026-12-10",
-    "demat": "2026-12-10",
+    "allotment": "2026-12-11",
+    "refund": "2026-12-14",
+    "demat": "2026-12-14",
     "listing": "2026-12-11"
    },
-   "allotment": "2026-12-09",
+   "allotment": "2026-12-11",
    "listing": "2026-12-11",
    "datesExpected": false,
    "priceLow": 166,
@@ -15850,7 +14772,7 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
+   "anchor": null,
    "gmp": null,
    "subHistory": [
     {
@@ -15906,37 +14828,37 @@
    ],
    "listingPerf": {
     "dayOpen": 144.5,
-    "ltp": 150.7,
+    "ltp": 150.5,
     "exchange": "NSE",
     "listDate": "2026-12-17",
     "asOf": "2026-12-17",
     "dayOpenGainPct": -17.43,
-    "ltpGainPct": -13.89
+    "ltpGainPct": -14
    },
    "checks": [
     {
      "field": "Issue size (Cr)",
      "nse": 662.65,
-     "other": 662.65,
-     "ok": true
+     "other": 85,
+     "ok": false
     },
     {
      "field": "Lot size",
      "nse": 85,
-     "other": 85,
-     "ok": true
+     "other": 4,
+     "ok": false
     },
     {
      "field": "Cap price",
      "nse": 175,
-     "other": 175,
-     "ok": true
+     "other": 662.65,
+     "ok": false
     },
     {
      "field": "Close date",
      "nse": "2026-12-08",
-     "other": "2026-12-08",
-     "ok": true
+     "other": "2026-12-09",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -16234,7 +15156,7 @@
   {
    "symbol": "SBTAPES",
    "name": "Shree Balajee Tapes and Packaging Limited",
-   "board": "SME",
+   "board": "Mainboard",
    "status": "listed",
    "open": "2026-12-04",
    "close": "2026-12-08",
@@ -16250,11 +15172,11 @@
    "listing": "2026-12-11",
    "datesExpected": false,
    "priceLow": null,
-   "priceHigh": 114,
+   "priceHigh": null,
    "lot": 1200,
    "faceValue": 10,
-   "issueShares": 1450877,
-   "issueSizeCr": 16.54,
+   "issueShares": null,
+   "issueSizeCr": null,
    "issueType": "Fixed Price",
    "maxRetailAmount": null,
    "issueDetail": "Initial Public Offer comprising of Fresh Issue of up to 14,50,800 Equity Shares (Including Market maker portion of 73,200 Equity shares)",
@@ -16434,16 +15356,9 @@
      "source": "NSE",
      "kind": "zip",
      "group": "Anchor investors"
-    },
-    {
-     "label": "GMP & schedule page",
-     "url": "https://www.investorgain.com/gmp/shree-balajee-tapes-packaging-ipo/2386/",
-     "source": "InvestorGain",
-     "kind": "link",
-     "group": "Links"
     }
    ],
-   "anchor": false,
+   "anchor": null,
    "gmp": null,
    "subHistory": [
     {
@@ -16498,32 +15413,7 @@
     }
    ],
    "listingPerf": null,
-   "checks": [
-    {
-     "field": "Issue size (Cr)",
-     "nse": 16.54,
-     "other": 16.54,
-     "ok": true
-    },
-    {
-     "field": "Lot size",
-     "nse": 1200,
-     "other": 1200,
-     "ok": true
-    },
-    {
-     "field": "Cap price",
-     "nse": 114,
-     "other": 114,
-     "ok": true
-    },
-    {
-     "field": "Close date",
-     "nse": "2026-12-08",
-     "other": "2026-12-08",
-     "ok": true
-    }
-   ],
+   "checks": [],
    "fundamentals": null,
    "verification": null,
    "fetchedAt": "2026-12-08T11:35:10.182Z"
@@ -16933,12 +15823,12 @@
    ],
    "listingPerf": {
     "dayOpen": 924,
-    "ltp": 995.65,
+    "ltp": 983.95,
     "exchange": "NSE",
     "listDate": "2026-12-17",
     "asOf": "2026-12-17",
     "dayOpenGainPct": 40.64,
-    "ltpGainPct": 51.54
+    "ltpGainPct": 49.76
    },
    "checks": [],
    "fundamentals": {
@@ -18335,12 +17225,12 @@
    ],
    "listingPerf": {
     "dayOpen": 91,
-    "ltp": 91.05,
+    "ltp": 91.2,
     "exchange": "NSE",
     "listDate": "2026-12-17",
     "asOf": "2026-12-17",
     "dayOpenGainPct": -18.02,
-    "ltpGainPct": -17.97
+    "ltpGainPct": -17.84
    },
    "checks": [],
    "fundamentals": {
@@ -19229,12 +18119,12 @@
    ],
    "listingPerf": {
     "dayOpen": 139.4199981689453,
-    "ltp": 152.64,
+    "ltp": 149.55,
     "exchange": "NSE",
     "listDate": "2026-12-17",
     "asOf": "2026-12-17",
     "dayOpenGainPct": -18.94,
-    "ltpGainPct": -11.26
+    "ltpGainPct": -13.05
    },
    "checks": [],
    "fundamentals": {
@@ -20129,12 +19019,12 @@
    ],
    "listingPerf": {
     "dayOpen": 192,
-    "ltp": 182.59,
+    "ltp": 182.7,
     "exchange": "NSE",
     "listDate": "2026-12-03",
     "asOf": "2026-12-17",
     "dayOpenGainPct": 0.52,
-    "ltpGainPct": -4.4
+    "ltpGainPct": -4.35
    },
    "checks": [],
    "fundamentals": {
@@ -21434,12 +20324,12 @@
    ],
    "listingPerf": {
     "dayOpen": 131,
-    "ltp": 131.61,
+    "ltp": 131.47,
     "exchange": "NSE",
     "listDate": "2026-12-17",
     "asOf": "2026-12-17",
     "dayOpenGainPct": -3.68,
-    "ltpGainPct": -3.23
+    "ltpGainPct": -3.33
    },
    "checks": [],
    "fundamentals": {
@@ -22124,12 +21014,12 @@
    ],
    "listingPerf": {
     "dayOpen": 225,
-    "ltp": 222.72,
+    "ltp": 224.46,
     "exchange": "NSE",
     "listDate": "2026-12-17",
     "asOf": "2026-12-17",
     "dayOpenGainPct": -17.28,
-    "ltpGainPct": -18.12
+    "ltpGainPct": -17.48
    },
    "checks": [],
    "fundamentals": {
@@ -24555,13 +23445,13 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 82.1500015258789,
-    "ltp": 82,
+    "dayOpen": 91,
+    "ltp": 81.12,
     "exchange": "NSE",
-    "listDate": "2026-12-17",
+    "listDate": "2026-11-05",
     "asOf": "2026-12-17",
-    "dayOpenGainPct": 0.18,
-    "ltpGainPct": 0
+    "dayOpenGainPct": 10.98,
+    "ltpGainPct": -1.07
    },
    "checks": [],
    "fundamentals": {
@@ -25861,13 +24751,13 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 435.25,
-    "ltp": 444.2,
+    "dayOpen": 355.1000061035156,
+    "ltp": 443.75,
     "exchange": "NSE",
-    "listDate": "2026-12-17",
+    "listDate": "2026-11-03",
     "asOf": "2026-12-17",
-    "dayOpenGainPct": 31.89,
-    "ltpGainPct": 34.61
+    "dayOpenGainPct": 7.61,
+    "ltpGainPct": 34.47
    },
    "checks": [],
    "fundamentals": {
@@ -26503,12 +25393,12 @@
    ],
    "listingPerf": {
     "dayOpen": 248,
-    "ltp": 328.1,
+    "ltp": 326.4,
     "exchange": "NSE",
     "listDate": "2026-11-03",
     "asOf": "2026-12-17",
     "dayOpenGainPct": 65.33,
-    "ltpGainPct": 118.73
+    "ltpGainPct": 117.6
    },
    "checks": [],
    "fundamentals": {
@@ -27121,12 +26011,12 @@
    ],
    "listingPerf": {
     "dayOpen": 1675.5,
-    "ltp": 1871.6,
+    "ltp": 1868.6,
     "exchange": "NSE",
     "listDate": "2026-11-02",
     "asOf": "2026-12-17",
     "dayOpenGainPct": 0.63,
-    "ltpGainPct": 12.41
+    "ltpGainPct": 12.23
    },
    "checks": [],
    "fundamentals": {
@@ -28521,12 +27411,12 @@
    ],
    "listingPerf": {
     "dayOpen": 721,
-    "ltp": 913.05,
+    "ltp": 911.25,
     "exchange": "NSE",
     "listDate": "2026-10-29",
     "asOf": "2026-12-17",
     "dayOpenGainPct": 4.04,
-    "ltpGainPct": 31.75
+    "ltpGainPct": 31.49
    },
    "checks": [],
    "fundamentals": {
@@ -29286,13 +28176,13 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 1569,
-    "ltp": 1573,
+    "dayOpen": 1160,
+    "ltp": 1581.9,
     "exchange": "NSE",
-    "listDate": "2026-12-17",
+    "listDate": "2026-10-23",
     "asOf": "2026-12-17",
-    "dayOpenGainPct": 124.14,
-    "ltpGainPct": 124.71
+    "dayOpenGainPct": 65.71,
+    "ltpGainPct": 125.99
    },
    "checks": [],
    "fundamentals": {
@@ -29968,13 +28858,13 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 771.5999755859375,
-    "ltp": 770.5,
+    "dayOpen": 586,
+    "ltp": 767.9,
     "exchange": "NSE",
-    "listDate": "2026-12-17",
+    "listDate": "2026-10-23",
     "asOf": "2026-12-17",
-    "dayOpenGainPct": 31.67,
-    "ltpGainPct": 31.48
+    "dayOpenGainPct": 0,
+    "ltpGainPct": 31.04
    },
    "checks": [],
    "fundamentals": {
@@ -30680,13 +29570,13 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 533,
-    "ltp": 525.15,
+    "dayOpen": 371.1499938964844,
+    "ltp": 524.85,
     "exchange": "NSE",
-    "listDate": "2026-12-17",
+    "listDate": "2026-10-23",
     "asOf": "2026-12-17",
-    "dayOpenGainPct": 54.94,
-    "ltpGainPct": 52.66
+    "dayOpenGainPct": 7.89,
+    "ltpGainPct": 52.57
    },
    "checks": [],
    "fundamentals": {
@@ -31367,13 +30257,13 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 225.13999938964844,
-    "ltp": 233.27,
+    "dayOpen": 159.25,
+    "ltp": 237.2,
     "exchange": "NSE",
-    "listDate": "2026-12-17",
+    "listDate": "2026-10-23",
     "asOf": "2026-12-17",
-    "dayOpenGainPct": 49.1,
-    "ltpGainPct": 54.48
+    "dayOpenGainPct": 5.46,
+    "ltpGainPct": 57.09
    },
    "checks": [],
    "fundamentals": {
@@ -32552,13 +31442,13 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 279,
-    "ltp": 278.05,
+    "dayOpen": 305,
+    "ltp": 278,
     "exchange": "NSE",
-    "listDate": "2026-12-17",
+    "listDate": "2026-10-22",
     "asOf": "2026-12-17",
-    "dayOpenGainPct": -3.46,
-    "ltpGainPct": -3.79
+    "dayOpenGainPct": 5.54,
+    "ltpGainPct": -3.81
    },
    "checks": [],
    "fundamentals": {
@@ -35093,13 +33983,13 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 112.5,
-    "ltp": 111.67,
+    "dayOpen": 215,
+    "ltp": 112.39,
     "exchange": "NSE",
-    "listDate": "2026-12-17",
+    "listDate": "2026-10-08",
     "asOf": "2026-12-17",
-    "dayOpenGainPct": -48.86,
-    "ltpGainPct": -49.24
+    "dayOpenGainPct": -2.27,
+    "ltpGainPct": -48.91
    },
    "checks": [],
    "fundamentals": {
@@ -35713,12 +34603,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 61.779998779296875,
+    "dayOpen": 80,
     "ltp": 60.48,
     "exchange": "NSE",
-    "listDate": "2026-12-17",
+    "listDate": "2026-10-08",
     "asOf": "2026-12-17",
-    "dayOpenGainPct": -17.63,
+    "dayOpenGainPct": 6.67,
     "ltpGainPct": -19.36
    },
    "checks": [],
@@ -37468,12 +36358,12 @@
    ],
    "listingPerf": {
     "dayOpen": 171,
-    "ltp": 131.8,
+    "ltp": 131.85,
     "exchange": "NSE",
     "listDate": "2026-10-06",
     "asOf": "2026-12-17",
     "dayOpenGainPct": 2.4,
-    "ltpGainPct": -21.08
+    "ltpGainPct": -21.05
    },
    "checks": [],
    "fundamentals": {
@@ -38099,12 +36989,12 @@
    ],
    "listingPerf": {
     "dayOpen": 148,
-    "ltp": 101.6,
+    "ltp": 101.2,
     "exchange": "NSE",
     "listDate": "2026-10-06",
     "asOf": "2026-12-17",
     "dayOpenGainPct": 13.85,
-    "ltpGainPct": -21.85
+    "ltpGainPct": -22.15
    },
    "checks": [],
    "fundamentals": {
@@ -38744,13 +37634,13 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 340,
-    "ltp": 338,
+    "dayOpen": 450,
+    "ltp": 337.55,
     "exchange": "NSE",
-    "listDate": "2026-12-17",
+    "listDate": "2026-10-05",
     "asOf": "2026-12-17",
-    "dayOpenGainPct": 25,
-    "ltpGainPct": 24.26
+    "dayOpenGainPct": 65.44,
+    "ltpGainPct": 24.1
    },
    "checks": [],
    "fundamentals": {
@@ -39454,12 +38344,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 305,
-    "ltp": 280.38,
+    "ltp": 280,
     "exchange": "NSE",
     "listDate": "2026-10-05",
     "asOf": "2026-12-17",
     "dayOpenGainPct": 0.99,
-    "ltpGainPct": -7.16
+    "ltpGainPct": -7.28
    },
    "checks": [],
    "fundamentals": {
@@ -40124,13 +39014,13 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 105.19999694824219,
-    "ltp": 105.22,
+    "dayOpen": 142,
+    "ltp": 105.15,
     "exchange": "NSE",
-    "listDate": "2026-12-17",
+    "listDate": "2026-10-05",
     "asOf": "2026-12-17",
-    "dayOpenGainPct": -24.32,
-    "ltpGainPct": -24.3
+    "dayOpenGainPct": 2.16,
+    "ltpGainPct": -24.35
    },
    "checks": [],
    "fundamentals": {
@@ -40771,13 +39661,13 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 16.93000030517578,
-    "ltp": 16.66,
+    "dayOpen": 28.31999969482422,
+    "ltp": 16.79,
     "exchange": "NSE",
-    "listDate": "2026-12-17",
+    "listDate": "2026-10-05",
     "asOf": "2026-12-17",
-    "dayOpenGainPct": -47.09,
-    "ltpGainPct": -47.94
+    "dayOpenGainPct": -11.5,
+    "ltpGainPct": -47.53
    },
    "checks": [],
    "fundamentals": {
@@ -43156,13 +42046,13 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 574,
-    "ltp": 566.95,
+    "dayOpen": 455,
+    "ltp": 564.25,
     "exchange": "NSE",
-    "listDate": "2026-12-17",
+    "listDate": "2026-10-01",
     "asOf": "2026-12-17",
-    "dayOpenGainPct": 41.73,
-    "ltpGainPct": 39.99
+    "dayOpenGainPct": 12.35,
+    "ltpGainPct": 39.32
    },
    "checks": [],
    "fundamentals": {
@@ -44433,12 +43323,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 235,
-    "ltp": 159,
+    "ltp": 158.72,
     "exchange": "NSE",
     "listDate": "2026-09-30",
     "asOf": "2026-12-17",
     "dayOpenGainPct": 75.37,
-    "ltpGainPct": 18.66
+    "ltpGainPct": 18.45
    },
    "checks": [],
    "fundamentals": {
@@ -45057,13 +43947,13 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 297.79998779296875,
-    "ltp": 300.3,
+    "dayOpen": 355.1000061035156,
+    "ltp": 299.85,
     "exchange": "NSE",
-    "listDate": "2026-12-17",
+    "listDate": "2026-09-30",
     "asOf": "2026-12-17",
-    "dayOpenGainPct": -17.73,
-    "ltpGainPct": -17.04
+    "dayOpenGainPct": -1.91,
+    "ltpGainPct": -17.17
    },
    "checks": [],
    "fundamentals": {
@@ -45650,12 +44540,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 375,
-    "ltp": 321.7,
+    "ltp": 321.5,
     "exchange": "NSE",
     "listDate": "2026-09-30",
     "asOf": "2026-12-17",
     "dayOpenGainPct": 0,
-    "ltpGainPct": -14.21
+    "ltpGainPct": -14.27
    },
    "checks": [],
    "fundamentals": {
@@ -46278,13 +45168,13 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 188.32000732421875,
-    "ltp": 189.17,
+    "dayOpen": 200,
+    "ltp": 188.44,
     "exchange": "NSE",
-    "listDate": "2026-12-17",
+    "listDate": "2026-09-30",
     "asOf": "2026-12-17",
-    "dayOpenGainPct": 1.79,
-    "ltpGainPct": 2.25
+    "dayOpenGainPct": 8.11,
+    "ltpGainPct": 1.86
    },
    "checks": [],
    "fundamentals": {
@@ -47135,11 +46025,11 @@
     "allotment": null,
     "refund": null,
     "demat": null,
-    "listing": null
+    "listing": "2026-12-17"
    },
    "allotment": null,
-   "listing": null,
-   "datesExpected": true,
+   "listing": "2026-12-17",
+   "datesExpected": false,
    "priceLow": null,
    "priceHigh": null,
    "lot": null,
@@ -47151,10 +46041,14 @@
    "issueDetail": null,
    "upiCutoff": null,
    "bids": {
-    "total": null
+    "total": {
+     "offered": null,
+     "bid": null,
+     "times": 0
+    }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-17T03:36:08.668Z",
+   "subsAsOn": "2026-12-17T05:24:03.936Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -47181,39 +46075,13 @@
      "group": "Links"
     }
    ],
-   "anchor": true,
-   "gmp": {
-    "value": 7,
-    "min": 7,
-    "max": 7,
-    "sources": [
-     {
-      "source": "investorgain.com",
-      "gmp": 7,
-      "pct": null,
-      "updated": "17-Dec 7:37",
-      "seenLow": 7,
-      "seenHigh": 7
-     }
-    ],
-    "rating": 1,
-    "updated": "17-Dec 7:37",
-    "history": [
-     {
-      "date": "2026-12-16",
-      "gmp": 7
-     },
-     {
-      "date": "2026-12-17",
-      "gmp": 7
-     }
-    ]
-   },
+   "anchor": null,
+   "gmp": null,
    "subHistory": [],
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-17T03:36:08.668Z",
+   "fetchedAt": "2026-12-17T05:24:03.936Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   }
  ],
