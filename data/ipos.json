@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T13:47:41.694Z",
+ "generatedAt": "2026-12-18T13:47:42.627Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
@@ -308,7 +308,13 @@
    "minInvestment": 14960,
    "minInvestmentLots": 1,
    "contacts": {
-    "company": null,
+    "company": {
+     "address": "510-Zion Prime, Thaltej Shilaj Road, Before Shilaj Railway Crossing, Thaltej, Ahmedabad - 380059, Gujarat, India.",
+     "phone": null,
+     "email": null,
+     "website": null,
+     "contactPerson": null
+    },
     "registrar": {
      "name": "MUFG Intime India Private Limited",
      "address": "C 101, Embassy 247, L. B. S. Marg, Vikhroli (West), Mumbai400083, Maharashtra, India",
@@ -317,7 +323,7 @@
      "contactPerson": "Shanti Gopalkrishnan",
      "website": null
     },
-    "source": "NSE issue info"
+    "source": "NSE issue info + offer document"
    },
    "anchorSummary": null,
    "bidSplit": null,
@@ -355,7 +361,7 @@
     "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_KBUILD.zip",
     "anchor": null
    },
-   "logo": null,
+   "logo": "data/logos/KBUILD.png",
    "documents": [
     {
      "label": "Price band ad / basis for issue price (zip from NSE)",
@@ -437,8 +443,311 @@
      "ok": false
     }
    ],
-   "fundamentals": null,
-   "verification": null,
+   "fundamentals": {
+    "company": "Krishna Buildspace Limited",
+    "basis": "Consolidated",
+    "about": "Krishna Buildspace Limited is an integrated engineering, procurement, and construction (EPC) company established in 1995. The company undertakes diverse construction projects across residential, industrial, institutional, commercial, infrastructure, waste management, and healthcare sectors. It operates across multiple Indian states with comprehensive in-house capabilities from design to project execution.",
+    "sector": "Construction & EPC",
+    "headquarters": "Ahmedabad, Gujarat",
+    "founded_year": 1995,
+    "periods": [
+     "Mar-24",
+     "Mar-25",
+     "Mar-26"
+    ],
+    "financials": {
+     "total_assets": [
+      125.59,
+      149.04,
+      227.49
+     ],
+     "revenue": [
+      172.08,
+      183.29,
+      255.81
+     ],
+     "other_income": [
+      0.67,
+      1.25,
+      1.09
+     ],
+     "ebitda": [
+      22.52,
+      28.41,
+      42.51
+     ],
+     "pbt": [
+      15.02,
+      21.13,
+      34.42
+     ],
+     "pat": [
+      11.3,
+      15.1,
+      25.08
+     ],
+     "net_worth": [
+      29.8,
+      46.07,
+      81.62
+     ],
+     "reserves": [
+      26.7,
+      41.59,
+      47.34
+     ],
+     "borrowings": [
+      52.17,
+      59.46,
+      77.4
+     ],
+     "cash_and_bank": [
+      5.24,
+      13.08,
+      18.49
+     ],
+     "operating_cash_flow": [
+      -9.73,
+      0.29,
+      -1.6
+     ]
+    },
+    "kpi": {
+     "roce": [
+      29.1,
+      28.64,
+      31.26
+     ],
+     "ronw": [
+      37.93,
+      32.78,
+      30.73
+     ],
+     "roe": [
+      46.65,
+      39.81,
+      39.28
+     ],
+     "eps_basic": [
+      3.82,
+      5.13,
+      8.29
+     ],
+     "eps_diluted": [
+      3.82,
+      5.13,
+      8.29
+     ],
+     "pat_margin": [
+      6.54,
+      8.18,
+      9.76
+     ],
+     "ebitda_margin": [
+      13.04,
+      15.4,
+      16.55
+     ],
+     "debt_equity": [
+      1.75,
+      1.29,
+      0.95
+     ],
+     "current_ratio": [
+      2.25,
+      2.84,
+      2.57
+     ],
+     "nav_per_share": 27.65,
+     "pe_pre_ipo": null,
+     "pe_post_ipo": null,
+     "weighted_avg_eps": 6.49,
+     "other": [
+      {
+       "name": "Order Book",
+       "unit": "₹ crore",
+       "values": [
+        307.27,
+        308.62,
+        652.03
+       ]
+      },
+      {
+       "name": "Book to Bill Ratio",
+       "unit": "times",
+       "values": [
+        1.79,
+        1.68,
+        2.55
+       ]
+      },
+      {
+       "name": "Net Working Capital Days",
+       "unit": "Days",
+       "values": [
+        110.78,
+        153.19,
+        152.52
+       ]
+      }
+     ]
+    },
+    "peers": [
+     {
+      "name": "Garuda Construction & Engineering Limited",
+      "revenue_cr": 530.72,
+      "face_value": 5,
+      "cmp": 151.56,
+      "eps_basic": 13.17,
+      "eps_diluted": 13.17,
+      "nav": 48.84,
+      "pe": 11.51,
+      "ronw": 26.96
+     },
+     {
+      "name": "Ahluwalia Contracts India Ltd",
+      "revenue_cr": 4565.2,
+      "face_value": 2,
+      "cmp": 543.65,
+      "eps_basic": 39.69,
+      "eps_diluted": 39.69,
+      "nav": 307.36,
+      "pe": 13.7,
+      "ronw": 12.91
+     },
+     {
+      "name": "B. L. Kashyap & Sons Ltd.",
+      "revenue_cr": 1379.14,
+      "face_value": 1,
+      "cmp": 52.05,
+      "eps_basic": 0.07,
+      "eps_diluted": 0.07,
+      "nav": 23.37,
+      "pe": 743.57,
+      "ronw": 0.29
+     },
+     {
+      "name": "Globe Civil Projects Limited",
+      "revenue_cr": 405.72,
+      "face_value": 10,
+      "cmp": 38.23,
+      "eps_basic": 4.18,
+      "eps_diluted": 4.18,
+      "nav": 39.83,
+      "pe": 9.15,
+      "ronw": 9.79
+     }
+    ],
+    "issue": {
+     "price_low": null,
+     "price_high": null,
+     "total_issue_cr": null,
+     "fresh_issue_cr": null,
+     "ofs_cr": null,
+     "fresh_issue_shares": 9000000,
+     "ofs_shares": 900000,
+     "pre_issue_shares": 30451000,
+     "post_issue_shares": null,
+     "face_value": 10,
+     "objects": [
+      {
+       "purpose": "Funding working capital requirements of our Company",
+       "amount_cr": 80
+      },
+      {
+       "purpose": "Funding capital expenditure requirements towards purchase of equipment/machineries",
+       "amount_cr": 5.17
+      },
+      {
+       "purpose": "General corporate purposes",
+       "amount_cr": null
+      }
+     ],
+     "reservation_pct": {
+      "anchor": null,
+      "qib": null,
+      "nii": null,
+      "retail": null,
+      "employee": null
+     }
+    },
+    "promoters": {
+     "names": [
+      "Sandip Mohanbhai Sorathia",
+      "Harsukhbhai Oghadbhai Bhanderi",
+      "Pankajbhai Haribhai Bhanderi",
+      "Pravinbhai Chanabhai Sorathia"
+     ],
+     "holding_pre_pct": null,
+     "holding_post_pct": null,
+     "background": "The promoters have extensive operational experience in the construction and infrastructure sector, managing project planning, execution, and client relationships."
+    },
+    "concentration": {
+     "top_customers_pct": 87.97,
+     "govt_share_pct": 51.49,
+     "note": "Top 10 customers accounted for 87.97% of FY26 revenue, and public sector undertakings accounted for 51.49% of FY26 revenue."
+    },
+    "order_book_cr": 703.83,
+    "litigation_note": "A show-cause notice placed the company's 'AA' contractor registration in abeyance in Gujarat; an income tax demand of ₹7.72 crore for AY 2018-19 is currently under appeal.",
+    "strengths": [
+     "Over 27 years of operational experience with comprehensive in-house capabilities across design, structural engineering, and MEP services.",
+     "Order book stood at ₹703.83 crore across 29 ongoing projects in 9 states and 1 union territory as of October 31, 2026.",
+     "Strong revenue growth at 21.93% CAGR and profit after tax growth at 48.97% CAGR between Fiscal 2024 and Fiscal 2026.",
+     "Holds top-tier contractor registrations including CPWD Class I-AA and Gujarat Government Class I Super licenses.",
+     "Integrated operations supported by specialized subsidiaries in wastewater treatment and electrical engineering."
+    ],
+    "risks": [
+     {
+      "title": "Public Sector Tender Dependence",
+      "detail": "Revenue is heavily dependent on public sector undertakings, accounting for 51.49% in FY26, 73.17% in FY25, and 66.22% in FY24.",
+      "severity": "high"
+     },
+     {
+      "title": "Customer Concentration Risk",
+      "detail": "Top ten customers contributed 87.97% of revenue from operations in FY26, 92.87% in FY25, and 92.16% in FY24.",
+      "severity": "high"
+     },
+     {
+      "title": "Negative Operating Cash Flows",
+      "detail": "The company experienced negative net operating cash flows of ₹1.60 crore in FY26 and ₹9.73 crore in FY24.",
+      "severity": "high"
+     },
+     {
+      "title": "Substantial Contingent Liabilities",
+      "detail": "Contingent liabilities totaled ₹64.11 crore as of March 31, 2026, representing 78.55% of the company's total net worth.",
+      "severity": "high"
+     },
+     {
+      "title": "Contractor Registration in Abeyance",
+      "detail": "The Gujarat Road & Building Division placed the company's 'AA' class contractor registration in abeyance, threatening public project eligibility.",
+      "severity": "high"
+     },
+     {
+      "title": "Related Party Transactions",
+      "detail": "Related party transactions amounted to ₹67.63 crore in FY26, ₹67.23 crore in FY25, and ₹74.87 crore in FY24, raising potential conflicts of interest.",
+      "severity": "medium"
+     },
+     {
+      "title": "Overdue Trade Receivables",
+      "detail": "Trade receivables stood at ₹75.31 crore in FY26, with ₹13.99 crore (18.57%) outstanding for more than six months.",
+      "severity": "medium"
+     },
+     {
+      "title": "Debt and Unsecured Promoter Borrowings",
+      "detail": "Total borrowings reached ₹154.10 crore as of October 31, 2026, including ₹5.78 crore in unsecured promoter loans repayable on demand.",
+      "severity": "medium"
+     }
+    ],
+    "source_doc": "RHP",
+    "notes": "Financial figures are restated consolidated. Stub period of six months ended September 30, 2026 is excluded from the three-year financial arrays."
+   },
+   "verification": {
+    "status": "ok",
+    "checked": 81,
+    "notFound": 0,
+    "issues": [],
+    "sourceDoc": "RHP"
+   },
    "fetchedAt": "2026-12-18T12:51:05.281Z"
   },
   {
@@ -519,16 +828,22 @@
    "minInvestment": 14994,
    "minInvestmentLots": 1,
    "contacts": {
-    "company": null,
+    "company": {
+     "address": null,
+     "phone": null,
+     "email": null,
+     "website": "https://sagardefence.com",
+     "contactPerson": null
+    },
     "registrar": {
      "name": "MUFG Intime India Private Limited",
      "address": "C 101, Embassy 247, L B S Marg, Vikhroli (West), Mumbai 400 083, Maharashtra, India",
      "phone": "+91 810 811 4949",
      "email": "sagardefence.ipo@in.mpms.mufg.com",
      "contactPerson": "Shanti Gopalkrishnan",
-     "website": null
+     "website": "https://www.in.mpms.mufg.com"
     },
-    "source": "NSE issue info"
+    "source": "NSE issue info + offer document (company website from offer document cover)"
    },
    "anchorSummary": null,
    "bidSplit": null,
@@ -569,7 +884,7 @@
     "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_SDE.zip",
     "anchor": null
    },
-   "logo": null,
+   "logo": "data/logos/SDE.png",
    "documents": [
     {
      "label": "Price band ad / basis for issue price (zip from NSE)",
@@ -658,8 +973,346 @@
      "ok": false
     }
    ],
-   "fundamentals": null,
-   "verification": null,
+   "fundamentals": {
+    "company": "Sagar Defence Engineering Limited",
+    "basis": "Standalone",
+    "about": "Sagar Defence Engineering Limited is an Indian intellectual-property-led deep-technology company that designs, develops, manufactures, and supports multi-domain unmanned platforms across maritime surface, maritime sub-surface, aerial, and land domains. The company develops end-to-end autonomous solutions powered by its proprietary GENISYS autonomy stack, operating manufacturing facilities in Chakan, Pune.",
+    "sector": "Aerospace & Defence",
+    "headquarters": "Pune, Maharashtra",
+    "founded_year": 2015,
+    "periods": [
+     "Mar-24",
+     "Mar-25",
+     "Mar-26"
+    ],
+    "financials": {
+     "total_assets": [
+      76.23,
+      351.6,
+      619.56
+     ],
+     "revenue": [
+      39.5,
+      103.88,
+      254.59
+     ],
+     "other_income": [
+      0.58,
+      15.13,
+      10.36
+     ],
+     "ebitda": [
+      5.29,
+      49.55,
+      120.93
+     ],
+     "pbt": [
+      -8.38,
+      45.64,
+      110.33
+     ],
+     "pat": [
+      -6.26,
+      30.86,
+      87.9
+     ],
+     "net_worth": [
+      -1.44,
+      267.98,
+      451.44
+     ],
+     "reserves": [
+      -1.54,
+      267.86,
+      451.32
+     ],
+     "borrowings": [
+      72.21,
+      28.43,
+      54.62
+     ],
+     "cash_and_bank": [
+      15.93,
+      187.04,
+      209.96
+     ],
+     "operating_cash_flow": [
+      -10.59,
+      20.19,
+      -31.71
+     ]
+    },
+    "kpi": {
+     "roce": [
+      6.88,
+      16.37,
+      24.31
+     ],
+     "ronw": [
+      null,
+      11.52,
+      19.47
+     ],
+     "roe": null,
+     "eps_basic": [
+      -0.04,
+      0.21,
+      0.61
+     ],
+     "eps_diluted": [
+      -0.04,
+      0.17,
+      0.49
+     ],
+     "pat_margin": [
+      -15.85,
+      29.71,
+      34.53
+     ],
+     "ebitda_margin": [
+      13.4,
+      47.7,
+      47.5
+     ],
+     "debt_equity": [
+      -50.67,
+      0.18,
+      0.18
+     ],
+     "current_ratio": null,
+     "nav_per_share": 3.14,
+     "pe_pre_ipo": null,
+     "pe_post_ipo": null,
+     "weighted_avg_eps": 0.29,
+     "other": [
+      {
+       "name": "Net Fixed Asset Turnover",
+       "unit": "times",
+       "values": [
+        7.52,
+        7.17,
+        6.72
+       ]
+      },
+      {
+       "name": "Cash Conversion Cycle",
+       "unit": "days",
+       "values": [
+        216,
+        101,
+        96
+       ]
+      },
+      {
+       "name": "Order Book",
+       "unit": "₹ crore",
+       "values": [
+        null,
+        null,
+        1107.8
+       ]
+      },
+      {
+       "name": "Number of Patents",
+       "unit": "count",
+       "values": [
+        2,
+        10,
+        12
+       ]
+      },
+      {
+       "name": "Investment in R&D",
+       "unit": "₹ crore",
+       "values": [
+        7.83,
+        7.39,
+        24.42
+       ]
+      }
+     ]
+    },
+    "peers": [
+     {
+      "name": "Data Patterns (India) Limited",
+      "revenue_cr": 924.77,
+      "face_value": 2,
+      "cmp": 4806.4,
+      "eps_basic": 48.47,
+      "eps_diluted": 48.47,
+      "nav": 310.08,
+      "pe": 99.16,
+      "ronw": 16.7
+     },
+     {
+      "name": "Ideaforge Technology Limited",
+      "revenue_cr": 226.13,
+      "face_value": 10,
+      "cmp": 877.2,
+      "eps_basic": -3.9,
+      "eps_diluted": -3.9,
+      "nav": 138.42,
+      "pe": null,
+      "ronw": -3
+     },
+     {
+      "name": "MTAR Technologies Limited",
+      "revenue_cr": 876.2,
+      "face_value": 10,
+      "cmp": 7027.8,
+      "eps_basic": 30.57,
+      "eps_diluted": 30.57,
+      "nav": 267.42,
+      "pe": 229.89,
+      "ronw": 12.1
+     },
+     {
+      "name": "Apollo Micro Systems Limited",
+      "revenue_cr": 904.32,
+      "face_value": 1,
+      "cmp": 441.1,
+      "eps_basic": 3.18,
+      "eps_diluted": 3.15,
+      "nav": 35.41,
+      "pe": 140.03,
+      "ronw": 11.21
+     },
+     {
+      "name": "Mazagon Dock Shipbuilders Limited",
+      "revenue_cr": 13006.31,
+      "face_value": 5,
+      "cmp": 1943.3,
+      "eps_basic": 64.04,
+      "eps_diluted": 64.04,
+      "nav": 247.51,
+      "pe": 30.35,
+      "ronw": null
+     },
+     {
+      "name": "Bharat Electronics Limited",
+      "revenue_cr": 27610.11,
+      "face_value": 1,
+      "cmp": 409,
+      "eps_basic": 8.29,
+      "eps_diluted": 8.29,
+      "nav": 32.84,
+      "pe": 49.34,
+      "ronw": 25.52
+     }
+    ],
+    "issue": {
+     "price_low": null,
+     "price_high": null,
+     "total_issue_cr": 3409.5,
+     "fresh_issue_cr": 1200,
+     "ofs_cr": 2209.5,
+     "fresh_issue_shares": null,
+     "ofs_shares": null,
+     "pre_issue_shares": null,
+     "post_issue_shares": null,
+     "face_value": 2,
+     "objects": [
+      {
+       "purpose": "Funding of capital expenditure to be incurred for setting up of the Manufacturing and Technology Campus at Juvvaladinne Fishing Harbor, Andhra Pradesh",
+       "amount_cr": 724.78
+      },
+      {
+       "purpose": "Funding purchase of new machinery for our facilities in Chakan, Pune, Maharashtra",
+       "amount_cr": 82.72
+      },
+      {
+       "purpose": "Investment in research and development",
+       "amount_cr": 170
+      },
+      {
+       "purpose": "Inorganic growth through unidentified acquisitions and general corporate purposes",
+       "amount_cr": null
+      }
+     ],
+     "reservation_pct": {
+      "anchor": null,
+      "qib": null,
+      "nii": null,
+      "retail": null,
+      "employee": null
+     }
+    },
+    "promoters": {
+     "names": [
+      "Nikunj Parashar"
+     ],
+     "holding_pre_pct": 41.11,
+     "holding_post_pct": null,
+     "background": "Nikunj Parashar is the Managing Director and founder who has led the company since incorporation."
+    },
+    "concentration": {
+     "top_customers_pct": 96.83,
+     "govt_share_pct": 96.83,
+     "note": "The Government of India contributed 96.83% of revenue from operations in FY26, 93.05% in FY25, and 82.80% in FY24."
+    },
+    "order_book_cr": 890.05,
+    "litigation_note": "As of the date of the Red Herring Prospectus, there are no outstanding legal proceedings by or against the Company, its Subsidiary, Promoters, Directors, or KMPs.",
+    "strengths": [
+     "Full-stack deep-technology company with in-house capabilities across maritime surface, sub-surface, aerial, and land unmanned systems.",
+     "Proprietary patented GENISYS multi-domain autonomy stack and command-and-control software creating significant entry barriers.",
+     "Pioneer in India's autonomous marine systems, having developed India's first indigenous passenger-carrying drone and autonomous USVs.",
+     "Strong policy tailwinds aligned with Make in India, Positive Indigenisation Lists, and IDDM defence procurement framework.",
+     "End-to-end vertical integration spanning design, precision machining, composite processing, PCB assembly, and lifecycle testing.",
+     "Proven sovereign acceptance with an ₹890.05 crore order book and global partnerships including Liquid Robotics (a Boeing company).",
+     "Founder-led technical leadership supported by 382 R&D and manufacturing personnel comprising 86.43% of total workforce."
+    ],
+    "risks": [
+     {
+      "title": "Severe customer concentration on the Government of India",
+      "detail": "Government of India contributed 96.83% of revenue in FY26, 93.05% in FY25, and 82.80% in FY24, exposing business to public procurement delays.",
+      "severity": "high"
+     },
+     {
+      "title": "History of negative operating cash flows",
+      "detail": "Incurred negative cash flows from operations of ₹(31.71) crore in FY26, ₹(10.59) crore in FY24, and ₹(165.15) crore in H1 FY27.",
+      "severity": "high"
+     },
+     {
+      "title": "Substantial capex execution risk for new campus",
+      "detail": "Proposes to spend ₹724.78 crore of net proceeds on a coastal facility in Andhra Pradesh without prior coastal operating experience.",
+      "severity": "high"
+     },
+     {
+      "title": "High product concentration in autonomous systems",
+      "detail": "Autonomous products generated 99.10%, 95.67%, and 96.44% of revenue in Fiscals 2026, 2025, and 2024, respectively.",
+      "severity": "medium"
+     },
+     {
+      "title": "Surge in total borrowings and lease liabilities",
+      "detail": "Total borrowings and lease obligations rose to ₹198.51 crore as of September 30, 2026, from ₹82.42 crore as of March 31, 2026.",
+      "severity": "medium"
+     },
+     {
+      "title": "Historical losses and negative net worth",
+      "detail": "Reported a net loss of ₹6.26 crore and a negative net worth of ₹(1.44) crore in Fiscal 2024.",
+      "severity": "medium"
+     },
+     {
+      "title": "Fixed-price contract cost overrun exposure",
+      "detail": "All customer contracts are fixed-price, placing all risks of input inflation and engineering estimation errors entirely on the company.",
+      "severity": "medium"
+     },
+     {
+      "title": "Supplier concentration risk without long-term contracts",
+      "detail": "Top 10 suppliers accounted for 48.17% of total expenses in Fiscal 2026, without formal long-term supply agreements.",
+      "severity": "low"
+     }
+    ],
+    "source_doc": "RHP",
+    "notes": "Financial figures for FY24, FY25, and FY26 are Standalone as reported in the restated financial statements. Stub period for the six months ended September 30, 2026 (Consolidated: Revenue ₹222.24 cr, PAT ₹101.61 cr, Order book ₹890.05 cr) ignored in financial arrays."
+   },
+   "verification": {
+    "status": "ok",
+    "checked": 88,
+    "notFound": 0,
+    "issues": [],
+    "sourceDoc": "RHP"
+   },
    "fetchedAt": "2026-12-18T12:51:11.078Z"
   },
   {
@@ -731,16 +1384,22 @@
    "minInvestment": 14910,
    "minInvestmentLots": 1,
    "contacts": {
-    "company": null,
+    "company": {
+     "address": "Fourth Phase, G.I.D.C., Pardi, Vapi, Gujarat – 396 195, India, Company Registration Number: 017944, Corporate Identity Number: U24231GJ1992PLC017944",
+     "phone": null,
+     "email": null,
+     "website": null,
+     "contactPerson": null
+    },
     "registrar": {
      "name": "MUFG Intime India Private Limited",
      "address": "C 101, 1st Floor, Embassy 247, Lal Bhadur Shastri Marg, Vikhroli West,Mumbai 400 083, Maharashtra, India",
      "phone": "+91 8108114949",
      "email": "supreetchemicals.ipo@in.mpms.mufg.com",
      "contactPerson": "Shanti Gopalkrishnan",
-     "website": null
+     "website": "https://www.in.mpms.mufg.com"
     },
-    "source": "NSE issue info"
+    "source": "NSE issue info + offer document"
    },
    "anchorSummary": null,
    "bidSplit": null,
@@ -860,8 +1519,335 @@
      "ok": false
     }
    ],
-   "fundamentals": null,
-   "verification": null,
+   "fundamentals": {
+    "company": "Supreet Chemicals Limited",
+    "basis": "Standalone",
+    "about": "Supreet Chemicals Limited is an Indian manufacturer of specialty chemical intermediates catering to textiles, pharmaceuticals, performance chemicals, personal care, and agrochemical industries. The company operates three functionally integrated manufacturing facilities in Vapi, Gujarat with an aggregate installed capacity of 6,962 MTPA. It sells domestically and exports to international markets including China, Mexico, and Thailand.",
+    "sector": "Specialty Chemicals",
+    "headquarters": "Vapi, Gujarat",
+    "founded_year": 1992,
+    "periods": [
+     "Mar-24",
+     "Mar-25",
+     "Mar-26"
+    ],
+    "financials": {
+     "total_assets": [
+      338.76,
+      519.15,
+      573.34
+     ],
+     "revenue": [
+      239.76,
+      362.55,
+      407.29
+     ],
+     "other_income": [
+      3.52,
+      6.6,
+      9.01
+     ],
+     "ebitda": [
+      40.33,
+      78.42,
+      92.08
+     ],
+     "pbt": [
+      34.82,
+      68.83,
+      79.72
+     ],
+     "pat": [
+      25.59,
+      51.92,
+      58.22
+     ],
+     "net_worth": [
+      186.48,
+      237.21,
+      294.19
+     ],
+     "reserves": [
+      173.78,
+      224.51,
+      281.48
+     ],
+     "borrowings": [
+      80.89,
+      200.7,
+      193.35
+     ],
+     "cash_and_bank": [
+      35.64,
+      83.2,
+      82.22
+     ],
+     "operating_cash_flow": [
+      8.64,
+      41.21,
+      54.1
+     ]
+    },
+    "kpi": {
+     "roce": [
+      15.26,
+      19.61,
+      19.63
+     ],
+     "ronw": [
+      14.68,
+      24.51,
+      21.91
+     ],
+     "roe": [
+      14.68,
+      24.51,
+      21.91
+     ],
+     "eps_basic": [
+      4.03,
+      8.17,
+      9.17
+     ],
+     "eps_diluted": [
+      4.03,
+      8.17,
+      9.17
+     ],
+     "pat_margin": [
+      10.52,
+      14.06,
+      13.99
+     ],
+     "ebitda_margin": [
+      16.82,
+      21.63,
+      22.61
+     ],
+     "debt_equity": null,
+     "current_ratio": null,
+     "nav_per_share": 46.31,
+     "pe_pre_ipo": null,
+     "pe_post_ipo": null,
+     "weighted_avg_eps": 7.98,
+     "other": [
+      {
+       "name": "Capacity Utilization",
+       "unit": "%",
+       "values": [
+        71.27,
+        74.29,
+        83.38
+       ]
+      },
+      {
+       "name": "Commercialized Products",
+       "unit": "Count",
+       "values": [
+        114,
+        null,
+        168
+       ]
+      },
+      {
+       "name": "Customer Count",
+       "unit": "Count",
+       "values": [
+        192,
+        215,
+        264
+       ]
+      }
+     ]
+    },
+    "peers": [
+     {
+      "name": "Deepak Nitrite Ltd",
+      "revenue_cr": 7887.07,
+      "face_value": 2,
+      "cmp": null,
+      "eps_basic": 40.36,
+      "eps_diluted": 40.36,
+      "nav": 427.94,
+      "pe": 38.01,
+      "ronw": 9.81
+     },
+     {
+      "name": "Aarti Industries Ltd",
+      "revenue_cr": 8286.1,
+      "face_value": 5,
+      "cmp": null,
+      "eps_basic": 11.56,
+      "eps_diluted": 11.55,
+      "nav": 164.23,
+      "pe": 37.74,
+      "ronw": 7.25
+     },
+     {
+      "name": "Atul Ltd",
+      "revenue_cr": 6273.54,
+      "face_value": 10,
+      "cmp": null,
+      "eps_basic": 230.25,
+      "eps_diluted": 230.25,
+      "nav": 2113.31,
+      "pe": 21.96,
+      "ronw": 11.47
+     },
+     {
+      "name": "Balaji Amines Ltd",
+      "revenue_cr": 1424.98,
+      "face_value": 2,
+      "cmp": null,
+      "eps_basic": 51.6,
+      "eps_diluted": 51.6,
+      "nav": 610,
+      "pe": 37.05,
+      "ronw": 8.75
+     },
+     {
+      "name": "Alkyl Amines Chemicals Ltd",
+      "revenue_cr": 1535.86,
+      "face_value": 2,
+      "cmp": null,
+      "eps_basic": 35.2,
+      "eps_diluted": 35.15,
+      "nav": 299.81,
+      "pe": 44.98,
+      "ronw": 12.26
+     },
+     {
+      "name": "Neogen Chemicals Ltd",
+      "revenue_cr": 861.96,
+      "face_value": 10,
+      "cmp": null,
+      "eps_basic": 10.9,
+      "eps_diluted": 10.9,
+      "nav": 309.4,
+      "pe": 269.2,
+      "ronw": 3.58
+     },
+     {
+      "name": "Rossari Biotech Ltd",
+      "revenue_cr": 2396.37,
+      "face_value": 2,
+      "cmp": null,
+      "eps_basic": 26.95,
+      "eps_diluted": 26.93,
+      "nav": 240.75,
+      "pe": 15.22,
+      "ronw": 11.85
+     }
+    ],
+    "issue": {
+     "price_low": null,
+     "price_high": null,
+     "total_issue_cr": 400,
+     "fresh_issue_cr": 400,
+     "ofs_cr": null,
+     "fresh_issue_shares": null,
+     "ofs_shares": null,
+     "pre_issue_shares": null,
+     "post_issue_shares": null,
+     "face_value": 2,
+     "objects": [
+      {
+       "purpose": "Financing the capital expenditure requirements towards Manufacturing Facility 4 (Proposed Greenfield Project)",
+       "amount_cr": 272.5
+      },
+      {
+       "purpose": "Repayment or prepayment, in full or in part, of certain outstanding borrowings",
+       "amount_cr": 65
+      },
+      {
+       "purpose": "General corporate purposes",
+       "amount_cr": null
+      }
+     ],
+     "reservation_pct": {
+      "anchor": null,
+      "qib": null,
+      "nii": null,
+      "retail": null,
+      "employee": null
+     }
+    },
+    "promoters": {
+     "names": [
+      "Harjindersingh Jaswantsingh Sarna",
+      "Manjeetsingh Gurbirsingh Sarna"
+     ],
+     "holding_pre_pct": null,
+     "holding_post_pct": null,
+     "background": "Harjindersingh Jaswantsingh Sarna is Chairman & Whole-time Director with 34 years in the chemical sector. Manjeetsingh Gurbirsingh Sarna is Managing Director with 23 years of industry experience."
+    },
+    "concentration": {
+     "top_customers_pct": 55.53,
+     "govt_share_pct": null,
+     "note": "Top customer accounted for 23.49% and top 10 customers accounted for 55.53% of revenue from operations in Fiscal 2026."
+    },
+    "order_book_cr": null,
+    "litigation_note": "The company, promoters, and directors are involved in certain outstanding legal proceedings before various courts and tribunals.",
+    "strengths": [
+     "Expertise in complex chemistries handling over 15 chemistries and up to 15 multi-step unit operations and processes.",
+     "Extensive and expanding portfolio commercializing 168 products across three core specialty chemical families.",
+     "Diversified end-use exposure across textiles, pharmaceuticals, personal care, and performance chemicals mitigating sector-specific downturns.",
+     "Diversified customer base serving 264 customers in Fiscal 2026 with long-standing relationships.",
+     "Strategically located manufacturing facilities in Vapi, Gujarat with close connectivity to major western ports.",
+     "Healthy financial track record with 22.61% EBITDA margin and 21.91% RoNW in Fiscal 2026."
+    ],
+    "risks": [
+     {
+      "title": "Customer Concentration Risk",
+      "detail": "Top 10 customers contributed 55.53%, 56.25%, and 54.06% of revenue in FY26, FY25, and FY24 respectively, with no long-term contracts.",
+      "severity": "high"
+     },
+     {
+      "title": "Supplier Concentration Risk",
+      "detail": "Top 10 suppliers accounted for 59.35%, 64.79%, and 49.43% of raw material costs in FY26, FY25, and FY24 without firm supply commitments.",
+      "severity": "high"
+     },
+     {
+      "title": "Execution Risk for Proposed Greenfield Project",
+      "detail": "Capital expenditure for Manufacturing Facility 4 is estimated at ₹463.98 crore, carrying risks of cost overruns and implementation delays.",
+      "severity": "high"
+     },
+     {
+      "title": "End-use Industry Concentration",
+      "detail": "Textiles, pharmaceuticals, performance chemicals, personal care, and agro-chemicals collectively contributed 73.86% and 71.87% of revenue in FY26 and FY25.",
+      "severity": "medium"
+     },
+     {
+      "title": "Product Concentration Risk",
+      "detail": "Top 10 products contributed 53.27%, 52.73%, and 42.81% of revenue from operations in FY26, FY25, and FY24.",
+      "severity": "medium"
+     },
+     {
+      "title": "Export and Geopolitical Risks",
+      "detail": "Exports accounted for 21.65% of revenue in FY26 (25.54% in FY25), with China accounting for 31.49% of FY26 export revenues.",
+      "severity": "medium"
+     },
+     {
+      "title": "Geographic Concentration of Operations",
+      "detail": "All three existing manufacturing facilities, warehouses, and the proposed Greenfield Project are situated exclusively in Vapi, Gujarat.",
+      "severity": "medium"
+     },
+     {
+      "title": "Unsecured Demand Loans",
+      "detail": "The company had interest-free unsecured loans of ₹1.15 crore as of October 31, 2026, which are repayable on demand.",
+      "severity": "low"
+     }
+    ],
+    "source_doc": "RHP",
+    "notes": "Financial figures are standalone. Three-month stub period ended June 30, 2026 (Revenue ₹106.26 cr, PAT ₹25.25 cr) was excluded from period arrays. Company raised ₹99.00 crore in a Pre-IPO placement in December 2026."
+   },
+   "verification": {
+    "status": "ok",
+    "checked": 89,
+    "notFound": 0,
+    "issues": [],
+    "sourceDoc": "RHP"
+   },
    "fetchedAt": "2026-12-18T12:51:16.803Z"
   },
   {
@@ -1494,7 +2480,7 @@
    "gmp": null,
    "subHistory": [
     {
-     "at": "2026-12-18T13:47:41.642Z",
+     "at": "2026-12-18T13:47:42.573Z",
      "date": "2026-12-18",
      "qib": 0.007779141818181818,
      "bnii": 5.139058236728265,
@@ -2047,7 +3033,7 @@
    "gmp": null,
    "subHistory": [
     {
-     "at": "2026-12-18T13:47:41.643Z",
+     "at": "2026-12-18T13:47:42.574Z",
      "date": "2026-12-18",
      "qib": 0,
      "bnii": null,
@@ -2241,7 +3227,7 @@
    "gmp": null,
    "subHistory": [
     {
-     "at": "2026-12-18T13:47:41.682Z",
+     "at": "2026-12-18T13:47:42.616Z",
      "date": "2026-12-18",
      "qib": null,
      "bnii": null,
@@ -2614,7 +3600,7 @@
      "total": 3.2563967194354375
     },
     {
-     "at": "2026-12-18T13:47:41.637Z",
+     "at": "2026-12-18T13:47:42.569Z",
      "date": "2026-12-18",
      "qib": 10.70649132176235,
      "bnii": 0.540720961281709,
@@ -3291,7 +4277,7 @@
      "total": 0.8027440661038026
     },
     {
-     "at": "2026-12-18T13:47:41.638Z",
+     "at": "2026-12-18T13:47:42.570Z",
      "date": "2026-12-18",
      "qib": 0.2834866476233754,
      "bnii": 5.111308405915835,
@@ -3935,7 +4921,7 @@
      "total": 0.052998549161410995
     },
     {
-     "at": "2026-12-18T13:47:41.639Z",
+     "at": "2026-12-18T13:47:42.571Z",
      "date": "2026-12-18",
      "qib": 0,
      "bnii": 0.3424372440516706,
@@ -4647,7 +5633,7 @@
      "total": 0.42911521574700245
     },
     {
-     "at": "2026-12-18T13:47:41.640Z",
+     "at": "2026-12-18T13:47:42.572Z",
      "date": "2026-12-18",
      "qib": 2.7587565399918543,
      "bnii": 2.4335818791315518,
@@ -5260,7 +6246,7 @@
      "total": 1.19
     },
     {
-     "at": "2026-12-18T13:47:41.641Z",
+     "at": "2026-12-18T13:47:42.572Z",
      "date": "2026-12-18",
      "qib": null,
      "bnii": null,
@@ -5775,7 +6761,7 @@
      "total": 2.2122815975057195
     },
     {
-     "at": "2026-12-18T13:47:41.633Z",
+     "at": "2026-12-18T13:47:42.565Z",
      "date": "2026-12-18",
      "qib": 3.2264350138874973,
      "bnii": 17.54532879694674,
@@ -6475,7 +7461,7 @@
      "total": 0.4696193502675634
     },
     {
-     "at": "2026-12-18T13:47:41.636Z",
+     "at": "2026-12-18T13:47:42.568Z",
      "date": "2026-12-18",
      "qib": 5.063644895162222,
      "bnii": 1.5220824807202622,
@@ -47477,7 +48463,7 @@
    "gmpUpdated": null,
    "open": null,
    "close": null,
-   "logo": null
+   "logo": "data/logos/F-prasaditya-arc-limited.png"
   },
   {
    "company": "Navi Limited",
@@ -47777,7 +48763,7 @@
    "gmpUpdated": null,
    "open": null,
    "close": null,
-   "logo": null
+   "logo": "data/logos/F-renny-strips-limited.ico"
   }
  ]
 }
