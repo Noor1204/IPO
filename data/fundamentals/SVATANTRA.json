@@ -1,10 +1,10 @@
 {
  "company": "Svatantra Microfin Limited",
  "basis": "Consolidated",
- "about": "Svatantra Microfin Limited is an inclusion-focused NBFC-MFI providing microfinance credit solutions primarily to women entrepreneurs in rural and semi-urban India. The company also offers secured affordable housing finance and loans against property through its wholly owned subsidiary. As of September 30, 2026, it operated 2,410 branches across 23 states and union territories, serving approximately 4.42 million active borrowers.",
- "sector": "Financial Services / Microfinance",
- "headquarters": "Mumbai, Maharashtra",
- "founded_year": 2011,
+ "about": "Svatantra Microfin Limited is an inclusion-focused non-banking financial company and the second largest NBFC-MFI in India by microfinance AUM. The company primarily provides microfinance credit solutions to women borrowers in rural and semi-urban areas via the joint liability group model, alongside affordable housing finance through its subsidiary. As of September 30, 2026, it operated a network of 2,410 branches across 23 states and union territories, serving approximately 4.42 million active borrowers.",
+ "sector": "NBFC-MFI / Financial Services",
+ "headquarters": "Mumbai",
+ "founded_year": null,
  "periods": [
   "Mar-24",
   "Mar-25",
@@ -114,9 +114,9 @@
    null
   ],
   "nav_per_share": 58.82,
-  "pe_pre_ipo": null,
+  "pe_pre_ipo": 12.05,
   "pe_post_ipo": null,
-  "weighted_avg_eps": 8.51,
+  "weighted_avg_eps": 8.48,
   "other": [
    {
     "name": "AUM",
@@ -125,6 +125,33 @@
      16471.61,
      17174.46,
      23817.78
+    ]
+   },
+   {
+    "name": "Active Borrowers",
+    "unit": "count",
+    "values": [
+     4138471,
+     4074503,
+     4311956
+    ]
+   },
+   {
+    "name": "Branches",
+    "unit": "count",
+    "values": [
+     1840,
+     2065,
+     2253
+    ]
+   },
+   {
+    "name": "Disbursements",
+    "unit": "₹ crore",
+    "values": [
+     9729.88,
+     13191.69,
+     20241.99
     ]
    },
    {
@@ -143,33 +170,6 @@
      0.42,
      0.67,
      0.48
-    ]
-   },
-   {
-    "name": "Active Borrowers",
-    "unit": "count",
-    "values": [
-     4138471,
-     4074503,
-     4311956
-    ]
-   },
-   {
-    "name": "Branch Network",
-    "unit": "count",
-    "values": [
-     1840,
-     2065,
-     2253
-    ]
-   },
-   {
-    "name": "Net Interest Income as % of Average AUM",
-    "unit": "%",
-    "values": [
-     9.75,
-     11.41,
-     12.18
     ]
    }
   ]
@@ -210,8 +210,8 @@
   }
  ],
  "issue": {
-  "price_low": null,
-  "price_high": null,
+  "price_low": 104,
+  "price_high": 110,
   "total_issue_cr": null,
   "fresh_issue_cr": 1365,
   "ofs_cr": null,
@@ -223,7 +223,7 @@
   "objects": [
    {
     "purpose": "Augmenting Tier I capital base to meet future capital requirements including onward lending",
-    "amount_cr": null
+    "amount_cr": 1299.61
    }
   ],
   "reservation_pct": {
@@ -246,62 +246,62 @@
  "concentration": {
   "top_customers_pct": null,
   "govt_share_pct": null,
-  "note": "Microfinance borrower base is granular; no single district contributed over 2.74% of AUM-MFI, though top 5 states contributed 67.24% of total AUM as of September 30, 2026."
+  "note": "As of September 30, 2026, 67.24% of AUM was concentrated in five states: Bihar, Uttar Pradesh, Maharashtra, Karnataka, and West Bengal. No single district accounted for more than 2.74% of AUM - MFI."
  },
  "order_book_cr": null,
- "litigation_note": "Contingent liabilities totaled ₹27.16 crore as of September 30, 2026, comprising ₹3.96 crore income tax appeals, ₹1.45 crore GST appeals, and ₹21.75 crore bank guarantees to NHB.",
+ "litigation_note": "As of September 30, 2026, contingent liabilities unprovided for amounted to ₹27.16 crore, including ₹3.96 crore income tax demands, ₹1.45 crore GST demands, and ₹21.75 crore bank guarantees to NHB.",
  "strengths": [
-  "Second largest and fastest growing NBFC-MFI in India with MFI AUM growing at 20.87% CAGR between FY24 and FY26.",
-  "Granular, geographically diversified network of 2,267 microfinance branches across 20 states and 416 districts as of September 30, 2026.",
-  "Superior asset quality reporting lowest Gross Stage 3 ratio among MFI peers at 1.19% in FY26 and 0.92% in H1FY27.",
-  "Lowest cost of borrowings among peers supported by AA/Stable credit ratings from CRISIL and CareEdge Ratings.",
-  "Resilient profitability delivering peer-leading return on average AUM of 3.57% and return on equity of 15.00% in FY26.",
-  "100% cashless loan disbursements directly into borrower bank accounts since inception, mitigating cash-handling risks.",
-  "Diversified lending franchise complementing microfinance with growing secured affordable housing finance and LAP portfolios.",
-  "Strong backing from institutional investors including Advent International affiliate Violicina and Multiples PE."
+  "Second largest and fastest growing NBFC-MFI in India with MFI AUM growing at 20.87% CAGR from FY24 to FY26.",
+  "Strong promoter legacy with Ananya Birla and institutional backing from Advent International affiliate and Multiples PE.",
+  "Pan-India footprint across 20 states and 416 districts for MFI business, mitigating regional concentration risks.",
+  "Superior asset quality with Gross Stage 3 ratio of 0.92% as of September 30, 2026, lowest among MFI peers.",
+  "Lowest borrowing costs among peers supported by AA/Stable credit ratings from CRISIL and CareEdge.",
+  "Diversified portfolio via affordable housing finance subsidiary contributing 11.87% of consolidated AUM.",
+  "Fully cashless disbursement model directly into borrower bank accounts since inception.",
+  "Consistent financial track record delivering sector-leading RoAAUM (3.57%) and ROE (15.00%) in Fiscal 2026."
  ],
  "risks": [
   {
    "title": "Persistent negative operating cash flows",
-   "detail": "Operating cash flow was negative at ₹(5,392.61) crore in FY26 and ₹(1,690.18) crore in H1FY27 due to ongoing loan disbursement expansion.",
+   "detail": "Operating cash flow was negative at ₹5,392.61 crore in FY26, ₹427.80 crore in FY25, and ₹1,149.25 crore in FY24 due to loan growth.",
    "severity": "high"
   },
   {
-   "title": "Substantial indebtedness and debt covenants",
-   "detail": "Total borrowings stood at ₹19,122.32 crore as of September 30, 2026, exposing the company to restrictive covenants and loan recall risks.",
+   "title": "Substantial borrowings and leverage",
+   "detail": "Total borrowings stood at ₹19,122.32 crore as of September 30, 2026, exposing the company to restrictive covenants and liquidity risks.",
    "severity": "high"
   },
   {
-   "title": "Vulnerability of microfinance borrower segment",
-   "detail": "Microfinance represents 88.13% of AUM, serving low-income borrowers vulnerable to external economic shocks, leverage stress, and potential loan waivers.",
+   "title": "High dependence on unsecured microfinance lending",
+   "detail": "Microfinance loans constituted 88.13% of AUM as of September 30, 2026, which carry higher credit and default risks due to the customer segment.",
    "severity": "high"
   },
   {
-   "title": "State-level geographic concentration",
-   "detail": "Five states (Bihar, Uttar Pradesh, Maharashtra, Karnataka, and West Bengal) accounted for 67.24% of total AUM as of September 30, 2026.",
+   "title": "Geographic concentration in five key states",
+   "detail": "As of September 30, 2026, 67.24% of AUM was concentrated in Bihar, Uttar Pradesh, Maharashtra, Karnataka, and West Bengal.",
    "severity": "medium"
   },
   {
-   "title": "High dependence on interest income",
-   "detail": "Interest income comprised 90.82% of revenue in FY26 and 95.34% in H1FY27, making profitability sensitive to interest rate volatility and margin compression.",
+   "title": "Sensitivity to interest rate volatility",
+   "detail": "Interest income accounted for 90.82% of revenue from operations in Fiscal 2026, making net interest margins vulnerable to rate fluctuations.",
    "severity": "medium"
   },
   {
-   "title": "Integration and operational risks from merger",
-   "detail": "Acquisition and subsequent amalgamation of CIFCPL in March 2026 carry risks of failing to cohesively integrate systems, teams, and operations.",
-   "severity": "medium"
-  },
-  {
-   "title": "Stringent regulatory oversight and inspections",
-   "detail": "Company and housing subsidiary are subject to periodic inspections by RBI and NHB; non-compliance could lead to penalties or operational curbs.",
+   "title": "Operational risks from cash collections",
+   "detail": "A significant portion of borrower loan collections is gathered in cash by field personnel, exposing the company to theft and misappropriation.",
    "severity": "medium"
   },
   {
    "title": "Unprovided contingent liabilities",
-   "detail": "The company had contingent liabilities of ₹27.16 crore as of September 30, 2026, which are not provided for in financial statements.",
+   "detail": "Contingent liabilities totaled ₹27.16 crore as of September 30, 2026, including tax and GST disputes under appeal.",
+   "severity": "low"
+  },
+  {
+   "title": "Integration risks from CIFCPL amalgamation",
+   "detail": "The company acquired CIFCPL in FY24 and completed its amalgamation effective March 21, 2026; failing to realize synergies may impact operations.",
    "severity": "low"
   }
  ],
- "source_doc": "RHP",
- "notes": "Financial figures are restated consolidated. Stub periods ended September 30, 2026 and September 30, 2025 have been excluded from the financial arrays."
+ "source_doc": "Prospectus",
+ "notes": "Consolidated financials for FY24 to FY26 have been restated to reflect the amalgamation of CIFCPL. Stub periods for six months ended September 30, 2025 and September 30, 2026 are excluded from the annual arrays."
 }
