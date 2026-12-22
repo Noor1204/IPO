@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T11:22:57.372Z",
+ "generatedAt": "2026-12-22T11:22:58.351Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
@@ -2360,7 +2360,7 @@
      "total": 0.41
     },
     {
-     "at": "2026-12-22T11:22:57.339Z",
+     "at": "2026-12-22T11:22:58.318Z",
      "date": "2026-12-22",
      "qib": null,
      "bnii": null,
@@ -2523,7 +2523,7 @@
      "total": 72
     },
     {
-     "at": "2026-12-22T11:22:57.364Z",
+     "at": "2026-12-22T11:22:58.344Z",
      "date": "2026-12-22",
      "qib": null,
      "bnii": null,
@@ -2925,7 +2925,7 @@
      "total": 15.045850000485403
     },
     {
-     "at": "2026-12-22T11:22:57.338Z",
+     "at": "2026-12-22T11:22:58.317Z",
      "date": "2026-12-22",
      "qib": 0.21703051636363635,
      "bnii": 40.792829953668665,
@@ -3518,7 +3518,7 @@
      "total": 0.24
     },
     {
-     "at": "2026-12-22T11:22:57.339Z",
+     "at": "2026-12-22T11:22:58.317Z",
      "date": "2026-12-22",
      "qib": 0,
      "bnii": null,
@@ -3753,7 +3753,7 @@
      "total": 75
     },
     {
-     "at": "2026-12-22T11:22:57.364Z",
+     "at": "2026-12-22T11:22:58.344Z",
      "date": "2026-12-22",
      "qib": null,
      "bnii": null,
@@ -4589,10 +4589,10 @@
    "contacts": {
     "company": {
      "address": "Commercial Complex, D4 Saket, New Delhi - 110 017, India",
-     "phone": null,
-     "email": null,
+     "phone": "+91 124 6923530",
+     "email": "cs@carlsberg.asia",
      "website": "https://carlsbergindia.com",
-     "contactPerson": null
+     "contactPerson": "Kamna Tiwari"
     },
     "registrar": {
      "name": "MUFG Intime India Private Limited",
@@ -4602,7 +4602,7 @@
      "contactPerson": "Shanti Gopalkrishnan",
      "website": "https://www.in.mpms.mufg.com"
     },
-    "source": "NSE issue info + offer document (company website from offer document cover)"
+    "source": "NSE issue info + offer document"
    },
    "anchorSummary": {
     "bidDate": "2026-12-16",
@@ -5189,9 +5189,10 @@
     "checked": 52,
     "notFound": 0,
     "issues": [
-     "MISSING core field financials.net_worth"
+     "MISSING core field financials.net_worth",
+     "extraction is from \"RHP\" but the best document now is \"Prospectus\": re-extract"
     ],
-    "sourceDoc": "RHP"
+    "sourceDoc": "Prospectus"
    },
    "fetchedAt": "2026-12-21T17:28:40.862Z"
   },
@@ -7066,10 +7067,10 @@
    "contacts": {
     "company": {
      "address": null,
-     "phone": null,
-     "email": null,
-     "website": "https://sillvertonindustries.com",
-     "contactPerson": null
+     "phone": "+91-9762401790",
+     "email": "cs@sillvertonindustries.com",
+     "website": "https://www.sillvertonindustries.com",
+     "contactPerson": "Ravikant"
     },
     "registrar": {
      "name": "Bigshare Services Private Limited",
@@ -7079,7 +7080,7 @@
      "contactPerson": "Babu Rapheal",
      "website": null
     },
-    "source": "NSE issue info (company website from offer document cover)"
+    "source": "NSE issue info + offer document"
    },
    "anchorSummary": null,
    "bidSplit": [
@@ -7641,11 +7642,13 @@
     "notes": "Financials are restated standalone; stub period for six months ended September 30, 2026 ignored in financial arrays."
    },
    "verification": {
-    "status": "ok",
+    "status": "warn",
     "checked": 87,
     "notFound": 0,
-    "issues": [],
-    "sourceDoc": "RHP"
+    "issues": [
+     "extraction is from \"RHP\" but the best document now is \"Prospectus\": re-extract"
+    ],
+    "sourceDoc": "Prospectus"
    },
    "fetchedAt": "2026-12-18T12:50:07.382Z"
   },
@@ -11120,9 +11123,10 @@
     "issues": [
      "Mar-24: reported debt/equity 1.99 vs borrowings/net worth 1.38 (RHP debt may include leases)",
      "Mar-25: reported debt/equity 2.27 vs borrowings/net worth 1.10 (RHP debt may include leases)",
-     "Mar-26: reported debt/equity 2.51 vs borrowings/net worth 1.63 (RHP debt may include leases)"
+     "Mar-26: reported debt/equity 2.51 vs borrowings/net worth 1.63 (RHP debt may include leases)",
+     "extraction is from \"RHP\" but the best document now is \"Prospectus\": re-extract"
     ],
-    "sourceDoc": "RHP"
+    "sourceDoc": "Prospectus"
    },
    "fetchedAt": "2026-12-14T14:15:18.107Z"
   },
