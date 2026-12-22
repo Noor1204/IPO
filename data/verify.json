@@ -109,10 +109,11 @@
   "checked": 52,
   "ungrounded": [],
   "issues": [
-   "MISSING core field financials.net_worth"
+   "MISSING core field financials.net_worth",
+   "extraction is from \"RHP\" but the best document now is \"Prospectus\": re-extract"
   ],
-  "sourceDoc": "RHP",
-  "stale": false
+  "sourceDoc": "Prospectus",
+  "stale": true
  },
  "COREIN": {
   "status": "ok",
@@ -184,10 +185,11 @@
   "issues": [
    "Mar-24: reported debt/equity 1.99 vs borrowings/net worth 1.38 (RHP debt may include leases)",
    "Mar-25: reported debt/equity 2.27 vs borrowings/net worth 1.10 (RHP debt may include leases)",
-   "Mar-26: reported debt/equity 2.51 vs borrowings/net worth 1.63 (RHP debt may include leases)"
+   "Mar-26: reported debt/equity 2.51 vs borrowings/net worth 1.63 (RHP debt may include leases)",
+   "extraction is from \"RHP\" but the best document now is \"Prospectus\": re-extract"
   ],
-  "sourceDoc": "RHP",
-  "stale": false
+  "sourceDoc": "Prospectus",
+  "stale": true
  },
  "FOODLINK": {
   "status": "warn",
@@ -623,12 +625,14 @@
   "stale": false
  },
  "SILLVERTON": {
-  "status": "ok",
+  "status": "warn",
   "checked": 87,
   "ungrounded": [],
-  "issues": [],
-  "sourceDoc": "RHP",
-  "stale": false
+  "issues": [
+   "extraction is from \"RHP\" but the best document now is \"Prospectus\": re-extract"
+  ],
+  "sourceDoc": "Prospectus",
+  "stale": true
  },
  "SKOFFSET": {
   "status": "warn",
