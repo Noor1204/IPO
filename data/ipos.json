@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T19:58:23.693Z",
+ "generatedAt": "2026-12-22T19:58:25.017Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
@@ -290,7 +290,7 @@
     "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_TRANSLINE.zip",
     "anchor": null
    },
-   "logo": null,
+   "logo": "data/logos/TRANSLINE.png",
    "documents": [
     {
      "label": "Price band ad / basis for issue price (zip from NSE)",
@@ -470,7 +470,7 @@
     "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_CONCEPTIA.zip",
     "anchor": null
    },
-   "logo": null,
+   "logo": "data/logos/CONCEPTIA.png",
    "documents": [
     {
      "label": "Red Herring Prospectus (RHP) (zip from NSE)",
@@ -991,7 +991,7 @@
    "gmp": null,
    "subHistory": [
     {
-     "at": "2026-12-22T19:58:23.640Z",
+     "at": "2026-12-22T19:58:24.968Z",
      "date": "2026-12-22",
      "qib": 0.7427777777777778,
      "bnii": 0.3491111111111111,
@@ -1676,7 +1676,7 @@
    "gmp": null,
    "subHistory": [
     {
-     "at": "2026-12-22T19:58:23.641Z",
+     "at": "2026-12-22T19:58:24.969Z",
      "date": "2026-12-22",
      "qib": 0.00015490467802713645,
      "bnii": 0.07123165547837089,
@@ -2362,7 +2362,7 @@
    "gmp": null,
    "subHistory": [
     {
-     "at": "2026-12-22T19:58:23.642Z",
+     "at": "2026-12-22T19:58:24.970Z",
      "date": "2026-12-22",
      "qib": 1.3354189317553047,
      "bnii": 0.7528504308936962,
@@ -3063,7 +3063,7 @@
      "total": 0.41
     },
     {
-     "at": "2026-12-22T19:58:23.639Z",
+     "at": "2026-12-22T19:58:24.967Z",
      "date": "2026-12-22",
      "qib": null,
      "bnii": null,
@@ -3226,7 +3226,7 @@
      "total": 72
     },
     {
-     "at": "2026-12-22T19:58:23.682Z",
+     "at": "2026-12-22T19:58:25.008Z",
      "date": "2026-12-22",
      "qib": null,
      "bnii": null,
@@ -3628,7 +3628,7 @@
      "total": 15.045850000485403
     },
     {
-     "at": "2026-12-22T19:58:23.636Z",
+     "at": "2026-12-22T19:58:24.964Z",
      "date": "2026-12-22",
      "qib": 226.58234112,
      "bnii": 127.28030317840216,
@@ -4221,7 +4221,7 @@
      "total": 0.24
     },
     {
-     "at": "2026-12-22T19:58:23.638Z",
+     "at": "2026-12-22T19:58:24.966Z",
      "date": "2026-12-22",
      "qib": 1.12,
      "bnii": null,
@@ -4681,8 +4681,8 @@
    "fundamentals": {
     "company": "Carlsberg India Limited",
     "basis": "Consolidated",
-    "about": "Carlsberg India Limited is an alcoholic beverage company offering a portfolio of internationally recognized beer brands including Carlsberg, Tuborg, and 1664 Blanc. It is a subsidiary of the Carlsberg Group and operates seven owned active breweries and multiple co-manufacturing partnerships across India. The company held an estimated 19.00% to 20.00% market share in the mainstream beer segment in India in FY2026.",
-    "sector": "Alcoholic Beverages",
+    "about": "Carlsberg India Limited is an alcoholic beverage company offering a portfolio of internationally recognized beer brands including Carlsberg, Tuborg, and 1664 Blanc. Part of the global Carlsberg Group, it operates seven owned breweries and multiple co-manufacturing facilities across India. It holds a leading position in the Indian beer market, with an estimated all-India market share of 19.00% to 20.00% in the Mainstream segment in FY2026.",
+    "sector": "Alcoholic Beverages (Alcobev)",
     "headquarters": null,
     "founded_year": 2006,
     "periods": [
@@ -4691,29 +4691,61 @@
      "Mar-26"
     ],
     "financials": {
-     "total_assets": null,
-     "revenue": [
-      2961.94,
-      3438.26,
-      3891.96
+     "total_assets": [
+      null,
+      null,
+      null
      ],
-     "other_income": null,
+     "revenue": [
+      null,
+      null,
+      8708.79
+     ],
+     "other_income": [
+      null,
+      null,
+      null
+     ],
      "ebitda": [
       501.89,
       682.55,
       813.25
      ],
-     "pbt": null,
+     "pbt": [
+      null,
+      null,
+      null
+     ],
      "pat": [
       321.03,
       437.94,
       534.51
      ],
-     "net_worth": null,
-     "reserves": null,
-     "borrowings": null,
-     "cash_and_bank": null,
-     "operating_cash_flow": null
+     "net_worth": [
+      null,
+      null,
+      null
+     ],
+     "reserves": [
+      null,
+      null,
+      null
+     ],
+     "borrowings": [
+      null,
+      null,
+      null
+     ],
+     "cash_and_bank": [
+      null,
+      null,
+      null
+     ],
+     "operating_cash_flow": [
+      null,
+      null,
+      null
+     ]
     },
     "kpi": {
      "roce": [
@@ -4726,7 +4758,11 @@
       19.37,
       24.87
      ],
-     "roe": null,
+     "roe": [
+      null,
+      null,
+      null
+     ],
      "eps_basic": [
       5.57,
       7.6,
@@ -4747,13 +4783,30 @@
       19.85,
       20.9
      ],
-     "debt_equity": null,
-     "current_ratio": null,
+     "debt_equity": [
+      null,
+      null,
+      null
+     ],
+     "current_ratio": [
+      null,
+      null,
+      null
+     ],
      "nav_per_share": 37.31,
-     "pe_pre_ipo": null,
-     "pe_post_ipo": null,
-     "weighted_avg_eps": 8.1,
+     "pe_pre_ipo": 62.96,
+     "pe_post_ipo": 62.96,
+     "weighted_avg_eps": 5.84,
      "other": [
+      {
+       "name": "Net Revenue",
+       "unit": "₹ crore",
+       "values": [
+        2961.94,
+        3438.26,
+        3891.96
+       ]
+      },
       {
        "name": "Gross Profit Margin",
        "unit": "%",
@@ -4782,7 +4835,7 @@
        ]
       },
       {
-       "name": "Contribution of Premium and Super-Premium price tiers",
+       "name": "Premium and Super-Premium Contribution",
        "unit": "%",
        "values": [
         21.3,
@@ -4797,15 +4850,6 @@
         5557.78,
         5735.45,
         6011.15
-       ]
-      },
-      {
-       "name": "Trade Working Capital as % of Net Revenue",
-       "unit": "%",
-       "values": [
-        15.61,
-        11.93,
-        11.39
        ]
       }
      ]
@@ -4857,11 +4901,11 @@
      }
     ],
     "issue": {
-     "price_low": null,
-     "price_high": null,
-     "total_issue_cr": null,
+     "price_low": 404,
+     "price_high": 425,
+     "total_issue_cr": 3672.8,
      "fresh_issue_cr": 0,
-     "ofs_cr": null,
+     "ofs_cr": 3672.8,
      "fresh_issue_shares": 0,
      "ofs_shares": 86418887,
      "pre_issue_shares": null,
@@ -4869,12 +4913,8 @@
      "face_value": 1,
      "objects": [
       {
-       "purpose": "Achieve the benefits of listing the Equity Shares on the Stock Exchanges",
-       "amount_cr": null
-      },
-      {
-       "purpose": "Carry out the Offer for Sale of up to 86,418,887 Equity Shares by the Promoter Selling Shareholder",
-       "amount_cr": null
+       "purpose": "Offer for Sale by Promoter Selling Shareholder and listing benefits",
+       "amount_cr": 3672.8
       }
      ],
      "reservation_pct": {
@@ -4891,67 +4931,69 @@
      ],
      "holding_pre_pct": null,
      "holding_post_pct": null,
-     "background": "Carlsberg A/S is the listed ultimate holding company of the Carlsberg Group, possessing a 178-year heritage with operations across more than 120 global markets."
+     "background": "Carlsberg A/S is the listed ultimate holding company of the Carlsberg Group, which has a 178-year legacy in the global alcobev industry and operations across over 120 markets."
     },
     "concentration": {
      "top_customers_pct": null,
      "govt_share_pct": null,
-     "note": "Tuborg Strong accounted for 72.60% of Gross Sales in FY2026. Seven states accounted for 91.34% of FY2026 Gross Sales. Top 10 suppliers accounted for 68.64% of total purchases in FY2026."
+     "note": "Top 7 states (Maharashtra, Rajasthan, Karnataka, UP, Haryana, West Bengal, Odisha) accounted for 91.34% of Gross Sales in FY2026. Tuborg Strong accounted for 72.60% of Gross Sales in FY2026. Top 10 suppliers accounted for 68.64% of total purchases in FY2026."
     },
     "order_book_cr": null,
-    "litigation_note": "Includes ₹139.06 crore impairment provision on Bihar plant following prohibition, along with title and lease deed disputes for freehold and leasehold land plots pending in various courts.",
+    "litigation_note": "Freehold land title issues in Kolkata, Dharuhera, and Poanta Sahib are pending mutation. Litigation is ongoing over Mysore leasehold land (KIADB), and an impairment provision of ₹139.06 crore was recognized for the Bihar plant due to prohibition.",
     "strengths": [
-     "Portfolio of leading international brands including Carlsberg, Tuborg, and 1664 Blanc across Super-Premium, Premium, and Mainstream price tiers.",
-     "Strategic cluster-based targeting across Indian states and union territories ensuring focused resource allocation and commercial reach.",
-     "Robust go-to-market approach and innovative brand-building initiatives driving brand awareness and high customer recall.",
-     "Strategically located network of seven owned breweries complemented by co-manufacturers, covering key demand centers in India.",
-     "Experienced and tenured management team backed by global operational best practices of the Carlsberg Group.",
-     "Strong track record of execution delivering 14.63% Net Revenue CAGR from FY2024 to FY2026 alongside healthy operating margins."
+     "Portfolio of leading international brands including Carlsberg, Tuborg, and 1664 Blanc across distinct consumer segments.",
+     "Strong all-India market share of 19.00% to 20.00% in the Mainstream beer price tier in FY2026.",
+     "Strategic cluster-based targeting focusing resources on high-potential states and union territories.",
+     "Pan-India distribution reaching approximately 80,000 licensed retail outlets.",
+     "Strategically located network of seven owned breweries and eight co-manufacturers.",
+     "Direct affiliation with the global Carlsberg Group providing operational synergies and brand strength.",
+     "Experienced management team with over 160 years of combined industry experience.",
+     "High growth execution delivering 14.63% Net Revenue CAGR from FY2024 to FY2026 with a 20.90% FY2026 EBITDA margin."
     ],
     "risks": [
      {
-      "title": "Dependence on Carlsberg Group",
-      "detail": "The company relies heavily on Carlsberg Group entities for product development, raw material procurement, brand licensing, IT systems, and technical know-how.",
+      "title": "Dependence on the Carlsberg Group",
+      "detail": "The company relies heavily on the Carlsberg Group for product development, raw material procurement, IT systems, and trademark licensing.",
       "severity": "high"
      },
      {
-      "title": "Extensive licensing and fragmented regulatory regime",
-      "detail": "The alcobev industry is subject to complex, state-level regulations covering pricing, taxation, prohibition, inter-state distribution, and licensing.",
+      "title": "Complex state regulatory and tax framework",
+      "detail": "The alcobev industry is subject to varied state-level licensing, taxation, distribution rules, and prohibition risks across India.",
       "severity": "high"
      },
      {
-      "title": "Inability to freely adjust product sales prices",
-      "detail": "Product pricing is tightly controlled by state and union territory governments, limiting the ability to pass on cost increases to consumers.",
+      "title": "State price control restrictions",
+      "detail": "Product sales prices are regulated by state and union territory governments, preventing flexible price adjustments to cover rising costs.",
       "severity": "high"
      },
      {
-      "title": "High product revenue concentration",
-      "detail": "Sale of Tuborg Strong accounted for 72.60% of Gross Sales in FY2026 (73.82% in FY2025 and 76.54% in FY2024).",
+      "title": "Product concentration on Tuborg Strong",
+      "detail": "Tuborg Strong accounted for 72.60% of Gross Sales in FY2026 (73.82% in FY2025 and 76.54% in FY2024).",
       "severity": "high"
      },
      {
-      "title": "Geographic concentration across seven key states",
-      "detail": "Maharashtra, Rajasthan, Karnataka, Uttar Pradesh, Haryana, West Bengal, and Odisha contributed 91.34% of Gross Sales in FY2026.",
+      "title": "Geographic concentration in seven key states",
+      "detail": "Seven states (Maharashtra, Rajasthan, Karnataka, UP, Haryana, West Bengal, Odisha) accounted for 91.34% of Gross Sales in FY2026.",
+      "severity": "high"
+     },
+     {
+      "title": "Supplier concentration for materials",
+      "detail": "Top 10 suppliers of raw and packing materials accounted for 68.64% of total purchases in FY2026 (66.53% in FY2025).",
       "severity": "medium"
      },
      {
-      "title": "Heavy reliance on top suppliers",
-      "detail": "The top 10 raw and packaging material suppliers accounted for 68.64% of total purchases in FY2026.",
+      "title": "Advertising restrictions under Indian laws",
+      "detail": "Strict legal restrictions under the Cable Television Networks Act limit direct marketing and promotion of alcobev products.",
       "severity": "medium"
      },
      {
-      "title": "Advertising restrictions on alcobev products",
-      "detail": "Strict legal restrictions on direct advertising under Indian laws constrain marketing strategies and brand promotion capabilities.",
+      "title": "Plant impairment due to state prohibition",
+      "detail": "Enactment of the Bihar Prohibition and Excise Act halted operations at the Bihar brewery, requiring an impairment provision of ₹139.06 crore.",
       "severity": "medium"
-     },
-     {
-      "title": "Excise collection mechanism changes",
-      "detail": "Regulatory changes in excise duty collection mechanisms in Uttar Pradesh since December 2024 impact comparability of duties and operational processes.",
-      "severity": "low"
      }
     ],
-    "source_doc": "RHP",
-    "notes": "Financial figures represent Restated Consolidated Financial Information. Revenue reflects Net Revenue as defined by the company (gross of excise duty is ₹8,708.79 crore for FY2026). Six-month stub periods ended September 30, 2025 and September 30, 2026 are excluded from historical arrays. The Offer consists entirely of an Offer for Sale with no fresh issue proceeds received by the company."
+    "source_doc": "Prospectus",
+    "notes": "Stub periods for the six months ended September 30, 2025 and September 30, 2026 were ignored in financial arrays. Revenue from operations is reported only for FY2026 (₹8,708.79 crore); Net Revenue is reported as an operational KPI. Net worth, borrowings, and cash flow statements were not fully reproduced in the provided text."
    },
    "verification": {
     "status": "fail",
@@ -4959,7 +5001,7 @@
     "notFound": 0,
     "issues": [
      "MISSING core field financials.net_worth",
-     "extraction is from \"RHP\" but the best document now is \"Prospectus\": re-extract"
+     "Mar-26: reported PAT margin 13.73% vs PAT/revenue 6.14% (possible swapped years, or margin quoted on total income)"
     ],
     "sourceDoc": "Prospectus"
    },
@@ -7820,8 +7862,8 @@
    "fundamentals": {
     "company": "Sillverton Industries Limited",
     "basis": "Standalone",
-    "about": "Sillverton Industries Limited is an eco-friendly specialty paper manufacturer based in Muzaffarnagar, Uttar Pradesh, with an aggregate installed paper manufacturing capacity of 360,000 MTPA. Its product portfolio spans writing and printing paper, kraft paper, cupstock paper, and other specialty grade papers for packaging. Additionally, the company has diversified into packaged drinking water and bottle closures manufacturing.",
-    "sector": "Paper & Packaging",
+    "about": "Sillverton Industries Limited is an Indian manufacturer and marketer of eco-friendly specialty paper, including writing and printing paper, kraft paper, cupstock paper, and flexible packaging paper. The company operates an integrated manufacturing facility in Muzaffarnagar, Uttar Pradesh, with an installed capacity of 360,000 MTPA, and has diversified into packaged drinking water and bottle closures.",
+    "sector": "Paper & Paper Products",
     "headquarters": "Muzaffarnagar, Uttar Pradesh",
     "founded_year": null,
     "periods": [
@@ -7929,19 +7971,10 @@
      ],
      "current_ratio": null,
      "nav_per_share": 21.87,
-     "pe_pre_ipo": null,
+     "pe_pre_ipo": 17.4,
      "pe_post_ipo": null,
      "weighted_avg_eps": 4.08,
      "other": [
-      {
-       "name": "Inventory Days",
-       "unit": "Days",
-       "values": [
-        67,
-        53,
-        120
-       ]
-      },
       {
        "name": "Paper Manufacturing Capacity",
        "unit": "MTPA",
@@ -7949,6 +7982,15 @@
         270000,
         270000,
         360000
+       ]
+      },
+      {
+       "name": "Inventory Days",
+       "unit": "Days",
+       "values": [
+        67,
+        53,
+        120
        ]
       }
      ]
@@ -8011,28 +8053,40 @@
      }
     ],
     "issue": {
-     "price_low": null,
-     "price_high": null,
-     "total_issue_cr": null,
+     "price_low": 68,
+     "price_high": 72,
+     "total_issue_cr": 425,
      "fresh_issue_cr": 255.8,
-     "ofs_cr": null,
-     "fresh_issue_shares": null,
+     "ofs_cr": 169.2,
+     "fresh_issue_shares": 35527777,
      "ofs_shares": 23500000,
      "pre_issue_shares": null,
      "post_issue_shares": null,
      "face_value": 5,
      "objects": [
       {
-       "purpose": "Capital expenditure for sustainability initiatives (Captive Power Plant, CBG Plant, rewinder/sheeter, warehouses) and bridge loan repayment",
-       "amount_cr": 132.92
+       "purpose": "Funding capital expenditure towards Captive Power Plant and repayment of bridge loan",
+       "amount_cr": 107.55
       },
       {
-       "purpose": "Repayment and/or pre-payment, in part or full, of certain borrowings availed by the Company",
+       "purpose": "Funding capital expenditure towards CBG Plant and repayment of bridge loan",
+       "amount_cr": 8.3
+      },
+      {
+       "purpose": "Enhancement of rewinder and sheeter capacity and repayment of bridge loan",
+       "amount_cr": 10.53
+      },
+      {
+       "purpose": "Construction of in-house warehouses and repayment of bridge loan",
+       "amount_cr": 6.54
+      },
+      {
+       "purpose": "Repayment and/or pre-payment, in part or full, of certain borrowings availed by Company",
        "amount_cr": 60
       },
       {
        "purpose": "General corporate purposes",
-       "amount_cr": null
+       "amount_cr": 37.33
       }
      ],
      "reservation_pct": {
@@ -8053,75 +8107,74 @@
      ],
      "holding_pre_pct": null,
      "holding_post_pct": null,
-     "background": "Rajeev Jain and Rajesh Jain possess nearly three decades of experience in paper manufacturing; Akshay Jain and Sanjeev Jain have over two decades, and Monica Jain has over 19 years in administration and HR."
+     "background": "The promoters have nearly three decades of experience in the paper manufacturing industry, along with expertise in administration, finance, plant engineering, and marketing."
     },
     "concentration": {
      "top_customers_pct": null,
      "govt_share_pct": null,
-     "note": "Top three states (Uttar Pradesh, Delhi, Madhya Pradesh) contributed 71.58% of revenue from operations in FY26 and 83.96% in 6M FY27."
+     "note": "Uttar Pradesh, New Delhi, and Madhya Pradesh contributed 71.58% of revenue in FY26. Writing and printing paper accounted for 44.58% of FY26 revenue."
     },
     "order_book_cr": null,
-    "litigation_note": "Total contingent liabilities were ₹18.94 crore in FY26 (3.53% of net worth), including ₹1.63 crore UPPCB environmental compensation notice. CCI conducted a search operation at registered and corporate office in June 2025.",
+    "litigation_note": "The CCI carried out a search operation at the corporate office under the Competition Act. Contingent liabilities include a ₹1.63 crore environmental compensation show cause notice from UPPCB and disputed tax demands.",
     "strengths": [
-     "Diversified and expanding paper-based product portfolio serving packaging, retail, F&B, stationery, and pharmaceutical end-use industries.",
-     "Comprehensive distribution network of 221 dealers across North India and pan-India sales footprint covering 22 states.",
-     "Strategically located integrated facility in Muzaffarnagar with 360,000 MTPA capacity and 17.68 acres of land available for expansion.",
-     "Focus on sustainability and circular economy with captive waste-to-energy power plants and high reliance on recycled waste paper.",
-     "Experienced promoters with two to three decades of paper manufacturing and management expertise.",
-     "Demonstrated financial stability with highest RoE of 18.92% among peers in FY26 and PAT CAGR of 7.06% from FY24 to FY26."
+     "Comprehensive product portfolio including writing and printing, kraft, cupstock, and special grade papers across wide grammage ranges.",
+     "Extensive distribution network comprising 221 dealers as of November 2026 serving diverse customer segments.",
+     "Integrated facility in Muzaffarnagar with 360,000 MTPA capacity and 17.68 acres available for future expansion.",
+     "Sustainable practices including waste paper utilization, anaerobic digester, and captive 4.5 MW waste-to-energy boiler.",
+     "Diversified into packaged drinking water and bottle closures with 570 KLD capacity under a 5-year supply agreement.",
+     "Highest Return on Equity of 18.92% in FY26 among peer companies evaluated by CRISIL.",
+     "Experienced promoters with up to three decades of industry expertise across the paper value chain."
     ],
     "risks": [
      {
-      "title": "Search operation by the Competition Commission of India",
-      "detail": "CCI conducted a search operation at the corporate office in June 2025 in connection with an investigation under Section 26(1) of the Competition Act, 2002.",
+      "title": "CCI Search Operation and Investigation",
+      "detail": "The Competition Commission of India conducted a search operation at the registered office pursuant to an investigation under Section 26(1) of the Competition Act, 2002.",
       "severity": "high"
      },
      {
-      "title": "High product concentration in writing and printing paper",
-      "detail": "Sale of writing and printing paper contributed between 39.32% and 58.41% of revenue; increasing digitization could reduce physical paper demand.",
+      "title": "Product Concentration in Writing and Printing Paper",
+      "detail": "Between 39.32% and 58.41% of revenue was derived from writing and printing paper, which faces substitution risks from increasing digitization.",
       "severity": "high"
      },
      {
-      "title": "Significant indebtedness and restrictive covenants",
-      "detail": "As of November 20, 2026, the Company had total outstanding borrowings of ₹529.19 crore and its subsidiary had ₹17.20 crore.",
+      "title": "Geographic Revenue Concentration",
+      "detail": "Uttar Pradesh, Delhi, and Madhya Pradesh accounted for 71.58% of revenue in Fiscal 2026 and 83.96% in the six months ended September 30, 2026.",
       "severity": "high"
      },
      {
-      "title": "Historical negative cash flows from operations and investments",
-      "detail": "The company reported negative operating cash flows of ₹24.06 crore in FY24 and negative cash flows from investing activities across all periods.",
+      "title": "High Indebtedness",
+      "detail": "The Company and its subsidiary had outstanding borrowings of ₹529.19 crore and ₹17.20 crore, respectively, as of November 20, 2026.",
       "severity": "high"
      },
      {
-      "title": "Dependence on subsidiary for leased assets and approvals",
-      "detail": "Cupstock paper manufacturing operates on land and machinery leased from subsidiary Garg Duplex under an 11-month unregistered lease deed.",
+      "title": "Negative Operating Cash Flows in FY24",
+      "detail": "The company reported negative cash flow from operating activities of ₹24.06 crore in Fiscal 2024.",
       "severity": "medium"
      },
      {
-      "title": "Geographical revenue concentration in northern states",
-      "detail": "Uttar Pradesh, New Delhi, and Madhya Pradesh collectively accounted for 71.58% of revenue in FY26 and 83.96% in the six months ended September 30, 2026.",
+      "title": "Operational Dependence on Subsidiary Premises",
+      "detail": "Cupstock paper manufacturing operations are carried out on land leased from subsidiary Garg Duplex under an unregistered short-term 11-month lease.",
       "severity": "medium"
      },
      {
-      "title": "Raw material supplier concentration without long-term agreements",
-      "detail": "Dependent on top ten suppliers for waste paper and pulp without long-term contracts, exposing the company to raw material price volatility.",
+      "title": "Supplier Dependence Without Long-Term Agreements",
+      "detail": "The company depends on top ten suppliers for key raw materials including waste paper and pulp without long-term supply contracts.",
       "severity": "medium"
      },
      {
-      "title": "Single manufacturing facility concentration risk",
-      "detail": "Entire manufacturing operations are located at a single site in Muzaffarnagar, Uttar Pradesh, exposing business to local operational disruptions.",
+      "title": "Acquisition and Losses of Subsidiary",
+      "detail": "Recently acquired subsidiary Garg Duplex and Paper Mills Private Limited has incurred historical losses and negative cash flows.",
       "severity": "medium"
      }
     ],
-    "source_doc": "RHP",
-    "notes": "Financials are restated standalone; stub period for six months ended September 30, 2026 ignored in financial arrays."
+    "source_doc": "Prospectus",
+    "notes": "Financial figures are based on standalone restated financial statements. Stub period of six months ended September 30, 2026 is excluded from period arrays."
    },
    "verification": {
-    "status": "warn",
-    "checked": 87,
+    "status": "ok",
+    "checked": 91,
     "notFound": 0,
-    "issues": [
-     "extraction is from \"RHP\" but the best document now is \"Prospectus\": re-extract"
-    ],
+    "issues": [],
     "sourceDoc": "Prospectus"
    },
    "fetchedAt": "2026-12-18T12:50:07.382Z"
@@ -11282,8 +11335,8 @@
    "fundamentals": {
     "company": "Social Worth Technologies Limited",
     "basis": "Consolidated",
-    "about": "Social Worth Technologies Limited (Fibe) operates a digital consumer financing platform focused on middle-income customers in India. It offers personal loans and purpose-driven checkout financing embedded at point-of-sale across education, healthcare, and insurance, primarily lending through its wholly owned NBFC subsidiary, EarlySalary Services Private Limited.",
-    "sector": "Fintech / Digital Lending",
+    "about": "Social Worth Technologies Limited (Fibe) operates a digital consumer financing platform focused on middle-income aspirational individuals in India. The company offers personal loans and purpose-driven embedded financing across education, healthcare, insurance, and consumer purchases. As of September 30, 2026, it managed an AUM of over ₹10,853.91 crore with operations reaching across 7,436 pin codes in 417 cities.",
+    "sector": "Financial Services / Fintech",
     "headquarters": "Pune",
     "founded_year": null,
     "periods": [
@@ -11307,7 +11360,11 @@
       15.92,
       16.92
      ],
-     "ebitda": null,
+     "ebitda": [
+      null,
+      null,
+      null
+     ],
      "pbt": [
       135.62,
       156.55,
@@ -11374,9 +11431,9 @@
       2.51
      ],
      "current_ratio": null,
-     "nav_per_share": 68,
-     "pe_pre_ipo": null,
-     "pe_post_ipo": null,
+     "nav_per_share": 78.45,
+     "pe_pre_ipo": 20.81,
+     "pe_post_ipo": 22.24,
      "weighted_avg_eps": 6.23,
      "other": [
       {
@@ -11389,7 +11446,7 @@
        ]
       },
       {
-       "name": "Disbursements Overall",
+       "name": "Overall Disbursements",
        "unit": "₹ crore",
        "values": [
         9492.83,
@@ -11426,7 +11483,7 @@
       },
       {
        "name": "Unique Active Customers",
-       "unit": "count",
+       "unit": "Count",
        "values": [
         755804,
         905595,
@@ -11493,24 +11550,24 @@
      }
     ],
     "issue": {
-     "price_low": null,
-     "price_high": null,
-     "total_issue_cr": null,
+     "price_low": 179,
+     "price_high": 179,
+     "total_issue_cr": 1418.39,
      "fresh_issue_cr": 750,
-     "ofs_cr": null,
-     "fresh_issue_shares": null,
+     "ofs_cr": 668.39,
+     "fresh_issue_shares": 41922890,
      "ofs_shares": 37340400,
      "pre_issue_shares": null,
      "post_issue_shares": null,
      "face_value": 5,
      "objects": [
       {
-       "purpose": "Investment in Material Subsidiary, ESPL for augmenting its capital base, to meet onward lending requirement",
+       "purpose": "Investment in Material Subsidiary, ESPL for augmenting its capital base, to meet onward lending requirements",
        "amount_cr": 562.6
       },
       {
        "purpose": "General corporate purposes",
-       "amount_cr": null
+       "amount_cr": 143.76
       }
      ],
      "reservation_pct": {
@@ -11528,77 +11585,77 @@
      ],
      "holding_pre_pct": null,
      "holding_post_pct": null,
-     "background": "Akshay Mehrotra (MD & Group CEO) and Ashish Sohan Goyal (Chairperson, Executive Director & Group CFO) each have over two decades of experience across investment and financial services."
+     "background": "Akshay Mehrotra (Managing Director and Group CEO) and Ashish Sohan Goyal (Chairperson, Executive Director and Group CFO) each bring over two decades of financial services and investment experience."
     },
     "concentration": {
      "top_customers_pct": null,
      "govt_share_pct": null,
-     "note": "Granular retail consumer portfolio; target borrowers have a median age of 32 years and an average monthly income of ₹38,060."
+     "note": "Granular retail consumer portfolio focused on middle-income borrowers; unsecured loans constituted 99.39% of Total AUM as of March 31, 2026."
     },
     "order_book_cr": null,
-    "litigation_note": "Includes GST appeals of ₹2.02 crore and ₹0.09 crore against subsidiary ESPL, alongside compounding order from RBI and penalty orders from RoC Pune for past filing delays.",
+    "litigation_note": "Contingent liabilities as of September 30, 2026 include ₹3,745.36 crore in corporate guarantees for subsidiary borrowings, ₹237.12 crore default loss guarantees to lending partners, and ₹2.10 crore in GST appeals.",
     "strengths": [
-     "Differentiated digital consumer financing platform focused on underserved middle-income borrowers across India.",
-     "High customer retention with repeat loan rates of 83.92% in Fiscal 2025 and 90.70% in Fiscal 2024.",
-     "Proprietary in-house technology stack with automated decisioning processing 95.00% of loans in Fiscal 2026.",
-     "Strong credit quality track record with Gross Stage 3 ratio improving from 1.95% in FY24 to 1.20% in FY26.",
-     "Diversified borrowing base across 38 lending institutions with credit ratings upgraded up to A/A+.",
-     "Robust scale expansion with Total AUM growing at a 45.49% CAGR from FY24 to FY26."
+     "Operates a diversified and granular credit portfolio focused on underserved middle-income Indian consumers.",
+     "Strong borrower retention with an 83.92% repeat loan rate within 12 months in Fiscal 2025.",
+     "Proprietary in-house technology architecture automating 95.00% of lending decisions in Fiscal 2026.",
+     "Controlled asset quality with Gross Stage 3 ratio decreasing to 1.20% and 99.50% collection efficiency in Fiscal 2026.",
+     "Diversified institutional funding profile with average cost of borrowings dropping to 10.63% in Fiscal 2026.",
+     "Growing zero-CAC purpose-driven financing vertical contributing 47.49% of new customer originations in Fiscal 2026.",
+     "Experienced founding leadership team with over 20 years of sector experience across finance and digital lending."
     ],
     "risks": [
      {
-      "title": "High concentration of unsecured lending",
-      "detail": "Unsecured loans constituted 99.39% of Total AUM as of March 31, 2026 and 98.73% as of September 30, 2026, carrying no collateral protection against default.",
+      "title": "Predominantly unsecured loan portfolio",
+      "detail": "Unsecured loans formed 99.39% of Total AUM as of March 31, 2026 and lack collateral security, exposing the company to credit defaults.",
       "severity": "high"
      },
      {
       "title": "Persistent negative operating cash flows",
-      "detail": "Net cash used in operating activities was ₹1,718.98 crore in FY26, ₹872.47 crore in FY25, and ₹946.68 crore in FY24 due to ongoing loan book expansion.",
+      "detail": "Net cash flows used in operations were negative at ₹1,718.98 crore in Fiscal 2026 due to continuous expansion of loan disbursements.",
       "severity": "high"
      },
      {
-      "title": "Substantial contingent liabilities and guarantees",
-      "detail": "Outstanding corporate guarantees towards subsidiary borrowing facilities stood at ₹3,745.36 crore and default loss guarantees to partners stood at ₹237.12 crore as of September 30, 2026.",
+      "title": "Substantial contingent liabilities",
+      "detail": "Outstanding corporate guarantees on subsidiary borrowings stood at ₹3,745.36 crore and default loss guarantees at ₹237.12 crore as of September 30, 2026.",
       "severity": "high"
      },
      {
-      "title": "Heavy dependence on material subsidiary",
-      "detail": "Business operations and lending revenues are critically dependent on the licensing, liquidity, and continued funding access of its NBFC subsidiary, ESPL.",
+      "title": "Total dependence on NBFC subsidiary and external funding",
+      "detail": "The company relies entirely on subsidiary ESPL for lending operations, which had ₹3,553.37 crore in outstanding borrowings as of March 31, 2026.",
       "severity": "high"
      },
      {
-      "title": "Credit risk from new borrowers",
-      "detail": "Disbursements to first-time customers with no repayment track record accounted for 38.53% of personal loan disbursements in Fiscal 2026 and 33.45% in Fiscal 2025.",
+      "title": "Credit risk from new customer originations",
+      "detail": "Loans to new customers without prior credit track records with the platform constituted 38.53% of personal loan disbursements in Fiscal 2026.",
       "severity": "medium"
      },
      {
-      "title": "Asset quality deterioration and Stage 3 assets",
-      "detail": "Gross Stage 3 loans were ₹63.13 crore as of March 31, 2026, rising to ₹97.48 crore as of September 30, 2026, requiring substantial impairment provisioning.",
+      "title": "Delinquency and Gross Stage 3 loans",
+      "detail": "Gross Stage 3 loans were ₹63.13 crore as of March 31, 2026 and rose to ₹97.48 crore as of September 30, 2026, necessitating higher provisioning.",
       "severity": "medium"
      },
      {
-      "title": "Regulatory scrutiny and past non-compliances",
-      "detail": "The company faced RBI compounding on November 5, 2026 for non-resident shareholding delays and RoC Pune penalty orders on September 11, 2026 for preferential allotment contraventions.",
+      "title": "Auditor report qualifications and modifications",
+      "detail": "Statutory auditors included CARO 2020 qualifications and report modifications for Fiscals 2024, 2025, and 2026.",
       "severity": "medium"
      },
      {
-      "title": "Partner concentration in co-lending arrangements",
-      "detail": "Operations rely on co-lending partnerships with 10 financial institutions where partners fund up to 90% of loans, exposing the company to partnership disruptions.",
-      "severity": "medium"
+      "title": "Regulatory compounding and non-compliance penalties",
+      "detail": "The company incurred compounding orders from the RBI and penalties from the RoC in 2026 regarding FEMA and Companies Act filings.",
+      "severity": "low"
      }
     ],
-    "source_doc": "RHP",
-    "notes": "Financial figures are consolidated and derived from Restated Consolidated Financial Information. September 30, 2026 and September 30, 2025 stub periods have been excluded from financial arrays."
+    "source_doc": "Prospectus",
+    "notes": "Financial figures are consolidated and restated for FY24, FY25, and FY26. Interim stub period data for the six months ended September 30, 2026 has been omitted from array fields."
    },
    "verification": {
     "status": "warn",
-    "checked": 74,
+    "checked": 76,
     "notFound": 0,
     "issues": [
      "Mar-24: reported debt/equity 1.99 vs borrowings/net worth 1.38 (RHP debt may include leases)",
      "Mar-25: reported debt/equity 2.27 vs borrowings/net worth 1.10 (RHP debt may include leases)",
-     "Mar-26: reported debt/equity 2.51 vs borrowings/net worth 1.63 (RHP debt may include leases)",
-     "extraction is from \"RHP\" but the best document now is \"Prospectus\": re-extract"
+     "Mar-26: reported debt/equity 2.51 vs borrowings/net worth 1.63 (RHP debt may include leases)"
     ],
     "sourceDoc": "Prospectus"
    },
