@@ -110,10 +110,10 @@
   "ungrounded": [],
   "issues": [
    "MISSING core field financials.net_worth",
-   "extraction is from \"RHP\" but the best document now is \"Prospectus\": re-extract"
+   "Mar-26: reported PAT margin 13.73% vs PAT/revenue 6.14% (possible swapped years, or margin quoted on total income)"
   ],
   "sourceDoc": "Prospectus",
-  "stale": true
+  "stale": false
  },
  "COREIN": {
   "status": "ok",
@@ -180,16 +180,15 @@
  },
  "FIBE": {
   "status": "warn",
-  "checked": 74,
+  "checked": 76,
   "ungrounded": [],
   "issues": [
    "Mar-24: reported debt/equity 1.99 vs borrowings/net worth 1.38 (RHP debt may include leases)",
    "Mar-25: reported debt/equity 2.27 vs borrowings/net worth 1.10 (RHP debt may include leases)",
-   "Mar-26: reported debt/equity 2.51 vs borrowings/net worth 1.63 (RHP debt may include leases)",
-   "extraction is from \"RHP\" but the best document now is \"Prospectus\": re-extract"
+   "Mar-26: reported debt/equity 2.51 vs borrowings/net worth 1.63 (RHP debt may include leases)"
   ],
   "sourceDoc": "Prospectus",
-  "stale": true
+  "stale": false
  },
  "FOODLINK": {
   "status": "warn",
@@ -625,14 +624,12 @@
   "stale": false
  },
  "SILLVERTON": {
-  "status": "warn",
-  "checked": 87,
+  "status": "ok",
+  "checked": 91,
   "ungrounded": [],
-  "issues": [
-   "extraction is from \"RHP\" but the best document now is \"Prospectus\": re-extract"
-  ],
+  "issues": [],
   "sourceDoc": "Prospectus",
-  "stale": true
+  "stale": false
  },
  "SKOFFSET": {
   "status": "warn",

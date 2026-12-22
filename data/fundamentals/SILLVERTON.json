@@ -1,8 +1,8 @@
 {
  "company": "Sillverton Industries Limited",
  "basis": "Standalone",
- "about": "Sillverton Industries Limited is an eco-friendly specialty paper manufacturer based in Muzaffarnagar, Uttar Pradesh, with an aggregate installed paper manufacturing capacity of 360,000 MTPA. Its product portfolio spans writing and printing paper, kraft paper, cupstock paper, and other specialty grade papers for packaging. Additionally, the company has diversified into packaged drinking water and bottle closures manufacturing.",
- "sector": "Paper & Packaging",
+ "about": "Sillverton Industries Limited is an Indian manufacturer and marketer of eco-friendly specialty paper, including writing and printing paper, kraft paper, cupstock paper, and flexible packaging paper. The company operates an integrated manufacturing facility in Muzaffarnagar, Uttar Pradesh, with an installed capacity of 360,000 MTPA, and has diversified into packaged drinking water and bottle closures.",
+ "sector": "Paper & Paper Products",
  "headquarters": "Muzaffarnagar, Uttar Pradesh",
  "founded_year": null,
  "periods": [
@@ -110,19 +110,10 @@
   ],
   "current_ratio": null,
   "nav_per_share": 21.87,
-  "pe_pre_ipo": null,
+  "pe_pre_ipo": 17.4,
   "pe_post_ipo": null,
   "weighted_avg_eps": 4.08,
   "other": [
-   {
-    "name": "Inventory Days",
-    "unit": "Days",
-    "values": [
-     67,
-     53,
-     120
-    ]
-   },
    {
     "name": "Paper Manufacturing Capacity",
     "unit": "MTPA",
@@ -130,6 +121,15 @@
      270000,
      270000,
      360000
+    ]
+   },
+   {
+    "name": "Inventory Days",
+    "unit": "Days",
+    "values": [
+     67,
+     53,
+     120
     ]
    }
   ]
@@ -192,28 +192,40 @@
   }
  ],
  "issue": {
-  "price_low": null,
-  "price_high": null,
-  "total_issue_cr": null,
+  "price_low": 68,
+  "price_high": 72,
+  "total_issue_cr": 425,
   "fresh_issue_cr": 255.8,
-  "ofs_cr": null,
-  "fresh_issue_shares": null,
+  "ofs_cr": 169.2,
+  "fresh_issue_shares": 35527777,
   "ofs_shares": 23500000,
   "pre_issue_shares": null,
   "post_issue_shares": null,
   "face_value": 5,
   "objects": [
    {
-    "purpose": "Capital expenditure for sustainability initiatives (Captive Power Plant, CBG Plant, rewinder/sheeter, warehouses) and bridge loan repayment",
-    "amount_cr": 132.92
+    "purpose": "Funding capital expenditure towards Captive Power Plant and repayment of bridge loan",
+    "amount_cr": 107.55
    },
    {
-    "purpose": "Repayment and/or pre-payment, in part or full, of certain borrowings availed by the Company",
+    "purpose": "Funding capital expenditure towards CBG Plant and repayment of bridge loan",
+    "amount_cr": 8.3
+   },
+   {
+    "purpose": "Enhancement of rewinder and sheeter capacity and repayment of bridge loan",
+    "amount_cr": 10.53
+   },
+   {
+    "purpose": "Construction of in-house warehouses and repayment of bridge loan",
+    "amount_cr": 6.54
+   },
+   {
+    "purpose": "Repayment and/or pre-payment, in part or full, of certain borrowings availed by Company",
     "amount_cr": 60
    },
    {
     "purpose": "General corporate purposes",
-    "amount_cr": null
+    "amount_cr": 37.33
    }
   ],
   "reservation_pct": {
@@ -234,65 +246,66 @@
   ],
   "holding_pre_pct": null,
   "holding_post_pct": null,
-  "background": "Rajeev Jain and Rajesh Jain possess nearly three decades of experience in paper manufacturing; Akshay Jain and Sanjeev Jain have over two decades, and Monica Jain has over 19 years in administration and HR."
+  "background": "The promoters have nearly three decades of experience in the paper manufacturing industry, along with expertise in administration, finance, plant engineering, and marketing."
  },
  "concentration": {
   "top_customers_pct": null,
   "govt_share_pct": null,
-  "note": "Top three states (Uttar Pradesh, Delhi, Madhya Pradesh) contributed 71.58% of revenue from operations in FY26 and 83.96% in 6M FY27."
+  "note": "Uttar Pradesh, New Delhi, and Madhya Pradesh contributed 71.58% of revenue in FY26. Writing and printing paper accounted for 44.58% of FY26 revenue."
  },
  "order_book_cr": null,
- "litigation_note": "Total contingent liabilities were ₹18.94 crore in FY26 (3.53% of net worth), including ₹1.63 crore UPPCB environmental compensation notice. CCI conducted a search operation at registered and corporate office in June 2025.",
+ "litigation_note": "The CCI carried out a search operation at the corporate office under the Competition Act. Contingent liabilities include a ₹1.63 crore environmental compensation show cause notice from UPPCB and disputed tax demands.",
  "strengths": [
-  "Diversified and expanding paper-based product portfolio serving packaging, retail, F&B, stationery, and pharmaceutical end-use industries.",
-  "Comprehensive distribution network of 221 dealers across North India and pan-India sales footprint covering 22 states.",
-  "Strategically located integrated facility in Muzaffarnagar with 360,000 MTPA capacity and 17.68 acres of land available for expansion.",
-  "Focus on sustainability and circular economy with captive waste-to-energy power plants and high reliance on recycled waste paper.",
-  "Experienced promoters with two to three decades of paper manufacturing and management expertise.",
-  "Demonstrated financial stability with highest RoE of 18.92% among peers in FY26 and PAT CAGR of 7.06% from FY24 to FY26."
+  "Comprehensive product portfolio including writing and printing, kraft, cupstock, and special grade papers across wide grammage ranges.",
+  "Extensive distribution network comprising 221 dealers as of November 2026 serving diverse customer segments.",
+  "Integrated facility in Muzaffarnagar with 360,000 MTPA capacity and 17.68 acres available for future expansion.",
+  "Sustainable practices including waste paper utilization, anaerobic digester, and captive 4.5 MW waste-to-energy boiler.",
+  "Diversified into packaged drinking water and bottle closures with 570 KLD capacity under a 5-year supply agreement.",
+  "Highest Return on Equity of 18.92% in FY26 among peer companies evaluated by CRISIL.",
+  "Experienced promoters with up to three decades of industry expertise across the paper value chain."
  ],
  "risks": [
   {
-   "title": "Search operation by the Competition Commission of India",
-   "detail": "CCI conducted a search operation at the corporate office in June 2025 in connection with an investigation under Section 26(1) of the Competition Act, 2002.",
+   "title": "CCI Search Operation and Investigation",
+   "detail": "The Competition Commission of India conducted a search operation at the registered office pursuant to an investigation under Section 26(1) of the Competition Act, 2002.",
    "severity": "high"
   },
   {
-   "title": "High product concentration in writing and printing paper",
-   "detail": "Sale of writing and printing paper contributed between 39.32% and 58.41% of revenue; increasing digitization could reduce physical paper demand.",
+   "title": "Product Concentration in Writing and Printing Paper",
+   "detail": "Between 39.32% and 58.41% of revenue was derived from writing and printing paper, which faces substitution risks from increasing digitization.",
    "severity": "high"
   },
   {
-   "title": "Significant indebtedness and restrictive covenants",
-   "detail": "As of November 20, 2026, the Company had total outstanding borrowings of ₹529.19 crore and its subsidiary had ₹17.20 crore.",
+   "title": "Geographic Revenue Concentration",
+   "detail": "Uttar Pradesh, Delhi, and Madhya Pradesh accounted for 71.58% of revenue in Fiscal 2026 and 83.96% in the six months ended September 30, 2026.",
    "severity": "high"
   },
   {
-   "title": "Historical negative cash flows from operations and investments",
-   "detail": "The company reported negative operating cash flows of ₹24.06 crore in FY24 and negative cash flows from investing activities across all periods.",
+   "title": "High Indebtedness",
+   "detail": "The Company and its subsidiary had outstanding borrowings of ₹529.19 crore and ₹17.20 crore, respectively, as of November 20, 2026.",
    "severity": "high"
   },
   {
-   "title": "Dependence on subsidiary for leased assets and approvals",
-   "detail": "Cupstock paper manufacturing operates on land and machinery leased from subsidiary Garg Duplex under an 11-month unregistered lease deed.",
+   "title": "Negative Operating Cash Flows in FY24",
+   "detail": "The company reported negative cash flow from operating activities of ₹24.06 crore in Fiscal 2024.",
    "severity": "medium"
   },
   {
-   "title": "Geographical revenue concentration in northern states",
-   "detail": "Uttar Pradesh, New Delhi, and Madhya Pradesh collectively accounted for 71.58% of revenue in FY26 and 83.96% in the six months ended September 30, 2026.",
+   "title": "Operational Dependence on Subsidiary Premises",
+   "detail": "Cupstock paper manufacturing operations are carried out on land leased from subsidiary Garg Duplex under an unregistered short-term 11-month lease.",
    "severity": "medium"
   },
   {
-   "title": "Raw material supplier concentration without long-term agreements",
-   "detail": "Dependent on top ten suppliers for waste paper and pulp without long-term contracts, exposing the company to raw material price volatility.",
+   "title": "Supplier Dependence Without Long-Term Agreements",
+   "detail": "The company depends on top ten suppliers for key raw materials including waste paper and pulp without long-term supply contracts.",
    "severity": "medium"
   },
   {
-   "title": "Single manufacturing facility concentration risk",
-   "detail": "Entire manufacturing operations are located at a single site in Muzaffarnagar, Uttar Pradesh, exposing business to local operational disruptions.",
+   "title": "Acquisition and Losses of Subsidiary",
+   "detail": "Recently acquired subsidiary Garg Duplex and Paper Mills Private Limited has incurred historical losses and negative cash flows.",
    "severity": "medium"
   }
  ],
- "source_doc": "RHP",
- "notes": "Financials are restated standalone; stub period for six months ended September 30, 2026 ignored in financial arrays."
+ "source_doc": "Prospectus",
+ "notes": "Financial figures are based on standalone restated financial statements. Stub period of six months ended September 30, 2026 is excluded from period arrays."
 }
