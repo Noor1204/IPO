@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-23T18:17:41.745Z",
+ "generatedAt": "2026-12-23T18:43:33.413Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
-   "fetchedAt": "2026-12-23T18:13:29.195Z"
+   "fetchedAt": "2026-12-23T18:41:07.859Z"
   },
   {
    "name": "RHP documents via NSE (official): financials, KPI, peers, risks",
@@ -11,11 +11,11 @@
   },
   {
    "name": "SEBI public issues (official): DRHP / RHP filings",
-   "fetchedAt": "2026-12-23T18:13:37.987Z"
+   "fetchedAt": "2026-12-23T18:41:17.542Z"
   },
   {
    "name": "ipowatch.in + investorgain.com: GMP (unofficial, rumour data)",
-   "fetchedAt": "2026-12-23T18:13:30.775Z"
+   "fetchedAt": "2026-12-23T18:41:09.317Z"
   },
   {
    "name": "Yahoo Finance: post-listing prices",
@@ -59,7 +59,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-23T18:13:30.775Z",
+   "subsAsOn": "2026-12-23T18:41:09.317Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -92,7 +92,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-23T18:13:30.775Z",
+   "fetchedAt": "2026-12-23T18:41:09.317Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -503,7 +503,7 @@
     "total": null
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-23T18:13:28.444Z",
+   "subsAsOn": "2026-12-23T18:41:07.125Z",
    "subsAsOnSource": "fetched",
    "applyAs": [
     {
@@ -624,7 +624,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-23T18:13:28.444Z"
+   "fetchedAt": "2026-12-23T18:41:07.125Z"
   },
   {
    "symbol": "SFIL",
@@ -666,7 +666,7 @@
     "total": null
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-23T18:13:29.195Z",
+   "subsAsOn": "2026-12-23T18:41:07.859Z",
    "subsAsOnSource": "fetched",
    "applyAs": [
     {
@@ -780,7 +780,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-23T18:13:29.195Z"
+   "fetchedAt": "2026-12-23T18:41:07.859Z"
   },
   {
    "symbol": "IG-2417",
@@ -818,7 +818,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-23T18:13:30.775Z",
+   "subsAsOn": "2026-12-23T18:41:09.317Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -851,7 +851,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-23T18:13:30.775Z",
+   "fetchedAt": "2026-12-23T18:41:09.317Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -890,7 +890,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-23T18:13:30.775Z",
+   "subsAsOn": "2026-12-23T18:41:09.317Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -923,7 +923,79 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-23T18:13:30.775Z",
+   "fetchedAt": "2026-12-23T18:41:09.317Z",
+   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
+  },
+  {
+   "symbol": "IG-1629",
+   "name": "Neptune Holidays",
+   "board": "Mainboard",
+   "status": "live",
+   "open": "2026-12-23",
+   "close": "2026-12-24",
+   "timeline": {
+    "open": "2026-12-23",
+    "close": "2026-12-24",
+    "allotment": "2026-12-29",
+    "refund": "2026-12-30",
+    "demat": "2026-12-30",
+    "listing": "2026-12-23"
+   },
+   "allotment": "2026-12-29",
+   "listing": "2026-12-23",
+   "datesExpected": false,
+   "priceLow": null,
+   "priceHigh": 33.18,
+   "lot": 21,
+   "faceValue": null,
+   "issueShares": null,
+   "issueSizeCr": 1600,
+   "issueType": null,
+   "maxRetailAmount": null,
+   "issueDetail": null,
+   "upiCutoff": null,
+   "bids": {
+    "total": {
+     "offered": null,
+     "bid": null,
+     "times": 72
+    }
+   },
+   "bidsSource": "InvestorGain (unofficial)",
+   "subsAsOn": "2026-12-23T18:41:09.317Z",
+   "subsAsOnSource": "fetched",
+   "applyAs": null,
+   "minInvestment": null,
+   "minInvestmentLots": null,
+   "contacts": null,
+   "anchorSummary": null,
+   "anchorInvestors": null,
+   "demand": null,
+   "registrar": {
+    "name": null,
+    "address": null,
+    "contact": null
+   },
+   "leadManagers": null,
+   "leadManagersList": null,
+   "sponsorBank": null,
+   "docs": {},
+   "documents": [
+    {
+     "label": "GMP & schedule page",
+     "url": "https://www.investorgain.com/gmp/neptune-holidays-ipo/1629/",
+     "source": "InvestorGain",
+     "kind": "link",
+     "group": "Links"
+    }
+   ],
+   "anchor": null,
+   "gmp": null,
+   "subHistory": [],
+   "listingPerf": null,
+   "checks": [],
+   "fundamentals": null,
+   "fetchedAt": "2026-12-23T18:41:09.317Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -1242,7 +1314,7 @@
      "total": 0.5202380952380953
     },
     {
-     "at": "2026-12-23T18:17:41.698Z",
+     "at": "2026-12-23T18:43:33.355Z",
      "date": "2026-12-23",
      "qib": 0.7427777777777778,
      "bnii": 0.38711111111111113,
@@ -1937,7 +2009,7 @@
      "total": 0.1002759415581832
     },
     {
-     "at": "2026-12-23T18:17:41.699Z",
+     "at": "2026-12-23T18:43:33.356Z",
      "date": "2026-12-23",
      "qib": 0.00015490467802713645,
      "bnii": 0.0997752660309103,
@@ -2633,7 +2705,7 @@
      "total": 0.7567197528389216
     },
     {
-     "at": "2026-12-23T18:17:41.700Z",
+     "at": "2026-12-23T18:43:33.357Z",
      "date": "2026-12-23",
      "qib": 1.3378108318569604,
      "bnii": 1.107519911560011,
@@ -3037,7 +3109,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-23T18:13:30.775Z",
+   "subsAsOn": "2026-12-23T18:41:09.317Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -3070,7 +3142,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-23T18:13:30.775Z",
+   "fetchedAt": "2026-12-23T18:41:09.317Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -3338,7 +3410,7 @@
      "total": 0.97
     },
     {
-     "at": "2026-12-23T18:17:41.696Z",
+     "at": "2026-12-23T18:43:33.352Z",
      "date": "2026-12-23",
      "qib": null,
      "bnii": null,
@@ -3353,198 +3425,6 @@
    "fundamentals": null,
    "verification": null,
    "fetchedAt": "2026-12-23T05:18:37.374Z"
-  },
-  {
-   "symbol": "NEP",
-   "name": "Neptune Holidays Limited",
-   "board": "SME",
-   "status": "live",
-   "open": "2026-12-21",
-   "close": "2026-12-23",
-   "timeline": {
-    "open": "2026-12-21",
-    "close": "2026-12-23",
-    "allotment": "2026-12-29",
-    "refund": "2026-12-30",
-    "demat": "2026-12-30",
-    "listing": "2026-12-23"
-   },
-   "allotment": "2026-12-29",
-   "listing": "2026-12-23",
-   "datesExpected": false,
-   "priceLow": 68,
-   "priceHigh": 72,
-   "lot": 1600,
-   "faceValue": 10,
-   "issueShares": 4608000,
-   "issueSizeCr": 33.18,
-   "issueType": "Book Building",
-   "maxRetailAmount": null,
-   "issueDetail": null,
-   "upiCutoff": null,
-   "bids": {
-    "qib": null,
-    "nii": null,
-    "bnii": null,
-    "snii": null,
-    "retail": null,
-    "employee": null,
-    "shareholders": null,
-    "other": null,
-    "total": {
-     "offered": null,
-     "bid": null,
-     "times": 72
-    }
-   },
-   "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-23T18:13:24.709Z",
-   "subsAsOnSource": "fetched",
-   "applyAs": [
-    {
-     "category": "Regular",
-     "priceLow": 68,
-     "priceHigh": 72,
-     "maxAmount": null,
-     "minAmount": null,
-     "lot": 1600,
-     "note": "Retail individual investors"
-    }
-   ],
-   "minInvestment": null,
-   "minInvestmentLots": null,
-   "contacts": {
-    "company": null,
-    "registrar": {
-     "name": "Bigshare Services Private Limited",
-     "address": "Office No S6-2, 6th Floor, Pinnacle Business Park,\nNext to Ahura Centre, Mahakali Caves Road,\nAndheri (East) Mumbai – 400 093, Maharashtra, India",
-     "phone": null,
-     "email": "ipo@bigshareonline.com",
-     "contactPerson": "ipo@bigshareonline.com",
-     "website": null
-    },
-    "source": "NSE issue info"
-   },
-   "anchorSummary": null,
-   "bidSplit": null,
-   "nseInfo": {
-    "tickSize": null,
-    "discount": null,
-    "faceValue": "Rs. 10 per Equity Share",
-    "bidLot": null,
-    "maxBidQib": null,
-    "maxBidNib": null,
-    "marketTimings": null,
-    "upiSubCategories": null,
-    "categories": null,
-    "remark": null
-   },
-   "anchorInvestors": null,
-   "demand": {
-    "asOn": "Wednesday, December 23 ,  2026  6:59:50 PM",
-    "totalBids": 5121600,
-    "timesSubscribed": null,
-    "byPrice": {
-     "68": 5121600,
-     "72": 5112000
-    }
-   },
-   "registrar": {
-    "name": "Bigshare Services Private Limited",
-    "address": "Office No S6-2, 6th Floor, Pinnacle Business Park,\nNext to Ahura Centre, Mahakali Caves Road,\nAndheri (East) Mumbai – 400 093, Maharashtra, India",
-    "contact": "ipo@bigshareonline.com"
-   },
-   "leadManagers": "Smart Horizon Capital Advisors Private Limited",
-   "leadManagersList": [
-    "Smart Horizon Capital Advisors Private Limited"
-   ],
-   "sponsorBank": "KOTAK BANK",
-   "docs": {
-    "rhp": null,
-    "anchor": null
-   },
-   "logo": "data/logos/NEP.png",
-   "documents": [
-    {
-     "label": "Prospectus / RHP with GID (zip from BSE)",
-     "url": "https://www.bseindia.com/downloads/ipo/RHP&GIDNeptune_181220261305.zip",
-     "source": "BSE",
-     "kind": "zip",
-     "group": "Offer document"
-    },
-    {
-     "label": "Price band advertisement",
-     "url": "https://www.bseindia.com/downloads/ipo/PriceBandAD_181220261305.pdf",
-     "source": "BSE",
-     "kind": "pdf-link",
-     "group": "Price band & basis"
-    },
-    {
-     "label": "GMP & schedule page",
-     "url": "https://www.investorgain.com/gmp/neptune-holidays-ipo/1629/",
-     "source": "InvestorGain",
-     "kind": "link",
-     "group": "Links"
-    }
-   ],
-   "anchor": null,
-   "gmp": null,
-   "subHistory": [
-    {
-     "at": "2026-12-21T23:48:51.468Z",
-     "date": "2026-12-21",
-     "qib": null,
-     "bnii": null,
-     "snii": null,
-     "nii": null,
-     "retail": null,
-     "total": 72
-    },
-    {
-     "at": "2026-12-22T23:47:42.060Z",
-     "date": "2026-12-22",
-     "qib": null,
-     "bnii": null,
-     "snii": null,
-     "nii": null,
-     "retail": null,
-     "total": 72
-    },
-    {
-     "at": "2026-12-23T18:17:41.736Z",
-     "date": "2026-12-23",
-     "qib": null,
-     "bnii": null,
-     "snii": null,
-     "nii": null,
-     "retail": null,
-     "total": 72
-    }
-   ],
-   "listingPerf": null,
-   "checks": [
-    {
-     "field": "Lot size",
-     "nse": 1600,
-     "other": 21,
-     "ok": false
-    },
-    {
-     "field": "Cap price",
-     "nse": 72,
-     "other": 33.18,
-     "ok": false
-    },
-    {
-     "field": "Close date",
-     "nse": "2026-12-23",
-     "other": "2026-12-24",
-     "ok": false
-    }
-   ],
-   "fundamentals": null,
-   "verification": null,
-   "fetchedAt": "2026-12-23T18:13:24.709Z"
   },
   {
    "symbol": "ANJALILAB",
@@ -27014,12 +26894,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 91,
+    "dayOpen": 82.12999725341797,
     "ltp": 81.68,
     "exchange": "NSE",
-    "listDate": "2026-11-05",
+    "listDate": "2026-12-23",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": 10.98,
+    "dayOpenGainPct": 0.16,
     "ltpGainPct": -0.39
    },
    "checks": [],
@@ -28320,12 +28200,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 355.1000061035156,
+    "dayOpen": 468.54998779296875,
     "ltp": 467.75,
     "exchange": "NSE",
-    "listDate": "2026-11-03",
+    "listDate": "2026-12-23",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": 7.61,
+    "dayOpenGainPct": 41.98,
     "ltpGainPct": 41.74
    },
    "checks": [],
@@ -31745,12 +31625,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 1160,
+    "dayOpen": 1875,
     "ltp": 1823.6,
     "exchange": "NSE",
-    "listDate": "2026-10-23",
+    "listDate": "2026-12-23",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": 65.71,
+    "dayOpenGainPct": 167.86,
     "ltpGainPct": 160.51
    },
    "checks": [],
@@ -32427,12 +32307,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 586,
+    "dayOpen": 684.9500122070312,
     "ltp": 711.65,
     "exchange": "NSE",
-    "listDate": "2026-10-23",
+    "listDate": "2026-12-23",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": 0,
+    "dayOpenGainPct": 16.89,
     "ltpGainPct": 21.44
    },
    "checks": [],
@@ -33139,12 +33019,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 371.1499938964844,
+    "dayOpen": 633.75,
     "ltp": 656.95,
     "exchange": "NSE",
-    "listDate": "2026-10-23",
+    "listDate": "2026-12-23",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": 7.89,
+    "dayOpenGainPct": 84.23,
     "ltpGainPct": 90.97
    },
    "checks": [],
@@ -33826,12 +33706,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 159.25,
+    "dayOpen": 249.05999755859375,
     "ltp": 249.55,
     "exchange": "NSE",
-    "listDate": "2026-10-23",
+    "listDate": "2026-12-23",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": 5.46,
+    "dayOpenGainPct": 64.94,
     "ltpGainPct": 65.26
    },
    "checks": [],
@@ -35011,12 +34891,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 305,
+    "dayOpen": 262.04998779296875,
     "ltp": 258.45,
     "exchange": "NSE",
-    "listDate": "2026-10-22",
+    "listDate": "2026-12-23",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": 5.54,
+    "dayOpenGainPct": -9.33,
     "ltpGainPct": -10.57
    },
    "checks": [],
@@ -37552,12 +37432,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 215,
+    "dayOpen": 114,
     "ltp": 114.66,
     "exchange": "NSE",
-    "listDate": "2026-10-08",
+    "listDate": "2026-12-23",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": -2.27,
+    "dayOpenGainPct": -48.18,
     "ltpGainPct": -47.88
    },
    "checks": [],
@@ -38172,12 +38052,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 80,
+    "dayOpen": 61.09000015258789,
     "ltp": 59.65,
     "exchange": "NSE",
-    "listDate": "2026-10-08",
+    "listDate": "2026-12-23",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": 6.67,
+    "dayOpenGainPct": -18.55,
     "ltpGainPct": -20.47
    },
    "checks": [],
@@ -41203,12 +41083,12 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 450,
+    "dayOpen": 347,
     "ltp": 346.05,
     "exchange": "NSE",
-    "listDate": "2026-10-05",
+    "listDate": "2026-12-23",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": 65.44,
+    "dayOpenGainPct": 27.57,
     "ltpGainPct": 27.22
    },
    "checks": [],
@@ -42583,12 +42463,12 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 142,
+    "dayOpen": 108.29000091552734,
     "ltp": 109.84,
     "exchange": "NSE",
-    "listDate": "2026-10-05",
+    "listDate": "2026-12-23",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": 2.16,
+    "dayOpenGainPct": -22.09,
     "ltpGainPct": -20.98
    },
    "checks": [],
@@ -43230,12 +43110,12 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 28.31999969482422,
+    "dayOpen": 15.399999618530273,
     "ltp": 15.84,
     "exchange": "NSE",
-    "listDate": "2026-10-05",
+    "listDate": "2026-12-23",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": -11.5,
+    "dayOpenGainPct": -51.88,
     "ltpGainPct": -50.5
    },
    "checks": [],
@@ -45615,12 +45495,12 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 455,
+    "dayOpen": 524.5,
     "ltp": 519.6,
     "exchange": "NSE",
-    "listDate": "2026-10-01",
+    "listDate": "2026-12-23",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": 12.35,
+    "dayOpenGainPct": 29.51,
     "ltpGainPct": 28.3
    },
    "checks": [],
@@ -47516,12 +47396,12 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 355.1000061035156,
+    "dayOpen": 292.54998779296875,
     "ltp": 297.65,
     "exchange": "NSE",
-    "listDate": "2026-09-30",
+    "listDate": "2026-12-23",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": -1.91,
+    "dayOpenGainPct": -19.19,
     "ltpGainPct": -17.78
    },
    "checks": [],
@@ -48737,12 +48617,12 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 200,
+    "dayOpen": 187.16000366210938,
     "ltp": 186.07,
     "exchange": "NSE",
-    "listDate": "2026-09-30",
+    "listDate": "2026-12-23",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": 8.11,
+    "dayOpenGainPct": 1.17,
     "ltpGainPct": 0.58
    },
    "checks": [],
