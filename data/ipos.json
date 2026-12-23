@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-23T15:42:34.892Z",
+ "generatedAt": "2026-12-23T16:09:04.555Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
-   "fetchedAt": "2026-12-23T15:41:35.054Z"
+   "fetchedAt": "2026-12-23T16:05:29.237Z"
   },
   {
    "name": "RHP documents via NSE (official): financials, KPI, peers, risks",
@@ -11,11 +11,11 @@
   },
   {
    "name": "SEBI public issues (official): DRHP / RHP filings",
-   "fetchedAt": "2026-12-23T15:41:45.117Z"
+   "fetchedAt": "2026-12-23T16:05:37.229Z"
   },
   {
    "name": "ipowatch.in + investorgain.com: GMP (unofficial, rumour data)",
-   "fetchedAt": "2026-12-23T15:41:38.104Z"
+   "fetchedAt": "2026-12-23T16:05:31.005Z"
   },
   {
    "name": "Yahoo Finance: post-listing prices",
@@ -23,78 +23,6 @@
   }
  ],
  "ipos": [
-  {
-   "symbol": "IG-1893",
-   "name": "Shriram Food Industry",
-   "board": "Mainboard",
-   "status": "upcoming",
-   "open": "2026-12-30",
-   "close": "2026-12-31",
-   "timeline": {
-    "open": "2026-12-30",
-    "close": "2026-12-31",
-    "allotment": "2027-01-04",
-    "refund": "2027-01-05",
-    "demat": "2027-01-05",
-    "listing": "2026-12-23"
-   },
-   "allotment": "2027-01-04",
-   "listing": "2026-12-23",
-   "datesExpected": false,
-   "priceLow": null,
-   "priceHigh": 150.43,
-   "lot": 28,
-   "faceValue": null,
-   "issueShares": null,
-   "issueSizeCr": 260,
-   "issueType": null,
-   "maxRetailAmount": null,
-   "issueDetail": null,
-   "upiCutoff": null,
-   "bids": {
-    "total": {
-     "offered": null,
-     "bid": null,
-     "times": 57
-    }
-   },
-   "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-23T15:41:38.103Z",
-   "subsAsOnSource": "fetched",
-   "applyAs": null,
-   "minInvestment": null,
-   "minInvestmentLots": null,
-   "contacts": null,
-   "anchorSummary": null,
-   "anchorInvestors": null,
-   "demand": null,
-   "registrar": {
-    "name": null,
-    "address": null,
-    "contact": null
-   },
-   "leadManagers": null,
-   "leadManagersList": null,
-   "sponsorBank": null,
-   "docs": {},
-   "documents": [
-    {
-     "label": "GMP & schedule page",
-     "url": "https://www.investorgain.com/gmp/shriram-food-industry-ipo/1893/",
-     "source": "InvestorGain",
-     "kind": "link",
-     "group": "Links"
-    }
-   ],
-   "anchor": null,
-   "gmp": null,
-   "subHistory": [],
-   "listingPerf": null,
-   "checks": [],
-   "fundamentals": null,
-   "fetchedAt": "2026-12-23T15:41:38.103Z",
-   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
-  },
   {
    "symbol": "IG-2301",
    "name": "Utazzo Services",
@@ -131,7 +59,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-23T15:41:38.103Z",
+   "subsAsOn": "2026-12-23T16:05:31.005Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -164,7 +92,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-23T15:41:38.103Z",
+   "fetchedAt": "2026-12-23T16:05:31.005Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -575,7 +503,7 @@
     "total": null
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-23T15:41:35.054Z",
+   "subsAsOn": "2026-12-23T16:05:28.429Z",
    "subsAsOnSource": "fetched",
    "applyAs": [
     {
@@ -696,7 +624,156 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-23T15:41:35.054Z"
+   "fetchedAt": "2026-12-23T16:05:28.429Z"
+  },
+  {
+   "symbol": "SFIL",
+   "name": "Shriram Food Industry Limited",
+   "board": "Mainboard",
+   "status": "upcoming",
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "timeline": {
+    "open": "2026-12-28",
+    "close": "2026-12-30",
+    "allotment": "2027-01-04",
+    "refund": "2027-01-05",
+    "demat": "2027-01-05",
+    "listing": "2026-12-23"
+   },
+   "allotment": "2027-01-04",
+   "listing": "2026-12-23",
+   "datesExpected": false,
+   "priceLow": 52,
+   "priceHigh": 57,
+   "lot": 260,
+   "faceValue": 10,
+   "issueShares": 26400000,
+   "issueSizeCr": 150.48,
+   "issueType": "Book Building",
+   "maxRetailAmount": null,
+   "issueDetail": null,
+   "upiCutoff": null,
+   "bids": {
+    "qib": null,
+    "nii": null,
+    "bnii": null,
+    "snii": null,
+    "retail": null,
+    "employee": null,
+    "shareholders": null,
+    "other": null,
+    "total": null
+   },
+   "bidsSource": "NSE bid table",
+   "subsAsOn": "2026-12-23T16:05:29.237Z",
+   "subsAsOnSource": "fetched",
+   "applyAs": [
+    {
+     "category": "Regular",
+     "priceLow": 52,
+     "priceHigh": 57,
+     "maxAmount": null,
+     "minAmount": null,
+     "lot": 260,
+     "note": "Retail individual investors"
+    }
+   ],
+   "minInvestment": 14820,
+   "minInvestmentLots": 1,
+   "contacts": {
+    "company": null,
+    "registrar": {
+     "name": "MUFG Intime India Private Limited (formerly known as Link Intime India Private Limited)",
+     "address": "C-101, 1st Floor, 247 Park, L.B. S. Marg, Vikhroli (West) Mumbai 400 083 Maharashtra, India",
+     "phone": null,
+     "email": "shriramfood.ipo@in.mpms.mufg.com",
+     "contactPerson": "shriramfood.ipo@in.mpms.mufg.com",
+     "website": null
+    },
+    "source": "NSE issue info"
+   },
+   "anchorSummary": null,
+   "bidSplit": null,
+   "nseInfo": {
+    "tickSize": null,
+    "discount": null,
+    "faceValue": "Rs. 10 per Equity Share",
+    "bidLot": null,
+    "maxBidQib": null,
+    "maxBidNib": null,
+    "marketTimings": null,
+    "upiSubCategories": null,
+    "categories": null,
+    "remark": null
+   },
+   "anchorInvestors": null,
+   "demand": null,
+   "registrar": {
+    "name": "MUFG Intime India Private Limited (formerly known as Link Intime India Private Limited)",
+    "address": "C-101, 1st Floor, 247 Park, L.B. S. Marg, Vikhroli (West) Mumbai 400 083 Maharashtra, India",
+    "contact": "shriramfood.ipo@in.mpms.mufg.com"
+   },
+   "leadManagers": "Choice Capital Advisors Private Limited",
+   "leadManagersList": [
+    "Choice Capital Advisors Private Limited"
+   ],
+   "sponsorBank": "HDFC BANK",
+   "docs": {
+    "rhp": null,
+    "anchor": null
+   },
+   "logo": null,
+   "documents": [
+    {
+     "label": "Prospectus / RHP with GID (zip from BSE)",
+     "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/RHPandGID_20261223183804.zip",
+     "source": "BSE",
+     "kind": "zip",
+     "group": "Offer document"
+    },
+    {
+     "label": "Price band advertisement",
+     "url": "https://listing.bseindia.com/Download//PreAnchor/PriceBandAdvertisement_20261223174549.zip",
+     "source": "BSE",
+     "kind": "pdf-link",
+     "group": "Price band & basis"
+    },
+    {
+     "label": "GMP & schedule page",
+     "url": "https://www.investorgain.com/gmp/shriram-food-industry-ipo/1893/",
+     "source": "InvestorGain",
+     "kind": "link",
+     "group": "Links"
+    }
+   ],
+   "anchor": null,
+   "gmp": null,
+   "subHistory": [],
+   "listingPerf": null,
+   "checks": [
+    {
+     "field": "Lot size",
+     "nse": 260,
+     "other": 28,
+     "ok": false
+    },
+    {
+     "field": "Cap price",
+     "nse": 57,
+     "other": 150.43,
+     "ok": false
+    },
+    {
+     "field": "Close date",
+     "nse": "2026-12-30",
+     "other": "2026-12-31",
+     "ok": false
+    }
+   ],
+   "fundamentals": null,
+   "verification": null,
+   "fetchedAt": "2026-12-23T16:05:29.237Z"
   },
   {
    "symbol": "IG-2417",
@@ -734,7 +811,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-23T15:41:38.103Z",
+   "subsAsOn": "2026-12-23T16:05:31.005Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -767,7 +844,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-23T15:41:38.103Z",
+   "fetchedAt": "2026-12-23T16:05:31.005Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -806,7 +883,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-23T15:41:38.103Z",
+   "subsAsOn": "2026-12-23T16:05:31.005Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -839,7 +916,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-23T15:41:38.103Z",
+   "fetchedAt": "2026-12-23T16:05:31.005Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -1158,7 +1235,7 @@
      "total": 0.5202380952380953
     },
     {
-     "at": "2026-12-23T15:42:34.845Z",
+     "at": "2026-12-23T16:09:04.493Z",
      "date": "2026-12-23",
      "qib": 0.7427777777777778,
      "bnii": 0.38711111111111113,
@@ -1853,7 +1930,7 @@
      "total": 0.1002759415581832
     },
     {
-     "at": "2026-12-23T15:42:34.846Z",
+     "at": "2026-12-23T16:09:04.494Z",
      "date": "2026-12-23",
      "qib": 0.00015490467802713645,
      "bnii": 0.0997752660309103,
@@ -2549,7 +2626,7 @@
      "total": 0.7567197528389216
     },
     {
-     "at": "2026-12-23T15:42:34.847Z",
+     "at": "2026-12-23T16:09:04.495Z",
      "date": "2026-12-23",
      "qib": 1.3378108318569604,
      "bnii": 1.107519911560011,
@@ -2953,7 +3030,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-23T15:41:38.103Z",
+   "subsAsOn": "2026-12-23T16:05:31.005Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -2986,7 +3063,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-23T15:41:38.103Z",
+   "fetchedAt": "2026-12-23T16:05:31.005Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -3254,7 +3331,7 @@
      "total": 0.97
     },
     {
-     "at": "2026-12-23T15:42:34.843Z",
+     "at": "2026-12-23T16:09:04.490Z",
      "date": "2026-12-23",
      "qib": null,
      "bnii": null,
@@ -3314,7 +3391,7 @@
     }
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-23T15:41:31.961Z",
+   "subsAsOn": "2026-12-23T16:05:23.627Z",
    "subsAsOnSource": "fetched",
    "applyAs": [
     {
@@ -3427,7 +3504,7 @@
      "total": 72
     },
     {
-     "at": "2026-12-23T15:42:34.883Z",
+     "at": "2026-12-23T16:09:04.543Z",
      "date": "2026-12-23",
      "qib": null,
      "bnii": null,
@@ -3460,7 +3537,7 @@
    ],
    "fundamentals": null,
    "verification": null,
-   "fetchedAt": "2026-12-23T15:41:31.961Z"
+   "fetchedAt": "2026-12-23T16:05:23.627Z"
   },
   {
    "symbol": "ANJALILAB",
@@ -26930,12 +27007,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 82.12999725341797,
+    "dayOpen": 91,
     "ltp": 81.68,
     "exchange": "NSE",
-    "listDate": "2026-12-23",
+    "listDate": "2026-11-05",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": 0.16,
+    "dayOpenGainPct": 10.98,
     "ltpGainPct": -0.39
    },
    "checks": [],
@@ -28236,12 +28313,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 468.54998779296875,
+    "dayOpen": 355.1000061035156,
     "ltp": 467.75,
     "exchange": "NSE",
-    "listDate": "2026-12-23",
+    "listDate": "2026-11-03",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": 41.98,
+    "dayOpenGainPct": 7.61,
     "ltpGainPct": 41.74
    },
    "checks": [],
@@ -31661,12 +31738,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 1875,
+    "dayOpen": 1160,
     "ltp": 1823.6,
     "exchange": "NSE",
-    "listDate": "2026-12-23",
+    "listDate": "2026-10-23",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": 167.86,
+    "dayOpenGainPct": 65.71,
     "ltpGainPct": 160.51
    },
    "checks": [],
@@ -32343,12 +32420,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 684.9500122070312,
+    "dayOpen": 586,
     "ltp": 711.65,
     "exchange": "NSE",
-    "listDate": "2026-12-23",
+    "listDate": "2026-10-23",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": 16.89,
+    "dayOpenGainPct": 0,
     "ltpGainPct": 21.44
    },
    "checks": [],
@@ -33055,12 +33132,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 633.75,
+    "dayOpen": 371.1499938964844,
     "ltp": 656.95,
     "exchange": "NSE",
-    "listDate": "2026-12-23",
+    "listDate": "2026-10-23",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": 84.23,
+    "dayOpenGainPct": 7.89,
     "ltpGainPct": 90.97
    },
    "checks": [],
@@ -33742,12 +33819,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 249.05999755859375,
+    "dayOpen": 159.25,
     "ltp": 249.55,
     "exchange": "NSE",
-    "listDate": "2026-12-23",
+    "listDate": "2026-10-23",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": 64.94,
+    "dayOpenGainPct": 5.46,
     "ltpGainPct": 65.26
    },
    "checks": [],
@@ -34927,12 +35004,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 262.04998779296875,
+    "dayOpen": 305,
     "ltp": 258.45,
     "exchange": "NSE",
-    "listDate": "2026-12-23",
+    "listDate": "2026-10-22",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": -9.33,
+    "dayOpenGainPct": 5.54,
     "ltpGainPct": -10.57
    },
    "checks": [],
@@ -37468,12 +37545,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 114,
+    "dayOpen": 215,
     "ltp": 114.66,
     "exchange": "NSE",
-    "listDate": "2026-12-23",
+    "listDate": "2026-10-08",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": -48.18,
+    "dayOpenGainPct": -2.27,
     "ltpGainPct": -47.88
    },
    "checks": [],
@@ -38088,12 +38165,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 61.09000015258789,
+    "dayOpen": 80,
     "ltp": 59.65,
     "exchange": "NSE",
-    "listDate": "2026-12-23",
+    "listDate": "2026-10-08",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": -18.55,
+    "dayOpenGainPct": 6.67,
     "ltpGainPct": -20.47
    },
    "checks": [],
@@ -41119,12 +41196,12 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 347,
+    "dayOpen": 450,
     "ltp": 346.05,
     "exchange": "NSE",
-    "listDate": "2026-12-23",
+    "listDate": "2026-10-05",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": 27.57,
+    "dayOpenGainPct": 65.44,
     "ltpGainPct": 27.22
    },
    "checks": [],
@@ -42499,12 +42576,12 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 108.29000091552734,
+    "dayOpen": 142,
     "ltp": 109.84,
     "exchange": "NSE",
-    "listDate": "2026-12-23",
+    "listDate": "2026-10-05",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": -22.09,
+    "dayOpenGainPct": 2.16,
     "ltpGainPct": -20.98
    },
    "checks": [],
@@ -43146,12 +43223,12 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 15.399999618530273,
+    "dayOpen": 28.31999969482422,
     "ltp": 15.84,
     "exchange": "NSE",
-    "listDate": "2026-12-23",
+    "listDate": "2026-10-05",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": -51.88,
+    "dayOpenGainPct": -11.5,
     "ltpGainPct": -50.5
    },
    "checks": [],
@@ -45531,12 +45608,12 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 524.5,
+    "dayOpen": 455,
     "ltp": 519.6,
     "exchange": "NSE",
-    "listDate": "2026-12-23",
+    "listDate": "2026-10-01",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": 29.51,
+    "dayOpenGainPct": 12.35,
     "ltpGainPct": 28.3
    },
    "checks": [],
@@ -47432,12 +47509,12 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 292.54998779296875,
+    "dayOpen": 355.1000061035156,
     "ltp": 297.65,
     "exchange": "NSE",
-    "listDate": "2026-12-23",
+    "listDate": "2026-09-30",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": -19.19,
+    "dayOpenGainPct": -1.91,
     "ltpGainPct": -17.78
    },
    "checks": [],
@@ -48653,12 +48730,12 @@
    "gmp": null,
    "subHistory": [],
    "listingPerf": {
-    "dayOpen": 187.16000366210938,
+    "dayOpen": 200,
     "ltp": 186.07,
     "exchange": "NSE",
-    "listDate": "2026-12-23",
+    "listDate": "2026-09-30",
     "asOf": "2026-12-23",
-    "dayOpenGainPct": 1.17,
+    "dayOpenGainPct": 8.11,
     "ltpGainPct": 0.58
    },
    "checks": [],
