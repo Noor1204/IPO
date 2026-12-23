@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T19:58:08.051Z",
+ "generatedAt": "2026-12-23T19:58:08.876Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
@@ -519,16 +519,22 @@
    "minInvestment": 14946,
    "minInvestmentLots": 1,
    "contacts": {
-    "company": null,
+    "company": {
+     "address": null,
+     "phone": null,
+     "email": null,
+     "website": "https://oswalcables.com",
+     "contactPerson": null
+    },
     "registrar": {
      "name": "MUFG Intime India Private Limited (Formerly Link Intime India Private Limited)",
      "address": "C-101, Embassy 247, L.B.S. Marg, Vikhroli (West), Mumbai 400 083, Maharashtra, India",
-     "phone": null,
+     "phone": "+91 810 811 4949",
      "email": "ipo.team@in.mpms.mufg.com",
      "contactPerson": "ipo.team@in.mpms.mufg.com",
-     "website": null
+     "website": "https://www.in.mpms.mufg.com"
     },
-    "source": "NSE issue info"
+    "source": "NSE issue info + offer document (company website from offer document cover)"
    },
    "anchorSummary": null,
    "bidSplit": null,
@@ -560,7 +566,7 @@
     "rhp": null,
     "anchor": null
    },
-   "logo": null,
+   "logo": "data/logos/OSWALCABLE.png",
    "documents": [
     {
      "label": "Prospectus / RHP with GID (zip from BSE)",
@@ -622,8 +628,326 @@
      "ok": false
     }
    ],
-   "fundamentals": null,
-   "verification": null,
+   "fundamentals": {
+    "company": "Oswal Cables Limited",
+    "basis": "Consolidated",
+    "about": "Oswal Cables Limited is an integrated manufacturer of high voltage conductivity products with a voltage spectrum of up to 765 kV. Its products include standard and advanced conductors, aerial bunched cables, and railway signalling cables used in energy transmission, distribution, and railways. The company operates manufacturing units in Jaipur, Rajasthan, and Medak, Telangana, supplying domestically and exporting across 24 countries.",
+    "sector": "Cables & Conductors / Power Equipment",
+    "headquarters": "Jaipur, Rajasthan",
+    "founded_year": 1971,
+    "periods": [
+     "Mar-24",
+     "Mar-25",
+     "Mar-26"
+    ],
+    "financials": {
+     "total_assets": [
+      304.73,
+      342.5,
+      571.66
+     ],
+     "revenue": [
+      487.75,
+      630.42,
+      614.77
+     ],
+     "other_income": [
+      16.71,
+      8.47,
+      11.7
+     ],
+     "ebitda": [
+      34.28,
+      53.63,
+      56.97
+     ],
+     "pbt": [
+      32.31,
+      39.84,
+      40.25
+     ],
+     "pat": [
+      26.74,
+      29.77,
+      28.93
+     ],
+     "net_worth": [
+      78.95,
+      108.58,
+      137.45
+     ],
+     "reserves": [
+      60.95,
+      90.58,
+      42.95
+     ],
+     "borrowings": [
+      104.34,
+      118.43,
+      233.32
+     ],
+     "cash_and_bank": [
+      12.55,
+      23.93,
+      29.18
+     ],
+     "operating_cash_flow": [
+      16.81,
+      49.22,
+      -52.5
+     ]
+    },
+    "kpi": {
+     "roce": [
+      18.67,
+      24.67,
+      15.27
+     ],
+     "ronw": [
+      33.87,
+      27.42,
+      21.05
+     ],
+     "roe": [
+      33.87,
+      27.42,
+      21.05
+     ],
+     "eps_basic": [
+      1.41,
+      1.58,
+      1.53
+     ],
+     "eps_diluted": [
+      1.41,
+      1.58,
+      1.53
+     ],
+     "pat_margin": [
+      5.3,
+      4.66,
+      4.62
+     ],
+     "ebitda_margin": [
+      7.03,
+      8.51,
+      9.27
+     ],
+     "debt_equity": [
+      1.32,
+      1.09,
+      1.7
+     ],
+     "current_ratio": null,
+     "nav_per_share": 7.27,
+     "pe_pre_ipo": null,
+     "pe_post_ipo": null,
+     "weighted_avg_eps": 1.53,
+     "other": [
+      {
+       "name": "Fixed Assets Turnover Ratio",
+       "unit": "Times",
+       "values": [
+        14.99,
+        17.99,
+        9.74
+       ]
+      },
+      {
+       "name": "Inventory Turnover Ratio",
+       "unit": "Times",
+       "values": [
+        16.38,
+        15.86,
+        7.34
+       ]
+      },
+      {
+       "name": "Number of Operating Facilities",
+       "unit": "Number",
+       "values": [
+        2,
+        2,
+        2
+       ]
+      },
+      {
+       "name": "Export Presence",
+       "unit": "Countries",
+       "values": [
+        12,
+        14,
+        15
+       ]
+      }
+     ]
+    },
+    "peers": [
+     {
+      "name": "Dynamic Cables Limited",
+      "revenue_cr": 1197.82,
+      "face_value": 10,
+      "cmp": 337.5,
+      "eps_basic": 17.42,
+      "eps_diluted": 17.42,
+      "nav": 94.36,
+      "pe": 19.37,
+      "ronw": 18.47
+     },
+     {
+      "name": "Universal Cables Limited",
+      "revenue_cr": 3022.67,
+      "face_value": 10,
+      "cmp": 1073.9,
+      "eps_basic": 47.01,
+      "eps_diluted": 47.01,
+      "nav": 545.03,
+      "pe": 22.84,
+      "ronw": 8.63
+     },
+     {
+      "name": "Diamond Power Infrastructure Limited",
+      "revenue_cr": 1910.1,
+      "face_value": 1,
+      "cmp": 420.3,
+      "eps_basic": 3,
+      "eps_diluted": 3,
+      "nav": -11.47,
+      "pe": 140.1,
+      "ronw": -26.18
+     },
+     {
+      "name": "Apar Industries Limited",
+      "revenue_cr": 22902.12,
+      "face_value": 10,
+      "cmp": 15492,
+      "eps_basic": 243.21,
+      "eps_diluted": 242.81,
+      "nav": 1342.7,
+      "pe": 63.8,
+      "ronw": 18.11
+     },
+     {
+      "name": "KEI Industries Limited",
+      "revenue_cr": 11747.77,
+      "face_value": 2,
+      "cmp": 3703,
+      "eps_basic": 96.09,
+      "eps_diluted": 96.02,
+      "nav": 697.17,
+      "pe": 38.56,
+      "ronw": 13.78
+     }
+    ],
+    "issue": {
+     "price_low": null,
+     "price_high": null,
+     "total_issue_cr": null,
+     "fresh_issue_cr": 300,
+     "ofs_cr": null,
+     "fresh_issue_shares": null,
+     "ofs_shares": 12736000,
+     "pre_issue_shares": 189000000,
+     "post_issue_shares": null,
+     "face_value": 5,
+     "objects": [
+      {
+       "purpose": "Funding capital expenditure requirements for setting up a new project",
+       "amount_cr": 178.74
+      },
+      {
+       "purpose": "Repayment/pre-payment, in part or full, of certain borrowings availed by our Company",
+       "amount_cr": 48
+      },
+      {
+       "purpose": "General Corporate Purposes",
+       "amount_cr": null
+      }
+     ],
+     "reservation_pct": {
+      "anchor": null,
+      "qib": null,
+      "nii": null,
+      "retail": null,
+      "employee": null
+     }
+    },
+    "promoters": {
+     "names": [
+      "Puneet Talera",
+      "Gaurav Talera"
+     ],
+     "holding_pre_pct": null,
+     "holding_post_pct": null,
+     "background": "The promoters have over a decade of experience in the energy transmission and distribution industry, backed by three generations of family experience spanning five decades."
+    },
+    "concentration": {
+     "top_customers_pct": 57,
+     "govt_share_pct": 40.93,
+     "note": "Top 10 customers accounted for over 57% of operating revenue. Government utility tender supplies contributed 12.70% to 40.93% of revenue across recent fiscals."
+    },
+    "order_book_cr": null,
+    "litigation_note": "As of September 30, 2026, contingent liabilities were ₹2.68 crore and capital commitments were ₹53.23 crore. There are outstanding litigations involving the Company, Promoters, and Directors.",
+    "strengths": [
+     "Wide product portfolio up to 765 kV covering standard and advanced conductors, and power and railway signalling cables.",
+     "High entry barriers supported by lengthy customer audits, RDSO vendor approval, and accredited type certifications.",
+     "Extensive global footprint across 24 countries, with exports contributing up to 66.93% of revenue.",
+     "Established relationships with over 50 large transmission and distribution clients averaging over seven years of association.",
+     "Superior financial efficiency delivering return on equity of 21.05% in Fiscal 2026.",
+     "Commitment to sustainable manufacturing with 11.5 MW of captive solar and wind power generation capacity."
+    ],
+    "risks": [
+     {
+      "title": "Customer Concentration Risk",
+      "detail": "Over 57% of operating revenue came from the top ten customers across recent fiscals, creating vulnerability to customer loss.",
+      "severity": "high"
+     },
+     {
+      "title": "Negative Operating Cash Flow",
+      "detail": "Operating cash flow turned negative at -₹52.50 crore (-₹525.01 million) in FY26 due to substantial working capital requirements.",
+      "severity": "high"
+     },
+     {
+      "title": "High Financial Indebtedness",
+      "detail": "Total borrowings stood at ₹485.77 crore (₹4,857.71 million) as of November 30, 2026, exposing the firm to interest rate risks.",
+      "severity": "high"
+     },
+     {
+      "title": "Sector Concentration in Energy Transmission",
+      "detail": "Over 80% (82.76% in FY26) of revenue from operations is derived strictly from the energy transmission and distribution sector.",
+      "severity": "medium"
+     },
+     {
+      "title": "High Supplier Concentration",
+      "detail": "Top ten suppliers contributed 68.19% to 84.79% of raw material purchases without long-term supply contracts.",
+      "severity": "medium"
+     },
+     {
+      "title": "Dependency on Single Facility",
+      "detail": "Operations remain significantly dependent on Jaipur Unit - I, exposing revenue to regional and localized operational interruptions.",
+      "severity": "medium"
+     },
+     {
+      "title": "Project Execution and CapEx Delays",
+      "detail": "The company is investing ₹178.74 crore into Jaipur Unit - II, facing implementation risks and unplaced machinery orders of ₹24.40 crore.",
+      "severity": "medium"
+     },
+     {
+      "title": "Dependence on Government Tenders",
+      "detail": "Government utilities via tender bidding contributed 12.70% to 40.93% of revenues, exposing operations to budget and tender policy risks.",
+      "severity": "medium"
+     }
+    ],
+    "source_doc": "RHP",
+    "notes": "FY26 figures are Consolidated, while FY25 and FY24 figures are Standalone. Six-month period ended September 30, 2026 is excluded from the annual multi-year financial arrays."
+   },
+   "verification": {
+    "status": "ok",
+    "checked": 87,
+    "notFound": 0,
+    "issues": [],
+    "sourceDoc": "RHP"
+   },
    "fetchedAt": "2026-12-23T19:54:28.981Z"
   },
   {
@@ -682,16 +1006,22 @@
    "minInvestment": 14820,
    "minInvestmentLots": 1,
    "contacts": {
-    "company": null,
+    "company": {
+     "address": null,
+     "phone": null,
+     "email": null,
+     "website": "https://shriramfood.com",
+     "contactPerson": null
+    },
     "registrar": {
      "name": "MUFG Intime India Private Limited (formerly known as Link Intime India Private Limited)",
      "address": "C-101, 1st Floor, 247 Park, L.B. S. Marg, Vikhroli (West) Mumbai 400 083 Maharashtra, India",
-     "phone": null,
+     "phone": "+91 810 811 4949",
      "email": "shriramfood.ipo@in.mpms.mufg.com",
      "contactPerson": "shriramfood.ipo@in.mpms.mufg.com",
-     "website": null
+     "website": "https://www.in.mpms.mufg.com"
     },
-    "source": "NSE issue info"
+    "source": "NSE issue info + offer document (company website from offer document cover)"
    },
    "anchorSummary": null,
    "bidSplit": null,
@@ -723,7 +1053,7 @@
     "rhp": null,
     "anchor": null
    },
-   "logo": null,
+   "logo": "data/logos/SFIL.png",
    "documents": [
     {
      "label": "Prospectus / RHP with GID (zip from BSE)",
@@ -778,8 +1108,316 @@
      "ok": false
     }
    ],
-   "fundamentals": null,
-   "verification": null,
+   "fundamentals": {
+    "company": "Shriram Food Industry Limited",
+    "basis": "Consolidated",
+    "about": "Incorporated in 2014, Shriram Food Industry Limited is part of the global Greta Group and operates on a B2B model primarily engaged in the export trading and processing of non-basmati rice. The company operates an integrated rice milling and processing facility in Nagpur, Maharashtra and a processing facility in Kachchh, Gujarat. It exports parboiled, white, and broken rice to over 20 countries, primarily offering third-party labelling solutions.",
+    "sector": "Agri-Commodities / Food Processing",
+    "headquarters": "Nagpur, Maharashtra",
+    "founded_year": 2014,
+    "periods": [
+     "Mar-24",
+     "Mar-25",
+     "Mar-26"
+    ],
+    "financials": {
+     "total_assets": [
+      161.55,
+      410.88,
+      637.25
+     ],
+     "revenue": [
+      666.05,
+      1359.45,
+      1346.15
+     ],
+     "other_income": [
+      8.02,
+      11.26,
+      29.47
+     ],
+     "ebitda": [
+      27.82,
+      73.55,
+      57.18
+     ],
+     "pbt": [
+      20.43,
+      57.36,
+      42.1
+     ],
+     "pat": [
+      14.48,
+      42.76,
+      32.35
+     ],
+     "net_worth": [
+      102.96,
+      145.69,
+      177.45
+     ],
+     "reserves": [
+      78.96,
+      121.69,
+      93.45
+     ],
+     "borrowings": [
+      24.03,
+      222.36,
+      162.83
+     ],
+     "cash_and_bank": [
+      2.2,
+      28.52,
+      13.75
+     ],
+     "operating_cash_flow": [
+      61.31,
+      -155.34,
+      88.68
+     ]
+    },
+    "kpi": {
+     "roce": [
+      17,
+      28.14,
+      15.11
+     ],
+     "ronw": [
+      15.08,
+      34.39,
+      20.02
+     ],
+     "roe": null,
+     "eps_basic": [
+      1.72,
+      5.09,
+      3.85
+     ],
+     "eps_diluted": [
+      1.72,
+      5.09,
+      3.85
+     ],
+     "pat_margin": [
+      2.17,
+      3.15,
+      2.4
+     ],
+     "ebitda_margin": [
+      4.18,
+      5.41,
+      4.25
+     ],
+     "debt_equity": [
+      0.23,
+      1.53,
+      0.92
+     ],
+     "current_ratio": null,
+     "nav_per_share": 21.13,
+     "pe_pre_ipo": null,
+     "pe_post_ipo": null,
+     "weighted_avg_eps": 3.91,
+     "other": [
+      {
+       "name": "Export Revenue Share",
+       "unit": "%",
+       "values": [
+        93.69,
+        74.99,
+        86.66
+       ]
+      },
+      {
+       "name": "Domestic Revenue Share",
+       "unit": "%",
+       "values": [
+        5.47,
+        24.7,
+        12.89
+       ]
+      },
+      {
+       "name": "Inventory Days",
+       "unit": "Days",
+       "values": [
+        31,
+        25,
+        20
+       ]
+      },
+      {
+       "name": "Debtors Days",
+       "unit": "Days",
+       "values": [
+        41,
+        32,
+        90
+       ]
+      },
+      {
+       "name": "Creditors Days",
+       "unit": "Days",
+       "values": [
+        27,
+        8,
+        48
+       ]
+      },
+      {
+       "name": "Days Working Capital",
+       "unit": "Days",
+       "values": [
+        46,
+        76,
+        67
+       ]
+      }
+     ]
+    },
+    "peers": [
+     {
+      "name": "Sarveshwar Foods Limited",
+      "revenue_cr": 1345.6,
+      "face_value": 1,
+      "cmp": null,
+      "eps_basic": 0.29,
+      "eps_diluted": 0.29,
+      "nav": 4.88,
+      "pe": 11.66,
+      "ronw": 8.14
+     },
+     {
+      "name": "Chaman Lal Setia Exports Limited",
+      "revenue_cr": 1439.58,
+      "face_value": 2,
+      "cmp": null,
+      "eps_basic": 23.1,
+      "eps_diluted": 23.1,
+      "nav": 168.56,
+      "pe": 11.47,
+      "ronw": 14.61
+     },
+     {
+      "name": "GRM Overseas Limited",
+      "revenue_cr": 1769.2,
+      "face_value": 2,
+      "cmp": null,
+      "eps_basic": 7.84,
+      "eps_diluted": 7.84,
+      "nav": 62.12,
+      "pe": 9.51,
+      "ronw": 14.22
+     }
+    ],
+    "issue": {
+     "price_low": null,
+     "price_high": null,
+     "total_issue_cr": null,
+     "fresh_issue_cr": null,
+     "ofs_cr": null,
+     "fresh_issue_shares": 21200000,
+     "ofs_shares": 5200000,
+     "pre_issue_shares": 84000100,
+     "post_issue_shares": null,
+     "face_value": 10,
+     "objects": [
+      {
+       "purpose": "Repayment and/or pre-payment, in full or part, of certain borrowings availed by our Company",
+       "amount_cr": 70
+      },
+      {
+       "purpose": "General corporate purposes",
+       "amount_cr": null
+      }
+     ],
+     "reservation_pct": {
+      "anchor": 0,
+      "qib": 1,
+      "nii": 29,
+      "retail": 70,
+      "employee": null
+     }
+    },
+    "promoters": {
+     "names": [
+      "Anup Ramavtar Goyal",
+      "Aman Anup Goyal",
+      "Orient Dealtrade Private Limited",
+      "Greta Industries Pte Limited"
+     ],
+     "holding_pre_pct": 93.42,
+     "holding_post_pct": null,
+     "background": "Part of the diversified Greta Group. Chairman and MD Anup Ramavtar Goyal has over two decades of industry experience."
+    },
+    "concentration": {
+     "top_customers_pct": 67.59,
+     "govt_share_pct": null,
+     "note": "Top 10 customers contributed 67.59% of revenue in FY26 (and 76.87% in Q1 FY27); largest single customer contributed 33.14% in FY26."
+    },
+    "order_book_cr": null,
+    "litigation_note": "Disclosed contingent liabilities of ₹2.40 crore as of June 30, 2026, primarily involving disputed charges with Union Bank of India. Company, promoters, and directors are involved in certain ongoing legal proceedings.",
+    "strengths": [
+     "Integrated processing facilities in Nagpur near paddy belts and Kachchh near Kandla Port offer logistic advantages.",
+     "Hybrid model combining flexible third-party trading with margin-accretive in-house milling and processing capabilities.",
+     "Comprehensive third-party labelling services offering customized packaging formats for diverse international buyers.",
+     "Extensive storage infrastructure with 23 silos and multiple godowns totaling over 50,000 MT capacity in Nagpur.",
+     "Sticky customer relationships with 17 repeat international customers contributing consistently across past three fiscals.",
+     "Part of the diversified Greta Group, providing access to international trade networks and business expertise."
+    ],
+    "risks": [
+     {
+      "title": "Suspension of Export Registration to China",
+      "detail": "China's GACC suspended export registration in March 2026; exports to China accounted for ₹223.36 crore or 16.59% of FY26 revenue.",
+      "severity": "high"
+     },
+     {
+      "title": "Customer Concentration Risk",
+      "detail": "Top 10 customers contributed 67.59% and the largest customer contributed 33.14% of revenue from operations in Fiscal 2026.",
+      "severity": "high"
+     },
+     {
+      "title": "History of Negative Operating Cash Flows",
+      "detail": "Reported negative cash flow from operating activities of ₹155.34 crore in FY25 and ₹69.81 crore in the stub period ended June 30, 2026.",
+      "severity": "high"
+     },
+     {
+      "title": "Product Concentration Risk",
+      "detail": "Parboiled Rice and 100% Broken Rice collectively accounted for 80.99% of total revenue from operations in Fiscal 2026.",
+      "severity": "medium"
+     },
+     {
+      "title": "Foreign Exchange Rate Volatility",
+      "detail": "Substantial revenue is derived from export sales denominated in foreign currencies like USD (86.66% of FY26 revenue), creating currency risk.",
+      "severity": "medium"
+     },
+     {
+      "title": "Dependence on Procurement Brokers",
+      "detail": "Relies heavily on non-exclusive arrangements with over 200 brokers and agents across agricultural mandis for sourcing raw paddy and rice.",
+      "severity": "medium"
+     },
+     {
+      "title": "High Working Capital Indebtedness",
+      "detail": "Aggregate outstanding bank borrowings stood at ₹325.80 crore as of October 31, 2026, primarily for short-term working capital needs.",
+      "severity": "medium"
+     },
+     {
+      "title": "Unappraised Net Proceeds and Absence of Anchor Portion",
+      "detail": "Net proceeds are unappraised by external agencies, and the issue lacks an Anchor Investor portion with only 1% allocated to QIBs.",
+      "severity": "low"
+     }
+    ],
+    "source_doc": "RHP",
+    "notes": "FY26 is consolidated; FY25 and FY24 are standalone as Greta Food Industry Pte Limited became a subsidiary in FY26. Q1 FY27 stub period (ended June 30, 2026) ignored in financial arrays."
+   },
+   "verification": {
+    "status": "ok",
+    "checked": 68,
+    "notFound": 0,
+    "issues": [],
+    "sourceDoc": "RHP"
+   },
    "fetchedAt": "2026-12-23T19:54:29.649Z"
   },
   {
@@ -1314,7 +1952,7 @@
      "total": 0.5202380952380953
     },
     {
-     "at": "2026-12-23T19:58:08.004Z",
+     "at": "2026-12-23T19:58:08.828Z",
      "date": "2026-12-23",
      "qib": 0.7427777777777778,
      "bnii": 0.38711111111111113,
@@ -2009,7 +2647,7 @@
      "total": 0.1002759415581832
     },
     {
-     "at": "2026-12-23T19:58:08.005Z",
+     "at": "2026-12-23T19:58:08.829Z",
      "date": "2026-12-23",
      "qib": 0.00015490467802713645,
      "bnii": 0.0997752660309103,
@@ -2705,7 +3343,7 @@
      "total": 0.7567197528389216
     },
     {
-     "at": "2026-12-23T19:58:08.006Z",
+     "at": "2026-12-23T19:58:08.829Z",
      "date": "2026-12-23",
      "qib": 1.3378108318569604,
      "bnii": 1.107519911560011,
@@ -3410,7 +4048,7 @@
      "total": 0.97
     },
     {
-     "at": "2026-12-23T19:58:08.002Z",
+     "at": "2026-12-23T19:58:08.826Z",
      "date": "2026-12-23",
      "qib": null,
      "bnii": null,
