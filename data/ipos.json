@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-24T07:03:14.931Z",
+ "generatedAt": "2026-12-24T07:23:12.169Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
-   "fetchedAt": "2026-12-24T07:02:44.114Z"
+   "fetchedAt": "2026-12-24T07:22:36.603Z"
   },
   {
    "name": "RHP documents via NSE (official): financials, KPI, peers, risks",
@@ -11,11 +11,11 @@
   },
   {
    "name": "SEBI public issues (official): DRHP / RHP filings",
-   "fetchedAt": "2026-12-24T07:02:52.557Z"
+   "fetchedAt": "2026-12-24T07:22:45.806Z"
   },
   {
    "name": "ipowatch.in + investorgain.com: GMP (unofficial, rumour data)",
-   "fetchedAt": "2026-12-24T07:02:45.832Z"
+   "fetchedAt": "2026-12-24T07:22:38.280Z"
   },
   {
    "name": "Yahoo Finance: post-listing prices",
@@ -59,7 +59,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-24T07:02:45.832Z",
+   "subsAsOn": "2026-12-24T07:22:38.280Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -92,7 +92,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-24T07:02:45.832Z",
+   "fetchedAt": "2026-12-24T07:22:38.280Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -464,6 +464,476 @@
    "fetchedAt": "2026-12-23T05:18:41.936Z"
   },
   {
+   "symbol": "SFIL",
+   "name": "Shriram Food Industry Limited",
+   "board": "Mainboard",
+   "status": "upcoming",
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "timeline": {
+    "open": "2026-12-28",
+    "close": "2026-12-30",
+    "allotment": "2027-01-04",
+    "refund": "2027-01-05",
+    "demat": "2027-01-05",
+    "listing": "2026-12-24"
+   },
+   "allotment": "2027-01-04",
+   "listing": "2026-12-24",
+   "datesExpected": false,
+   "priceLow": 52,
+   "priceHigh": 57,
+   "lot": 260,
+   "faceValue": 10,
+   "issueShares": 26400000,
+   "issueSizeCr": 150.48,
+   "issueType": "Book Building",
+   "maxRetailAmount": null,
+   "issueDetail": null,
+   "upiCutoff": null,
+   "bids": {
+    "qib": null,
+    "nii": null,
+    "bnii": null,
+    "snii": null,
+    "retail": null,
+    "employee": null,
+    "shareholders": null,
+    "other": null,
+    "total": null
+   },
+   "bidsSource": "NSE bid table",
+   "subsAsOn": "2026-12-24T07:22:35.487Z",
+   "subsAsOnSource": "fetched",
+   "applyAs": [
+    {
+     "category": "Regular",
+     "priceLow": 52,
+     "priceHigh": 57,
+     "maxAmount": null,
+     "minAmount": null,
+     "lot": 260,
+     "note": "Retail individual investors"
+    }
+   ],
+   "minInvestment": 14820,
+   "minInvestmentLots": 1,
+   "contacts": {
+    "company": {
+     "address": null,
+     "phone": null,
+     "email": null,
+     "website": "https://shriramfood.com",
+     "contactPerson": null
+    },
+    "registrar": {
+     "name": "MUFG Intime India Private Limited (formerly known as Link Intime India Private Limited)",
+     "address": "C-101, 1st Floor, 247 Park, L.B. S. Marg, Vikhroli (West) Mumbai 400 083 Maharashtra, India",
+     "phone": "+91 810 811 4949",
+     "email": "shriramfood.ipo@in.mpms.mufg.com",
+     "contactPerson": "shriramfood.ipo@in.mpms.mufg.com",
+     "website": "https://www.in.mpms.mufg.com"
+    },
+    "source": "NSE issue info + offer document (company website from offer document cover)"
+   },
+   "anchorSummary": null,
+   "bidSplit": null,
+   "nseInfo": {
+    "tickSize": null,
+    "discount": null,
+    "faceValue": "Rs. 10 per Equity Share",
+    "bidLot": null,
+    "maxBidQib": null,
+    "maxBidNib": null,
+    "marketTimings": null,
+    "upiSubCategories": null,
+    "categories": null,
+    "remark": null
+   },
+   "anchorInvestors": null,
+   "demand": null,
+   "registrar": {
+    "name": "MUFG Intime India Private Limited (formerly known as Link Intime India Private Limited)",
+    "address": "C-101, 1st Floor, 247 Park, L.B. S. Marg, Vikhroli (West) Mumbai 400 083 Maharashtra, India",
+    "contact": "shriramfood.ipo@in.mpms.mufg.com"
+   },
+   "leadManagers": "Choice Capital Advisors Private Limited",
+   "leadManagersList": [
+    "Choice Capital Advisors Private Limited"
+   ],
+   "sponsorBank": "HDFC BANK",
+   "docs": {
+    "rhp": null,
+    "anchor": null
+   },
+   "logo": "data/logos/SFIL.png",
+   "documents": [
+    {
+     "label": "Prospectus / RHP with GID (zip from BSE)",
+     "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/RHPandGID_20261223183804.zip",
+     "source": "BSE",
+     "kind": "zip",
+     "group": "Offer document"
+    },
+    {
+     "label": "Price band advertisement",
+     "url": "https://listing.bseindia.com/Download//PreAnchor/PriceBandAdvertisement_20261223174549.zip",
+     "source": "BSE",
+     "kind": "pdf-link",
+     "group": "Price band & basis"
+    },
+    {
+     "label": "RHP — SEBI copy",
+     "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798007452585.pdf",
+     "source": "SEBI",
+     "kind": "pdf-link",
+     "group": "Offer document"
+    },
+    {
+     "label": "GMP & schedule page",
+     "url": "https://www.investorgain.com/gmp/shriram-food-industry-ipo/1893/",
+     "source": "InvestorGain",
+     "kind": "link",
+     "group": "Links"
+    }
+   ],
+   "anchor": null,
+   "gmp": null,
+   "subHistory": [],
+   "listingPerf": null,
+   "checks": [
+    {
+     "field": "Lot size",
+     "nse": 260,
+     "other": 28,
+     "ok": false
+    },
+    {
+     "field": "Cap price",
+     "nse": 57,
+     "other": 150.43,
+     "ok": false
+    },
+    {
+     "field": "Close date",
+     "nse": "2026-12-30",
+     "other": "2026-12-31",
+     "ok": false
+    }
+   ],
+   "fundamentals": {
+    "company": "Shriram Food Industry Limited",
+    "basis": "Consolidated",
+    "about": "Incorporated in 2014, Shriram Food Industry Limited is part of the global Greta Group and operates on a B2B model primarily engaged in the export trading and processing of non-basmati rice. The company operates an integrated rice milling and processing facility in Nagpur, Maharashtra and a processing facility in Kachchh, Gujarat. It exports parboiled, white, and broken rice to over 20 countries, primarily offering third-party labelling solutions.",
+    "sector": "Agri-Commodities / Food Processing",
+    "headquarters": "Nagpur, Maharashtra",
+    "founded_year": 2014,
+    "periods": [
+     "Mar-24",
+     "Mar-25",
+     "Mar-26"
+    ],
+    "financials": {
+     "total_assets": [
+      161.55,
+      410.88,
+      637.25
+     ],
+     "revenue": [
+      666.05,
+      1359.45,
+      1346.15
+     ],
+     "other_income": [
+      8.02,
+      11.26,
+      29.47
+     ],
+     "ebitda": [
+      27.82,
+      73.55,
+      57.18
+     ],
+     "pbt": [
+      20.43,
+      57.36,
+      42.1
+     ],
+     "pat": [
+      14.48,
+      42.76,
+      32.35
+     ],
+     "net_worth": [
+      102.96,
+      145.69,
+      177.45
+     ],
+     "reserves": [
+      78.96,
+      121.69,
+      93.45
+     ],
+     "borrowings": [
+      24.03,
+      222.36,
+      162.83
+     ],
+     "cash_and_bank": [
+      2.2,
+      28.52,
+      13.75
+     ],
+     "operating_cash_flow": [
+      61.31,
+      -155.34,
+      88.68
+     ]
+    },
+    "kpi": {
+     "roce": [
+      17,
+      28.14,
+      15.11
+     ],
+     "ronw": [
+      15.08,
+      34.39,
+      20.02
+     ],
+     "roe": null,
+     "eps_basic": [
+      1.72,
+      5.09,
+      3.85
+     ],
+     "eps_diluted": [
+      1.72,
+      5.09,
+      3.85
+     ],
+     "pat_margin": [
+      2.17,
+      3.15,
+      2.4
+     ],
+     "ebitda_margin": [
+      4.18,
+      5.41,
+      4.25
+     ],
+     "debt_equity": [
+      0.23,
+      1.53,
+      0.92
+     ],
+     "current_ratio": null,
+     "nav_per_share": 21.13,
+     "pe_pre_ipo": null,
+     "pe_post_ipo": null,
+     "weighted_avg_eps": 3.91,
+     "other": [
+      {
+       "name": "Export Revenue Share",
+       "unit": "%",
+       "values": [
+        93.69,
+        74.99,
+        86.66
+       ]
+      },
+      {
+       "name": "Domestic Revenue Share",
+       "unit": "%",
+       "values": [
+        5.47,
+        24.7,
+        12.89
+       ]
+      },
+      {
+       "name": "Inventory Days",
+       "unit": "Days",
+       "values": [
+        31,
+        25,
+        20
+       ]
+      },
+      {
+       "name": "Debtors Days",
+       "unit": "Days",
+       "values": [
+        41,
+        32,
+        90
+       ]
+      },
+      {
+       "name": "Creditors Days",
+       "unit": "Days",
+       "values": [
+        27,
+        8,
+        48
+       ]
+      },
+      {
+       "name": "Days Working Capital",
+       "unit": "Days",
+       "values": [
+        46,
+        76,
+        67
+       ]
+      }
+     ]
+    },
+    "peers": [
+     {
+      "name": "Sarveshwar Foods Limited",
+      "revenue_cr": 1345.6,
+      "face_value": 1,
+      "cmp": null,
+      "eps_basic": 0.29,
+      "eps_diluted": 0.29,
+      "nav": 4.88,
+      "pe": 11.66,
+      "ronw": 8.14
+     },
+     {
+      "name": "Chaman Lal Setia Exports Limited",
+      "revenue_cr": 1439.58,
+      "face_value": 2,
+      "cmp": null,
+      "eps_basic": 23.1,
+      "eps_diluted": 23.1,
+      "nav": 168.56,
+      "pe": 11.47,
+      "ronw": 14.61
+     },
+     {
+      "name": "GRM Overseas Limited",
+      "revenue_cr": 1769.2,
+      "face_value": 2,
+      "cmp": null,
+      "eps_basic": 7.84,
+      "eps_diluted": 7.84,
+      "nav": 62.12,
+      "pe": 9.51,
+      "ronw": 14.22
+     }
+    ],
+    "issue": {
+     "price_low": null,
+     "price_high": null,
+     "total_issue_cr": null,
+     "fresh_issue_cr": null,
+     "ofs_cr": null,
+     "fresh_issue_shares": 21200000,
+     "ofs_shares": 5200000,
+     "pre_issue_shares": 84000100,
+     "post_issue_shares": null,
+     "face_value": 10,
+     "objects": [
+      {
+       "purpose": "Repayment and/or pre-payment, in full or part, of certain borrowings availed by our Company",
+       "amount_cr": 70
+      },
+      {
+       "purpose": "General corporate purposes",
+       "amount_cr": null
+      }
+     ],
+     "reservation_pct": {
+      "anchor": 0,
+      "qib": 1,
+      "nii": 29,
+      "retail": 70,
+      "employee": null
+     }
+    },
+    "promoters": {
+     "names": [
+      "Anup Ramavtar Goyal",
+      "Aman Anup Goyal",
+      "Orient Dealtrade Private Limited",
+      "Greta Industries Pte Limited"
+     ],
+     "holding_pre_pct": 93.42,
+     "holding_post_pct": null,
+     "background": "Part of the diversified Greta Group. Chairman and MD Anup Ramavtar Goyal has over two decades of industry experience."
+    },
+    "concentration": {
+     "top_customers_pct": 67.59,
+     "govt_share_pct": null,
+     "note": "Top 10 customers contributed 67.59% of revenue in FY26 (and 76.87% in Q1 FY27); largest single customer contributed 33.14% in FY26."
+    },
+    "order_book_cr": null,
+    "litigation_note": "Disclosed contingent liabilities of ₹2.40 crore as of June 30, 2026, primarily involving disputed charges with Union Bank of India. Company, promoters, and directors are involved in certain ongoing legal proceedings.",
+    "strengths": [
+     "Integrated processing facilities in Nagpur near paddy belts and Kachchh near Kandla Port offer logistic advantages.",
+     "Hybrid model combining flexible third-party trading with margin-accretive in-house milling and processing capabilities.",
+     "Comprehensive third-party labelling services offering customized packaging formats for diverse international buyers.",
+     "Extensive storage infrastructure with 23 silos and multiple godowns totaling over 50,000 MT capacity in Nagpur.",
+     "Sticky customer relationships with 17 repeat international customers contributing consistently across past three fiscals.",
+     "Part of the diversified Greta Group, providing access to international trade networks and business expertise."
+    ],
+    "risks": [
+     {
+      "title": "Suspension of Export Registration to China",
+      "detail": "China's GACC suspended export registration in March 2026; exports to China accounted for ₹223.36 crore or 16.59% of FY26 revenue.",
+      "severity": "high"
+     },
+     {
+      "title": "Customer Concentration Risk",
+      "detail": "Top 10 customers contributed 67.59% and the largest customer contributed 33.14% of revenue from operations in Fiscal 2026.",
+      "severity": "high"
+     },
+     {
+      "title": "History of Negative Operating Cash Flows",
+      "detail": "Reported negative cash flow from operating activities of ₹155.34 crore in FY25 and ₹69.81 crore in the stub period ended June 30, 2026.",
+      "severity": "high"
+     },
+     {
+      "title": "Product Concentration Risk",
+      "detail": "Parboiled Rice and 100% Broken Rice collectively accounted for 80.99% of total revenue from operations in Fiscal 2026.",
+      "severity": "medium"
+     },
+     {
+      "title": "Foreign Exchange Rate Volatility",
+      "detail": "Substantial revenue is derived from export sales denominated in foreign currencies like USD (86.66% of FY26 revenue), creating currency risk.",
+      "severity": "medium"
+     },
+     {
+      "title": "Dependence on Procurement Brokers",
+      "detail": "Relies heavily on non-exclusive arrangements with over 200 brokers and agents across agricultural mandis for sourcing raw paddy and rice.",
+      "severity": "medium"
+     },
+     {
+      "title": "High Working Capital Indebtedness",
+      "detail": "Aggregate outstanding bank borrowings stood at ₹325.80 crore as of October 31, 2026, primarily for short-term working capital needs.",
+      "severity": "medium"
+     },
+     {
+      "title": "Unappraised Net Proceeds and Absence of Anchor Portion",
+      "detail": "Net proceeds are unappraised by external agencies, and the issue lacks an Anchor Investor portion with only 1% allocated to QIBs.",
+      "severity": "low"
+     }
+    ],
+    "source_doc": "RHP",
+    "notes": "FY26 is consolidated; FY25 and FY24 are standalone as Greta Food Industry Pte Limited became a subsidiary in FY26. Q1 FY27 stub period (ended June 30, 2026) ignored in financial arrays."
+   },
+   "verification": {
+    "status": "ok",
+    "checked": 68,
+    "notFound": 0,
+    "issues": [],
+    "sourceDoc": "RHP"
+   },
+   "fetchedAt": "2026-12-24T07:22:35.487Z"
+  },
+  {
    "symbol": "OSWALCABLE",
    "name": "Oswal Cables Limited",
    "board": "Mainboard",
@@ -503,7 +973,7 @@
     "total": null
    },
    "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-24T07:02:43.342Z",
+   "subsAsOn": "2026-12-24T07:22:36.603Z",
    "subsAsOnSource": "fetched",
    "applyAs": [
     {
@@ -948,477 +1418,7 @@
     "issues": [],
     "sourceDoc": "RHP"
    },
-   "fetchedAt": "2026-12-24T07:02:43.342Z"
-  },
-  {
-   "symbol": "SFIL",
-   "name": "Shriram Food Industry Limited",
-   "board": "Mainboard",
-   "status": "upcoming",
-   "open": "2026-12-28",
-   "close": "2026-12-30",
-   "timeline": {
-    "open": "2026-12-28",
-    "close": "2026-12-30",
-    "allotment": "2027-01-04",
-    "refund": "2027-01-05",
-    "demat": "2027-01-05",
-    "listing": "2026-12-24"
-   },
-   "allotment": "2027-01-04",
-   "listing": "2026-12-24",
-   "datesExpected": false,
-   "priceLow": 52,
-   "priceHigh": 57,
-   "lot": 260,
-   "faceValue": 10,
-   "issueShares": 26400000,
-   "issueSizeCr": 150.48,
-   "issueType": "Book Building",
-   "maxRetailAmount": null,
-   "issueDetail": null,
-   "upiCutoff": null,
-   "bids": {
-    "qib": null,
-    "nii": null,
-    "bnii": null,
-    "snii": null,
-    "retail": null,
-    "employee": null,
-    "shareholders": null,
-    "other": null,
-    "total": null
-   },
-   "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-24T07:02:44.114Z",
-   "subsAsOnSource": "fetched",
-   "applyAs": [
-    {
-     "category": "Regular",
-     "priceLow": 52,
-     "priceHigh": 57,
-     "maxAmount": null,
-     "minAmount": null,
-     "lot": 260,
-     "note": "Retail individual investors"
-    }
-   ],
-   "minInvestment": 14820,
-   "minInvestmentLots": 1,
-   "contacts": {
-    "company": {
-     "address": null,
-     "phone": null,
-     "email": null,
-     "website": "https://shriramfood.com",
-     "contactPerson": null
-    },
-    "registrar": {
-     "name": "MUFG Intime India Private Limited (formerly known as Link Intime India Private Limited)",
-     "address": "C-101, 1st Floor, 247 Park, L.B. S. Marg, Vikhroli (West) Mumbai 400 083 Maharashtra, India",
-     "phone": "+91 810 811 4949",
-     "email": "shriramfood.ipo@in.mpms.mufg.com",
-     "contactPerson": "shriramfood.ipo@in.mpms.mufg.com",
-     "website": "https://www.in.mpms.mufg.com"
-    },
-    "source": "NSE issue info + offer document (company website from offer document cover)"
-   },
-   "anchorSummary": null,
-   "bidSplit": null,
-   "nseInfo": {
-    "tickSize": null,
-    "discount": null,
-    "faceValue": "Rs. 10 per Equity Share",
-    "bidLot": null,
-    "maxBidQib": null,
-    "maxBidNib": null,
-    "marketTimings": null,
-    "upiSubCategories": null,
-    "categories": null,
-    "remark": null
-   },
-   "anchorInvestors": null,
-   "demand": null,
-   "registrar": {
-    "name": "MUFG Intime India Private Limited (formerly known as Link Intime India Private Limited)",
-    "address": "C-101, 1st Floor, 247 Park, L.B. S. Marg, Vikhroli (West) Mumbai 400 083 Maharashtra, India",
-    "contact": "shriramfood.ipo@in.mpms.mufg.com"
-   },
-   "leadManagers": "Choice Capital Advisors Private Limited",
-   "leadManagersList": [
-    "Choice Capital Advisors Private Limited"
-   ],
-   "sponsorBank": "HDFC BANK",
-   "docs": {
-    "rhp": null,
-    "anchor": null
-   },
-   "logo": "data/logos/SFIL.png",
-   "documents": [
-    {
-     "label": "Prospectus / RHP with GID (zip from BSE)",
-     "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/RHPandGID_20261223183804.zip",
-     "source": "BSE",
-     "kind": "zip",
-     "group": "Offer document"
-    },
-    {
-     "label": "Price band advertisement",
-     "url": "https://listing.bseindia.com/Download//PreAnchor/PriceBandAdvertisement_20261223174549.zip",
-     "source": "BSE",
-     "kind": "pdf-link",
-     "group": "Price band & basis"
-    },
-    {
-     "label": "RHP — SEBI copy",
-     "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798007452585.pdf",
-     "source": "SEBI",
-     "kind": "pdf-link",
-     "group": "Offer document"
-    },
-    {
-     "label": "GMP & schedule page",
-     "url": "https://www.investorgain.com/gmp/shriram-food-industry-ipo/1893/",
-     "source": "InvestorGain",
-     "kind": "link",
-     "group": "Links"
-    }
-   ],
-   "anchor": null,
-   "gmp": null,
-   "subHistory": [],
-   "listingPerf": null,
-   "checks": [
-    {
-     "field": "Lot size",
-     "nse": 260,
-     "other": 28,
-     "ok": false
-    },
-    {
-     "field": "Cap price",
-     "nse": 57,
-     "other": 150.43,
-     "ok": false
-    },
-    {
-     "field": "Close date",
-     "nse": "2026-12-30",
-     "other": "2026-12-31",
-     "ok": false
-    }
-   ],
-   "fundamentals": {
-    "company": "Shriram Food Industry Limited",
-    "basis": "Consolidated",
-    "about": "Incorporated in 2014, Shriram Food Industry Limited is part of the global Greta Group and operates on a B2B model primarily engaged in the export trading and processing of non-basmati rice. The company operates an integrated rice milling and processing facility in Nagpur, Maharashtra and a processing facility in Kachchh, Gujarat. It exports parboiled, white, and broken rice to over 20 countries, primarily offering third-party labelling solutions.",
-    "sector": "Agri-Commodities / Food Processing",
-    "headquarters": "Nagpur, Maharashtra",
-    "founded_year": 2014,
-    "periods": [
-     "Mar-24",
-     "Mar-25",
-     "Mar-26"
-    ],
-    "financials": {
-     "total_assets": [
-      161.55,
-      410.88,
-      637.25
-     ],
-     "revenue": [
-      666.05,
-      1359.45,
-      1346.15
-     ],
-     "other_income": [
-      8.02,
-      11.26,
-      29.47
-     ],
-     "ebitda": [
-      27.82,
-      73.55,
-      57.18
-     ],
-     "pbt": [
-      20.43,
-      57.36,
-      42.1
-     ],
-     "pat": [
-      14.48,
-      42.76,
-      32.35
-     ],
-     "net_worth": [
-      102.96,
-      145.69,
-      177.45
-     ],
-     "reserves": [
-      78.96,
-      121.69,
-      93.45
-     ],
-     "borrowings": [
-      24.03,
-      222.36,
-      162.83
-     ],
-     "cash_and_bank": [
-      2.2,
-      28.52,
-      13.75
-     ],
-     "operating_cash_flow": [
-      61.31,
-      -155.34,
-      88.68
-     ]
-    },
-    "kpi": {
-     "roce": [
-      17,
-      28.14,
-      15.11
-     ],
-     "ronw": [
-      15.08,
-      34.39,
-      20.02
-     ],
-     "roe": null,
-     "eps_basic": [
-      1.72,
-      5.09,
-      3.85
-     ],
-     "eps_diluted": [
-      1.72,
-      5.09,
-      3.85
-     ],
-     "pat_margin": [
-      2.17,
-      3.15,
-      2.4
-     ],
-     "ebitda_margin": [
-      4.18,
-      5.41,
-      4.25
-     ],
-     "debt_equity": [
-      0.23,
-      1.53,
-      0.92
-     ],
-     "current_ratio": null,
-     "nav_per_share": 21.13,
-     "pe_pre_ipo": null,
-     "pe_post_ipo": null,
-     "weighted_avg_eps": 3.91,
-     "other": [
-      {
-       "name": "Export Revenue Share",
-       "unit": "%",
-       "values": [
-        93.69,
-        74.99,
-        86.66
-       ]
-      },
-      {
-       "name": "Domestic Revenue Share",
-       "unit": "%",
-       "values": [
-        5.47,
-        24.7,
-        12.89
-       ]
-      },
-      {
-       "name": "Inventory Days",
-       "unit": "Days",
-       "values": [
-        31,
-        25,
-        20
-       ]
-      },
-      {
-       "name": "Debtors Days",
-       "unit": "Days",
-       "values": [
-        41,
-        32,
-        90
-       ]
-      },
-      {
-       "name": "Creditors Days",
-       "unit": "Days",
-       "values": [
-        27,
-        8,
-        48
-       ]
-      },
-      {
-       "name": "Days Working Capital",
-       "unit": "Days",
-       "values": [
-        46,
-        76,
-        67
-       ]
-      }
-     ]
-    },
-    "peers": [
-     {
-      "name": "Sarveshwar Foods Limited",
-      "revenue_cr": 1345.6,
-      "face_value": 1,
-      "cmp": null,
-      "eps_basic": 0.29,
-      "eps_diluted": 0.29,
-      "nav": 4.88,
-      "pe": 11.66,
-      "ronw": 8.14
-     },
-     {
-      "name": "Chaman Lal Setia Exports Limited",
-      "revenue_cr": 1439.58,
-      "face_value": 2,
-      "cmp": null,
-      "eps_basic": 23.1,
-      "eps_diluted": 23.1,
-      "nav": 168.56,
-      "pe": 11.47,
-      "ronw": 14.61
-     },
-     {
-      "name": "GRM Overseas Limited",
-      "revenue_cr": 1769.2,
-      "face_value": 2,
-      "cmp": null,
-      "eps_basic": 7.84,
-      "eps_diluted": 7.84,
-      "nav": 62.12,
-      "pe": 9.51,
-      "ronw": 14.22
-     }
-    ],
-    "issue": {
-     "price_low": null,
-     "price_high": null,
-     "total_issue_cr": null,
-     "fresh_issue_cr": null,
-     "ofs_cr": null,
-     "fresh_issue_shares": 21200000,
-     "ofs_shares": 5200000,
-     "pre_issue_shares": 84000100,
-     "post_issue_shares": null,
-     "face_value": 10,
-     "objects": [
-      {
-       "purpose": "Repayment and/or pre-payment, in full or part, of certain borrowings availed by our Company",
-       "amount_cr": 70
-      },
-      {
-       "purpose": "General corporate purposes",
-       "amount_cr": null
-      }
-     ],
-     "reservation_pct": {
-      "anchor": 0,
-      "qib": 1,
-      "nii": 29,
-      "retail": 70,
-      "employee": null
-     }
-    },
-    "promoters": {
-     "names": [
-      "Anup Ramavtar Goyal",
-      "Aman Anup Goyal",
-      "Orient Dealtrade Private Limited",
-      "Greta Industries Pte Limited"
-     ],
-     "holding_pre_pct": 93.42,
-     "holding_post_pct": null,
-     "background": "Part of the diversified Greta Group. Chairman and MD Anup Ramavtar Goyal has over two decades of industry experience."
-    },
-    "concentration": {
-     "top_customers_pct": 67.59,
-     "govt_share_pct": null,
-     "note": "Top 10 customers contributed 67.59% of revenue in FY26 (and 76.87% in Q1 FY27); largest single customer contributed 33.14% in FY26."
-    },
-    "order_book_cr": null,
-    "litigation_note": "Disclosed contingent liabilities of ₹2.40 crore as of June 30, 2026, primarily involving disputed charges with Union Bank of India. Company, promoters, and directors are involved in certain ongoing legal proceedings.",
-    "strengths": [
-     "Integrated processing facilities in Nagpur near paddy belts and Kachchh near Kandla Port offer logistic advantages.",
-     "Hybrid model combining flexible third-party trading with margin-accretive in-house milling and processing capabilities.",
-     "Comprehensive third-party labelling services offering customized packaging formats for diverse international buyers.",
-     "Extensive storage infrastructure with 23 silos and multiple godowns totaling over 50,000 MT capacity in Nagpur.",
-     "Sticky customer relationships with 17 repeat international customers contributing consistently across past three fiscals.",
-     "Part of the diversified Greta Group, providing access to international trade networks and business expertise."
-    ],
-    "risks": [
-     {
-      "title": "Suspension of Export Registration to China",
-      "detail": "China's GACC suspended export registration in March 2026; exports to China accounted for ₹223.36 crore or 16.59% of FY26 revenue.",
-      "severity": "high"
-     },
-     {
-      "title": "Customer Concentration Risk",
-      "detail": "Top 10 customers contributed 67.59% and the largest customer contributed 33.14% of revenue from operations in Fiscal 2026.",
-      "severity": "high"
-     },
-     {
-      "title": "History of Negative Operating Cash Flows",
-      "detail": "Reported negative cash flow from operating activities of ₹155.34 crore in FY25 and ₹69.81 crore in the stub period ended June 30, 2026.",
-      "severity": "high"
-     },
-     {
-      "title": "Product Concentration Risk",
-      "detail": "Parboiled Rice and 100% Broken Rice collectively accounted for 80.99% of total revenue from operations in Fiscal 2026.",
-      "severity": "medium"
-     },
-     {
-      "title": "Foreign Exchange Rate Volatility",
-      "detail": "Substantial revenue is derived from export sales denominated in foreign currencies like USD (86.66% of FY26 revenue), creating currency risk.",
-      "severity": "medium"
-     },
-     {
-      "title": "Dependence on Procurement Brokers",
-      "detail": "Relies heavily on non-exclusive arrangements with over 200 brokers and agents across agricultural mandis for sourcing raw paddy and rice.",
-      "severity": "medium"
-     },
-     {
-      "title": "High Working Capital Indebtedness",
-      "detail": "Aggregate outstanding bank borrowings stood at ₹325.80 crore as of October 31, 2026, primarily for short-term working capital needs.",
-      "severity": "medium"
-     },
-     {
-      "title": "Unappraised Net Proceeds and Absence of Anchor Portion",
-      "detail": "Net proceeds are unappraised by external agencies, and the issue lacks an Anchor Investor portion with only 1% allocated to QIBs.",
-      "severity": "low"
-     }
-    ],
-    "source_doc": "RHP",
-    "notes": "FY26 is consolidated; FY25 and FY24 are standalone as Greta Food Industry Pte Limited became a subsidiary in FY26. Q1 FY27 stub period (ended June 30, 2026) ignored in financial arrays."
-   },
-   "verification": {
-    "status": "ok",
-    "checked": 68,
-    "notFound": 0,
-    "issues": [],
-    "sourceDoc": "RHP"
-   },
-   "fetchedAt": "2026-12-24T07:02:44.114Z"
+   "fetchedAt": "2026-12-24T07:22:36.603Z"
   },
   {
    "symbol": "IG-2417",
@@ -1456,7 +1456,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-24T07:02:45.832Z",
+   "subsAsOn": "2026-12-24T07:22:38.280Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -1489,7 +1489,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-24T07:02:45.832Z",
+   "fetchedAt": "2026-12-24T07:22:38.280Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -1528,7 +1528,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-24T07:02:45.832Z",
+   "subsAsOn": "2026-12-24T07:22:38.280Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -1561,7 +1561,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-24T07:02:45.832Z",
+   "fetchedAt": "2026-12-24T07:22:38.280Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -1600,7 +1600,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-24T07:02:45.832Z",
+   "subsAsOn": "2026-12-24T07:22:38.280Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -1633,7 +1633,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-24T07:02:45.832Z",
+   "fetchedAt": "2026-12-24T07:22:38.280Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -1962,7 +1962,7 @@
      "total": 0.6227777777777778
     },
     {
-     "at": "2026-12-24T07:03:14.877Z",
+     "at": "2026-12-24T07:23:12.128Z",
      "date": "2026-12-24",
      "qib": 0.7427777777777778,
      "bnii": 0.38711111111111113,
@@ -2667,7 +2667,7 @@
      "total": 0.14089906482072803
     },
     {
-     "at": "2026-12-24T07:03:14.879Z",
+     "at": "2026-12-24T07:23:12.129Z",
      "date": "2026-12-24",
      "qib": 0.00015490467802713645,
      "bnii": 0.0997752660309103,
@@ -3373,7 +3373,7 @@
      "total": 0.9609709218572802
     },
     {
-     "at": "2026-12-24T07:03:14.879Z",
+     "at": "2026-12-24T07:23:12.129Z",
      "date": "2026-12-24",
      "qib": 1.3378108318569604,
      "bnii": 1.107519911560011,
@@ -3777,7 +3777,7 @@
     }
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-24T07:02:45.832Z",
+   "subsAsOn": "2026-12-24T07:22:38.280Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -3810,7 +3810,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-24T07:02:45.832Z",
+   "fetchedAt": "2026-12-24T07:22:38.280Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -5486,12 +5486,12 @@
    ],
    "listingPerf": {
     "dayOpen": 509,
-    "ltp": 512.6,
+    "ltp": 511.55,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 19.76,
-    "ltpGainPct": 20.61
+    "ltpGainPct": 20.36
    },
    "checks": [
     {
@@ -6212,12 +6212,12 @@
    ],
    "listingPerf": {
     "dayOpen": 240,
-    "ltp": 250.7,
+    "ltp": 250.05,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": -10.45,
-    "ltpGainPct": -6.46
+    "ltpGainPct": -6.7
    },
    "checks": [
     {
@@ -6991,12 +6991,12 @@
    ],
    "listingPerf": {
     "dayOpen": 850,
-    "ltp": 852.95,
+    "ltp": 853.75,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 3.79,
-    "ltpGainPct": 4.15
+    "ltpGainPct": 4.24
    },
    "checks": [
     {
@@ -7675,12 +7675,12 @@
    ],
    "listingPerf": {
     "dayOpen": 166,
-    "ltp": 173.22,
+    "ltp": 171.32,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 8.5,
-    "ltpGainPct": 13.22
+    "ltpGainPct": 11.97
    },
    "checks": [
     {
@@ -8699,12 +8699,12 @@
    ],
    "listingPerf": {
     "dayOpen": 71.51000213623047,
-    "ltp": 73.01,
+    "ltp": 73.24,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": -0.68,
-    "ltpGainPct": 1.4
+    "ltpGainPct": 1.72
    },
    "checks": [
     {
@@ -9420,12 +9420,12 @@
    ],
    "listingPerf": {
     "dayOpen": 112.44999694824219,
-    "ltp": 112,
+    "ltp": 112.02,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 2.23,
-    "ltpGainPct": 1.82
+    "ltpGainPct": 1.84
    },
    "checks": [
     {
@@ -10807,12 +10807,12 @@
    ],
    "listingPerf": {
     "dayOpen": 173.13999938964844,
-    "ltp": 171,
+    "ltp": 171.02,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 36.33,
-    "ltpGainPct": 34.65
+    "ltpGainPct": 34.66
    },
    "checks": [
     {
@@ -11480,12 +11480,12 @@
    ],
    "listingPerf": {
     "dayOpen": 15.399999618530273,
-    "ltp": 15.42,
+    "ltp": 16.15,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 18.46,
-    "ltpGainPct": 18.62
+    "ltpGainPct": 24.23
    },
    "checks": [],
    "fundamentals": {
@@ -12158,12 +12158,12 @@
    ],
    "listingPerf": {
     "dayOpen": 533.9000244140625,
-    "ltp": 557.15,
+    "ltp": 559,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 26.52,
-    "ltpGainPct": 32.03
+    "ltpGainPct": 32.46
    },
    "checks": [
     {
@@ -12579,12 +12579,12 @@
    ],
    "listingPerf": {
     "dayOpen": 206.08999633789062,
-    "ltp": 213.37,
+    "ltp": 213.78,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 15.13,
-    "ltpGainPct": 19.2
+    "ltpGainPct": 19.43
    },
    "checks": [
     {
@@ -13304,12 +13304,12 @@
    ],
    "listingPerf": {
     "dayOpen": 144,
-    "ltp": 144.1,
+    "ltp": 144,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 10.77,
-    "ltpGainPct": 10.85
+    "ltpGainPct": 10.77
    },
    "checks": [
     {
@@ -14018,12 +14018,12 @@
    ],
    "listingPerf": {
     "dayOpen": 309.1000061035156,
-    "ltp": 307.75,
+    "ltp": 306.1,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": -11.94,
-    "ltpGainPct": -12.32
+    "ltpGainPct": -12.79
    },
    "checks": [
     {
@@ -15221,12 +15221,12 @@
    ],
    "listingPerf": {
     "dayOpen": 244,
-    "ltp": 243.6,
+    "ltp": 248.85,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 1.67,
-    "ltpGainPct": 1.5
+    "ltpGainPct": 3.69
    },
    "checks": [
     {
@@ -15883,12 +15883,12 @@
    ],
    "listingPerf": {
     "dayOpen": 250.00999450683594,
-    "ltp": 251.2,
+    "ltp": 256.52,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 12.62,
-    "ltpGainPct": 13.15
+    "ltpGainPct": 15.55
    },
    "checks": [
     {
@@ -16265,12 +16265,12 @@
    ],
    "listingPerf": {
     "dayOpen": 170.25,
-    "ltp": 170.8,
+    "ltp": 170.39,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 12.01,
-    "ltpGainPct": 12.37
+    "ltpGainPct": 12.1
    },
    "checks": [],
    "fundamentals": {
@@ -17522,12 +17522,12 @@
    ],
    "listingPerf": {
     "dayOpen": 154.52000427246094,
-    "ltp": 151.9,
+    "ltp": 152,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": -11.7,
-    "ltpGainPct": -13.2
+    "ltpGainPct": -13.14
    },
    "checks": [],
    "fundamentals": {
@@ -18199,12 +18199,12 @@
    ],
    "listingPerf": {
     "dayOpen": 535.0999755859375,
-    "ltp": 579.4,
+    "ltp": 575.5,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 13.13,
-    "ltpGainPct": 22.49
+    "ltpGainPct": 21.67
    },
    "checks": [],
    "fundamentals": {
@@ -18918,12 +18918,12 @@
    ],
    "listingPerf": {
     "dayOpen": 796,
-    "ltp": 754.9,
+    "ltp": 753.25,
     "exchange": "NSE",
     "listDate": "2026-12-14",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 23.99,
-    "ltpGainPct": 17.59
+    "ltpGainPct": 17.33
    },
    "checks": [],
    "fundamentals": {
@@ -19972,12 +19972,12 @@
    ],
    "listingPerf": {
     "dayOpen": 1040,
-    "ltp": 1057.25,
+    "ltp": 1054.9,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 58.3,
-    "ltpGainPct": 60.92
+    "ltpGainPct": 60.56
    },
    "checks": [],
    "fundamentals": {
@@ -20685,12 +20685,12 @@
    ],
    "listingPerf": {
     "dayOpen": 96.9800033569336,
-    "ltp": 95.56,
+    "ltp": 95.69,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 49.2,
-    "ltpGainPct": 47.02
+    "ltpGainPct": 47.22
    },
    "checks": [],
    "fundamentals": {
@@ -22268,12 +22268,12 @@
    ],
    "listingPerf": {
     "dayOpen": 150,
-    "ltp": 146.18,
+    "ltp": 147.59,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": -12.79,
-    "ltpGainPct": -15.01
+    "ltpGainPct": -14.19
    },
    "checks": [],
    "fundamentals": {
@@ -23168,12 +23168,12 @@
    ],
    "listingPerf": {
     "dayOpen": 192,
-    "ltp": 173,
+    "ltp": 172.33,
     "exchange": "NSE",
     "listDate": "2026-12-03",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 0.52,
-    "ltpGainPct": -9.42
+    "ltpGainPct": -9.77
    },
    "checks": [],
    "fundamentals": {
@@ -24473,12 +24473,12 @@
    ],
    "listingPerf": {
     "dayOpen": 133.64999389648438,
-    "ltp": 132.06,
+    "ltp": 132.02,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": -1.73,
-    "ltpGainPct": -2.9
+    "ltpGainPct": -2.93
    },
    "checks": [],
    "fundamentals": {
@@ -25163,12 +25163,12 @@
    ],
    "listingPerf": {
     "dayOpen": 208.1699981689453,
-    "ltp": 202.7,
+    "ltp": 204.31,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": -23.47,
-    "ltpGainPct": -25.48
+    "ltpGainPct": -24.89
    },
    "checks": [],
    "fundamentals": {
@@ -27595,12 +27595,12 @@
    ],
    "listingPerf": {
     "dayOpen": 80.95999908447266,
-    "ltp": 80.98,
+    "ltp": 80.85,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": -1.27,
-    "ltpGainPct": -1.24
+    "ltpGainPct": -1.4
    },
    "checks": [],
    "fundamentals": {
@@ -28901,12 +28901,12 @@
    ],
    "listingPerf": {
     "dayOpen": 471.3999938964844,
-    "ltp": 456.75,
+    "ltp": 458.5,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 42.85,
-    "ltpGainPct": 38.41
+    "ltpGainPct": 38.94
    },
    "checks": [],
    "fundamentals": {
@@ -29542,12 +29542,12 @@
    ],
    "listingPerf": {
     "dayOpen": 248,
-    "ltp": 311.95,
+    "ltp": 312.95,
     "exchange": "NSE",
     "listDate": "2026-11-03",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 65.33,
-    "ltpGainPct": 107.97
+    "ltpGainPct": 108.63
    },
    "checks": [],
    "fundamentals": {
@@ -30160,12 +30160,12 @@
    ],
    "listingPerf": {
     "dayOpen": 1675.5,
-    "ltp": 1905.4,
+    "ltp": 1902.5,
     "exchange": "NSE",
     "listDate": "2026-11-02",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 0.63,
-    "ltpGainPct": 14.44
+    "ltpGainPct": 14.26
    },
    "checks": [],
    "fundamentals": {
@@ -30934,12 +30934,12 @@
    ],
    "listingPerf": {
     "dayOpen": 1358,
-    "ltp": 1362.5,
+    "ltp": 1363.4,
     "exchange": "NSE",
     "listDate": "2026-10-28",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 21.36,
-    "ltpGainPct": 21.76
+    "ltpGainPct": 21.84
    },
    "checks": [],
    "fundamentals": {
@@ -31560,12 +31560,12 @@
    ],
    "listingPerf": {
     "dayOpen": 721,
-    "ltp": 903.95,
+    "ltp": 900.35,
     "exchange": "NSE",
     "listDate": "2026-10-29",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 4.04,
-    "ltpGainPct": 30.44
+    "ltpGainPct": 29.92
    },
    "checks": [],
    "fundamentals": {
@@ -32326,12 +32326,12 @@
    ],
    "listingPerf": {
     "dayOpen": 1825,
-    "ltp": 1792,
+    "ltp": 1791.9,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 160.71,
-    "ltpGainPct": 156
+    "ltpGainPct": 155.99
    },
    "checks": [],
    "fundamentals": {
@@ -33008,12 +33008,12 @@
    ],
    "listingPerf": {
     "dayOpen": 712.0999755859375,
-    "ltp": 703.05,
+    "ltp": 703.5,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 21.52,
-    "ltpGainPct": 19.97
+    "ltpGainPct": 20.05
    },
    "checks": [],
    "fundamentals": {
@@ -33720,12 +33720,12 @@
    ],
    "listingPerf": {
     "dayOpen": 653,
-    "ltp": 666,
+    "ltp": 663.55,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 89.83,
-    "ltpGainPct": 93.6
+    "ltpGainPct": 92.89
    },
    "checks": [],
    "fundamentals": {
@@ -34407,12 +34407,12 @@
    ],
    "listingPerf": {
     "dayOpen": 251,
-    "ltp": 241.74,
+    "ltp": 241.63,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 66.23,
-    "ltpGainPct": 60.09
+    "ltpGainPct": 60.02
    },
    "checks": [],
    "fundamentals": {
@@ -36302,12 +36302,12 @@
    ],
    "listingPerf": {
     "dayOpen": 335,
-    "ltp": 311,
+    "ltp": 306.7,
     "exchange": "NSE",
     "listDate": "2026-10-21",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 23.62,
-    "ltpGainPct": 14.76
+    "ltpGainPct": 13.17
    },
    "checks": [],
    "fundamentals": {
@@ -38133,12 +38133,12 @@
    ],
    "listingPerf": {
     "dayOpen": 113.05000305175781,
-    "ltp": 114,
+    "ltp": 113.85,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": -48.61,
-    "ltpGainPct": -48.18
+    "ltpGainPct": -48.25
    },
    "checks": [],
    "fundamentals": {
@@ -38753,12 +38753,12 @@
    ],
    "listingPerf": {
     "dayOpen": 58.11000061035156,
-    "ltp": 59.17,
+    "ltp": 59.25,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": -22.52,
-    "ltpGainPct": -21.11
+    "ltpGainPct": -21
    },
    "checks": [],
    "fundamentals": {
@@ -40507,12 +40507,12 @@
    ],
    "listingPerf": {
     "dayOpen": 171,
-    "ltp": 140.35,
+    "ltp": 140,
     "exchange": "NSE",
     "listDate": "2026-10-06",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 2.4,
-    "ltpGainPct": -15.96
+    "ltpGainPct": -16.17
    },
    "checks": [],
    "fundamentals": {
@@ -41138,12 +41138,12 @@
    ],
    "listingPerf": {
     "dayOpen": 148,
-    "ltp": 100.91,
+    "ltp": 100.94,
     "exchange": "NSE",
     "listDate": "2026-10-06",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 13.85,
-    "ltpGainPct": -22.38
+    "ltpGainPct": -22.35
    },
    "checks": [],
    "fundamentals": {
@@ -42493,12 +42493,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 305,
-    "ltp": 282.18,
+    "ltp": 283.24,
     "exchange": "NSE",
     "listDate": "2026-10-05",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 0.99,
-    "ltpGainPct": -6.56
+    "ltpGainPct": -6.21
    },
    "checks": [],
    "fundamentals": {
@@ -43164,12 +43164,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 110.7300033569336,
-    "ltp": 107.75,
+    "ltp": 107.84,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": -20.34,
-    "ltpGainPct": -22.48
+    "ltpGainPct": -22.42
    },
    "checks": [],
    "fundamentals": {
@@ -43811,12 +43811,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 15.779999732971191,
-    "ltp": 15.58,
+    "ltp": 15.55,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": -50.69,
-    "ltpGainPct": -51.31
+    "ltpGainPct": -51.41
    },
    "checks": [],
    "fundamentals": {
@@ -46196,12 +46196,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 525.5999755859375,
-    "ltp": 529.35,
+    "ltp": 530.45,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 29.78,
-    "ltpGainPct": 30.7
+    "ltpGainPct": 30.98
    },
    "checks": [],
    "fundamentals": {
@@ -46828,12 +46828,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 55,
-    "ltp": 45.96,
+    "ltp": 45.87,
     "exchange": "NSE",
     "listDate": "2026-10-01",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 61.76,
-    "ltpGainPct": 35.18
+    "ltpGainPct": 34.91
    },
    "checks": [],
    "fundamentals": {
@@ -47472,12 +47472,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 235,
-    "ltp": 152.79,
+    "ltp": 153.11,
     "exchange": "NSE",
     "listDate": "2026-09-30",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 75.37,
-    "ltpGainPct": 14.02
+    "ltpGainPct": 14.26
    },
    "checks": [],
    "fundamentals": {
@@ -48097,12 +48097,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 296.20001220703125,
-    "ltp": 293.95,
+    "ltp": 293.5,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": -18.18,
-    "ltpGainPct": -18.8
+    "ltpGainPct": -18.92
    },
    "checks": [],
    "fundamentals": {
@@ -48689,12 +48689,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 375,
-    "ltp": 350.1,
+    "ltp": 349.6,
     "exchange": "NSE",
     "listDate": "2026-09-30",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 0,
-    "ltpGainPct": -6.64
+    "ltpGainPct": -6.77
    },
    "checks": [],
    "fundamentals": {
@@ -49318,12 +49318,12 @@
    "subHistory": [],
    "listingPerf": {
     "dayOpen": 186.14999389648438,
-    "ltp": 187,
+    "ltp": 186.57,
     "exchange": "NSE",
     "listDate": "2026-12-24",
     "asOf": "2026-12-24",
     "dayOpenGainPct": 0.62,
-    "ltpGainPct": 1.08
+    "ltpGainPct": 0.85
    },
    "checks": [],
    "fundamentals": {
