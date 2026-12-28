@@ -3,6 +3,7 @@
 // Safe by design: when NSE cannot be reached or returns nothing usable, the old file is left untouched.
 import fs from "node:fs/promises";
 import path from "node:path";
+import { nseHome } from "./util.mjs";
 
 const OUT = path.resolve(import.meta.dirname, "..", "data", "market", "actions.json");
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36";
@@ -14,12 +15,11 @@ const ddmmyyyy = d => `${p2(d.getUTCDate())}-${p2(d.getUTCMonth() + 1)}-${d.getU
 const iso = s => { const m = String(s || "").match(/^(\d{1,2})-([A-Za-z]{3})-(\d{4})$/); return m && MON[m[2].toLowerCase()] ? `${m[3]}-${p2(MON[m[2].toLowerCase()])}-${p2(m[1])}` : null; };
 const kindOf = s => { const t = String(s).toLowerCase(); return /buy ?back/.test(t) ? "buyback" : /rights/.test(t) ? "rights" : /bonus/.test(t) ? "bonus" : /split|sub-division|sub division|face value/.test(t) ? "split" : /dividend/.test(t) ? "dividend" : null; };
 
-const home = await fetch("https://www.nseindia.com/market-data/all-upcoming-issues-ipo", { headers: { ...H, accept: "text/html" } }).catch(() => null);
-if (!home) { console.log("actions: NSE unreachable, file unchanged"); process.exit(0); }
-const cookie = (home.headers.getSetCookie?.() || []).map(c => c.split(";")[0]).join("; ");
+const { base: NSE, cookie } = await nseHome(H);
+if (!cookie) { console.log("actions: NSE unreachable, file unchanged"); process.exit(0); }
 async function api(u) {
   for (let k = 0; k < 3; k++) {
-    try { const r = await fetch("https://www.nseindia.com/api/" + u, { headers: { ...H, cookie, referer: "https://www.nseindia.com/" } }); if (r.ok) { const j = JSON.parse(await r.text()); if (Array.isArray(j)) return j; } } catch {}
+    try { const r = await fetch(NSE + "/api/" + u, { headers: { ...H, cookie, referer: NSE + "/" } }); if (r.ok) { const j = JSON.parse(await r.text()); if (Array.isArray(j)) return j; } } catch {}
     await sleep(1500);
   }
   return null;
@@ -39,7 +39,8 @@ for (const [a, b] of [[-30, 0], [1, 30], [31, 60], [61, 90]]) {
 if (!got) { console.log("actions: NSE returned nothing, file unchanged"); process.exit(0); }
 const list = [...rows.values()].sort((a, b) => a.ex.localeCompare(b.ex) || a.s.localeCompare(b.s));
 let prev = null; try { prev = JSON.parse(await fs.readFile(OUT, "utf8")); } catch {}
-if (prev?.rows?.length > 20 && list.length < prev.rows.length * 0.3) { console.log(`actions: only ${list.length} rows vs ${prev.rows.length} before, file unchanged`); process.exit(0); }
+// a big drop is only suspicious when a window did not answer: quiet months really do have a tenth of the rows of dividend season
+if (!list.length || (got < 4 && prev?.rows?.length > 20 && list.length < prev.rows.length * 0.3)) { console.log(`actions: only ${list.length} rows vs ${prev.rows.length} before, file unchanged`); process.exit(0); }
 const same = prev && JSON.stringify(prev.rows) === JSON.stringify(list);
 if (same) { console.log("actions: no change"); process.exit(0); }
 await fs.mkdir(path.dirname(OUT), { recursive: true });

@@ -295,14 +295,15 @@ for (const r of nse) {
     const h = (subHist[r.symbol] ||= []); const snap = { at: new Date().toISOString(), date: today, qib: b.qib?.times ?? null, bnii: b.bnii?.times ?? null, snii: b.snii?.times ?? null, nii: b.nii?.times ?? null, retail: b.retail?.times ?? null, total: b.total.times };
     const last = h[h.length - 1]; if (last?.date === today) h[h.length - 1] = snap; else h.push(snap);
   }
-  const allotment = ig?.allotment || (close ? addWorkdays(close, 1) : null);
-  const listing = listedOn || ig?.listing || (close ? addWorkdays(close, 3) : null);
+  const igAllot = ig?.allotment && (!close || ig.allotment >= close) ? ig.allotment : null, igList = ig?.listing && (!close || ig.listing > close) ? ig.listing : null;
+  const allotment = igAllot || (close ? addWorkdays(close, 1) : null);
+  const listing = listedOn || igList || (close ? addWorkdays(close, 3) : null);
   const q = quotes[r.symbol] || null;
   out.push({
     symbol: r.symbol, name: prettyName(r.name), board: boardFor(row.series === "SME" ? "SME" : ig?.board || (Object.keys(info).length ? "Mainboard" : "SME"), lot, priceHigh), status, open, close,
     // T = close. Allotment T+1, refund + demat credit T+2, listing T+3 (InvestorGain's announced dates win when available)
     timeline: { open, close, allotment, refund: allotment ? addWorkdays(allotment, 1) : null, demat: allotment ? addWorkdays(allotment, 1) : null, listing },
-    allotment, listing, datesExpected: !(listedOn || ig?.listing),
+    allotment, listing, datesExpected: !(listedOn || igList),
     priceLow, priceHigh, lot, faceValue: num(info["Face Value"]), issueShares, issueSizeCr: fullCr ?? (issueShares && priceHigh ? Math.round(issueShares * priceHigh / 1e5) / 100 : null) ?? ig?.igSizeCr ?? null,
     issueType: info["Issue Type"] || null, maxRetailAmount: num(info["Maximum Subscription Amount for Retail Investor"]),
     issueDetail: info["Issue Size"] || null, upiCutoff: info["Cut-off time for UPI Mandate Confirmation"] || null,

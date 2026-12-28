@@ -73,7 +73,9 @@ const subNow = i => { const t = i.bids?.total?.times ?? i.demand?.timesSubscribe
 const totalTimes = i => i.bids?.total?.times ?? i.demand?.timesSubscribed ?? null;
 const gmpNow = i => i.gmp?.value ?? null;
 const gmpPct = i => isNum(gmpNow(i)) && i.priceHigh ? gmpNow(i) / i.priceHigh * 100 : null;
-const gmpTxt = i => isNum(gmpNow(i)) ? (isNum(gmpPct(i)) ? `₹${gmpNow(i)} (${gmpPct(i).toFixed(2)}%)` : `₹${gmpNow(i)}`) : i.status === "listed" ? "—" : "No GMP yet";
+// true when not one IPO in the data has a GMP: the sources stopped publishing it, which is not the same as "not yet"
+const gmpOff = () => state.ipos.length > 0 && !state.ipos.some(i => i.gmp);
+const gmpTxt = i => isNum(gmpNow(i)) ? (isNum(gmpPct(i)) ? `₹${gmpNow(i)} (${gmpPct(i).toFixed(2)}%)` : `₹${gmpNow(i)}`) : i.status === "listed" ? "—" : gmpOff() ? "Not published" : "No GMP yet";
 const lotsFor = i => { const one = i.lot * i.priceHigh; return { s: Math.ceil(200000 / one), b: Math.ceil(1000000 / one) }; };
 const retailN = i => { const t = i.bids?.retail?.times; return isNum(t) ? (t > 1 ? Math.round(t) : 1) : null; };
 const pe = i => { const f = FU(i); if (!f) return null; if (isNum(f.kpi?.pe_post_ipo)) return f.kpi.pe_post_ipo; const e = last(f.kpi?.eps_diluted); return isNum(e) && e > 0 && i.priceHigh ? i.priceHigh / e : null; };
@@ -810,10 +812,10 @@ function detail(forReport = false) {
     (i.demand?.byPrice && Object.keys(i.demand.byPrice).length > 1 ? card("Cumulative demand by price (NSE)", `<p class="mut sm" style="margin:0 0 8px">${Object.keys(i.demand.byPrice).length} price points${Object.keys(i.demand.byPrice).length > 8 ? " (bars show 8 of them, the full list is below)" : ""}${i.demand.asOn ? " · " + esc(i.demand.asOn) : ""}</p>` + demandChart(i.demand.byPrice) + mx("dp", tbl(["Price (₹)", "Cumulative qty"], Object.entries(i.demand.byPrice).map(([k, x]) => [esc(k), esc(x)])), { n: 0, more: "See demand by price", less: "Hide table" })) : "");
 
   // ----- GMP
-  const gmpTab = card(ic("trending-up") + " GMP Trend", (gh.length > 1 ? gmpChart(i.gmp.history) : `<p class="mut sm">Trend chart fills in as the pipeline records GMP each day (${gh.length} snapshot so far).</p>`) +
+  const gmpTab = card(ic("trending-up") + " GMP Trend", (gh.length > 1 ? gmpChart(i.gmp.history) : gmpOff() ? "" : `<p class="mut sm">Trend chart fills in as the pipeline records GMP each day (${gh.length} snapshot so far).</p>`) +
     (i.gmp ? `<div class="row sm gmpmeta"><span class="mut">Average of ${i.gmp.sources.length} source${i.gmp.sources.length > 1 ? "s" : ""}${i.gmp.rating ? " · rating " + i.gmp.rating + "/5" : ""}</span><b>${isNum(pr) ? "Est. listing ₹" + f2(pr + g) : ""}</b></div>
     <div class="sm gmpsrc"><span class="mut">Sources:</span> ${i.gmp.sources.map(s => `${esc(s.source)}: <b>₹${s.gmp}</b>`).join(" · ")}${i.gmp.sources.length > 1 && i.gmp.min !== i.gmp.max ? ` <span class="mut">(range ₹${i.gmp.min}–₹${i.gmp.max})</span>` : ""}</div>
-    <div class="mut sm">Updated ${esc(i.gmp.updated || "—")}</div>` : `<div class="calm">${ic("info-circle")}<span>No GMP published for this IPO yet. It appears here once grey-market sources report a premium.</span></div>`)) +
+    <div class="mut sm">Updated ${esc(i.gmp.updated || "—")}</div>` : `<div class="calm">${ic("info-circle")}<span>${gmpOff() ? "The websites this app reads GMP from (InvestorGain and ipowatch) have stopped publishing it, so no GMP is shown. It will return on its own if they publish it again." : "No GMP published for this IPO yet. It appears here once grey-market sources report a premium."}</span></div>`)) +
     (isNum(g) && L && i.status !== "listed" ? card(ic("coins") + " GMP × lots", `<div class="gl"><div class="row"><span>Retail (1 lot)</span><b class="${g >= 0 ? "grn-t" : "red-t"}">₹ ${inr(g * i.lot)}</b></div><div class="row"><span>S-HNI (${L.s} lots)</span><b class="${g >= 0 ? "grn-t" : "red-t"}">₹ ${inr(g * i.lot * L.s)}</b></div><div class="row"><span>B-HNI (${L.b} lots)</span><b class="${g >= 0 ? "grn-t" : "red-t"}">₹ ${inr(g * i.lot * L.b)}</b></div></div><p class="mut sm" style="margin:8px 0 0">Estimated from GMP (₹${g} per share) × shares; actual listing price may vary.</p>`) : "") +
     `<div class="note gr">${ic("info-circle")} GMP is unofficial. The GMP is derived from market rumours and internet sources. It does not reflect the actual IPO listing price or value. Review the RHP and consult a financial advisor.</div>`;
 

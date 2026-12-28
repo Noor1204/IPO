@@ -3,6 +3,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
+import { nseHome } from "./util.mjs";
 
 const DATA = path.resolve(import.meta.dirname, "..", "data");
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36";
@@ -10,13 +11,12 @@ const H = { "user-agent": UA, accept: "application/json,text/plain,*/*", "accept
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const PAST_LIMIT = Number(process.env.PAST_LIMIT || 16);
 
-const home = await fetch("https://www.nseindia.com/market-data/all-upcoming-issues-ipo", { headers: { ...H, accept: "text/html" } });
-const cookie = (home.headers.getSetCookie?.() || []).map(c => c.split(";")[0]).join("; ");
+const { base: NSE, cookie } = await nseHome(H);
 
 async function api(u, tries = 3) {
   for (let k = 0; k < tries; k++) {
     try {
-      const r = await fetch("https://www.nseindia.com/api/" + u, { headers: { ...H, cookie, referer: "https://www.nseindia.com/" } });
+      const r = await fetch(NSE + "/api/" + u, { headers: { ...H, cookie, referer: NSE + "/" } });
       if (r.ok) return JSON.parse(await r.text());
     } catch {}
     await sleep(1500);

@@ -9,6 +9,7 @@
 //   node pipeline/holidays.mjs
 import fs from "node:fs/promises";
 import path from "node:path";
+import { nseHome } from "./util.mjs";
 
 const OUT = path.resolve(import.meta.dirname, "..", "data", "market", "holidays.json");
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36";
@@ -50,10 +51,9 @@ export function parseRows(j) {
 }
 
 async function fetchList() {
-  const home = await fetch(PAGE, { headers: { ...H, accept: "text/html" } });
-  const cookie = (home.headers.getSetCookie?.() || []).map(c => c.split(";")[0]).join("; ");
-  if (!cookie) throw new Error("no cookies from " + PAGE + " (HTTP " + home.status + ")");
-  const r = await fetch("https://www.nseindia.com/api/holiday-master?type=trading", { headers: { ...H, cookie, referer: PAGE } });
+  const PAGE_PATH = new URL(PAGE).pathname, { base, cookie } = await nseHome(H, PAGE_PATH);
+  if (!cookie) throw new Error("no cookies from NSE");
+  const r = await fetch(base + "/api/holiday-master?type=trading", { headers: { ...H, cookie, referer: base + PAGE_PATH } });
   if (!r.ok) throw new Error("HTTP " + r.status);
   return JSON.parse(await r.text());
 }

@@ -45,24 +45,31 @@ try {
 try {
   const html = await (await fetch("https://www.investorgain.com/report/live-ipo-gmp/331/", { headers: { "user-agent": UA } })).text();
   const body = html.slice(html.indexOf("<tbody"));
+  // InvestorGain adds and removes columns (the GMP column went in Dec 2026 and every value after it shifted), so columns are found by header name
+  const head = [...html.slice(html.indexOf("<table"), html.indexOf("<tbody")).matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)].map(x => strip(x[1]).toLowerCase());
+  const col = (...names) => head.findIndex(h => names.some(n => h.includes(n)));
+  const C = { gmp: col("gmp"), rating: col("rating"), sub: head.findIndex(h => /^sub\b/.test(h)), price: col("price (", "price("), size: col("ipo size"), lot: head.findIndex(h => /^lot\b/.test(h)), open: col("open"), close: col("close"), boa: col("boa"), listing: col("listing"), updated: col("updated"), anchor: col("anchor") };
+  const need = ["price", "open", "close", "listing"].filter(k => C[k] < 0);
+  if (need.length) throw new Error("table layout changed, columns not found: " + need.join(", "));
   let n = 0;
   for (const m of body.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)) {
     const tds = [...m[1].matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map(x => x[1]);
-    if (tds.length < 12) continue;
+    if (tds.length < head.length || !head.length) continue;
     const a = tds[0].match(/<a[^>]*href="([^"]*)"[^>]*title="([^"]*)"/); if (!a) continue;
     const name = dec(a[2]).trim(), t = tds.map(strip);
     const status = (t[0].match(/(?:IPO|SME)\s+(U|O|CT|C|L)\b/) || [])[1] || null;
     const board = /SME/.test(t[0]) ? "SME" : "Mainboard";
     // "(-%)" appears while the price band is not announced yet: the GMP in rupees is still valid, only the percentage is unknown
-    const g = t[1].match(/₹\s*(--|-?[\d.,]+)\s*\((-?[\d.]+|-)%\)/);
+    const at = k => C[k] >= 0 ? t[C[k]] : "";
+    const g = at("gmp").match(/₹\s*(--|-?[\d.,]+)\s*\((-?[\d.]+|-)%\)/);
     const gmp = g && g[1] !== "--" ? num(g[1]) : null;
-    const rng = t[1].match(/(-?[\d.]+)\s*↓\s*\/\s*(-?[\d.]+)\s*↑/);   // lowest / highest GMP seen so far
+    const rng = at("gmp").match(/(-?[\d.]+)\s*↓\s*\/\s*(-?[\d.]+)\s*↑/);   // lowest / highest GMP seen so far
     const r = slot(norm(name)); r.name ||= name;
-    Object.assign(r, { igStatus: status, board, igUrl: "https://www.investorgain.com" + a[1], rating: (t[2].match(/🔥/g) || []).length || null, igSub: num(t[3]), igPrice: num(t[4]) || null, igSizeCr: num(t[5]), igLot: num(t[6]),
-      open: dm(t[7]), close: dm(t[8]), allotment: dm(t[9]), listing: dm(t[10]), igUpdated: t[11], anchor: t[12]?.includes("✅") ? true : t[12]?.includes("❌") ? false : null });
-    if (g && gmp !== null) r.sources.push({ source: "investorgain.com", gmp, pct: num(g[2]), updated: t[11], ...(rng ? { seenLow: num(rng[1]), seenHigh: num(rng[2]) } : {}) });
+    Object.assign(r, { igStatus: status, board, igUrl: "https://www.investorgain.com" + a[1], rating: (at("rating").match(/🔥/g) || []).length || null, igSub: num(at("sub")), igPrice: num(at("price")) || null, igSizeCr: num(at("size")), igLot: num(at("lot")),
+      open: dm(at("open")), close: dm(at("close")), allotment: dm(at("boa")), listing: dm(at("listing")), igUpdated: at("updated") || null, anchor: at("anchor").includes("✅") ? true : at("anchor").includes("❌") ? false : null });
+    if (g && gmp !== null) r.sources.push({ source: "investorgain.com", gmp, pct: num(g[2]), updated: at("updated"), ...(rng ? { seenLow: num(rng[1]), seenHigh: num(rng[2]) } : {}) });
     // per-day GMP embedded in the schedule cells ("28-Sep GMP: 33")
-    for (const cell of t.slice(7, 11)) { const d = cell.match(/^(\d{1,2}-[A-Za-z]{3})\s+GMP:\s*(-?[\d.]+)/); if (d) (r.daily ||= []).push({ date: dm(d[1]), gmp: num(d[2]) }); }
+    for (const cell of [at("open"), at("close"), at("boa"), at("listing")]) { const d = cell.match(/^(\d{1,2}-[A-Za-z]{3})\s+GMP:\s*(-?[\d.]+)/); if (d) (r.daily ||= []).push({ date: dm(d[1]), gmp: num(d[2]) }); }
     n++;
   }
   console.log(`GMP investorgain: ${n} rows`);

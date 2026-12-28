@@ -132,3 +132,9 @@ test("sign-in ships switched off (no client ID committed by accident) and never 
 test("mfapi.in history is requested with a query string (the bare URL is served from cache without CORS headers and the browser blocks it)", () => {
   assert.match(read("app-mf.js"), /api\.mfapi\.in\/mf\/" \+ code \+ "\?src=trendy"/);
 });
+
+test("GMP parser reads columns by header name, and no IPO lists on or before its closing day", () => {
+  const g = read("pipeline/gmp.mjs");
+  assert.ok(!/\bt\[(?:[1-9]|1[0-2])\]/.test(g), "gmp.mjs must not read InvestorGain cells by position");
+  for (const i of json("data/ipos.json").ipos) if (i.listing && i.close) assert.ok(i.listing > i.close, `${i.symbol}: listing ${i.listing} is not after close ${i.close}`);
+});
