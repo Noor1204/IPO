@@ -87,7 +87,7 @@ function factors(i) {
   const f = FU(i), out = {}, why = {};
   if (f?.financials?.revenue && f.financials.pat) {
     const fin = f.financials, g = cagr(fin.revenue), rev = last(fin.revenue), pat = last(fin.pat);
-    const margin = isNum(rev) && rev > 0 && isNum(pat) ? pat / rev * 100 : null, ronw = last(f.kpi?.ronw);
+    const margin = isNum(last(f.kpi?.pat_margin)) ? last(f.kpi.pat_margin) : isNum(rev) && rev > 0 && isNum(pat) ? pat / rev * 100 : null, ronw = last(f.kpi?.ronw);   // the document's own PAT margin first, so the score and Key ratios show one number
     const de = isNum(last(f.kpi?.debt_equity)) ? last(f.kpi.debt_equity) : isNum(last(fin.borrowings)) && isNum(last(fin.net_worth)) && last(fin.net_worth) > 0 ? last(fin.borrowings) / last(fin.net_worth) : null;   // prefer the figure the offer document itself reports
     const patUp = fin.pat.length > 1 && last(fin.pat) > fin.pat[fin.pat.length - 2];
     let s = 0, n = 0; const add = (v, w) => { if (v !== null && v !== undefined) { s += v * w; n += w; } };
@@ -127,7 +127,7 @@ const col = s => s === null ? "var(--bd)" : s >= 80 ? "var(--ok)" : s >= 60 ? "v
 function reasons(i) {
   const { v, why } = factors(i), out = [];
   for (const k of Object.keys(v)) out.push([v[k] >= 70 ? "good" : v[k] >= 50 ? "mid" : "low", `${FACTOR_LABEL[k]}: ${why[k]}`]);
-  const m = Object.keys(WEIGHTS).filter(k => !(k in v)).map(k => FACTOR_LABEL[k]);
+  const m = Object.keys(WEIGHTS).filter(k => !(k in v) && !(k === "gmp" && gmpOff())).map(k => FACTOR_LABEL[k]);
   if (m.length) out.push(["info", `Not scored (data unavailable): ${m.join(", ")}`]);
   return out;
 }
@@ -352,7 +352,7 @@ function ipoTab() {
   ${state.q ? `<input id="q" placeholder="Filter IPOs" value="${esc(state.q)}">` : ""}
   ${state.seg === "listed" ? `<div class="stats two" role="group" aria-label="Listing filter">${[["gain", "Listed in gains", "grn-t"], ["loss", "Listed in loss", "red-t"]].map(stat).join("")}</div>` : ""}
   <div class="opts"><label class="chk"><input type="checkbox" data-board="main" ${state.main ? "checked" : ""}> MainBoard</label><label class="chk"><input type="checkbox" data-board="sme" ${state.sme ? "checked" : ""}> SME</label><span class="sp"></span>
-  <select id="sort" aria-label="Sort" class="sortsel"><option value="score" ${state.sort === "score" ? "selected" : ""}>Sort: Score</option><option value="gmp" ${state.sort === "gmp" ? "selected" : ""}>Sort: GMP %</option><option value="subs" ${state.sort === "subs" ? "selected" : ""}>Sort: Subscription</option><option value="date" ${state.sort === "date" ? "selected" : ""}>Sort: Open date</option></select></div>
+  <select id="sort" aria-label="Sort" class="sortsel"><option value="score" ${state.sort === "score" ? "selected" : ""}>Sort: Score</option>${gmpOff() ? "" : `<option value="gmp" ${state.sort === "gmp" ? "selected" : ""}>Sort: GMP %</option>`}<option value="subs" ${state.sort === "subs" ? "selected" : ""}>Sort: Subscription</option><option value="date" ${state.sort === "date" ? "selected" : ""}>Sort: Open date</option></select></div>
   ${top && state.seg !== "listed" && state.seg !== "live" && !state.q ? `<div class="note topnote">${ic("trophy")}<span><b>Highest score:</b> ${esc(top.name)} — ${score(top)}/100 (${verdict(score(top)).t})</span></div>` : ""}
   ${state.seg === "live" && !state.q ? insights() : ""}
   ${state.seg === "listed" && !state.q ? `<div class="two">${recentCard()}</div>` : ""}
@@ -361,8 +361,8 @@ function ipoTab() {
   ${state.seg === "upcoming" ? upDashboard() : (shown.length ? `<div class="cards">${shown.map(listCard).join("")}</div>` : (closingToday.length ? "" : '<p class="mut empty">No IPOs in this category.</p>'))}
   ${shown.length < list.length ? `<button class="btn ghost morebtn" data-more>Show all ${list.length}</button>` : ""}
   
-  ${state.seg === "upcoming" ? gmpNote() + filingsBlock() : ""}
-  <p class="disc">Live data: NSE India, SEBI, RHP documents; GMP from ipowatch.in + investorgain.com (unofficial). Updated ${state.meta ? new Date(state.meta.generatedAt).toLocaleString("en-IN") : "—"}. Not investment advice.</p>`;
+  ${state.seg === "upcoming" ? (gmpOff() ? "" : gmpNote()) + filingsBlock() : ""}
+  <p class="disc">Live data: NSE India, SEBI, RHP documents; ${gmpOff() ? "" : "GMP from ipowatch.in + investorgain.com (unofficial). "}Updated ${state.meta ? new Date(state.meta.generatedAt).toLocaleString("en-IN") : "—"}. Not investment advice.</p>`;
 }
 
 // How close did our GMP and our score come to the real day-1 open? Built only from stored data (GMP history, Yahoo day-1 open, the score formula).
@@ -388,8 +388,8 @@ function outcomes() {
   const close = g.filter(r => r.m.gmpHit === "close").length, near = g.filter(r => r.m.gmpHit === "near").length;
   const avg = g.length ? g.reduce((a, r) => a + Math.abs(r.m.err), 0) / g.length : null, hit = s.filter(r => r.m.scoreHit).length;
   const sum = `<div class="stats" style="margin:0 0 10px">${g.length ? `<div class="stat" style="cursor:default"><b>${close}/${g.length}</b><span>GMP close (within 5 pts)</span></div><div class="stat" style="cursor:default"><b>${close + near}/${g.length}</b><span>GMP within 10 pts</span></div><div class="stat" style="cursor:default"><b>${avg.toFixed(1)} pts</b><span>Average GMP miss</span></div>` : ""}${s.length ? `<div class="stat" style="cursor:default"><b>${hit}/${s.length}</b><span>Score matched the outcome</span></div>` : ""}</div>`;
-  return card(ic("chart-bar") + " GMP & score vs actual listing", sum + mx("outc", '<div class="outc">' + tbl(["IPO", "Score", "GMP at listing", "Actual day-1 open", "GMP vs actual", "Score"], rows.map(({ i, m }) => [esc(i.name), m.score ?? "—", m.gmpP === null ? "—" : `₹${m.gmp} ${fmtGain(m.gmpP)}`, fmtGain(m.actual), m.gmpHit ? `${fmtPts(m.err)} ${GMP_HIT[m.gmpHit]}` : "—", SCORE_HIT(m.scoreHit)])) + '</div>', { n: 0, more: "See per-IPO table", less: "Hide table" }) +
-    `<p class="mut sm"><b>GMP</b> = last grey-market reading on or before listing day, as % of the issue price. "GMP vs actual" = actual day-1 gain minus the GMP % (green = within 5 points, amber = within 10). <b>Score</b> 60+ expects no loss (day-1 open at or above the issue price), below 60 expects a loss; "Matched" means the real day-1 open agreed. Day-1 open is from Yahoo Finance and can differ slightly from the exchange's discovered listing price. GMP is rumour data; this is information, not investment advice.</p>`);
+  return card(ic("chart-bar") + (gmpOff() ? " Score vs actual listing" : " GMP & score vs actual listing"), sum + mx("outc", '<div class="outc">' + tbl(["IPO", "Score", "GMP at listing", "Actual day-1 open", "GMP vs actual", "Score"], rows.map(({ i, m }) => [esc(i.name), m.score ?? "—", m.gmpP === null ? "—" : `₹${m.gmp} ${fmtGain(m.gmpP)}`, fmtGain(m.actual), m.gmpHit ? `${fmtPts(m.err)} ${GMP_HIT[m.gmpHit]}` : "—", SCORE_HIT(m.scoreHit)])) + '</div>', { n: 0, more: "See per-IPO table", less: "Hide table" }) +
+    `<p class="mut sm"${gmpOff() ? " hidden" : ""}><b>GMP</b> = last grey-market reading on or before listing day, as % of the issue price. "GMP vs actual" = actual day-1 gain minus the GMP % (green = within 5 points, amber = within 10). <b>Score</b> 60+ expects no loss (day-1 open at or above the issue price), below 60 expects a loss; "Matched" means the real day-1 open agreed. Day-1 open is from Yahoo Finance and can differ slightly from the exchange's discovered listing price. GMP is rumour data; this is information, not investment advice.</p>`);
 }
 // SEBI DRHP / RHP filings = companies that have filed but not announced a price band yet
 // Dashboard: every IPO that has not opened yet, soonest first, with its current GMP
@@ -443,7 +443,7 @@ function upDashboard() {
   const wk = ups.filter(i => { const n = dayDiff(i.open); return n !== null && n <= 7; }).length;
   const top = ups.filter(i => isNum(gmpNow(i))).sort((a, b) => gmpNow(b) - gmpNow(a))[0];
   const groups = [["This week", i => { const n = dayDiff(i.open); return n !== null && n <= 7; }], ["Next week", i => { const n = dayDiff(i.open); return n !== null && n > 7 && n <= 14; }], ["Later", i => { const n = dayDiff(i.open); return n !== null && n > 14; }], ["Dates not announced", i => dayDiff(i.open) === null]];
-  return `<div class="tiles ut-tiles ut-two"><div class="tile ut ut2"><i>${ic("clock")}</i>Opening in 7 days<b>${wk}</b></div><div class="tile ut ut3"><i>${ic("rocket")}</i>Highest GMP<b>${top ? "₹" + gmpNow(top) : "—"}</b><span class="mut sm">${top ? esc(top.name.split(" ").slice(0, 2).join(" ")) : ""}</span></div></div>` +
+  return `<div class="tiles ut-tiles ut-two"><div class="tile ut ut2"><i>${ic("clock")}</i>Opening in 7 days<b>${wk}</b></div><div class="tile ut ut3" data-gmp><i>${ic("rocket")}</i>Highest GMP<b>${top ? "₹" + gmpNow(top) : "—"}</b><span class="mut sm">${top ? esc(top.name.split(" ").slice(0, 2).join(" ")) : ""}</span></div></div>` +
     groups.map(([t, f], gi) => { const l = ups.filter(f); return l.length ? `<h2 class="grp gp${gi}">${t} (${l.length})</h2><div class="cards">${l.map(upRow).join("")}</div>` : ""; }).join("") +
     `<p class="mut sm">* Allotment/listing dates are estimates until the issuer confirms them.</p>`;
 }
@@ -602,6 +602,7 @@ function contactsCard(i) {
 // ---------- IPO detail: tabs, "See more" collapsibles, offer breakup, lot-size table ----------
 // See docs/DESIGN.md ("IPO detail page" and "See more"). The tab and the open "See more" blocks live in state (dtab, dOpen) and are reset when another IPO is opened,
 // so a re-render (data refresh, countdown end) shows exactly what the user had open. Tab changes never touch the history (levelKey ignores them).
+const dtabs = () => DTABS.filter(t => t[0] !== "gmp" || !gmpOff());
 const DTABS = [["ov", "Overview"], ["subs", "Subscription"], ["gmp", "GMP"], ["fin", "Financials"], ["co", "Company"], ["docs", "Documents"]];
 let MXALL = false;   // the printed full report shows every block open
 // mx(key, html, {n, sel, lines, more, less}): a block that shows only its first n rows (sel = row selector, default "tr"; the header row counts) or its first `lines` text lines
@@ -656,7 +657,7 @@ function setDtab(k) {
 }
 document.addEventListener("keydown", e => {
   const t = e.target.closest?.("[data-dtab]"); if (!t || !["ArrowLeft", "ArrowRight", "Home", "End"].includes(e.key)) return;
-  const ks = DTABS.map(x => x[0]), c = ks.indexOf(t.dataset.dtab), nx = e.key === "Home" ? 0 : e.key === "End" ? ks.length - 1 : (c + (e.key === "ArrowRight" ? 1 : -1) + ks.length) % ks.length;
+  const ks = dtabs().map(x => x[0]), c = ks.indexOf(t.dataset.dtab), nx = e.key === "Home" ? 0 : e.key === "End" ? ks.length - 1 : (c + (e.key === "ArrowRight" ? 1 : -1) + ks.length) % ks.length;
   e.preventDefault(); setDtab(ks[nx]); document.getElementById("dt-" + ks[nx])?.focus();
 });
 let fitT = 0; window.addEventListener("resize", () => { clearTimeout(fitT); fitT = setTimeout(() => { if (document.querySelector("#app .mx, #app .dtabs")) detailAfter(); }, 150); });
@@ -709,9 +710,9 @@ function lotTable(i, g, minLots) {
     const p = isNum(a.priceHigh) && a.priceHigh > 0 ? a.priceHigh : pr, n = Math.floor(a.maxAmount / (i.lot * p)); if (n >= 1) R.push([lab, n, p]);
   }
   const prof = s => !isNum(g) ? "—" : `<span class="${g * s >= 0 ? "grn-t" : "red-t"}">${g * s >= 0 ? "+" : "−"}₹${inr(Math.abs(g * s))}</span>`;
-  const body = R.map(([lab, n, p]) => { const sh = n * i.lot, am = sh * p; return `<tr data-l="${n}" data-s="${sh}" data-a="${am}" data-p="${p}"><td>${lab}${p !== pr ? `<small class="mut"> at ₹${px(p)}</small>` : ""}</td><td>${n}</td><td>${inr(sh)}</td><td>₹${inr(am)}</td><td>${prof(sh)}</td></tr>`; }).join("");
-  return card(ic("coins") + " IPO Lot Size", `<div class="tw"><table class="lot"><tr><th>Category</th><th>Lots</th><th>Shares</th><th>Amount</th><th>Profit*</th></tr>${body}</table></div>
-    <p class="mut sm" style="margin:10px 0 0">${isNum(g) ? `*Estimated from GMP (₹${g} per share); actual listing price may vary.` : "*Estimated profit appears when a GMP is available."} Amount = lots × lot size (${i.lot}) × upper price (₹${px(pr)}).</p>`);
+  const body = R.map(([lab, n, p]) => { const sh = n * i.lot, am = sh * p; return `<tr data-l="${n}" data-s="${sh}" data-a="${am}" data-p="${p}"><td>${lab}${p !== pr ? `<small class="mut"> at ₹${px(p)}</small>` : ""}</td><td>${n}</td><td>${inr(sh)}</td><td>₹${inr(am)}</td>${gmpOff() ? "" : `<td>${prof(sh)}</td>`}</tr>`; }).join("");
+  return card(ic("coins") + " IPO Lot Size", `<div class="tw"><table class="lot"><tr><th>Category</th><th>Lots</th><th>Shares</th><th>Amount</th>${gmpOff() ? "" : "<th>Profit*</th>"}</tr>${body}</table></div>
+    <p class="mut sm" style="margin:10px 0 0">${gmpOff() ? "" : isNum(g) ? `*Estimated from GMP (₹${g} per share); actual listing price may vary. ` : "*Estimated profit appears when a GMP is available. "}Amount = lots × lot size (${i.lot}) × upper price (₹${px(pr)}).</p>`);
 }
 // bar chart of one financial line over the years (oldest on the left; negative values in red)
 function finChart(title, vals, per) {
@@ -763,7 +764,7 @@ function demandChart(by) {
 function detail(forReport = false) {
   const i = byId(state.detail), sc = scoreOf(i), v = verdict(sc.score), f = FU(i), b = i.bids || {}, g = gmpNow(i), L = isNum(i.lot) && isNum(i.priceHigh) && i.lot > 0 && i.priceHigh > 0 ? lotsFor(i) : null;
   if (!forReport && state.dtabFor !== i.symbol) { state.dtabFor = i.symbol; state.dtab = "ov"; state.dOpen = new Set(); }
-  if (!DTABS.some(t => t[0] === state.dtab)) state.dtab = "ov";
+  if (!dtabs().some(t => t[0] === state.dtab)) state.dtab = "ov";
   MXALL = forReport;
   const inW = state.watch.includes(i.symbol), t = totalTimes(i), N = retailN(i), { v: fv } = factors(i);
   const risk = N === null ? null : N > 10 ? ["LOW ALLOTMENT CHANCE", "r"] : N > 3 ? ["MODERATE ALLOTMENT CHANCE", "y"] : ["GOOD ALLOTMENT CHANCE", "g"];
@@ -781,7 +782,7 @@ function detail(forReport = false) {
   const hero = `<section class="card hero"><div class="hero-top">${logo(i)}<div class="hero-id"><${H} class="hname">${esc(i.name)}</${H}><div class="ipoc-meta"><span class="pill">${esc(i.board)}</span>${stLabel(i)}</div></div>${forReport ? "" : `<button class="ib sq" data-share aria-label="${onWebsite() ? "Copy link" : "Share"}" title="${onWebsite() ? "Copy link" : "Share"}">${ic(onWebsite() ? "copy" : "share-3")}</button>`}</div>
   <div class="facts">${bt("Issue size", isNum(i.issueSizeCr) ? "₹" + cr(i.issueSizeCr) + " Cr" : "—")}${bt("Price band", price(i))}${bt("Lot size", isNum(i.lot) ? inr(i.lot) + " sh" : "—")}${bt("IPO dates", i.open || i.close ? fmtS(i.open) + " – " + fmtS(i.close) : "—")}${bt("Min. investment", minInv ? "₹" + inr(minInv) + `<small> · ${minLots} lot${minLots > 1 ? "s" : ""}</small>` : "—")}${bt("Listing" + (i.datesExpected ? " (exp.)" : ""), fmtD(i.listing))}</div>
   ${cdFor(i)}${cutBlock(i)}
-  <div class="kv3"><div><span>GMP</span><b class="${isNum(g) ? (g >= 0 ? "grn-t" : "red-t") : ""}">${isNum(g) ? "₹" + g + (isNum(gmpPct(i)) ? " · " + gmpPct(i).toFixed(0) + "%" : "") : "—"}</b></div><div><span>Subscribed</span><b>${subNow(i)}</b></div><div><span>Score</span><b>${sc.score ?? "—"}</b></div></div>
+  <div class="kv3"><div data-gmp><span>GMP</span><b class="${isNum(g) ? (g >= 0 ? "grn-t" : "red-t") : ""}">${isNum(g) ? "₹" + g + (isNum(gmpPct(i)) ? " · " + gmpPct(i).toFixed(0) + "%" : "") : "—"}</b></div><div><span>Subscribed</span><b>${subNow(i)}</b></div><div><span>Score</span><b>${sc.score ?? "—"}</b></div></div>
   <div class="cta">${actionBtn(i, true)}</div>
   <div class="cta2"><button class="btn ghost" data-watch="${i.symbol}">${ic("star", inW ? "fill" : "")} ${inW ? "Watching" : "Watchlist"}</button><button class="btn ghost" data-cmp="${i.symbol}">${ic(state.cmp.includes(i.symbol) ? "check" : "scale")} ${state.cmp.includes(i.symbol) ? "In compare" : "Compare"}</button></div></section>`;
 
@@ -790,10 +791,10 @@ function detail(forReport = false) {
   // ----- Overview
   const ratio = (l, x, d = 1) => `<div><span>${l}</span><b class="num">${isNum(x) ? x.toFixed(d) + (l === "P/E" ? "" : "%") : "—"}</b></div>`;
   const ronwV = isNum(last(K.ronw)) ? last(K.ronw) : last(K.roe), ronwL = isNum(last(K.ronw)) || !isNum(last(K.roe)) ? "RoNW" : "ROE";
-  const scoreC = card(ic("trophy") + " Trendy IPO Score", `<div class="scorec"><div class="scorering">${ring(sc.score, true)}</div><div class="scoret"><span class="badge ${v.c}">${v.t}</span><p class="mut sm">${sc.score === null ? "Not enough data to score this IPO yet." : `${Object.keys(fv).length} of ${Object.keys(WEIGHTS).length} factors scored · ${sc.coverage}% of the weight had data.`} Indicative only.</p></div></div>` +
-    mx("why", `<div class="factors">${Object.keys(WEIGHTS).map(n => `<div class="factor"><div class="row"><span>${FACTOR_LABEL[n]} <small class="mut">${WEIGHTS[n] * 100}%</small></span><b class="num">${fv[n] ?? "N/A"}</b></div><div class="bar"><i style="width:${fv[n] ?? 0}%;background:${col(fv[n] ?? null)}"></i></div></div>`).join("")}</div>
+  const scoreC = card(ic("trophy") + " Trendy IPO Score", `<div class="scorec"><div class="scorering">${ring(sc.score, true)}</div><div class="scoret"><span class="badge ${v.c}">${v.t}</span><p class="mut sm">${sc.score === null ? "Not enough data to score this IPO yet." : `${Object.keys(fv).length} of ${Object.keys(WEIGHTS).length - (gmpOff() ? 1 : 0)} factors scored · ${sc.coverage}% of the weight had data.`} Indicative only.</p></div></div>` +
+    mx("why", `<div class="factors">${Object.keys(WEIGHTS).filter(n => !(n === "gmp" && gmpOff())).map(n => `<div class="factor"><div class="row"><span>${FACTOR_LABEL[n]} <small class="mut">${WEIGHTS[n] * 100}%</small></span><b class="num">${fv[n] ?? "N/A"}</b></div><div class="bar"><i style="width:${fv[n] ?? 0}%;background:${col(fv[n] ?? null)}"></i></div></div>`).join("")}</div>
     <div class="note"><b>${ic("sparkles")} Analysis (${sc.coverage}% of score weight had data)</b><ul class="reasons">${reasons(i).map(([k, r]) => `<li class="${k}">${ic(k === "good" ? "circle-check" : k === "mid" ? "minus" : k === "low" ? "alert-triangle" : "info-circle")}<span>${esc(r)}</span></li>`).join("")}</ul></div>
-    <p class="mut sm">Every factor is calculated from NSE data, the RHP and GMP; factors without data are left out and the rest are re-weighted. This is a summary ranking of the data, not a prediction: the formula has not been back-tested, and GMP and subscription (unofficial or still moving) carry part of the weight. Not investment advice.</p>`, { n: 0, more: "Why this score", less: "Hide details" }), "ai");
+    <p class="mut sm">Every factor is calculated from NSE data${gmpOff() ? " and the RHP" : ", the RHP and GMP"}; factors without data are left out and the rest are re-weighted. This is a summary ranking of the data, not a prediction: the formula has not been back-tested, and ${gmpOff() ? "subscription (still moving while bidding is open) carries" : "GMP and subscription (unofficial or still moving) carry"} part of the weight. Not investment advice.</p>`, { n: 0, more: "Why this score", less: "Hide details" }), "ai");
   const lp = i.listingPerf ? card(ic("trending-up") + " Listing performance", tbl(["", ""], [["Issue price", `₹${pr}`], ["Day-1 open (" + esc(i.listingPerf.exchange) + ")", `₹${f2(i.listingPerf.dayOpen)} ${fmtGain(i.listingPerf.dayOpenGainPct)}`], ["Last price (" + fmtS(i.listingPerf.asOf) + ")", `₹${f2(i.listingPerf.ltp)} ${fmtGain(i.listingPerf.ltpGainPct)}`], ["Our score was", sc.score ?? "N/A"]].concat((m => m ? [["Our GMP at listing", m.gmpP === null ? "—" : `₹${m.gmp} ${fmtGain(m.gmpP)}`], ["GMP vs actual day-1 open", m.gmpHit ? `${fmtPts(m.err)} ${GMP_HIT[m.gmpHit]}` : "—"], ["Score vs outcome", SCORE_HIT(m.scoreHit)]] : [])(listingMatch(i)))).replace(/<tr><th><\/th><th><\/th><\/tr>/, "") + `<p class="mut sm">Source: Yahoo Finance (may differ slightly from the exchange's discovered listing price).</p>`) : "";
   const checks = (i.checks || []).length ? card("", (i.checks.some(c => !c.ok) ? `<div class="note warnb">${ic("alert-triangle")}<span><b>Sources disagree:</b> ${i.checks.filter(c => !c.ok).map(c => `${esc(c.field)}: NSE ${esc(c.nse)} vs InvestorGain ${esc(c.other)}`).join("; ")}</span></div>` : `<span class="mut sm okline">${ic("check")} NSE and InvestorGain agree on ${i.checks.length} checks (issue size, lot, cap price, dates).</span>`)) : "";
   const ov = lp + progressCard(i) + scoreC + offerCard(i) +
@@ -847,9 +848,9 @@ function detail(forReport = false) {
     (gk.length ? `<p class="mut sm">Every file opens on the official NSE, BSE or SEBI website (nothing is stored in this app). Some NSE files come as a ZIP that your device unzips. The application form is the ASBA form: your money stays in your bank account until allotment.</p>` : "");
 
   const P = { ov, subs, gmp: gmpTab, fin: finTab, co, docs: docsTab };
-  const tabs = `<div id="dtabtop"></div><div class="dtabs" role="tablist" aria-label="IPO sections">${DTABS.map(([k, l]) => `<button type="button" role="tab" id="dt-${k}" data-dtab="${k}" aria-selected="${k === state.dtab}" aria-controls="dpanel" tabindex="${k === state.dtab ? 0 : -1}" class="${k === state.dtab ? "on" : ""}">${l}</button>`).join("")}</div>`;
+  const tabs = `<div id="dtabtop"></div><div class="dtabs" role="tablist" aria-label="IPO sections">${dtabs().map(([k, l]) => `<button type="button" role="tab" id="dt-${k}" data-dtab="${k}" aria-selected="${k === state.dtab}" aria-controls="dpanel" tabindex="${k === state.dtab ? 0 : -1}" class="${k === state.dtab ? "on" : ""}">${l}</button>`).join("")}</div>`;
   const out = forReport
-    ? hero + `<div class="dgrid">${[ov, subs, gmpTab, finTab, co].join("")}</div>`
+    ? hero + `<div class="dgrid">${[ov, subs, gmpOff() ? "" : gmpTab, finTab, co].join("")}</div>`
     : (state.dtab === "ov" ? hero : heroSlim) + tabs + `<div class="dgrid" id="dpanel" role="tabpanel" aria-labelledby="dt-${state.dtab}">${P[state.dtab]}</div>`;
   MXALL = false;
   return out + `<p class="disc">Source: NSE India + RHP. Dates marked (exp.) are estimated from the closing date (T+1 allotment, T+3 listing) and may shift for holidays. Score is indicative, not investment advice.</p>`;
@@ -877,7 +878,7 @@ function compare() {
   const cols = "grid-template-columns:96px repeat(" + sel.length + ",minmax(0,1fr))";
   const head1 = `<div class="cmprow" style="${cols}"><div></div>${sel.map(i => { const sc = scoreOf(i), v = verdict(sc.score); return `<div class="cmphead" style="border-top-color:hsl(${hue(i.symbol)} 60% 45%)"><button class="cmpx" data-cmp="${i.symbol}" title="Remove" aria-label="Remove">${ic("x")}</button>${logo(i)}<div class="cmpname">${esc(i.name.replace(/ Limited$/, ""))}</div><span class="pill sm">${i.board}</span>${ring(sc.score)}<span class="badge ${v.c}" style="font-size:10px">${v.t}</span></div>`; }).join("")}</div>`;
   let lastGroup = "", body = "";
-  for (const [grp, label, get, fmt, dir] of M) {
+  for (const [grp, label, get, fmt, dir] of M.filter(r => !(r[1] === "GMP today" && gmpOff()))) {
     const vals = sel.map(i => { const v = get(i); return isNum(v) ? v : null; }), nums = vals.filter(v => v !== null);
     const hi = nums.length ? Math.max(...nums) : null, lo = nums.length ? Math.min(...nums) : null, differ = nums.length >= 2 && hi !== lo;
     if (grp !== lastGroup) { body += `<div class="cmpgroup">${grp}</div>`; lastGroup = grp; }
@@ -1042,9 +1043,9 @@ function reportsScreen() {
   const R = rpRows(), all = state.ipos.filter(i => i.status === "listed" && i.listingPerf && isNum(i.listingPerf.dayOpenGainPct));
   const gain = all.filter(i => i.listingPerf.dayOpenGainPct > 0).length, loss = all.filter(i => i.listingPerf.dayOpenGainPct < 0).length;
   const M = all.map(listingMatch).filter(m => m && m.gmpHit), close = M.filter(m => m.gmpHit === "close").length;
-  const tiles = `<div class="stats" role="group" aria-label="Listing scoreboard">${[["Listed (with prices)", all.length, ""], ["Opened in gain", gain, "grn-t"], ["Opened in loss", loss, "red-t"], ["GMP within 5 pts", M.length ? close + " of " + M.length : "—", ""]].map(([l, v, c]) => `<div class="stat"><b class="${c}">${v}</b><span>${l}</span></div>`).join("")}</div>`;
+  const tiles = `<div class="stats" role="group" aria-label="Listing scoreboard">${[["Listed (with prices)", all.length, ""], ["Opened in gain", gain, "grn-t"], ["Opened in loss", loss, "red-t"], ["GMP within 5 pts", M.length ? close + " of " + M.length : "—", ""]].filter(r => !(gmpOff() && r[0].startsWith("GMP"))).map(([l, v, c]) => `<div class="stat"><b class="${c}">${v}</b><span>${l}</span></div>`).join("")}</div>`;
   const seg = (grp, cur, items) => `<div class="seg calseg" role="group">${items.map(([k, l]) => `<button data-rp="${grp}:${k}" class="${k === cur ? "on" : ""}" aria-pressed="${k === cur}">${l}</button>`).join("")}</div>`;
-  const views = seg("view", rpState.view, [["perf", "Listings"], ["gmp", "GMP"], ["top", "Top 10"], ["act", "Actions"], ["calc", "Calc"]]);
+  const views = seg("view", rpState.view, [["perf", "Listings"], ["gmp", "GMP"], ["top", "Top 10"], ["act", "Actions"], ["calc", "Calc"]].filter(v => !(v[0] === "gmp" && gmpOff())));
   const boards = seg("board", rpState.board, [["all", "All"], ["main", "Mainboard"], ["sme", "SME"]]);
   const nm = i => `<button type="button" class="linkb" data-open="${esc(i.symbol)}">${esc(i.name.replace(/ Limited$/i, ""))}</button>`;
   const sortBy = { name: i => i.name, list: i => i.listing || "", gain: i => i.listingPerf.dayOpenGainPct, last: i => i.listingPerf.ltpGainPct ?? -1e9, subs: i => totalTimes(i) ?? -1, size: i => i.issueSizeCr ?? -1 };
@@ -1200,6 +1201,7 @@ function notifList() {
 const FAQ = [
   ["What is an IPO?", "An Initial Public Offering is when a company sells its shares to the public for the first time, so that the shares can then be bought and sold on the stock exchange."],
   ["What is GMP?", "Grey Market Premium is the unofficial extra price people are ready to pay for an IPO share before it lists. It is only a rumour-based indication and can be wrong."],
+  ["Why is GMP not shown?", "In November 2026 SEBI asked market participants to stop publishing grey market premiums, and the websites this app read them from removed their GMP figures. The app does not look for them elsewhere; the score is worked out from the other factors."],
   ["How is the score calculated?", "The 0–100 score is a formula on public data: financials from the offer document, GMP, subscription, valuation, business quality and peers. It is an indication, not advice."],
   ["How do I apply for an IPO?", "Open your broker or UPI app, go to the IPO section, pick the issue and category, enter lots and your UPI ID, then approve the mandate in your UPI app before the closing time."],
   ["How do I check allotment?", "Open the Allotment tab, choose the IPO and go to the registrar's website. Enter your PAN or application number there. Allotment is usually announced one to two days after the issue closes."],
@@ -1488,6 +1490,7 @@ function render() {
   const mo = modOf(state.tab); if (mo) { state.mod = mo; if (!modLoaded[mo]) { modLoaded[mo] = true; try { TrendyModules[mo]?.load?.(hostApi()); } catch (e) { console.warn(e); } } }
   const sk = screenKey(), newScreen = sk !== lastScreen; lastScreen = sk;
   $("#app").classList.toggle("is-search", state.tab === "search");
+  document.body.classList.toggle("nogmp", gmpOff());
   $("#app").innerHTML = staleBar() + (state.report ? reportView() : state.detail ? detail() : (screens[state.tab] || modScreen)()) + credit() +
     (state.modal ? (() => { const i = byId(state.modal), pre = preApply(i), still = shownModal === state.modal ? " still" : ""; return `<div class="modal${still}" data-close><div class="card sheet${still}"><button class="ib sq sheetx" data-close aria-label="Close">${ic("x")}</button><h3>${pre ? "Pre-apply for" : "Apply for"} ${esc(i.name)}</h3><p class="sm">Open your broker app or UPI app, go to the IPO section and choose <b>${esc(i.name)}</b>.</p>${pre ? `<p class="sm">The price band is out, so many brokers let you <b>pre-apply</b> now: your bid is placed in advance and goes in when the IPO opens${i.open ? " on <b>" + fmtD(i.open) + "</b>" : ""}. Availability depends on your broker.</p>` : ""}<ul class="sm applyl"><li>Price: ₹${i.priceHigh} (cut-off)</li><li>Min. lot: ${i.lot} shares = ₹${inr(i.lot * i.priceHigh)}</li><li>${cutLabel(i) ? "Last day" : "Closes"}: ${fmtD(i.close)}${cutLabel(i) ? " · " + esc(cutLabel(i)) : ""}</li></ul>${cutNote(i) ? `<p class="sm cutnote">${ic("clock")} ${esc(cutNote(i))}</p>` : ""}<a class="btn wide ${pre ? "pre" : ""}" href="https://groww.in/ipo" data-track="broker/Groww" target="_blank" rel="noopener noreferrer">${pre ? "Pre Apply" : "Apply"} on Groww ${ic("external-link")}</a><div class="sm otherb"><b>Other brokers</b> <span class="mut">(opens their IPO page; log in with your own account)</span></div><div class="brokers">${BROKERS.filter(b => b[0] !== "Groww").map(([n, u]) => `<a class="chipb" data-track="broker/${esc(n)}" href="${u}" target="_blank" rel="noopener noreferrer">${n} ${ic("external-link")}</a>`).join("")}</div><p class="mut sm">You can also apply from the IPO section of UPI apps such as PhonePe, Google Pay or Paytm. Trendy IPO never asks for your login, UPI PIN or bank details.</p><button class="btn wide ghost" data-close>Got it</button></div></div>`; })() : "");
   { const sh = document.querySelector("#app .modal .card.sheet"); if (sh && shownModal === state.modal) sh.scrollTop = sheetTop; shownModal = state.modal || null; if (!state.modal) sheetTop = 0; }
@@ -1589,7 +1592,7 @@ document.addEventListener("keydown", e => {
 // ---------- first-run welcome screens (shown once per device; the disclaimer dialog still appears after them) ----------
 const ONB = [
   { ic: "rocket", tone: "t1", t: "Every IPO in one place", hi: "No more hopping between apps", p: "Open, upcoming and closed IPOs with price band, lot size, dates and the minimum you need to invest, taken from NSE and the offer documents.", chips: ["Live", "Upcoming", "Closed", "SME"] },
-  { ic: "chart-bar", tone: "t2", t: "Subscription and GMP, as they move", hi: "Know the demand before you bid", p: "Category-wise and day-wise subscription, who is bidding, and the GMP trend. GMP is unofficial and we say so on every screen.", chips: ["QIB · NII · Retail", "Day-wise", "GMP trend"] },
+  { ic: "chart-bar", tone: "t2", t: "Subscription, as it moves", hi: "Know the demand before you bid", p: "Category-wise and day-wise subscription from NSE, who is bidding, and demand at each price.", chips: ["QIB · NII · Retail", "Day-wise", "Demand by price"] },
   { ic: "trophy", tone: "t3", t: "Check before you apply", hi: "Facts first, never tips", p: "Company figures and risks from the offer document, a data-based score, listing history, a calculator and reports. Information only, never advice.", chips: ["Score", "Financials", "Reports", "Calculator"] },
   { ic: "wallet", tone: "t4", t: "Mutual funds too", hi: "IPOs and funds in one app", p: "Switch from the bottom bar. Free to use, signing in is optional, and your watchlist stays on your own device.", chips: ["Free", "Sign-in optional", "Private"] },
 ];

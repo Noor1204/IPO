@@ -886,3 +886,10 @@ input:not([type=checkbox]):not([type=radio]):not([type=range]):focus-visible{out
 /* search screen: results right under the box, the credit at the bottom of the screen */
 #app.is-search{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
 #app.is-search .credit{margin-top:auto;padding-top:18px}
+
+/* no IPO has a GMP (SEBI, Nov 2026): leave out every GMP cell instead of showing empty ones */
+.nogmp [data-gmp],.nogmp .ipoc-gmp,.nogmp .upgmp{display:none}
+.nogmp .ipoc-sub,.nogmp .ut-two{grid-template-columns:1fr}
+.nogmp .hero .kv3{grid-template-columns:1fr 1fr}
+.nogmp .outc th:nth-child(3),.nogmp .outc td:nth-child(3),.nogmp .outc th:nth-child(5),.nogmp .outc td:nth-child(5){display:none}
+.nogmp .outc table{min-width:0}
