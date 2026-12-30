@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T18:23:21.497Z",
+ "generatedAt": "2026-12-30T18:32:09.030Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
@@ -11,11 +11,11 @@
   },
   {
    "name": "SEBI public issues (official): DRHP / RHP filings",
-   "fetchedAt": "2026-12-30T18:21:44.399Z"
+   "fetchedAt": "2026-12-30T18:31:28.119Z"
   },
   {
    "name": "ipowatch.in + investorgain.com: GMP (unofficial, rumour data)",
-   "fetchedAt": "2026-12-30T18:21:36.910Z"
+   "fetchedAt": "2026-12-30T18:31:22.320Z"
   },
   {
    "name": "Yahoo Finance: post-listing prices",
@@ -355,7 +355,7 @@
      "total": 1.3455247672190278
     },
     {
-     "at": "2026-12-30T18:23:21.457Z",
+     "at": "2026-12-30T18:32:08.987Z",
      "date": "2026-12-30",
      "qib": 1.4358078243529389,
      "bnii": 14.300566033320854,
@@ -1051,7 +1051,7 @@
      "total": 5.7122787878787875
     },
     {
-     "at": "2026-12-30T18:23:21.459Z",
+     "at": "2026-12-30T18:32:08.990Z",
      "date": "2026-12-30",
      "qib": 23.032243346007604,
      "bnii": 29.972369872009317,
@@ -1422,8 +1422,8 @@
    "priceHigh": 265,
    "lot": 56,
    "faceValue": 2,
-   "issueShares": 11334050,
-   "issueSizeCr": 300.35,
+   "issueShares": null,
+   "issueSizeCr": 429.07,
    "issueType": "Book Building",
    "maxRetailAmount": 200000,
    "issueDetail": "Initial Public Offering comprising of Offer of sale up to 16,191,500 Equity Shares. (Including Anchor allocation portion of 48,57,450 Equity Shares)",
@@ -1719,7 +1719,7 @@
      "total": 3.2973794892381805
     },
     {
-     "at": "2026-12-30T18:23:21.460Z",
+     "at": "2026-12-30T18:32:08.990Z",
      "date": "2026-12-30",
      "qib": 1.635141895438965,
      "bnii": 42.579264428867,
@@ -2356,7 +2356,7 @@
      "total": 180.66
     },
     {
-     "at": "2026-12-30T18:23:21.460Z",
+     "at": "2026-12-30T18:32:08.991Z",
      "date": "2026-12-30",
      "qib": null,
      "bnii": null,
@@ -2696,6 +2696,709 @@
     "sourceDoc": "RHP"
    },
    "fetchedAt": "2026-12-30T18:21:31.775Z"
+  },
+  {
+   "symbol": "SUPREET",
+   "name": "Supreet Chemicals Limited",
+   "board": "Mainboard",
+   "status": "listed",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "timeline": {
+    "open": "2026-12-22",
+    "close": "2026-12-24",
+    "allotment": "2026-12-28",
+    "refund": "2026-12-29",
+    "demat": "2026-12-29",
+    "listing": "2026-12-30"
+   },
+   "allotment": "2026-12-28",
+   "listing": "2026-12-30",
+   "datesExpected": false,
+   "priceLow": 134,
+   "priceHigh": 142,
+   "lot": 105,
+   "faceValue": 2,
+   "issueShares": 28169014,
+   "issueSizeCr": 400,
+   "issueType": "Book Building",
+   "maxRetailAmount": 200000,
+   "issueDetail": "Initial Public Offering comprising of Fresh Issue aggregating up to Rs. 4,000 million. (Including Anchor Allocation portion of 84,50,703 Equity Shares)",
+   "upiCutoff": "24-Dec-2026 (upto 5:00 PM) The new cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence, investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate.",
+   "bids": {
+    "qib": {
+     "offered": 5970149,
+     "bid": 163460850,
+     "times": 27.379693538636975
+    },
+    "nii": {
+     "offered": 4477612,
+     "bid": 530669055,
+     "times": 118.5160873697855
+    },
+    "bnii": {
+     "offered": 2985075,
+     "bid": 422260230,
+     "times": 141.45715936785507
+    },
+    "snii": {
+     "offered": 1492537,
+     "bid": 108408825,
+     "times": 72.63392800312488
+    },
+    "retail": {
+     "offered": 10447762,
+     "bid": 197866935,
+     "times": 18.938690889015273
+    },
+    "employee": null,
+    "shareholders": null,
+    "other": null,
+    "total": {
+     "offered": 20895523,
+     "bid": 891996840,
+     "times": 42.68841894983916
+    }
+   },
+   "bidsSource": "NSE bid table",
+   "subsAsOn": "2026-12-24T19:00:00+05:30",
+   "subsAsOnSource": "exchange",
+   "applyAs": [
+    {
+     "category": "Regular",
+     "priceLow": 134,
+     "priceHigh": 142,
+     "maxAmount": 200000,
+     "minAmount": 14910,
+     "lot": 105,
+     "note": "Retail individual investors"
+    },
+    {
+     "category": "HNI",
+     "priceLow": 134,
+     "priceHigh": 142,
+     "maxAmount": null,
+     "minAmount": 208740,
+     "lot": 105,
+     "note": "Non-institutional: bid above the retail limit"
+    }
+   ],
+   "minInvestment": 14910,
+   "minInvestmentLots": 1,
+   "contacts": {
+    "company": {
+     "address": "Fourth Phase, G.I.D.C., Pardi, Vapi, Gujarat – 396 195, India, Company Registration Number: 017944, Corporate Identity Number: U24231GJ1992PLC017944",
+     "phone": null,
+     "email": null,
+     "website": null,
+     "contactPerson": null
+    },
+    "registrar": {
+     "name": "MUFG Intime India Private Limited",
+     "address": "C 101, 1st Floor, Embassy 247, Lal Bhadur Shastri Marg, Vikhroli West,Mumbai 400 083, Maharashtra, India",
+     "phone": "+91 8108114949",
+     "email": "supreetchemicals.ipo@in.mpms.mufg.com",
+     "contactPerson": "Shanti Gopalkrishnan",
+     "website": "https://www.in.mpms.mufg.com"
+    },
+    "source": "NSE issue info + offer document"
+   },
+   "anchorSummary": null,
+   "bidSplit": [
+    {
+     "id": "1(a)",
+     "label": "Foreign Institutional Investors(FIIs)",
+     "offered": null,
+     "bid": 50100120,
+     "times": null
+    },
+    {
+     "id": "1(b)",
+     "label": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
+     "offered": null,
+     "bid": 30308985,
+     "times": null
+    },
+    {
+     "id": "1(c)",
+     "label": "Mutual funds",
+     "offered": null,
+     "bid": 4724790,
+     "times": null
+    },
+    {
+     "id": "1(d)",
+     "label": "Others",
+     "offered": null,
+     "bid": 78326955,
+     "times": null
+    },
+    {
+     "id": "2.1(a)",
+     "label": "Corporates",
+     "offered": null,
+     "bid": 3411870,
+     "times": null
+    },
+    {
+     "id": "2.1(b)",
+     "label": "Individuals(Other than RIIs)",
+     "offered": null,
+     "bid": 408991590,
+     "times": null
+    },
+    {
+     "id": "2.1(c)",
+     "label": "Others",
+     "offered": null,
+     "bid": 9856770,
+     "times": null
+    },
+    {
+     "id": "2.2(a)",
+     "label": "Corporates",
+     "offered": null,
+     "bid": 245280,
+     "times": null
+    },
+    {
+     "id": "2.2(b)",
+     "label": "Individuals(Other than RIIs)",
+     "offered": null,
+     "bid": 106016505,
+     "times": null
+    },
+    {
+     "id": "2.2(c)",
+     "label": "Others",
+     "offered": null,
+     "bid": 2147040,
+     "times": null
+    },
+    {
+     "id": "3(a)",
+     "label": "Cut Off",
+     "offered": null,
+     "bid": 173628315,
+     "times": null
+    },
+    {
+     "id": "3(b)",
+     "label": "Price bids",
+     "offered": null,
+     "bid": 24238620,
+     "times": null
+    }
+   ],
+   "nseInfo": {
+    "tickSize": "Re. 1",
+    "discount": null,
+    "faceValue": "Rs. 2 per Equity Share",
+    "bidLot": "105 Equity Shares and in multiples thereof",
+    "maxBidQib": "2,08,95,420 Equity Shares in multiple of 105 Equity Shares",
+    "maxBidNib": "1,49,25,330 Equity Shares in multiple of 105 Equity Shares",
+    "marketTimings": "10.00 a.m. to 5.00 p.m.",
+    "upiSubCategories": "IND (upto Rs. 5 Lakhs)",
+    "categories": "FI, IC, MF, FII, OTH, CO, IND, and NOH",
+    "remark": "The dedicated window provided for bid modification (modification of selected fields viz. DP ID/Client ID or Pan ID, Bank code and Location code) on T+1 day (T being last day of bidding) shall not be available now. The bid modification of selected fields shall be allowed during bidding period of IPO "
+   },
+   "anchorInvestors": null,
+   "demand": {
+    "asOn": "As on 24-Dec-2026 19:00:00 IST",
+    "totalBids": 892888815,
+    "timesSubscribed": 42.73,
+    "byPrice": {
+     "134": "89,28,88,815",
+     "135": "89,26,50,990",
+     "136": "89,25,98,805",
+     "137": "89,25,75,600",
+     "138": "89,25,42,210",
+     "139": "89,25,08,190",
+     "140": "89,24,91,810",
+     "141": "89,23,54,050",
+     "142": "89,22,91,785",
+     "Cut-Off": "17,36,79,135"
+    }
+   },
+   "registrar": {
+    "name": "MUFG Intime India Private Limited",
+    "address": "C 101, 1st Floor, Embassy 247, Lal Bhadur Shastri Marg, Vikhroli West,Mumbai 400 083, Maharashtra, India",
+    "contact": "Shanti Gopalkrishnan, +91 8108114949 , supreetchemicals.ipo@in.mpms.mufg.com"
+   },
+   "leadManagers": "IIFL Capital Services Limited",
+   "leadManagersList": [
+    "IIFL Capital Services Limited"
+   ],
+   "sponsorBank": "HDFC Bank Limited and ICICI Bank Limited",
+   "docs": {
+    "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_SUPREET.zip",
+    "anchor": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_SUPREET.zip"
+   },
+   "logo": null,
+   "documents": [
+    {
+     "label": "Price band ad / basis for issue price (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SUPREET.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Price band & basis"
+    },
+    {
+     "label": "Red Herring Prospectus (RHP) (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/RHP_SUPREET.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Offer document"
+    },
+    {
+     "label": "Bidding centres (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/BIDDING_CENTERS_SUPREET.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Application forms & centres"
+    },
+    {
+     "label": "Application form (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/FORMS_SUPREET.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Application forms & centres"
+    },
+    {
+     "label": "Security parameters (before anchor) (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/PREANCHOR_PARAMETERS_SUPREET.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Anchor investors"
+    },
+    {
+     "label": "Security parameters (after anchor) (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/POSTANCHOR_PARAMETERS_SUPREET.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Anchor investors"
+    },
+    {
+     "label": "Anchor investors allocation (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_SUPREET.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Anchor investors"
+    },
+    {
+     "label": "Prospectus (final) — SEBI copy",
+     "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798526567609.pdf",
+     "source": "SEBI",
+     "kind": "pdf-link",
+     "group": "Offer document"
+    },
+    {
+     "label": "GMP & schedule page",
+     "url": "https://www.investorgain.com/ipo/supreet-chemicals-ipo/1882/",
+     "source": "InvestorGain",
+     "kind": "link",
+     "group": "Links"
+    }
+   ],
+   "anchor": true,
+   "gmp": null,
+   "subHistory": [
+    {
+     "at": "2026-12-22T23:47:42.021Z",
+     "date": "2026-12-22",
+     "qib": 1.3354189317553047,
+     "bnii": 0.7528504308936962,
+     "snii": 0.4052160850953779,
+     "nii": 0.6369723415070354,
+     "retail": 0.477354863175482,
+     "total": 0.7567197528389216
+    },
+    {
+     "at": "2026-12-23T23:54:59.397Z",
+     "date": "2026-12-23",
+     "qib": 1.3378108318569604,
+     "bnii": 1.107519911560011,
+     "snii": 0.7003343970702234,
+     "nii": 0.9717914370427808,
+     "retail": 0.7409964928374134,
+     "total": 0.9609709218572802
+    },
+    {
+     "at": "2026-12-24T23:41:51.811Z",
+     "date": "2026-12-24",
+     "qib": 27.379693538636975,
+     "bnii": 141.45715936785507,
+     "snii": 72.63392800312488,
+     "nii": 118.5160873697855,
+     "retail": 18.938690889015273,
+     "total": 42.68841894983916
+    }
+   ],
+   "listingPerf": {
+    "dayOpen": 153,
+    "ltp": 143.38,
+    "exchange": "NSE",
+    "listDate": "2026-12-30",
+    "asOf": "2026-12-30",
+    "dayOpenGainPct": 7.75,
+    "ltpGainPct": 0.97
+   },
+   "checks": [
+    {
+     "field": "Issue size (Cr)",
+     "nse": 400,
+     "other": 400,
+     "ok": true
+    },
+    {
+     "field": "Lot size",
+     "nse": 105,
+     "other": 105,
+     "ok": true
+    },
+    {
+     "field": "Cap price",
+     "nse": 142,
+     "other": 142,
+     "ok": true
+    },
+    {
+     "field": "Close date",
+     "nse": "2026-12-24",
+     "other": "2026-12-24",
+     "ok": true
+    }
+   ],
+   "fundamentals": {
+    "company": "Supreet Chemicals Limited",
+    "basis": "Standalone",
+    "about": "Supreet Chemicals Limited is an Indian manufacturer of specialty chemical intermediates catering to textiles, pharmaceuticals, performance chemicals, personal care, and agrochemical industries. The company operates three functionally integrated manufacturing facilities in Vapi, Gujarat with an aggregate installed capacity of 6,962 MTPA. It sells domestically and exports to international markets including China, Mexico, and Thailand.",
+    "sector": "Specialty Chemicals",
+    "headquarters": "Vapi, Gujarat",
+    "founded_year": 1992,
+    "periods": [
+     "Mar-24",
+     "Mar-25",
+     "Mar-26"
+    ],
+    "financials": {
+     "total_assets": [
+      338.76,
+      519.15,
+      573.34
+     ],
+     "revenue": [
+      239.76,
+      362.55,
+      407.29
+     ],
+     "other_income": [
+      3.52,
+      6.6,
+      9.01
+     ],
+     "ebitda": [
+      40.33,
+      78.42,
+      92.08
+     ],
+     "pbt": [
+      34.82,
+      68.83,
+      79.72
+     ],
+     "pat": [
+      25.59,
+      51.92,
+      58.22
+     ],
+     "net_worth": [
+      186.48,
+      237.21,
+      294.19
+     ],
+     "reserves": [
+      173.78,
+      224.51,
+      281.48
+     ],
+     "borrowings": [
+      80.89,
+      200.7,
+      193.35
+     ],
+     "cash_and_bank": [
+      35.64,
+      83.2,
+      82.22
+     ],
+     "operating_cash_flow": [
+      8.64,
+      41.21,
+      54.1
+     ]
+    },
+    "kpi": {
+     "roce": [
+      15.26,
+      19.61,
+      19.63
+     ],
+     "ronw": [
+      14.68,
+      24.51,
+      21.91
+     ],
+     "roe": [
+      14.68,
+      24.51,
+      21.91
+     ],
+     "eps_basic": [
+      4.03,
+      8.17,
+      9.17
+     ],
+     "eps_diluted": [
+      4.03,
+      8.17,
+      9.17
+     ],
+     "pat_margin": [
+      10.52,
+      14.06,
+      13.99
+     ],
+     "ebitda_margin": [
+      16.82,
+      21.63,
+      22.61
+     ],
+     "debt_equity": null,
+     "current_ratio": null,
+     "nav_per_share": 46.31,
+     "pe_pre_ipo": null,
+     "pe_post_ipo": null,
+     "weighted_avg_eps": 7.98,
+     "other": [
+      {
+       "name": "Capacity Utilization",
+       "unit": "%",
+       "values": [
+        71.27,
+        74.29,
+        83.38
+       ]
+      },
+      {
+       "name": "Commercialized Products",
+       "unit": "Count",
+       "values": [
+        114,
+        null,
+        168
+       ]
+      },
+      {
+       "name": "Customer Count",
+       "unit": "Count",
+       "values": [
+        192,
+        215,
+        264
+       ]
+      }
+     ]
+    },
+    "peers": [
+     {
+      "name": "Deepak Nitrite Ltd",
+      "revenue_cr": 7887.07,
+      "face_value": 2,
+      "cmp": null,
+      "eps_basic": 40.36,
+      "eps_diluted": 40.36,
+      "nav": 427.94,
+      "pe": 38.01,
+      "ronw": 9.81
+     },
+     {
+      "name": "Aarti Industries Ltd",
+      "revenue_cr": 8286.1,
+      "face_value": 5,
+      "cmp": null,
+      "eps_basic": 11.56,
+      "eps_diluted": 11.55,
+      "nav": 164.23,
+      "pe": 37.74,
+      "ronw": 7.25
+     },
+     {
+      "name": "Atul Ltd",
+      "revenue_cr": 6273.54,
+      "face_value": 10,
+      "cmp": null,
+      "eps_basic": 230.25,
+      "eps_diluted": 230.25,
+      "nav": 2113.31,
+      "pe": 21.96,
+      "ronw": 11.47
+     },
+     {
+      "name": "Balaji Amines Ltd",
+      "revenue_cr": 1424.98,
+      "face_value": 2,
+      "cmp": null,
+      "eps_basic": 51.6,
+      "eps_diluted": 51.6,
+      "nav": 610,
+      "pe": 37.05,
+      "ronw": 8.75
+     },
+     {
+      "name": "Alkyl Amines Chemicals Ltd",
+      "revenue_cr": 1535.86,
+      "face_value": 2,
+      "cmp": null,
+      "eps_basic": 35.2,
+      "eps_diluted": 35.15,
+      "nav": 299.81,
+      "pe": 44.98,
+      "ronw": 12.26
+     },
+     {
+      "name": "Neogen Chemicals Ltd",
+      "revenue_cr": 861.96,
+      "face_value": 10,
+      "cmp": null,
+      "eps_basic": 10.9,
+      "eps_diluted": 10.9,
+      "nav": 309.4,
+      "pe": 269.2,
+      "ronw": 3.58
+     },
+     {
+      "name": "Rossari Biotech Ltd",
+      "revenue_cr": 2396.37,
+      "face_value": 2,
+      "cmp": null,
+      "eps_basic": 26.95,
+      "eps_diluted": 26.93,
+      "nav": 240.75,
+      "pe": 15.22,
+      "ronw": 11.85
+     }
+    ],
+    "issue": {
+     "price_low": null,
+     "price_high": null,
+     "total_issue_cr": 400,
+     "fresh_issue_cr": 400,
+     "ofs_cr": null,
+     "fresh_issue_shares": null,
+     "ofs_shares": null,
+     "pre_issue_shares": null,
+     "post_issue_shares": null,
+     "face_value": 2,
+     "objects": [
+      {
+       "purpose": "Financing the capital expenditure requirements towards Manufacturing Facility 4 (Proposed Greenfield Project)",
+       "amount_cr": 272.5
+      },
+      {
+       "purpose": "Repayment or prepayment, in full or in part, of certain outstanding borrowings",
+       "amount_cr": 65
+      },
+      {
+       "purpose": "General corporate purposes",
+       "amount_cr": null
+      }
+     ],
+     "reservation_pct": {
+      "anchor": null,
+      "qib": null,
+      "nii": null,
+      "retail": null,
+      "employee": null
+     }
+    },
+    "promoters": {
+     "names": [
+      "Harjindersingh Jaswantsingh Sarna",
+      "Manjeetsingh Gurbirsingh Sarna"
+     ],
+     "holding_pre_pct": null,
+     "holding_post_pct": null,
+     "background": "Harjindersingh Jaswantsingh Sarna is Chairman & Whole-time Director with 34 years in the chemical sector. Manjeetsingh Gurbirsingh Sarna is Managing Director with 23 years of industry experience."
+    },
+    "concentration": {
+     "top_customers_pct": 55.53,
+     "govt_share_pct": null,
+     "note": "Top customer accounted for 23.49% and top 10 customers accounted for 55.53% of revenue from operations in Fiscal 2026."
+    },
+    "order_book_cr": null,
+    "litigation_note": "The company, promoters, and directors are involved in certain outstanding legal proceedings before various courts and tribunals.",
+    "strengths": [
+     "Expertise in complex chemistries handling over 15 chemistries and up to 15 multi-step unit operations and processes.",
+     "Extensive and expanding portfolio commercializing 168 products across three core specialty chemical families.",
+     "Diversified end-use exposure across textiles, pharmaceuticals, personal care, and performance chemicals mitigating sector-specific downturns.",
+     "Diversified customer base serving 264 customers in Fiscal 2026 with long-standing relationships.",
+     "Strategically located manufacturing facilities in Vapi, Gujarat with close connectivity to major western ports.",
+     "Healthy financial track record with 22.61% EBITDA margin and 21.91% RoNW in Fiscal 2026."
+    ],
+    "risks": [
+     {
+      "title": "Customer Concentration Risk",
+      "detail": "Top 10 customers contributed 55.53%, 56.25%, and 54.06% of revenue in FY26, FY25, and FY24 respectively, with no long-term contracts.",
+      "severity": "high"
+     },
+     {
+      "title": "Supplier Concentration Risk",
+      "detail": "Top 10 suppliers accounted for 59.35%, 64.79%, and 49.43% of raw material costs in FY26, FY25, and FY24 without firm supply commitments.",
+      "severity": "high"
+     },
+     {
+      "title": "Execution Risk for Proposed Greenfield Project",
+      "detail": "Capital expenditure for Manufacturing Facility 4 is estimated at ₹463.98 crore, carrying risks of cost overruns and implementation delays.",
+      "severity": "high"
+     },
+     {
+      "title": "End-use Industry Concentration",
+      "detail": "Textiles, pharmaceuticals, performance chemicals, personal care, and agro-chemicals collectively contributed 73.86% and 71.87% of revenue in FY26 and FY25.",
+      "severity": "medium"
+     },
+     {
+      "title": "Product Concentration Risk",
+      "detail": "Top 10 products contributed 53.27%, 52.73%, and 42.81% of revenue from operations in FY26, FY25, and FY24.",
+      "severity": "medium"
+     },
+     {
+      "title": "Export and Geopolitical Risks",
+      "detail": "Exports accounted for 21.65% of revenue in FY26 (25.54% in FY25), with China accounting for 31.49% of FY26 export revenues.",
+      "severity": "medium"
+     },
+     {
+      "title": "Geographic Concentration of Operations",
+      "detail": "All three existing manufacturing facilities, warehouses, and the proposed Greenfield Project are situated exclusively in Vapi, Gujarat.",
+      "severity": "medium"
+     },
+     {
+      "title": "Unsecured Demand Loans",
+      "detail": "The company had interest-free unsecured loans of ₹1.15 crore as of October 31, 2026, which are repayable on demand.",
+      "severity": "low"
+     }
+    ],
+    "source_doc": "RHP",
+    "notes": "Financial figures are standalone. Three-month stub period ended June 30, 2026 (Revenue ₹106.26 cr, PAT ₹25.25 cr) was excluded from period arrays. Company raised ₹99.00 crore in a Pre-IPO placement in December 2026."
+   },
+   "verification": {
+    "status": "ok",
+    "checked": 89,
+    "notFound": 0,
+    "issues": [],
+    "sourceDoc": "RHP"
+   },
+   "fetchedAt": "2026-12-24T15:21:38.151Z"
   },
   {
    "symbol": "SDE",
@@ -3447,709 +4150,6 @@
     "sourceDoc": "Prospectus"
    },
    "fetchedAt": "2026-12-24T15:21:32.442Z"
-  },
-  {
-   "symbol": "SUPREET",
-   "name": "Supreet Chemicals Limited",
-   "board": "Mainboard",
-   "status": "listed",
-   "open": "2026-12-22",
-   "close": "2026-12-24",
-   "timeline": {
-    "open": "2026-12-22",
-    "close": "2026-12-24",
-    "allotment": "2026-12-28",
-    "refund": "2026-12-29",
-    "demat": "2026-12-29",
-    "listing": "2026-12-30"
-   },
-   "allotment": "2026-12-28",
-   "listing": "2026-12-30",
-   "datesExpected": false,
-   "priceLow": 134,
-   "priceHigh": 142,
-   "lot": 105,
-   "faceValue": 2,
-   "issueShares": 28169014,
-   "issueSizeCr": 400,
-   "issueType": "Book Building",
-   "maxRetailAmount": 200000,
-   "issueDetail": "Initial Public Offering comprising of Fresh Issue aggregating up to Rs. 4,000 million. (Including Anchor Allocation portion of 84,50,703 Equity Shares)",
-   "upiCutoff": "24-Dec-2026 (upto 5:00 PM) The new cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence, investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate.",
-   "bids": {
-    "qib": {
-     "offered": 5970149,
-     "bid": 163460850,
-     "times": 27.379693538636975
-    },
-    "nii": {
-     "offered": 4477612,
-     "bid": 530669055,
-     "times": 118.5160873697855
-    },
-    "bnii": {
-     "offered": 2985075,
-     "bid": 422260230,
-     "times": 141.45715936785507
-    },
-    "snii": {
-     "offered": 1492537,
-     "bid": 108408825,
-     "times": 72.63392800312488
-    },
-    "retail": {
-     "offered": 10447762,
-     "bid": 197866935,
-     "times": 18.938690889015273
-    },
-    "employee": null,
-    "shareholders": null,
-    "other": null,
-    "total": {
-     "offered": 20895523,
-     "bid": 891996840,
-     "times": 42.68841894983916
-    }
-   },
-   "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-24T19:00:00+05:30",
-   "subsAsOnSource": "exchange",
-   "applyAs": [
-    {
-     "category": "Regular",
-     "priceLow": 134,
-     "priceHigh": 142,
-     "maxAmount": 200000,
-     "minAmount": 14910,
-     "lot": 105,
-     "note": "Retail individual investors"
-    },
-    {
-     "category": "HNI",
-     "priceLow": 134,
-     "priceHigh": 142,
-     "maxAmount": null,
-     "minAmount": 208740,
-     "lot": 105,
-     "note": "Non-institutional: bid above the retail limit"
-    }
-   ],
-   "minInvestment": 14910,
-   "minInvestmentLots": 1,
-   "contacts": {
-    "company": {
-     "address": "Fourth Phase, G.I.D.C., Pardi, Vapi, Gujarat – 396 195, India, Company Registration Number: 017944, Corporate Identity Number: U24231GJ1992PLC017944",
-     "phone": null,
-     "email": null,
-     "website": null,
-     "contactPerson": null
-    },
-    "registrar": {
-     "name": "MUFG Intime India Private Limited",
-     "address": "C 101, 1st Floor, Embassy 247, Lal Bhadur Shastri Marg, Vikhroli West,Mumbai 400 083, Maharashtra, India",
-     "phone": "+91 8108114949",
-     "email": "supreetchemicals.ipo@in.mpms.mufg.com",
-     "contactPerson": "Shanti Gopalkrishnan",
-     "website": "https://www.in.mpms.mufg.com"
-    },
-    "source": "NSE issue info + offer document"
-   },
-   "anchorSummary": null,
-   "bidSplit": [
-    {
-     "id": "1(a)",
-     "label": "Foreign Institutional Investors(FIIs)",
-     "offered": null,
-     "bid": 50100120,
-     "times": null
-    },
-    {
-     "id": "1(b)",
-     "label": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
-     "offered": null,
-     "bid": 30308985,
-     "times": null
-    },
-    {
-     "id": "1(c)",
-     "label": "Mutual funds",
-     "offered": null,
-     "bid": 4724790,
-     "times": null
-    },
-    {
-     "id": "1(d)",
-     "label": "Others",
-     "offered": null,
-     "bid": 78326955,
-     "times": null
-    },
-    {
-     "id": "2.1(a)",
-     "label": "Corporates",
-     "offered": null,
-     "bid": 3411870,
-     "times": null
-    },
-    {
-     "id": "2.1(b)",
-     "label": "Individuals(Other than RIIs)",
-     "offered": null,
-     "bid": 408991590,
-     "times": null
-    },
-    {
-     "id": "2.1(c)",
-     "label": "Others",
-     "offered": null,
-     "bid": 9856770,
-     "times": null
-    },
-    {
-     "id": "2.2(a)",
-     "label": "Corporates",
-     "offered": null,
-     "bid": 245280,
-     "times": null
-    },
-    {
-     "id": "2.2(b)",
-     "label": "Individuals(Other than RIIs)",
-     "offered": null,
-     "bid": 106016505,
-     "times": null
-    },
-    {
-     "id": "2.2(c)",
-     "label": "Others",
-     "offered": null,
-     "bid": 2147040,
-     "times": null
-    },
-    {
-     "id": "3(a)",
-     "label": "Cut Off",
-     "offered": null,
-     "bid": 173628315,
-     "times": null
-    },
-    {
-     "id": "3(b)",
-     "label": "Price bids",
-     "offered": null,
-     "bid": 24238620,
-     "times": null
-    }
-   ],
-   "nseInfo": {
-    "tickSize": "Re. 1",
-    "discount": null,
-    "faceValue": "Rs. 2 per Equity Share",
-    "bidLot": "105 Equity Shares and in multiples thereof",
-    "maxBidQib": "2,08,95,420 Equity Shares in multiple of 105 Equity Shares",
-    "maxBidNib": "1,49,25,330 Equity Shares in multiple of 105 Equity Shares",
-    "marketTimings": "10.00 a.m. to 5.00 p.m.",
-    "upiSubCategories": "IND (upto Rs. 5 Lakhs)",
-    "categories": "FI, IC, MF, FII, OTH, CO, IND, and NOH",
-    "remark": "The dedicated window provided for bid modification (modification of selected fields viz. DP ID/Client ID or Pan ID, Bank code and Location code) on T+1 day (T being last day of bidding) shall not be available now. The bid modification of selected fields shall be allowed during bidding period of IPO "
-   },
-   "anchorInvestors": null,
-   "demand": {
-    "asOn": "As on 24-Dec-2026 19:00:00 IST",
-    "totalBids": 892888815,
-    "timesSubscribed": 42.73,
-    "byPrice": {
-     "134": "89,28,88,815",
-     "135": "89,26,50,990",
-     "136": "89,25,98,805",
-     "137": "89,25,75,600",
-     "138": "89,25,42,210",
-     "139": "89,25,08,190",
-     "140": "89,24,91,810",
-     "141": "89,23,54,050",
-     "142": "89,22,91,785",
-     "Cut-Off": "17,36,79,135"
-    }
-   },
-   "registrar": {
-    "name": "MUFG Intime India Private Limited",
-    "address": "C 101, 1st Floor, Embassy 247, Lal Bhadur Shastri Marg, Vikhroli West,Mumbai 400 083, Maharashtra, India",
-    "contact": "Shanti Gopalkrishnan, +91 8108114949 , supreetchemicals.ipo@in.mpms.mufg.com"
-   },
-   "leadManagers": "IIFL Capital Services Limited",
-   "leadManagersList": [
-    "IIFL Capital Services Limited"
-   ],
-   "sponsorBank": "HDFC Bank Limited and ICICI Bank Limited",
-   "docs": {
-    "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_SUPREET.zip",
-    "anchor": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_SUPREET.zip"
-   },
-   "logo": null,
-   "documents": [
-    {
-     "label": "Price band ad / basis for issue price (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SUPREET.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Price band & basis"
-    },
-    {
-     "label": "Red Herring Prospectus (RHP) (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/RHP_SUPREET.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Offer document"
-    },
-    {
-     "label": "Bidding centres (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/BIDDING_CENTERS_SUPREET.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Application forms & centres"
-    },
-    {
-     "label": "Application form (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/FORMS_SUPREET.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Application forms & centres"
-    },
-    {
-     "label": "Security parameters (before anchor) (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/PREANCHOR_PARAMETERS_SUPREET.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Anchor investors"
-    },
-    {
-     "label": "Security parameters (after anchor) (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/POSTANCHOR_PARAMETERS_SUPREET.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Anchor investors"
-    },
-    {
-     "label": "Anchor investors allocation (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_SUPREET.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Anchor investors"
-    },
-    {
-     "label": "Prospectus (final) — SEBI copy",
-     "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798526567609.pdf",
-     "source": "SEBI",
-     "kind": "pdf-link",
-     "group": "Offer document"
-    },
-    {
-     "label": "GMP & schedule page",
-     "url": "https://www.investorgain.com/ipo/supreet-chemicals-ipo/1882/",
-     "source": "InvestorGain",
-     "kind": "link",
-     "group": "Links"
-    }
-   ],
-   "anchor": true,
-   "gmp": null,
-   "subHistory": [
-    {
-     "at": "2026-12-22T23:47:42.021Z",
-     "date": "2026-12-22",
-     "qib": 1.3354189317553047,
-     "bnii": 0.7528504308936962,
-     "snii": 0.4052160850953779,
-     "nii": 0.6369723415070354,
-     "retail": 0.477354863175482,
-     "total": 0.7567197528389216
-    },
-    {
-     "at": "2026-12-23T23:54:59.397Z",
-     "date": "2026-12-23",
-     "qib": 1.3378108318569604,
-     "bnii": 1.107519911560011,
-     "snii": 0.7003343970702234,
-     "nii": 0.9717914370427808,
-     "retail": 0.7409964928374134,
-     "total": 0.9609709218572802
-    },
-    {
-     "at": "2026-12-24T23:41:51.811Z",
-     "date": "2026-12-24",
-     "qib": 27.379693538636975,
-     "bnii": 141.45715936785507,
-     "snii": 72.63392800312488,
-     "nii": 118.5160873697855,
-     "retail": 18.938690889015273,
-     "total": 42.68841894983916
-    }
-   ],
-   "listingPerf": {
-    "dayOpen": 153,
-    "ltp": 143.38,
-    "exchange": "NSE",
-    "listDate": "2026-12-30",
-    "asOf": "2026-12-30",
-    "dayOpenGainPct": 7.75,
-    "ltpGainPct": 0.97
-   },
-   "checks": [
-    {
-     "field": "Issue size (Cr)",
-     "nse": 400,
-     "other": 400,
-     "ok": true
-    },
-    {
-     "field": "Lot size",
-     "nse": 105,
-     "other": 105,
-     "ok": true
-    },
-    {
-     "field": "Cap price",
-     "nse": 142,
-     "other": 142,
-     "ok": true
-    },
-    {
-     "field": "Close date",
-     "nse": "2026-12-24",
-     "other": "2026-12-24",
-     "ok": true
-    }
-   ],
-   "fundamentals": {
-    "company": "Supreet Chemicals Limited",
-    "basis": "Standalone",
-    "about": "Supreet Chemicals Limited is an Indian manufacturer of specialty chemical intermediates catering to textiles, pharmaceuticals, performance chemicals, personal care, and agrochemical industries. The company operates three functionally integrated manufacturing facilities in Vapi, Gujarat with an aggregate installed capacity of 6,962 MTPA. It sells domestically and exports to international markets including China, Mexico, and Thailand.",
-    "sector": "Specialty Chemicals",
-    "headquarters": "Vapi, Gujarat",
-    "founded_year": 1992,
-    "periods": [
-     "Mar-24",
-     "Mar-25",
-     "Mar-26"
-    ],
-    "financials": {
-     "total_assets": [
-      338.76,
-      519.15,
-      573.34
-     ],
-     "revenue": [
-      239.76,
-      362.55,
-      407.29
-     ],
-     "other_income": [
-      3.52,
-      6.6,
-      9.01
-     ],
-     "ebitda": [
-      40.33,
-      78.42,
-      92.08
-     ],
-     "pbt": [
-      34.82,
-      68.83,
-      79.72
-     ],
-     "pat": [
-      25.59,
-      51.92,
-      58.22
-     ],
-     "net_worth": [
-      186.48,
-      237.21,
-      294.19
-     ],
-     "reserves": [
-      173.78,
-      224.51,
-      281.48
-     ],
-     "borrowings": [
-      80.89,
-      200.7,
-      193.35
-     ],
-     "cash_and_bank": [
-      35.64,
-      83.2,
-      82.22
-     ],
-     "operating_cash_flow": [
-      8.64,
-      41.21,
-      54.1
-     ]
-    },
-    "kpi": {
-     "roce": [
-      15.26,
-      19.61,
-      19.63
-     ],
-     "ronw": [
-      14.68,
-      24.51,
-      21.91
-     ],
-     "roe": [
-      14.68,
-      24.51,
-      21.91
-     ],
-     "eps_basic": [
-      4.03,
-      8.17,
-      9.17
-     ],
-     "eps_diluted": [
-      4.03,
-      8.17,
-      9.17
-     ],
-     "pat_margin": [
-      10.52,
-      14.06,
-      13.99
-     ],
-     "ebitda_margin": [
-      16.82,
-      21.63,
-      22.61
-     ],
-     "debt_equity": null,
-     "current_ratio": null,
-     "nav_per_share": 46.31,
-     "pe_pre_ipo": null,
-     "pe_post_ipo": null,
-     "weighted_avg_eps": 7.98,
-     "other": [
-      {
-       "name": "Capacity Utilization",
-       "unit": "%",
-       "values": [
-        71.27,
-        74.29,
-        83.38
-       ]
-      },
-      {
-       "name": "Commercialized Products",
-       "unit": "Count",
-       "values": [
-        114,
-        null,
-        168
-       ]
-      },
-      {
-       "name": "Customer Count",
-       "unit": "Count",
-       "values": [
-        192,
-        215,
-        264
-       ]
-      }
-     ]
-    },
-    "peers": [
-     {
-      "name": "Deepak Nitrite Ltd",
-      "revenue_cr": 7887.07,
-      "face_value": 2,
-      "cmp": null,
-      "eps_basic": 40.36,
-      "eps_diluted": 40.36,
-      "nav": 427.94,
-      "pe": 38.01,
-      "ronw": 9.81
-     },
-     {
-      "name": "Aarti Industries Ltd",
-      "revenue_cr": 8286.1,
-      "face_value": 5,
-      "cmp": null,
-      "eps_basic": 11.56,
-      "eps_diluted": 11.55,
-      "nav": 164.23,
-      "pe": 37.74,
-      "ronw": 7.25
-     },
-     {
-      "name": "Atul Ltd",
-      "revenue_cr": 6273.54,
-      "face_value": 10,
-      "cmp": null,
-      "eps_basic": 230.25,
-      "eps_diluted": 230.25,
-      "nav": 2113.31,
-      "pe": 21.96,
-      "ronw": 11.47
-     },
-     {
-      "name": "Balaji Amines Ltd",
-      "revenue_cr": 1424.98,
-      "face_value": 2,
-      "cmp": null,
-      "eps_basic": 51.6,
-      "eps_diluted": 51.6,
-      "nav": 610,
-      "pe": 37.05,
-      "ronw": 8.75
-     },
-     {
-      "name": "Alkyl Amines Chemicals Ltd",
-      "revenue_cr": 1535.86,
-      "face_value": 2,
-      "cmp": null,
-      "eps_basic": 35.2,
-      "eps_diluted": 35.15,
-      "nav": 299.81,
-      "pe": 44.98,
-      "ronw": 12.26
-     },
-     {
-      "name": "Neogen Chemicals Ltd",
-      "revenue_cr": 861.96,
-      "face_value": 10,
-      "cmp": null,
-      "eps_basic": 10.9,
-      "eps_diluted": 10.9,
-      "nav": 309.4,
-      "pe": 269.2,
-      "ronw": 3.58
-     },
-     {
-      "name": "Rossari Biotech Ltd",
-      "revenue_cr": 2396.37,
-      "face_value": 2,
-      "cmp": null,
-      "eps_basic": 26.95,
-      "eps_diluted": 26.93,
-      "nav": 240.75,
-      "pe": 15.22,
-      "ronw": 11.85
-     }
-    ],
-    "issue": {
-     "price_low": null,
-     "price_high": null,
-     "total_issue_cr": 400,
-     "fresh_issue_cr": 400,
-     "ofs_cr": null,
-     "fresh_issue_shares": null,
-     "ofs_shares": null,
-     "pre_issue_shares": null,
-     "post_issue_shares": null,
-     "face_value": 2,
-     "objects": [
-      {
-       "purpose": "Financing the capital expenditure requirements towards Manufacturing Facility 4 (Proposed Greenfield Project)",
-       "amount_cr": 272.5
-      },
-      {
-       "purpose": "Repayment or prepayment, in full or in part, of certain outstanding borrowings",
-       "amount_cr": 65
-      },
-      {
-       "purpose": "General corporate purposes",
-       "amount_cr": null
-      }
-     ],
-     "reservation_pct": {
-      "anchor": null,
-      "qib": null,
-      "nii": null,
-      "retail": null,
-      "employee": null
-     }
-    },
-    "promoters": {
-     "names": [
-      "Harjindersingh Jaswantsingh Sarna",
-      "Manjeetsingh Gurbirsingh Sarna"
-     ],
-     "holding_pre_pct": null,
-     "holding_post_pct": null,
-     "background": "Harjindersingh Jaswantsingh Sarna is Chairman & Whole-time Director with 34 years in the chemical sector. Manjeetsingh Gurbirsingh Sarna is Managing Director with 23 years of industry experience."
-    },
-    "concentration": {
-     "top_customers_pct": 55.53,
-     "govt_share_pct": null,
-     "note": "Top customer accounted for 23.49% and top 10 customers accounted for 55.53% of revenue from operations in Fiscal 2026."
-    },
-    "order_book_cr": null,
-    "litigation_note": "The company, promoters, and directors are involved in certain outstanding legal proceedings before various courts and tribunals.",
-    "strengths": [
-     "Expertise in complex chemistries handling over 15 chemistries and up to 15 multi-step unit operations and processes.",
-     "Extensive and expanding portfolio commercializing 168 products across three core specialty chemical families.",
-     "Diversified end-use exposure across textiles, pharmaceuticals, personal care, and performance chemicals mitigating sector-specific downturns.",
-     "Diversified customer base serving 264 customers in Fiscal 2026 with long-standing relationships.",
-     "Strategically located manufacturing facilities in Vapi, Gujarat with close connectivity to major western ports.",
-     "Healthy financial track record with 22.61% EBITDA margin and 21.91% RoNW in Fiscal 2026."
-    ],
-    "risks": [
-     {
-      "title": "Customer Concentration Risk",
-      "detail": "Top 10 customers contributed 55.53%, 56.25%, and 54.06% of revenue in FY26, FY25, and FY24 respectively, with no long-term contracts.",
-      "severity": "high"
-     },
-     {
-      "title": "Supplier Concentration Risk",
-      "detail": "Top 10 suppliers accounted for 59.35%, 64.79%, and 49.43% of raw material costs in FY26, FY25, and FY24 without firm supply commitments.",
-      "severity": "high"
-     },
-     {
-      "title": "Execution Risk for Proposed Greenfield Project",
-      "detail": "Capital expenditure for Manufacturing Facility 4 is estimated at ₹463.98 crore, carrying risks of cost overruns and implementation delays.",
-      "severity": "high"
-     },
-     {
-      "title": "End-use Industry Concentration",
-      "detail": "Textiles, pharmaceuticals, performance chemicals, personal care, and agro-chemicals collectively contributed 73.86% and 71.87% of revenue in FY26 and FY25.",
-      "severity": "medium"
-     },
-     {
-      "title": "Product Concentration Risk",
-      "detail": "Top 10 products contributed 53.27%, 52.73%, and 42.81% of revenue from operations in FY26, FY25, and FY24.",
-      "severity": "medium"
-     },
-     {
-      "title": "Export and Geopolitical Risks",
-      "detail": "Exports accounted for 21.65% of revenue in FY26 (25.54% in FY25), with China accounting for 31.49% of FY26 export revenues.",
-      "severity": "medium"
-     },
-     {
-      "title": "Geographic Concentration of Operations",
-      "detail": "All three existing manufacturing facilities, warehouses, and the proposed Greenfield Project are situated exclusively in Vapi, Gujarat.",
-      "severity": "medium"
-     },
-     {
-      "title": "Unsecured Demand Loans",
-      "detail": "The company had interest-free unsecured loans of ₹1.15 crore as of October 31, 2026, which are repayable on demand.",
-      "severity": "low"
-     }
-    ],
-    "source_doc": "RHP",
-    "notes": "Financial figures are standalone. Three-month stub period ended June 30, 2026 (Revenue ₹106.26 cr, PAT ₹25.25 cr) was excluded from period arrays. Company raised ₹99.00 crore in a Pre-IPO placement in December 2026."
-   },
-   "verification": {
-    "status": "ok",
-    "checked": 89,
-    "notFound": 0,
-    "issues": [],
-    "sourceDoc": "RHP"
-   },
-   "fetchedAt": "2026-12-24T15:21:38.151Z"
   },
   {
    "symbol": "KBUILD",
@@ -10792,6 +10792,326 @@
    "fetchedAt": "2026-12-18T12:50:07.382Z"
   },
   {
+   "symbol": "DASRA",
+   "name": "Dasra Healthcare Limited",
+   "board": "SME",
+   "status": "listed",
+   "open": "2026-12-15",
+   "close": "2026-12-17",
+   "timeline": {
+    "open": "2026-12-15",
+    "close": "2026-12-17",
+    "allotment": "2026-12-18",
+    "refund": "2026-12-21",
+    "demat": "2026-12-21",
+    "listing": "2026-12-22"
+   },
+   "allotment": "2026-12-18",
+   "listing": "2026-12-22",
+   "datesExpected": false,
+   "priceLow": 184,
+   "priceHigh": 194,
+   "lot": 600,
+   "faceValue": 10,
+   "issueShares": 3750000,
+   "issueSizeCr": 72.75,
+   "issueType": "Book Building",
+   "maxRetailAmount": null,
+   "issueDetail": "Initial Public Offer comprising of fresh issue of up to 37,50,000 Equity Shares (including Market Maker portion of 1,89,000 Equity Shares)",
+   "upiCutoff": "17-Dec-2026 (upto 5:00 PM) The cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate.",
+   "bids": {
+    "qib": {
+     "offered": 37800,
+     "bid": 142200,
+     "times": 3.76,
+     "applications": 2
+    },
+    "nii": {
+     "offered": 943200,
+     "bid": 2196600,
+     "times": 2.33,
+     "applications": 423
+    },
+    "bnii": {
+     "offered": 628800,
+     "bid": 1428600,
+     "times": 2.27,
+     "applications": 140
+    },
+    "snii": {
+     "offered": 314400,
+     "bid": 768000,
+     "times": 2.44,
+     "applications": 283
+    },
+    "retail": {
+     "offered": 2580000,
+     "bid": 5461200,
+     "times": 2.12,
+     "applications": 4551
+    },
+    "employee": null,
+    "shareholders": null,
+    "other": null,
+    "marketMaker": {
+     "offered": 189000,
+     "bid": null,
+     "times": null
+    },
+    "total": {
+     "offered": 3750000,
+     "bid": 7800000,
+     "times": 2.08
+    }
+   },
+   "bidsSource": "NSE bid details + NSE security-parameters PDF (shares offered)",
+   "subsAsOn": "2026-12-17T19:00:00+05:30",
+   "subsAsOnSource": "exchange",
+   "applyAs": [
+    {
+     "category": "Regular",
+     "priceLow": 184,
+     "priceHigh": 194,
+     "maxAmount": null,
+     "minAmount": null,
+     "lot": 600,
+     "note": "Retail individual investors"
+    }
+   ],
+   "minInvestment": null,
+   "minInvestmentLots": null,
+   "contacts": {
+    "company": null,
+    "registrar": {
+     "name": "Bigshare Services Private Limited",
+     "address": "Office No. S6 2, 6th Floor, Pinnacle Business Park, Next to Ahura Centre, Mahakali Caves Road, Andheri (East), Mumbai 400093",
+     "phone": "+91 22 6263 8200",
+     "email": "ipo@bigshareonline.com",
+     "contactPerson": "Asif Sayyed",
+     "website": null
+    },
+    "source": "NSE issue info"
+   },
+   "anchorSummary": null,
+   "bidSplit": [
+    {
+     "id": "1(a)",
+     "label": "Foreign Institutional Investors(FIIs)",
+     "offered": null,
+     "bid": 37800,
+     "times": null
+    },
+    {
+     "id": "1(b)",
+     "label": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    },
+    {
+     "id": "1(c)",
+     "label": "Mutual funds",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    },
+    {
+     "id": "1(d)",
+     "label": "Others",
+     "offered": null,
+     "bid": 104400,
+     "times": null
+    },
+    {
+     "id": "2.1(a)",
+     "label": "Corporates",
+     "offered": null,
+     "bid": 189000,
+     "times": null
+    },
+    {
+     "id": "2.1(b)",
+     "label": "Individuals(Other than RIIs)",
+     "offered": null,
+     "bid": 1239600,
+     "times": null
+    },
+    {
+     "id": "2.1(c)",
+     "label": "Others",
+     "offered": null,
+     "bid": 0,
+     "times": null
+    },
+    {
+     "id": "2.2(a)",
+     "label": "Corporates",
+     "offered": null,
+     "bid": 1800,
+     "times": null
+    },
+    {
+     "id": "2.2(b)",
+     "label": "Individuals(Other than RIIs)",
+     "offered": null,
+     "bid": 754800,
+     "times": null
+    },
+    {
+     "id": "2.2(c)",
+     "label": "Others",
+     "offered": null,
+     "bid": 11400,
+     "times": null
+    }
+   ],
+   "nseInfo": {
+    "tickSize": "Re.1",
+    "discount": null,
+    "faceValue": "Rs.10 per Equity Share",
+    "bidLot": null,
+    "maxBidQib": null,
+    "maxBidNib": null,
+    "marketTimings": "10.00 a.m. to 5.00 p.m. (Bidding Timings on Issue Closure upto 4:00 P.M.)",
+    "upiSubCategories": "IND (Up to Rs. 5,00,000)",
+    "categories": "FI, IC, MF, FII, OTH, CO, IND and NOH",
+    "remark": null
+   },
+   "anchorInvestors": null,
+   "demand": {
+    "asOn": "As on 17-Dec-2026 19:00:00 IST",
+    "totalBids": 7800000,
+    "timesSubscribed": 2.08,
+    "byPrice": {
+     "184": "78,00,000",
+     "185": "67,90,200",
+     "186": "67,89,000",
+     "188": "67,87,800",
+     "189": "67,85,400",
+     "190": "67,84,200",
+     "191": "67,77,000",
+     "193": "67,74,600",
+     "194": "67,73,400"
+    }
+   },
+   "registrar": {
+    "name": "Bigshare Services Private Limited",
+    "address": "Office No. S6 2, 6th Floor, Pinnacle Business Park, Next to Ahura Centre, Mahakali Caves Road, Andheri (East), Mumbai 400093",
+    "contact": "Asif Sayyed , +91 22 6263 8200 , ipo@bigshareonline.com"
+   },
+   "leadManagers": "Mark Corporate Advisors Private Limited",
+   "leadManagersList": [
+    "Mark Corporate Advisors Private Limited"
+   ],
+   "sponsorBank": "Axis Bank Limited",
+   "docs": {
+    "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_DASRA.zip",
+    "anchor": null
+   },
+   "logo": "data/logos/DASRA.png",
+   "documents": [
+    {
+     "label": "Red Herring Prospectus (RHP) (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/RHP_DASRA.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Offer document"
+    },
+    {
+     "label": "Price band ad / basis for issue price (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/RATIOS_DASRA.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Price band & basis"
+    },
+    {
+     "label": "Application form (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/FORMS_DASRA.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Application forms & centres"
+    },
+    {
+     "label": "Security parameters (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/LIVE_PARAMETERS_DASRA.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Anchor investors"
+    },
+    {
+     "label": "GMP & schedule page",
+     "url": "https://www.investorgain.com/ipo/dasra-healthcare-ipo/1680/",
+     "source": "InvestorGain",
+     "kind": "link",
+     "group": "Links"
+    }
+   ],
+   "anchor": false,
+   "gmp": null,
+   "subHistory": [
+    {
+     "at": "2026-12-15T23:57:33.836Z",
+     "date": "2026-12-15",
+     "qib": null,
+     "bnii": null,
+     "snii": null,
+     "nii": null,
+     "retail": null,
+     "total": 0.33
+    },
+    {
+     "at": "2026-12-16T23:44:34.899Z",
+     "date": "2026-12-16",
+     "qib": null,
+     "bnii": null,
+     "snii": null,
+     "nii": null,
+     "retail": null,
+     "total": 0.46
+    },
+    {
+     "at": "2026-12-17T23:55:45.834Z",
+     "date": "2026-12-17",
+     "qib": null,
+     "bnii": null,
+     "snii": null,
+     "nii": null,
+     "retail": null,
+     "total": 2.08
+    }
+   ],
+   "listingPerf": null,
+   "checks": [
+    {
+     "field": "Issue size (Cr)",
+     "nse": 72.75,
+     "other": 72.75,
+     "ok": true
+    },
+    {
+     "field": "Lot size",
+     "nse": 600,
+     "other": 600,
+     "ok": true
+    },
+    {
+     "field": "Cap price",
+     "nse": 194,
+     "other": 194,
+     "ok": true
+    },
+    {
+     "field": "Close date",
+     "nse": "2026-12-17",
+     "other": "2026-12-17",
+     "ok": true
+    }
+   ],
+   "fundamentals": null,
+   "verification": null,
+   "fetchedAt": "2026-12-17T17:38:33.429Z"
+  },
+  {
    "symbol": "ADD",
    "name": "Alps Digital Devices Limited",
    "board": "SME",
@@ -11113,105 +11433,117 @@
    "fetchedAt": "2026-12-17T17:38:27.718Z"
   },
   {
-   "symbol": "DASRA",
-   "name": "Dasra Healthcare Limited",
-   "board": "SME",
+   "symbol": "PRISMOYO",
+   "name": "Oravel Stays Limited",
+   "board": "Mainboard",
    "status": "listed",
-   "open": "2026-12-15",
-   "close": "2026-12-17",
+   "open": "2026-12-11",
+   "close": "2026-12-15",
    "timeline": {
-    "open": "2026-12-15",
-    "close": "2026-12-17",
-    "allotment": "2026-12-18",
-    "refund": "2026-12-21",
-    "demat": "2026-12-21",
-    "listing": "2026-12-22"
+    "open": "2026-12-11",
+    "close": "2026-12-15",
+    "allotment": "2026-12-16",
+    "refund": "2026-12-17",
+    "demat": "2026-12-17",
+    "listing": "2026-12-18"
    },
-   "allotment": "2026-12-18",
-   "listing": "2026-12-22",
+   "allotment": "2026-12-16",
+   "listing": "2026-12-18",
    "datesExpected": false,
-   "priceLow": 184,
-   "priceHigh": 194,
-   "lot": 600,
-   "faceValue": 10,
-   "issueShares": 3750000,
-   "issueSizeCr": 72.75,
+   "priceLow": 12,
+   "priceHigh": 13,
+   "lot": 1153,
+   "faceValue": 1,
+   "issueShares": 2576923077,
+   "issueSizeCr": 3350,
    "issueType": "Book Building",
-   "maxRetailAmount": null,
-   "issueDetail": "Initial Public Offer comprising of fresh issue of up to 37,50,000 Equity Shares (including Market Maker portion of 1,89,000 Equity Shares)",
-   "upiCutoff": "17-Dec-2026 (upto 5:00 PM) The cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate.",
+   "maxRetailAmount": 200000,
+   "issueDetail": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 33,500 million (Including Eligible Employee Reservation portion aggregating up to Rs. 10 million and Anchor Allocation portion of 1,15,92,69,231 Equity Shares)",
+   "upiCutoff": "15-Dec-2026 (upto 5:00 PM) The new cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence, investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate.",
    "bids": {
     "qib": {
-     "offered": 37800,
-     "bid": 142200,
-     "times": 3.76,
-     "applications": 2
+     "offered": 837250000,
+     "bid": 895852175,
+     "times": 1.0699936398925052
     },
     "nii": {
-     "offered": 943200,
-     "bid": 2196600,
-     "times": 2.33,
-     "applications": 423
+     "offered": 418624999,
+     "bid": 257200863,
+     "times": 0.6143944189056899
     },
     "bnii": {
-     "offered": 628800,
-     "bid": 1428600,
-     "times": 2.27,
-     "applications": 140
+     "offered": 279083333,
+     "bid": 133421701,
+     "times": 0.478071189582647
     },
     "snii": {
-     "offered": 314400,
-     "bid": 768000,
-     "times": 2.44,
-     "applications": 283
+     "offered": 139541666,
+     "bid": 123779162,
+     "times": 0.8870408785287113
     },
     "retail": {
-     "offered": 2580000,
-     "bid": 5461200,
-     "times": 2.12,
-     "applications": 4551
+     "offered": 279083333,
+     "bid": 488292041,
+     "times": 1.7496280976406426
     },
-    "employee": null,
+    "employee": {
+     "offered": 909090,
+     "bid": 8513752,
+     "times": 9.365136565136565
+    },
     "shareholders": null,
     "other": null,
-    "marketMaker": {
-     "offered": 189000,
-     "bid": null,
-     "times": null
-    },
     "total": {
-     "offered": 3750000,
-     "bid": 7800000,
-     "times": 2.08
+     "offered": 1535867422,
+     "bid": 1649858831,
+     "times": 1.0742195630737195
     }
    },
-   "bidsSource": "NSE bid details + NSE security-parameters PDF (shares offered)",
-   "subsAsOn": "2026-12-17T19:00:00+05:30",
+   "bidsSource": "NSE bid table",
+   "subsAsOn": "2026-12-15T11:54:00+05:30",
    "subsAsOnSource": "exchange",
    "applyAs": [
     {
      "category": "Regular",
-     "priceLow": 184,
-     "priceHigh": 194,
-     "maxAmount": null,
-     "minAmount": null,
-     "lot": 600,
+     "priceLow": 12,
+     "priceHigh": 13,
+     "maxAmount": 200000,
+     "minAmount": 14989,
+     "lot": 1153,
      "note": "Retail individual investors"
+    },
+    {
+     "category": "Employee",
+     "priceLow": null,
+     "priceHigh": null,
+     "maxAmount": 500000,
+     "minAmount": null,
+     "lot": 1153,
+     "note": "Discount not stated"
+    },
+    {
+     "category": "HNI",
+     "priceLow": 12,
+     "priceHigh": 13,
+     "maxAmount": null,
+     "minAmount": 209846,
+     "lot": 1153,
+     "note": "Non-institutional: bid above the retail limit"
     }
    ],
-   "minInvestment": null,
-   "minInvestmentLots": null,
+   "minInvestment": 14989,
+   "minInvestmentLots": 1,
    "contacts": {
     "company": null,
     "registrar": {
-     "name": "Bigshare Services Private Limited",
-     "address": "Office No. S6 2, 6th Floor, Pinnacle Business Park, Next to Ahura Centre, Mahakali Caves Road, Andheri (East), Mumbai 400093",
-     "phone": "+91 22 6263 8200",
-     "email": "ipo@bigshareonline.com",
-     "contactPerson": "Asif Sayyed",
-     "website": null
+     "name": "MUFG Intime India Private Limited",
+     "address": "C 101, Embassy 247, LBS Marg, Vikhroli (West) Mumbai 400 083 Maharashtra, India",
+     "phone": "+91 81081 14949",
+     "email": "oravelstays.ipo@in.mpms.mufg.com",
+     "contactPerson": "Shanti Gopalkrishnan",
+     "website": "https://www.in.mpms.mufg.com"
     },
-    "source": "NSE issue info"
+    "source": "NSE issue info + offer document"
    },
    "anchorSummary": null,
    "bidSplit": [
@@ -11219,14 +11551,14 @@
      "id": "1(a)",
      "label": "Foreign Institutional Investors(FIIs)",
      "offered": null,
-     "bid": 37800,
+     "bid": 391403145,
      "times": null
     },
     {
      "id": "1(b)",
      "label": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
      "offered": null,
-     "bid": 0,
+     "bid": 76939690,
      "times": null
     },
     {
@@ -11240,197 +11572,554 @@
      "id": "1(d)",
      "label": "Others",
      "offered": null,
-     "bid": 104400,
+     "bid": 427509340,
      "times": null
     },
     {
      "id": "2.1(a)",
      "label": "Corporates",
      "offered": null,
-     "bid": 189000,
+     "bid": 39107454,
      "times": null
     },
     {
      "id": "2.1(b)",
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 1239600,
+     "bid": 91179240,
      "times": null
     },
     {
      "id": "2.1(c)",
      "label": "Others",
      "offered": null,
-     "bid": 0,
+     "bid": 3135007,
      "times": null
     },
     {
      "id": "2.2(a)",
      "label": "Corporates",
      "offered": null,
-     "bid": 1800,
+     "bid": 1019252,
      "times": null
     },
     {
      "id": "2.2(b)",
      "label": "Individuals(Other than RIIs)",
      "offered": null,
-     "bid": 754800,
+     "bid": 117750125,
      "times": null
     },
     {
      "id": "2.2(c)",
      "label": "Others",
      "offered": null,
-     "bid": 11400,
+     "bid": 5009785,
+     "times": null
+    },
+    {
+     "id": "3(a)",
+     "label": "Cut Off",
+     "offered": null,
+     "bid": 442280423,
+     "times": null
+    },
+    {
+     "id": "3(b)",
+     "label": "Price bids",
+     "offered": null,
+     "bid": 46011618,
+     "times": null
+    },
+    {
+     "id": "4(a)",
+     "label": "Cut Off",
+     "offered": null,
+     "bid": 7435697,
+     "times": null
+    },
+    {
+     "id": "4(b)",
+     "label": "Price Bids",
+     "offered": null,
+     "bid": 1078055,
      "times": null
     }
    ],
    "nseInfo": {
-    "tickSize": "Re.1",
-    "discount": null,
-    "faceValue": "Rs.10 per Equity Share",
-    "bidLot": null,
-    "maxBidQib": null,
-    "maxBidNib": null,
-    "marketTimings": "10.00 a.m. to 5.00 p.m. (Bidding Timings on Issue Closure upto 4:00 P.M.)",
-    "upiSubCategories": "IND (Up to Rs. 5,00,000)",
-    "categories": "FI, IC, MF, FII, OTH, CO, IND and NOH",
-    "remark": null
+    "tickSize": "Re. 1",
+    "discount": "Re. 1 per equity share to Eligible Employees",
+    "faceValue": "Re. 1 per Equity Share",
+    "bidLot": "1153 Equity Shares and in multiples thereof",
+    "maxBidQib": "1,53,49,57,769 Equity Shares in multiple of 1153 Equity Shares",
+    "maxBidNib": "69,77,07,972 Equity Shares in multiple of 1153 Equity Shares",
+    "marketTimings": "10.00 a.m. to 5.00 p.m.",
+    "upiSubCategories": "IND and EMP (upto 5 Lakhs)",
+    "categories": "FI, IC, MF, FII, OTH, CO, IND, NOH and EMP",
+    "remark": "The dedicated window provided for bid modification (modification of selected fields viz. DP ID/Client ID or Pan ID, Bank code and Location code) on T+1 day (T being last day of bidding) shall not be available now. The bid modification of selected fields shall be allowed during bidding period of IPO "
    },
    "anchorInvestors": null,
    "demand": {
-    "asOn": "As on 17-Dec-2026 19:00:00 IST",
-    "totalBids": 7800000,
-    "timesSubscribed": 2.08,
+    "asOn": "As on 15-Dec-2026 11:54:00 IST",
+    "totalBids": 1650366151,
+    "timesSubscribed": 1.07,
     "byPrice": {
-     "184": "78,00,000",
-     "185": "67,90,200",
-     "186": "67,89,000",
-     "188": "67,87,800",
-     "189": "67,85,400",
-     "190": "67,84,200",
-     "191": "67,77,000",
-     "193": "67,74,600",
-     "194": "67,73,400"
+     "12": "1,65,03,66,151",
+     "13": "1,64,35,56,533",
+     "Cut-Off": "44,97,24,191"
     }
    },
    "registrar": {
-    "name": "Bigshare Services Private Limited",
-    "address": "Office No. S6 2, 6th Floor, Pinnacle Business Park, Next to Ahura Centre, Mahakali Caves Road, Andheri (East), Mumbai 400093",
-    "contact": "Asif Sayyed , +91 22 6263 8200 , ipo@bigshareonline.com"
+    "name": "MUFG Intime India Private Limited",
+    "address": "C 101, Embassy 247, LBS Marg, Vikhroli (West) Mumbai 400 083 Maharashtra, India",
+    "contact": "Shanti Gopalkrishnan, +91 81081 14949, oravelstays.ipo@in.mpms.mufg.com"
    },
-   "leadManagers": "Mark Corporate Advisors Private Limited",
+   "leadManagers": "Axis Capital Limited, Citigroup Global Markets India Private Limited, Goldman Sachs (India) Securities Private Limited, ICICI Securities Limited, InCred Capital Financial Services Limited, Intensive Fiscal Services Private Limited, JM Financial Limited and SBI Capital Markets Limited",
    "leadManagersList": [
-    "Mark Corporate Advisors Private Limited"
+    "Axis Capital Limited",
+    "Citigroup Global Markets India Private Limited",
+    "Goldman Sachs (India) Securities Private Limited",
+    "ICICI Securities Limited",
+    "InCred Capital Financial Services Limited",
+    "Intensive Fiscal Services Private Limited",
+    "JM Financial Limited",
+    "SBI Capital Markets Limited"
    ],
-   "sponsorBank": "Axis Bank Limited",
+   "sponsorBank": "Axis Bank Limited and ICICI Bank Limited",
    "docs": {
-    "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_DASRA.zip",
-    "anchor": null
+    "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_PRISMOYO.zip",
+    "anchor": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_PRISMOYO.zip"
    },
-   "logo": "data/logos/DASRA.png",
+   "logo": null,
    "documents": [
     {
-     "label": "Red Herring Prospectus (RHP) (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/RHP_DASRA.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Offer document"
-    },
-    {
      "label": "Price band ad / basis for issue price (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/RATIOS_DASRA.zip",
+     "url": "https://nsearchives.nseindia.com/content/ipo/RATIOS_PRISMOYO.zip",
      "source": "NSE",
      "kind": "zip",
      "group": "Price band & basis"
     },
     {
-     "label": "Application form (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/FORMS_DASRA.zip",
+     "label": "Red Herring Prospectus (RHP) (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/RHP_PRISMOYO.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Offer document"
+    },
+    {
+     "label": "Bidding centres (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/BIDDING_CENTERS_PRISMOYO.zip",
      "source": "NSE",
      "kind": "zip",
      "group": "Application forms & centres"
     },
     {
-     "label": "Security parameters (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/LIVE_PARAMETERS_DASRA.zip",
+     "label": "Application form (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/FORMS_PRISMOYO.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Application forms & centres"
+    },
+    {
+     "label": "Security parameters (before anchor) (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/PREANCHOR_PARAMETERS_PRISMOYO.zip",
      "source": "NSE",
      "kind": "zip",
      "group": "Anchor investors"
     },
     {
-     "label": "GMP & schedule page",
-     "url": "https://www.investorgain.com/ipo/dasra-healthcare-ipo/1680/",
-     "source": "InvestorGain",
-     "kind": "link",
-     "group": "Links"
+     "label": "Security parameters (after anchor) (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/POSTANCHOR_PARAMETERS_PRISMOYO.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Anchor investors"
+    },
+    {
+     "label": "Anchor investors allocation (zip from NSE)",
+     "url": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_PRISMOYO.zip",
+     "source": "NSE",
+     "kind": "zip",
+     "group": "Anchor investors"
+    },
+    {
+     "label": "RHP — SEBI copy",
+     "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797483707980.pdf",
+     "source": "SEBI",
+     "kind": "pdf-link",
+     "group": "Offer document"
     }
    ],
-   "anchor": false,
+   "anchor": null,
    "gmp": null,
    "subHistory": [
     {
-     "at": "2026-12-15T23:57:33.836Z",
+     "at": "2026-12-11T23:50:44.238Z",
+     "date": "2026-12-11",
+     "qib": 0.5061866240668856,
+     "bnii": 0.152105109766623,
+     "snii": 0.10735810621610323,
+     "nii": 0.13718944195207988,
+     "retail": 0.47136595577350365,
+     "total": 0.40079217202121237
+    },
+    {
+     "at": "2026-12-12T23:52:22.194Z",
+     "date": "2026-12-12",
+     "qib": 0.5061866240668856,
+     "bnii": 0.152105109766623,
+     "snii": 0.10735810621610323,
+     "nii": 0.13718944195207988,
+     "retail": 0.47136595577350365,
+     "total": 0.40079217202121237
+    },
+    {
+     "at": "2026-12-13T23:54:09.911Z",
+     "date": "2026-12-13",
+     "qib": 0.5061866240668856,
+     "bnii": 0.152105109766623,
+     "snii": 0.10735810621610323,
+     "nii": 0.13718944195207988,
+     "retail": 0.47136595577350365,
+     "total": 0.40079217202121237
+    },
+    {
+     "at": "2026-12-14T23:40:57.557Z",
+     "date": "2026-12-14",
+     "qib": 0.8171337509704389,
+     "bnii": 0.31886423328619196,
+     "snii": 0.5754520087211801,
+     "nii": 0.40439349156021137,
+     "retail": 1.3262440183054571,
+     "total": 0.8011076394847836
+    },
+    {
+     "at": "2026-12-15T23:57:33.839Z",
      "date": "2026-12-15",
-     "qib": null,
-     "bnii": null,
-     "snii": null,
-     "nii": null,
-     "retail": null,
-     "total": 0.33
-    },
-    {
-     "at": "2026-12-16T23:44:34.899Z",
-     "date": "2026-12-16",
-     "qib": null,
-     "bnii": null,
-     "snii": null,
-     "nii": null,
-     "retail": null,
-     "total": 0.46
-    },
-    {
-     "at": "2026-12-17T23:55:45.834Z",
-     "date": "2026-12-17",
-     "qib": null,
-     "bnii": null,
-     "snii": null,
-     "nii": null,
-     "retail": null,
-     "total": 2.08
+     "qib": 1.0699936398925052,
+     "bnii": 0.478071189582647,
+     "snii": 0.8870408785287113,
+     "nii": 0.6143944189056899,
+     "retail": 1.7496280976406426,
+     "total": 1.0742195630737195
     }
    ],
-   "listingPerf": null,
-   "checks": [
-    {
-     "field": "Issue size (Cr)",
-     "nse": 72.75,
-     "other": 72.75,
-     "ok": true
+   "listingPerf": {
+    "dayOpen": 16.290000915527344,
+    "ltp": 16.4,
+    "exchange": "NSE",
+    "listDate": "2026-12-30",
+    "asOf": "2026-12-30",
+    "dayOpenGainPct": 25.31,
+    "ltpGainPct": 26.15
+   },
+   "checks": [],
+   "fundamentals": {
+    "company": "Prism (formerly Oravel Stays Limited)",
+    "basis": "Consolidated",
+    "about": "Prism operates a global technology-driven hospitality platform connecting Patrons (property owners, lessors, and operators) with Customers seeking short-stay accommodation. The company offers technology, branding, dynamic pricing, and operational solutions across hotels, vacation homes, and listings. Operating an asset-light model across more than 35 countries, it had over 314,000 storefronts globally as of June 30, 2026.",
+    "sector": "Hospitality & Travel Technology",
+    "headquarters": null,
+    "founded_year": 2012,
+    "periods": [
+     "Mar-24",
+     "Mar-25",
+     "Mar-26"
+    ],
+    "financials": {
+     "total_assets": [
+      6443.47,
+      16695.32,
+      20019.9
+     ],
+     "revenue": [
+      5388.79,
+      6252.83,
+      9357.98
+     ],
+     "other_income": [
+      152.8,
+      73.06,
+      339.94
+     ],
+     "ebitda": [
+      1279.98,
+      953.43,
+      2885.07
+     ],
+     "pbt": [
+      235.82,
+      -489.32,
+      398.93
+     ],
+     "pat": [
+      229.58,
+      244.82,
+      994.18
+     ],
+     "net_worth": [
+      1860.81,
+      4768.17,
+      6876.99
+     ],
+     "reserves": [
+      1725.83,
+      4089.43,
+      5971.66
+     ],
+     "borrowings": [
+      3602.97,
+      7144.05,
+      7809.56
+     ],
+     "cash_and_bank": [
+      709.81,
+      712.96,
+      1034.1
+     ],
+     "operating_cash_flow": [
+      598.23,
+      321.25,
+      2511.21
+     ]
     },
-    {
-     "field": "Lot size",
-     "nse": 600,
-     "other": 600,
-     "ok": true
+    "kpi": {
+     "roce": null,
+     "ronw": [
+      11.82,
+      5.18,
+      15.17
+     ],
+     "roe": null,
+     "eps_basic": [
+      0.17,
+      0.18,
+      0.68
+     ],
+     "eps_diluted": [
+      0.16,
+      0.17,
+      0.63
+     ],
+     "pat_margin": null,
+     "ebitda_margin": [
+      12.09,
+      5.86,
+      9.4
+     ],
+     "debt_equity": null,
+     "current_ratio": null,
+     "nav_per_share": 4.51,
+     "pe_pre_ipo": null,
+     "pe_post_ipo": null,
+     "weighted_avg_eps": 0.43,
+     "other": [
+      {
+       "name": "Global GBV",
+       "unit": "₹ crore",
+       "values": [
+        10587.24,
+        16278.78,
+        30686.73
+       ]
+      },
+      {
+       "name": "Global Storefronts",
+       "unit": "count",
+       "values": [
+        176449,
+        231529,
+        299845
+       ]
+      },
+      {
+       "name": "Gross Profit",
+       "unit": "₹ crore",
+       "values": [
+        2503.35,
+        3123.28,
+        5699.79
+       ]
+      },
+      {
+       "name": "Gross Profit (% of GBV)",
+       "unit": "%",
+       "values": [
+        23.64,
+        19.19,
+        18.57
+       ]
+      },
+      {
+       "name": "Net Leverage Ratio",
+       "unit": "x",
+       "values": [
+        3.08,
+        5.69,
+        2.64
+       ]
+      },
+      {
+       "name": "Debt Service Ratio",
+       "unit": "x",
+       "values": [
+        0.36,
+        0.24,
+        2.09
+       ]
+      }
+     ]
     },
-    {
-     "field": "Cap price",
-     "nse": 194,
-     "other": 194,
-     "ok": true
+    "peers": [
+     {
+      "name": "TBO Tek Limited",
+      "revenue_cr": 2677.48,
+      "face_value": 1,
+      "cmp": 1501.4,
+      "eps_basic": 22.88,
+      "eps_diluted": 22.76,
+      "nav": 79.6,
+      "pe": 65.97,
+      "ronw": 6.53
+     },
+     {
+      "name": "Lemon Tree Hotels Limited",
+      "revenue_cr": 1444.5,
+      "face_value": 10,
+      "cmp": 124.04,
+      "eps_basic": 2.87,
+      "eps_diluted": 2.87,
+      "nav": 26.25,
+      "pe": 43.22,
+      "ronw": 16.31
+     },
+     {
+      "name": "The Indian Hotels Company Limited",
+      "revenue_cr": 9689.22,
+      "face_value": 1,
+      "cmp": 905.85,
+      "eps_basic": 14.64,
+      "eps_diluted": 14.64,
+      "nav": 91.7,
+      "pe": 61.88,
+      "ronw": 17.22
+     },
+     {
+      "name": "ITC Hotels Limited",
+      "revenue_cr": 4139.4,
+      "face_value": 1,
+      "cmp": 198.64,
+      "eps_basic": 3.92,
+      "eps_diluted": 3.92,
+      "nav": 57.09,
+      "pe": 50.67,
+      "ronw": 7.4
+     }
+    ],
+    "issue": {
+     "price_low": null,
+     "price_high": null,
+     "total_issue_cr": 3350,
+     "fresh_issue_cr": 3350,
+     "ofs_cr": null,
+     "fresh_issue_shares": null,
+     "ofs_shares": null,
+     "pre_issue_shares": null,
+     "post_issue_shares": null,
+     "face_value": 1,
+     "objects": [
+      {
+       "purpose": "Investment in Subsidiary, Oravel Stays Singapore Pte. Ltd for repayment/prepayment, in part or full, of certain of its borrowings",
+       "amount_cr": 2512.5
+      },
+      {
+       "purpose": "General corporate purposes",
+       "amount_cr": null
+      }
+     ],
+     "reservation_pct": {
+      "anchor": null,
+      "qib": null,
+      "nii": null,
+      "retail": null,
+      "employee": null
+     }
     },
-    {
-     "field": "Close date",
-     "nse": "2026-12-17",
-     "other": "2026-12-17",
-     "ok": true
-    }
-   ],
-   "fundamentals": null,
-   "verification": null,
-   "fetchedAt": "2026-12-17T17:38:33.429Z"
+    "promoters": {
+     "names": [
+      "Ritesh Agarwal"
+     ],
+     "holding_pre_pct": null,
+     "holding_post_pct": null,
+     "background": null
+    },
+    "concentration": {
+     "top_customers_pct": null,
+     "govt_share_pct": null,
+     "note": null
+    },
+    "order_book_cr": null,
+    "litigation_note": "Contingent liabilities as of June 30, 2026 include ₹168.80 crore in CCI matters under appeal, ₹57.05 crore in service tax disputes, ₹51.66 crore in GST disputes, ₹353.12 crore in bank guarantees, and ₹80.00 crore in corporate guarantees.",
+    "strengths": [
+     "Scaled platform providing full-stack, integrated technology, brand, and operator solutions for hospitality.",
+     "Asset-light, scalable business model with low-cost, centralized systems built in India for the World.",
+     "Scaled global footprint with presence across 35+ countries and leading positions in key markets.",
+     "Multi-brand portfolio of 43 brands driving direct customer acquisition and strong direct demand share.",
+     "Flywheel driven by network effects, repeat customer demand, and operating leverage.",
+     "Strong leadership team with deep industry experience."
+    ],
+    "risks": [
+     {
+      "title": "Substantial Indebtedness and Refinancing Obligations",
+      "detail": "Subsidiaries availed a US$830 million (₹7,044.21 crore) Term Loan B facility secured by a parent guarantee up to US$990.49 million (₹9,505.73 crore).",
+      "severity": "high"
+     },
+     {
+      "title": "Pending Antitrust and Regulatory Proceedings",
+      "detail": "The company faces contingent liabilities of ₹168.80 crore in Competition Commission of India (CCI) matters under appeal as of June 30, 2026.",
+      "severity": "high"
+     },
+     {
+      "title": "Tax Litigation and Disputed Dues",
+      "detail": "The group is contesting tax matters in appeal comprising ₹57.05 crore in service tax and ₹51.66 crore in GST as of June 30, 2026.",
+      "severity": "medium"
+     },
+     {
+      "title": "Trademark Opposition Against Core Brands",
+      "detail": "Key brand trademarks including SPOT ON, SilverKey, CAPITAL O, and CHECK IN face opposition from third parties across multiple registry classes.",
+      "severity": "medium"
+     },
+     {
+      "title": "Trademark Objections on Core Operating Names",
+      "detail": "Trademark applications for critical brands such as Sunday Hotel, Townhouse Oak, Hotel O, and Palette Hotel have received official objections from authorities.",
+      "severity": "medium"
+     },
+     {
+      "title": "International Operations and Foreign Exchange Volatility",
+      "detail": "Operating in over 35 countries exposes the company to exchange rate translation risks, resulting in net translation losses of ₹286.88 crore in FY26.",
+      "severity": "medium"
+     },
+     {
+      "title": "Significant Related Party Transactions",
+      "detail": "The company entered into substantial related party transactions, including KMP remuneration of ₹27.73 crore to the promoter in FY26 and extensive joint venture dealings.",
+      "severity": "low"
+     },
+     {
+      "title": "Integration and Inorganic Growth Risks",
+      "detail": "Acquisitions such as G6 Hospitality, CheckMyGuest, and MadeComfy entail operational integration risks and increased debt servicing burdens.",
+      "severity": "low"
+     }
+    ],
+    "source_doc": "RHP",
+    "notes": "Financial figures derived from Restated Consolidated Financial Information. Figures for three months ended June 30, 2026 and June 30, 2025 are stub periods and excluded from financial arrays."
+   },
+   "verification": {
+    "status": "ok",
+    "checked": 68,
+    "notFound": 0,
+    "issues": [],
+    "sourceDoc": "RHP"
+   },
+   "fetchedAt": "2026-12-15T06:28:48.815Z"
   },
   {
    "symbol": "ATOMBERG",
@@ -12121,695 +12810,6 @@
     "sourceDoc": "RHP"
    },
    "fetchedAt": "2026-12-15T06:28:47.913Z"
-  },
-  {
-   "symbol": "PRISMOYO",
-   "name": "Oravel Stays Limited",
-   "board": "Mainboard",
-   "status": "listed",
-   "open": "2026-12-11",
-   "close": "2026-12-15",
-   "timeline": {
-    "open": "2026-12-11",
-    "close": "2026-12-15",
-    "allotment": "2026-12-16",
-    "refund": "2026-12-17",
-    "demat": "2026-12-17",
-    "listing": "2026-12-18"
-   },
-   "allotment": "2026-12-16",
-   "listing": "2026-12-18",
-   "datesExpected": false,
-   "priceLow": 12,
-   "priceHigh": 13,
-   "lot": 1153,
-   "faceValue": 1,
-   "issueShares": 2576923077,
-   "issueSizeCr": 3350,
-   "issueType": "Book Building",
-   "maxRetailAmount": 200000,
-   "issueDetail": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 33,500 million (Including Eligible Employee Reservation portion aggregating up to Rs. 10 million and Anchor Allocation portion of 1,15,92,69,231 Equity Shares)",
-   "upiCutoff": "15-Dec-2026 (upto 5:00 PM) The new cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence, investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate.",
-   "bids": {
-    "qib": {
-     "offered": 837250000,
-     "bid": 895852175,
-     "times": 1.0699936398925052
-    },
-    "nii": {
-     "offered": 418624999,
-     "bid": 257200863,
-     "times": 0.6143944189056899
-    },
-    "bnii": {
-     "offered": 279083333,
-     "bid": 133421701,
-     "times": 0.478071189582647
-    },
-    "snii": {
-     "offered": 139541666,
-     "bid": 123779162,
-     "times": 0.8870408785287113
-    },
-    "retail": {
-     "offered": 279083333,
-     "bid": 488292041,
-     "times": 1.7496280976406426
-    },
-    "employee": {
-     "offered": 909090,
-     "bid": 8513752,
-     "times": 9.365136565136565
-    },
-    "shareholders": null,
-    "other": null,
-    "total": {
-     "offered": 1535867422,
-     "bid": 1649858831,
-     "times": 1.0742195630737195
-    }
-   },
-   "bidsSource": "NSE bid table",
-   "subsAsOn": "2026-12-15T11:54:00+05:30",
-   "subsAsOnSource": "exchange",
-   "applyAs": [
-    {
-     "category": "Regular",
-     "priceLow": 12,
-     "priceHigh": 13,
-     "maxAmount": 200000,
-     "minAmount": 14989,
-     "lot": 1153,
-     "note": "Retail individual investors"
-    },
-    {
-     "category": "Employee",
-     "priceLow": null,
-     "priceHigh": null,
-     "maxAmount": 500000,
-     "minAmount": null,
-     "lot": 1153,
-     "note": "Discount not stated"
-    },
-    {
-     "category": "HNI",
-     "priceLow": 12,
-     "priceHigh": 13,
-     "maxAmount": null,
-     "minAmount": 209846,
-     "lot": 1153,
-     "note": "Non-institutional: bid above the retail limit"
-    }
-   ],
-   "minInvestment": 14989,
-   "minInvestmentLots": 1,
-   "contacts": {
-    "company": null,
-    "registrar": {
-     "name": "MUFG Intime India Private Limited",
-     "address": "C 101, Embassy 247, LBS Marg, Vikhroli (West) Mumbai 400 083 Maharashtra, India",
-     "phone": "+91 81081 14949",
-     "email": "oravelstays.ipo@in.mpms.mufg.com",
-     "contactPerson": "Shanti Gopalkrishnan",
-     "website": "https://www.in.mpms.mufg.com"
-    },
-    "source": "NSE issue info + offer document"
-   },
-   "anchorSummary": null,
-   "bidSplit": [
-    {
-     "id": "1(a)",
-     "label": "Foreign Institutional Investors(FIIs)",
-     "offered": null,
-     "bid": 391403145,
-     "times": null
-    },
-    {
-     "id": "1(b)",
-     "label": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
-     "offered": null,
-     "bid": 76939690,
-     "times": null
-    },
-    {
-     "id": "1(c)",
-     "label": "Mutual funds",
-     "offered": null,
-     "bid": 0,
-     "times": null
-    },
-    {
-     "id": "1(d)",
-     "label": "Others",
-     "offered": null,
-     "bid": 427509340,
-     "times": null
-    },
-    {
-     "id": "2.1(a)",
-     "label": "Corporates",
-     "offered": null,
-     "bid": 39107454,
-     "times": null
-    },
-    {
-     "id": "2.1(b)",
-     "label": "Individuals(Other than RIIs)",
-     "offered": null,
-     "bid": 91179240,
-     "times": null
-    },
-    {
-     "id": "2.1(c)",
-     "label": "Others",
-     "offered": null,
-     "bid": 3135007,
-     "times": null
-    },
-    {
-     "id": "2.2(a)",
-     "label": "Corporates",
-     "offered": null,
-     "bid": 1019252,
-     "times": null
-    },
-    {
-     "id": "2.2(b)",
-     "label": "Individuals(Other than RIIs)",
-     "offered": null,
-     "bid": 117750125,
-     "times": null
-    },
-    {
-     "id": "2.2(c)",
-     "label": "Others",
-     "offered": null,
-     "bid": 5009785,
-     "times": null
-    },
-    {
-     "id": "3(a)",
-     "label": "Cut Off",
-     "offered": null,
-     "bid": 442280423,
-     "times": null
-    },
-    {
-     "id": "3(b)",
-     "label": "Price bids",
-     "offered": null,
-     "bid": 46011618,
-     "times": null
-    },
-    {
-     "id": "4(a)",
-     "label": "Cut Off",
-     "offered": null,
-     "bid": 7435697,
-     "times": null
-    },
-    {
-     "id": "4(b)",
-     "label": "Price Bids",
-     "offered": null,
-     "bid": 1078055,
-     "times": null
-    }
-   ],
-   "nseInfo": {
-    "tickSize": "Re. 1",
-    "discount": "Re. 1 per equity share to Eligible Employees",
-    "faceValue": "Re. 1 per Equity Share",
-    "bidLot": "1153 Equity Shares and in multiples thereof",
-    "maxBidQib": "1,53,49,57,769 Equity Shares in multiple of 1153 Equity Shares",
-    "maxBidNib": "69,77,07,972 Equity Shares in multiple of 1153 Equity Shares",
-    "marketTimings": "10.00 a.m. to 5.00 p.m.",
-    "upiSubCategories": "IND and EMP (upto 5 Lakhs)",
-    "categories": "FI, IC, MF, FII, OTH, CO, IND, NOH and EMP",
-    "remark": "The dedicated window provided for bid modification (modification of selected fields viz. DP ID/Client ID or Pan ID, Bank code and Location code) on T+1 day (T being last day of bidding) shall not be available now. The bid modification of selected fields shall be allowed during bidding period of IPO "
-   },
-   "anchorInvestors": null,
-   "demand": {
-    "asOn": "As on 15-Dec-2026 11:54:00 IST",
-    "totalBids": 1650366151,
-    "timesSubscribed": 1.07,
-    "byPrice": {
-     "12": "1,65,03,66,151",
-     "13": "1,64,35,56,533",
-     "Cut-Off": "44,97,24,191"
-    }
-   },
-   "registrar": {
-    "name": "MUFG Intime India Private Limited",
-    "address": "C 101, Embassy 247, LBS Marg, Vikhroli (West) Mumbai 400 083 Maharashtra, India",
-    "contact": "Shanti Gopalkrishnan, +91 81081 14949, oravelstays.ipo@in.mpms.mufg.com"
-   },
-   "leadManagers": "Axis Capital Limited, Citigroup Global Markets India Private Limited, Goldman Sachs (India) Securities Private Limited, ICICI Securities Limited, InCred Capital Financial Services Limited, Intensive Fiscal Services Private Limited, JM Financial Limited and SBI Capital Markets Limited",
-   "leadManagersList": [
-    "Axis Capital Limited",
-    "Citigroup Global Markets India Private Limited",
-    "Goldman Sachs (India) Securities Private Limited",
-    "ICICI Securities Limited",
-    "InCred Capital Financial Services Limited",
-    "Intensive Fiscal Services Private Limited",
-    "JM Financial Limited",
-    "SBI Capital Markets Limited"
-   ],
-   "sponsorBank": "Axis Bank Limited and ICICI Bank Limited",
-   "docs": {
-    "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_PRISMOYO.zip",
-    "anchor": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_PRISMOYO.zip"
-   },
-   "logo": null,
-   "documents": [
-    {
-     "label": "Price band ad / basis for issue price (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/RATIOS_PRISMOYO.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Price band & basis"
-    },
-    {
-     "label": "Red Herring Prospectus (RHP) (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/RHP_PRISMOYO.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Offer document"
-    },
-    {
-     "label": "Bidding centres (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/BIDDING_CENTERS_PRISMOYO.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Application forms & centres"
-    },
-    {
-     "label": "Application form (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/FORMS_PRISMOYO.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Application forms & centres"
-    },
-    {
-     "label": "Security parameters (before anchor) (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/PREANCHOR_PARAMETERS_PRISMOYO.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Anchor investors"
-    },
-    {
-     "label": "Security parameters (after anchor) (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/POSTANCHOR_PARAMETERS_PRISMOYO.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Anchor investors"
-    },
-    {
-     "label": "Anchor investors allocation (zip from NSE)",
-     "url": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_PRISMOYO.zip",
-     "source": "NSE",
-     "kind": "zip",
-     "group": "Anchor investors"
-    },
-    {
-     "label": "RHP — SEBI copy",
-     "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797483707980.pdf",
-     "source": "SEBI",
-     "kind": "pdf-link",
-     "group": "Offer document"
-    }
-   ],
-   "anchor": null,
-   "gmp": null,
-   "subHistory": [
-    {
-     "at": "2026-12-11T23:50:44.238Z",
-     "date": "2026-12-11",
-     "qib": 0.5061866240668856,
-     "bnii": 0.152105109766623,
-     "snii": 0.10735810621610323,
-     "nii": 0.13718944195207988,
-     "retail": 0.47136595577350365,
-     "total": 0.40079217202121237
-    },
-    {
-     "at": "2026-12-12T23:52:22.194Z",
-     "date": "2026-12-12",
-     "qib": 0.5061866240668856,
-     "bnii": 0.152105109766623,
-     "snii": 0.10735810621610323,
-     "nii": 0.13718944195207988,
-     "retail": 0.47136595577350365,
-     "total": 0.40079217202121237
-    },
-    {
-     "at": "2026-12-13T23:54:09.911Z",
-     "date": "2026-12-13",
-     "qib": 0.5061866240668856,
-     "bnii": 0.152105109766623,
-     "snii": 0.10735810621610323,
-     "nii": 0.13718944195207988,
-     "retail": 0.47136595577350365,
-     "total": 0.40079217202121237
-    },
-    {
-     "at": "2026-12-14T23:40:57.557Z",
-     "date": "2026-12-14",
-     "qib": 0.8171337509704389,
-     "bnii": 0.31886423328619196,
-     "snii": 0.5754520087211801,
-     "nii": 0.40439349156021137,
-     "retail": 1.3262440183054571,
-     "total": 0.8011076394847836
-    },
-    {
-     "at": "2026-12-15T23:57:33.839Z",
-     "date": "2026-12-15",
-     "qib": 1.0699936398925052,
-     "bnii": 0.478071189582647,
-     "snii": 0.8870408785287113,
-     "nii": 0.6143944189056899,
-     "retail": 1.7496280976406426,
-     "total": 1.0742195630737195
-    }
-   ],
-   "listingPerf": {
-    "dayOpen": 16.290000915527344,
-    "ltp": 16.4,
-    "exchange": "NSE",
-    "listDate": "2026-12-30",
-    "asOf": "2026-12-30",
-    "dayOpenGainPct": 25.31,
-    "ltpGainPct": 26.15
-   },
-   "checks": [],
-   "fundamentals": {
-    "company": "Prism (formerly Oravel Stays Limited)",
-    "basis": "Consolidated",
-    "about": "Prism operates a global technology-driven hospitality platform connecting Patrons (property owners, lessors, and operators) with Customers seeking short-stay accommodation. The company offers technology, branding, dynamic pricing, and operational solutions across hotels, vacation homes, and listings. Operating an asset-light model across more than 35 countries, it had over 314,000 storefronts globally as of June 30, 2026.",
-    "sector": "Hospitality & Travel Technology",
-    "headquarters": null,
-    "founded_year": 2012,
-    "periods": [
-     "Mar-24",
-     "Mar-25",
-     "Mar-26"
-    ],
-    "financials": {
-     "total_assets": [
-      6443.47,
-      16695.32,
-      20019.9
-     ],
-     "revenue": [
-      5388.79,
-      6252.83,
-      9357.98
-     ],
-     "other_income": [
-      152.8,
-      73.06,
-      339.94
-     ],
-     "ebitda": [
-      1279.98,
-      953.43,
-      2885.07
-     ],
-     "pbt": [
-      235.82,
-      -489.32,
-      398.93
-     ],
-     "pat": [
-      229.58,
-      244.82,
-      994.18
-     ],
-     "net_worth": [
-      1860.81,
-      4768.17,
-      6876.99
-     ],
-     "reserves": [
-      1725.83,
-      4089.43,
-      5971.66
-     ],
-     "borrowings": [
-      3602.97,
-      7144.05,
-      7809.56
-     ],
-     "cash_and_bank": [
-      709.81,
-      712.96,
-      1034.1
-     ],
-     "operating_cash_flow": [
-      598.23,
-      321.25,
-      2511.21
-     ]
-    },
-    "kpi": {
-     "roce": null,
-     "ronw": [
-      11.82,
-      5.18,
-      15.17
-     ],
-     "roe": null,
-     "eps_basic": [
-      0.17,
-      0.18,
-      0.68
-     ],
-     "eps_diluted": [
-      0.16,
-      0.17,
-      0.63
-     ],
-     "pat_margin": null,
-     "ebitda_margin": [
-      12.09,
-      5.86,
-      9.4
-     ],
-     "debt_equity": null,
-     "current_ratio": null,
-     "nav_per_share": 4.51,
-     "pe_pre_ipo": null,
-     "pe_post_ipo": null,
-     "weighted_avg_eps": 0.43,
-     "other": [
-      {
-       "name": "Global GBV",
-       "unit": "₹ crore",
-       "values": [
-        10587.24,
-        16278.78,
-        30686.73
-       ]
-      },
-      {
-       "name": "Global Storefronts",
-       "unit": "count",
-       "values": [
-        176449,
-        231529,
-        299845
-       ]
-      },
-      {
-       "name": "Gross Profit",
-       "unit": "₹ crore",
-       "values": [
-        2503.35,
-        3123.28,
-        5699.79
-       ]
-      },
-      {
-       "name": "Gross Profit (% of GBV)",
-       "unit": "%",
-       "values": [
-        23.64,
-        19.19,
-        18.57
-       ]
-      },
-      {
-       "name": "Net Leverage Ratio",
-       "unit": "x",
-       "values": [
-        3.08,
-        5.69,
-        2.64
-       ]
-      },
-      {
-       "name": "Debt Service Ratio",
-       "unit": "x",
-       "values": [
-        0.36,
-        0.24,
-        2.09
-       ]
-      }
-     ]
-    },
-    "peers": [
-     {
-      "name": "TBO Tek Limited",
-      "revenue_cr": 2677.48,
-      "face_value": 1,
-      "cmp": 1501.4,
-      "eps_basic": 22.88,
-      "eps_diluted": 22.76,
-      "nav": 79.6,
-      "pe": 65.97,
-      "ronw": 6.53
-     },
-     {
-      "name": "Lemon Tree Hotels Limited",
-      "revenue_cr": 1444.5,
-      "face_value": 10,
-      "cmp": 124.04,
-      "eps_basic": 2.87,
-      "eps_diluted": 2.87,
-      "nav": 26.25,
-      "pe": 43.22,
-      "ronw": 16.31
-     },
-     {
-      "name": "The Indian Hotels Company Limited",
-      "revenue_cr": 9689.22,
-      "face_value": 1,
-      "cmp": 905.85,
-      "eps_basic": 14.64,
-      "eps_diluted": 14.64,
-      "nav": 91.7,
-      "pe": 61.88,
-      "ronw": 17.22
-     },
-     {
-      "name": "ITC Hotels Limited",
-      "revenue_cr": 4139.4,
-      "face_value": 1,
-      "cmp": 198.64,
-      "eps_basic": 3.92,
-      "eps_diluted": 3.92,
-      "nav": 57.09,
-      "pe": 50.67,
-      "ronw": 7.4
-     }
-    ],
-    "issue": {
-     "price_low": null,
-     "price_high": null,
-     "total_issue_cr": 3350,
-     "fresh_issue_cr": 3350,
-     "ofs_cr": null,
-     "fresh_issue_shares": null,
-     "ofs_shares": null,
-     "pre_issue_shares": null,
-     "post_issue_shares": null,
-     "face_value": 1,
-     "objects": [
-      {
-       "purpose": "Investment in Subsidiary, Oravel Stays Singapore Pte. Ltd for repayment/prepayment, in part or full, of certain of its borrowings",
-       "amount_cr": 2512.5
-      },
-      {
-       "purpose": "General corporate purposes",
-       "amount_cr": null
-      }
-     ],
-     "reservation_pct": {
-      "anchor": null,
-      "qib": null,
-      "nii": null,
-      "retail": null,
-      "employee": null
-     }
-    },
-    "promoters": {
-     "names": [
-      "Ritesh Agarwal"
-     ],
-     "holding_pre_pct": null,
-     "holding_post_pct": null,
-     "background": null
-    },
-    "concentration": {
-     "top_customers_pct": null,
-     "govt_share_pct": null,
-     "note": null
-    },
-    "order_book_cr": null,
-    "litigation_note": "Contingent liabilities as of June 30, 2026 include ₹168.80 crore in CCI matters under appeal, ₹57.05 crore in service tax disputes, ₹51.66 crore in GST disputes, ₹353.12 crore in bank guarantees, and ₹80.00 crore in corporate guarantees.",
-    "strengths": [
-     "Scaled platform providing full-stack, integrated technology, brand, and operator solutions for hospitality.",
-     "Asset-light, scalable business model with low-cost, centralized systems built in India for the World.",
-     "Scaled global footprint with presence across 35+ countries and leading positions in key markets.",
-     "Multi-brand portfolio of 43 brands driving direct customer acquisition and strong direct demand share.",
-     "Flywheel driven by network effects, repeat customer demand, and operating leverage.",
-     "Strong leadership team with deep industry experience."
-    ],
-    "risks": [
-     {
-      "title": "Substantial Indebtedness and Refinancing Obligations",
-      "detail": "Subsidiaries availed a US$830 million (₹7,044.21 crore) Term Loan B facility secured by a parent guarantee up to US$990.49 million (₹9,505.73 crore).",
-      "severity": "high"
-     },
-     {
-      "title": "Pending Antitrust and Regulatory Proceedings",
-      "detail": "The company faces contingent liabilities of ₹168.80 crore in Competition Commission of India (CCI) matters under appeal as of June 30, 2026.",
-      "severity": "high"
-     },
-     {
-      "title": "Tax Litigation and Disputed Dues",
-      "detail": "The group is contesting tax matters in appeal comprising ₹57.05 crore in service tax and ₹51.66 crore in GST as of June 30, 2026.",
-      "severity": "medium"
-     },
-     {
-      "title": "Trademark Opposition Against Core Brands",
-      "detail": "Key brand trademarks including SPOT ON, SilverKey, CAPITAL O, and CHECK IN face opposition from third parties across multiple registry classes.",
-      "severity": "medium"
-     },
-     {
-      "title": "Trademark Objections on Core Operating Names",
-      "detail": "Trademark applications for critical brands such as Sunday Hotel, Townhouse Oak, Hotel O, and Palette Hotel have received official objections from authorities.",
-      "severity": "medium"
-     },
-     {
-      "title": "International Operations and Foreign Exchange Volatility",
-      "detail": "Operating in over 35 countries exposes the company to exchange rate translation risks, resulting in net translation losses of ₹286.88 crore in FY26.",
-      "severity": "medium"
-     },
-     {
-      "title": "Significant Related Party Transactions",
-      "detail": "The company entered into substantial related party transactions, including KMP remuneration of ₹27.73 crore to the promoter in FY26 and extensive joint venture dealings.",
-      "severity": "low"
-     },
-     {
-      "title": "Integration and Inorganic Growth Risks",
-      "detail": "Acquisitions such as G6 Hospitality, CheckMyGuest, and MadeComfy entail operational integration risks and increased debt servicing burdens.",
-      "severity": "low"
-     }
-    ],
-    "source_doc": "RHP",
-    "notes": "Financial figures derived from Restated Consolidated Financial Information. Figures for three months ended June 30, 2026 and June 30, 2025 are stub periods and excluded from financial arrays."
-   },
-   "verification": {
-    "status": "ok",
-    "checked": 68,
-    "notFound": 0,
-    "issues": [],
-    "sourceDoc": "RHP"
-   },
-   "fetchedAt": "2026-12-15T06:28:48.815Z"
   },
   {
    "symbol": "FIBE",
@@ -28620,12 +28620,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 80,
+    "dayOpen": 91,
     "ltp": 78.78,
     "exchange": "NSE",
-    "listDate": "2026-12-30",
+    "listDate": "2026-11-05",
     "asOf": "2026-12-30",
-    "dayOpenGainPct": -2.44,
+    "dayOpenGainPct": 10.98,
     "ltpGainPct": -3.93
    },
    "checks": [],
@@ -29926,12 +29926,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 444,
+    "dayOpen": 355.1000061035156,
     "ltp": 431.35,
     "exchange": "NSE",
-    "listDate": "2026-12-30",
+    "listDate": "2026-11-03",
     "asOf": "2026-12-30",
-    "dayOpenGainPct": 34.55,
+    "dayOpenGainPct": 7.61,
     "ltpGainPct": 30.71
    },
    "checks": [],
@@ -33351,12 +33351,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 1711.5,
+    "dayOpen": 1160,
     "ltp": 1680.8,
     "exchange": "NSE",
-    "listDate": "2026-12-30",
+    "listDate": "2026-10-23",
     "asOf": "2026-12-30",
-    "dayOpenGainPct": 144.5,
+    "dayOpenGainPct": 65.71,
     "ltpGainPct": 140.11
    },
    "checks": [],
@@ -34033,12 +34033,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 711.9000244140625,
+    "dayOpen": 586,
     "ltp": 712,
     "exchange": "NSE",
-    "listDate": "2026-12-30",
+    "listDate": "2026-10-23",
     "asOf": "2026-12-30",
-    "dayOpenGainPct": 21.48,
+    "dayOpenGainPct": 0,
     "ltpGainPct": 21.5
    },
    "checks": [],
@@ -34745,12 +34745,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 664.9500122070312,
+    "dayOpen": 371.1499938964844,
     "ltp": 638.85,
     "exchange": "NSE",
-    "listDate": "2026-12-30",
+    "listDate": "2026-10-23",
     "asOf": "2026-12-30",
-    "dayOpenGainPct": 93.3,
+    "dayOpenGainPct": 7.89,
     "ltpGainPct": 85.71
    },
    "checks": [],
@@ -35432,12 +35432,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 233,
+    "dayOpen": 159.25,
     "ltp": 234.54,
     "exchange": "NSE",
-    "listDate": "2026-12-30",
+    "listDate": "2026-10-23",
     "asOf": "2026-12-30",
-    "dayOpenGainPct": 54.3,
+    "dayOpenGainPct": 5.46,
     "ltpGainPct": 55.32
    },
    "checks": [],
@@ -36617,12 +36617,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 273.95001220703125,
+    "dayOpen": 305,
     "ltp": 267.95,
     "exchange": "NSE",
-    "listDate": "2026-12-30",
+    "listDate": "2026-10-22",
     "asOf": "2026-12-30",
-    "dayOpenGainPct": -5.21,
+    "dayOpenGainPct": 5.54,
     "ltpGainPct": -7.28
    },
    "checks": [],
@@ -39158,12 +39158,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 113.30000305175781,
+    "dayOpen": 215,
     "ltp": 114.29,
     "exchange": "NSE",
-    "listDate": "2026-12-30",
+    "listDate": "2026-10-08",
     "asOf": "2026-12-30",
-    "dayOpenGainPct": -48.5,
+    "dayOpenGainPct": -2.27,
     "ltpGainPct": -48.05
    },
    "checks": [],
@@ -39778,12 +39778,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 60.20000076293945,
+    "dayOpen": 80,
     "ltp": 57.67,
     "exchange": "NSE",
-    "listDate": "2026-12-30",
+    "listDate": "2026-10-08",
     "asOf": "2026-12-30",
-    "dayOpenGainPct": -19.73,
+    "dayOpenGainPct": 6.67,
     "ltpGainPct": -23.11
    },
    "checks": [],
