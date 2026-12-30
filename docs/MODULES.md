@@ -65,3 +65,6 @@ The Stocks module (app-stocks.js, mod-stocks.css, live.js, pipeline/stocks.mjs, 
 
 ## Optional Google sign-in
 `AUTH`, `authVerify`, `authStart`, `authReturn`, `loginShow` in app.js. Off while `AUTH.clientId` is empty (no screen, no menu row). Browser-only OAuth `id_token` flow; the token is verified in the page and never stored, only name and e-mail are kept (`user` in localStorage). CSP `connect-src` allows `https://www.googleapis.com` for Google's signing keys. Setup in ADMIN.md.
+
+## Menu pages: News, Gold & Silver (Dec 2026)
+`app-extra.js` (two screens, `state.tab` = `news` / `rates`, listed in `SIDE`). `pipeline/news.mjs` keeps headline, source, time and link from publisher RSS feeds (Economic Times, Business Standard, Mint, SEBI); never article text. `pipeline/metals.mjs` reads the India Bullion and Jewellers Association benchmark from ibjarates.com (AM / PM, working days). IBJA asks anyone using its price for valuation, pricing or transactions to subscribe to its API: this app only shows it, with the source named; revisit if the app starts using it for any of those. Both run inside `refresh.yml`, which now keeps its chain going 08:00-23:00 IST.

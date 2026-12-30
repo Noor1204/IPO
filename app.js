@@ -797,7 +797,9 @@ function detail(forReport = false) {
     <p class="mut sm">Every factor is calculated from NSE data${gmpOff() ? " and the RHP" : ", the RHP and GMP"}; factors without data are left out and the rest are re-weighted. This is a summary ranking of the data, not a prediction: the formula has not been back-tested, and ${gmpOff() ? "subscription (still moving while bidding is open) carries" : "GMP and subscription (unofficial or still moving) carry"} part of the weight. Not investment advice.</p>`, { n: 0, more: "Why this score", less: "Hide details" }), "ai");
   const lp = i.listingPerf ? card(ic("trending-up") + " Listing performance", tbl(["", ""], [["Issue price", `₹${pr}`], ["Day-1 open (" + esc(i.listingPerf.exchange) + ")", `₹${f2(i.listingPerf.dayOpen)} ${fmtGain(i.listingPerf.dayOpenGainPct)}`], ["Last price (" + fmtS(i.listingPerf.asOf) + ")", `₹${f2(i.listingPerf.ltp)} ${fmtGain(i.listingPerf.ltpGainPct)}`], ["Our score was", sc.score ?? "N/A"]].concat((m => m ? [["Our GMP at listing", m.gmpP === null ? "—" : `₹${m.gmp} ${fmtGain(m.gmpP)}`], ["GMP vs actual day-1 open", m.gmpHit ? `${fmtPts(m.err)} ${GMP_HIT[m.gmpHit]}` : "—"], ["Score vs outcome", SCORE_HIT(m.scoreHit)]] : [])(listingMatch(i)))).replace(/<tr><th><\/th><th><\/th><\/tr>/, "") + `<p class="mut sm">Source: Yahoo Finance (may differ slightly from the exchange's discovered listing price).</p>`) : "";
   const checks = (i.checks || []).length ? card("", (i.checks.some(c => !c.ok) ? `<div class="note warnb">${ic("alert-triangle")}<span><b>Sources disagree:</b> ${i.checks.filter(c => !c.ok).map(c => `${esc(c.field)}: NSE ${esc(c.nse)} vs InvestorGain ${esc(c.other)}`).join("; ")}</span></div>` : `<span class="mut sm okline">${ic("check")} NSE and InvestorGain agree on ${i.checks.length} checks (issue size, lot, cap price, dates).</span>`)) : "";
-  const ov = lp + progressCard(i) + scoreC + offerCard(i) +
+  // SEBI board decision of 22 Dec 2026: announced, not yet in force, so the figures below stay on the current rules
+  const smeNote = i.board === "SME" && i.status !== "listed" ? `<div class="note topnote">${ic("info-circle")}<span><b>SME IPO rules are changing.</b> SEBI has approved a ₹1 lakh minimum application (four lots of about ₹25,000) and at least 500 allottees. This applies 90 days after the official notification; the figures here follow the current rules.</span></div>` : "";
+  const ov = smeNote + lp + progressCard(i) + scoreC + offerCard(i) +
     (f ? card(ic("chart-bar") + " Key ratios", `<div class="kr">${ratio("P/E", p)}${ratio("EBITDA", last(K.ebitda_margin))}${ratio(ronwL, ronwV)}${ratio("PAT", last(K.pat_margin))}</div><p class="mut sm" style="margin:8px 0 0">P/E post-IPO; EBITDA and PAT margins and ${ronwL} for the latest year in the offer document.</p>`) : "") +
     (i.status === "listed" ? "" : lotTable(i, g, minLots) + applyAsCard(i, minInv, minLots)) + nseFactsCard(i) + anchorCard(i) + checks;
 
@@ -1161,7 +1163,7 @@ const acked = () => state.ack;   // shown on every app open, gone after the user
 
 // ---------- left side bar (About, Compare, Settings) + About page ----------
 // Laptop: always visible on the left. Phone: opens from the "☰ About" button at the top and closes again after a choice.
-const SIDE = [["about", "info-circle", "About"], ["general", "tools", "General"], ["share", "link", "Share"], ["help", "lifebuoy", "Help & Support"], ["compare", "scale", "Compare"], ["settings", "settings", "Settings"]];
+const SIDE = [["news", "news", "News"], ["rates", "coins", "Gold & Silver"], ["about", "info-circle", "About"], ["general", "tools", "General"], ["share", "link", "Share"], ["help", "lifebuoy", "Help & Support"], ["compare", "scale", "Compare"], ["settings", "settings", "Settings"]];
 const sideMenu = () => `<div class="dim" data-drawer-close></div><aside class="drawer" aria-label="Menu">
   <div class="dhead"><img src="icons/logo.svg" alt="" width="40" height="40"><div><b>Trendy <span>IPO</span></b><div class="mut sm">Menu</div></div><button class="ib dclose" data-drawer-close aria-label="Close">${ic("x")}</button></div>
   <div class="dnav">${accountRow()}${SIDE.map(([k, icn, l]) => `<button data-tab="${k}" class="${state.tab === k && !state.detail && !state.report ? "on" : ""}">${ic(icn)}<span>${l}</span></button>`).join("")}</div>
@@ -1479,7 +1481,7 @@ function render() {
     $("#app").innerHTML = state.error ? `<div class="card errc">${ic("alert-triangle")}<p>${esc(state.error)}</p><button class="btn" data-refresh>Try again</button></div>` : `${brand()}<div class="skel-top"></div><div class="cards">${skelCards(3)}</div>`;
     return;
   }
-  const screens = { ipo: ipoTab, compare, allot: allotment, unlisted, calendar: calendarScreen, reports: reportsScreen, settings, about: aboutPage, general: () => sectionPage("general"), share: () => sectionPage("share"), help: () => sectionPage("help"), search: searchScreen };
+  const screens = { news: () => window.TrendyExtra.news(), rates: () => window.TrendyExtra.rates(), ipo: ipoTab, compare, allot: allotment, unlisted, calendar: calendarScreen, reports: reportsScreen, settings, about: aboutPage, general: () => sectionPage("general"), share: () => sectionPage("share"), help: () => sectionPage("help"), search: searchScreen };
   if (state.detail && !byId(state.detail)) state.detail = null;           // an IPO that is no longer in the data
   if (state.report && !byId(state.report)) state.report = null;
   if (!state.detail && !state.report) state.dtabFor = null;   // leaving the IPO resets its tab and open blocks

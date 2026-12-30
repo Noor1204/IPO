@@ -897,3 +897,10 @@ input:not([type=checkbox]):not([type=radio]):not([type=range]):focus-visible{out
 /* IPO detail: the section tabs are the first thing on the page, above the company card */
 #dtabtop+.dtabs{margin-top:-14px;margin-bottom:12px}
 @media(min-width:960px){#dtabtop+.dtabs{margin-top:0}}
+
+/* menu pages: News and Gold & Silver */
+.newsr{display:block;padding:11px 0;border-bottom:1px solid var(--bd);color:var(--tx);text-decoration:none}
+.newsr:last-child{border-bottom:0}.newsr b{display:block;font-size:14px;line-height:1.45;margin-bottom:3px}
+.rates{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rate{background:var(--tint);border:1px solid var(--bd);border-radius:var(--r-md);padding:10px 12px;display:flex;flex-direction:column;gap:1px;min-width:0}
+.rate b{font-size:20px;font-weight:800}
