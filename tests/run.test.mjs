@@ -149,3 +149,8 @@ test("news and metals parsers keep only what they can trust", async () => {
   const m = parsePage(page, "2026-12-30");
   assert.deepEqual(m.map(r => r.d + " " + r.s), ["2026-12-30 AM", "2026-12-29 PM"]);
 });
+
+test("headlines are sorted into the right subject in both languages", async () => {
+  const { topic } = await import("../pipeline/news.mjs");
+  for (const [t, want] of [["Acme IPO opens today", "ipo"], ["सोना-चांदी का आज का भाव", "gold"], ["Gold price falls", "gold"], ["म्‍यूचुअल फंड में निवेश", "mf"], ["SEBI ने नया नियम बनाया", "sebi"], ["Weather today in Delhi", null], ["Goldman Sachs results", null]]) assert.equal(topic(t), want, t);
+});

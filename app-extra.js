@@ -20,15 +20,22 @@
   const when = d => new Date(d).toLocaleString("en-IN", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
   const waiting = k => card("", `<p class="mut">${ST.fail[k] ? "Could not load this just now. Check your connection and try again." : "Loading…"}</p>`);
 
+  const newsLang = () => { const v = store.get("newsLang", null) || store.get("lang", "en"); return v === "hi" ? "hi" : "en"; };
+  const NEWS_TXT = {
+    en: { tabs: [["all", "All"], ["ipo", "IPO"], ["mf", "Funds"], ["gold", "Gold"], ["sebi", "SEBI"]], none: "No headlines here right now.", more: "See more", foot: "Headlines from Economic Times, Business Standard, BusinessLine, Mint and SEBI; tap to read on their site. Not investment advice.", up: "Updated" },
+    hi: { tabs: [["all", "सभी"], ["ipo", "IPO"], ["mf", "फंड"], ["gold", "सोना"], ["sebi", "SEBI"]], none: "अभी यहाँ कोई खबर नहीं है।", more: "और देखें", foot: "News18, NDTV, India TV, अमर उजाला, TV9, ABP Live और Money9 की सुर्खियाँ; पूरी खबर पढ़ने के लिए टैप करें। यह निवेश सलाह नहीं है।", up: "अपडेट" },
+  };
   function news() {
     load("news");
-    const chips = `<div class="seg calseg" role="group" aria-label="News type">${[["all", "All"], ["ipo", "IPO"], ["mf", "Mutual Fund"], ["sebi", "SEBI"]].map(([k, l]) => `<button type="button" data-nf="${k}" class="${ST.filter === k ? "on" : ""}" aria-pressed="${ST.filter === k}">${l}</button>`).join("")}</div>`;
+    const g = newsLang(), T = NEWS_TXT[g];
+    const seg = (attr, cur, items, label) => `<div class="seg calseg" role="group" aria-label="${label}">${items.map(([k, l]) => `<button type="button" ${attr}="${k}" class="${cur === k ? "on" : ""}" aria-pressed="${cur === k}">${l}</button>`).join("")}</div>`;
+    const chips = seg("data-nlang", g, [["en", "English"], ["hi", "हिंदी"]], "Language") + seg("data-nf", ST.filter, T.tabs, "News type");
     if (!ST.news) return head("News") + chips + waiting("news");
-    const all = ST.news.rows.filter(x => x && typeof x.t === "string" && (ST.filter === "all" || x.c === ST.filter));
-    const item = x => { const u = safeUrl(x.l); return u ? `<a class="newsr" href="${esc(u)}" target="_blank" rel="noopener noreferrer"><b>${esc(x.t)}</b><span class="mut sm">${esc(x.s)} · ${esc(when(x.d))}</span></a>` : ""; };
-    return head("News") + chips + card("", all.slice(0, ST.shown).map(item).join("") || `<p class="mut">No headlines here right now.</p>`) +
-      (all.length > ST.shown ? `<button type="button" class="btn ghost morebtn" data-nmore>See more</button>` : "") +
-      `<p class="mut sm">Headlines from Economic Times, Business Standard, Mint and SEBI; tap to read on their site. Updated ${esc(when(ST.news.u))}. Not investment advice.</p>`;
+    const all = ST.news.rows.filter(x => x && typeof x.t === "string" && (x.g || "en") === g && (ST.filter === "all" || x.c === ST.filter));
+    const item = x => { const u = safeUrl(x.l); return u ? `<a class="newsr" lang="${g}" href="${esc(u)}" target="_blank" rel="noopener noreferrer"><b>${esc(x.t)}</b><span class="mut sm">${esc(x.s)} · ${esc(when(x.d))}</span></a>` : ""; };
+    return head("News") + chips + card("", all.slice(0, ST.shown).map(item).join("") || `<p class="mut">${T.none}</p>`) +
+      (all.length > ST.shown ? `<button type="button" class="btn ghost morebtn" data-nmore>${T.more}</button>` : "") +
+      `<p class="mut sm">${T.foot} ${T.up} ${esc(when(ST.news.u))}.</p>`;
   }
 
   const rs = n => "₹" + Math.round(n).toLocaleString("en-IN");
@@ -49,8 +56,8 @@
   }
 
   document.addEventListener("click", e => {
-    const t = e.target.closest("[data-nf],[data-nmore],[data-ralld]"); if (!t) return;
-    if (t.dataset.nf) { ST.filter = t.dataset.nf; ST.shown = 30; } else if (t.hasAttribute("data-nmore")) ST.shown += 30; else ST.allDays = !ST.allDays;
+    const t = e.target.closest("[data-nf],[data-nlang],[data-nmore],[data-ralld]"); if (!t) return;
+    if (t.dataset.nlang) { store.set("newsLang", t.dataset.nlang); ST.shown = 30; } else if (t.dataset.nf) { ST.filter = t.dataset.nf; ST.shown = 30; } else if (t.hasAttribute("data-nmore")) ST.shown += 30; else ST.allDays = !ST.allDays;
     render();
   });
   window.TrendyExtra = { news, rates };
