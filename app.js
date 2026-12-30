@@ -851,7 +851,7 @@ function detail(forReport = false) {
   const tabs = `<div id="dtabtop"></div><div class="dtabs" role="tablist" aria-label="IPO sections">${dtabs().map(([k, l]) => `<button type="button" role="tab" id="dt-${k}" data-dtab="${k}" aria-selected="${k === state.dtab}" aria-controls="dpanel" tabindex="${k === state.dtab ? 0 : -1}" class="${k === state.dtab ? "on" : ""}">${l}</button>`).join("")}</div>`;
   const out = forReport
     ? hero + `<div class="dgrid">${[ov, subs, gmpOff() ? "" : gmpTab, finTab, co].join("")}</div>`
-    : (state.dtab === "ov" ? hero : heroSlim) + tabs + `<div class="dgrid" id="dpanel" role="tabpanel" aria-labelledby="dt-${state.dtab}">${P[state.dtab]}</div>`;
+    : tabs + (state.dtab === "ov" ? hero : heroSlim) + `<div class="dgrid" id="dpanel" role="tabpanel" aria-labelledby="dt-${state.dtab}">${P[state.dtab]}</div>`;
   MXALL = false;
   return out + `<p class="disc">Source: NSE India + RHP. Dates marked (exp.) are estimated from the closing date (T+1 allotment, T+3 listing) and may shift for holidays. Score is indicative, not investment advice.</p>`;
 }

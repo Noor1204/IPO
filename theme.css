@@ -893,3 +893,7 @@ input:not([type=checkbox]):not([type=radio]):not([type=range]):focus-visible{out
 .nogmp .hero .kv3{grid-template-columns:1fr 1fr}
 .nogmp .outc th:nth-child(3),.nogmp .outc td:nth-child(3),.nogmp .outc th:nth-child(5),.nogmp .outc td:nth-child(5){display:none}
 .nogmp .outc table{min-width:0}
+
+/* IPO detail: the section tabs are the first thing on the page, above the company card */
+#dtabtop+.dtabs{margin-top:-14px;margin-bottom:12px}
+@media(min-width:960px){#dtabtop+.dtabs{margin-top:0}}
