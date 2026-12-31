@@ -1537,7 +1537,7 @@ async function authCall(method, body) {
 }
 const initials = n => String(n || "?").split(" ").filter(Boolean).slice(0, 2).map(w => w[0].toUpperCase()).join("") || "?";
 let lgnEl = null;
-const LGN = { register: ["Create your account", "Register once to start using Trendy IPO.", "Register"], signin: ["Sign in", "Welcome back.", "Sign in"], forgot: ["Reset password", "We will e-mail you a link to set a new password.", "Send link"], delete: ["Delete account", "This removes your registration for good. Enter your password to confirm.", "Delete my account"] };
+const LGN = { register: ["Create your account", "Register once, or skip and start using the app.", "Register"], signin: ["Sign in", "Welcome back.", "Sign in"], forgot: ["Reset password", "We will e-mail you a link to set a new password.", "Send link"], delete: ["Delete account", "This removes your registration for good. Enter your password to confirm.", "Delete my account"] };
 // register / signin / forgot keep the app closed until done; delete can be cancelled
 // the acceptance line under Register: English, with a Hindi translation on tap
 const lgnLegal = g => { const hi = g === "hi"; return `<div class="lgn-terms" lang="${g}"><details class="lgn-legal"><summary>${hi ? "रजिस्टर करने पर आप नियम और प्राइवेसी पॉलिसी स्वीकार करते हैं" : "By registering you accept the terms and the privacy policy"}</summary><p>${TEXT.disclaimer[g]}</p><p>${TEXT.privacy[g]}</p><p>${hi ? "आपका नाम और ई-मेल इस ऐप के Firebase (Google) अकाउंट में रखा जाता है। आप मेन्यू से अपना अकाउंट हटा सकते हैं।" : "Your name and e-mail are stored in this app's Firebase account (Google). You can delete your account from the menu."}</p></details><button type="button" class="linkbtn" data-lgnlang="${hi ? "en" : "hi"}">${ic("language")} ${hi ? "Show in English / अंग्रेज़ी में पढ़ें" : "Translate to Hindi / हिंदी में पढ़ें"}</button></div>`; };
@@ -1555,6 +1555,7 @@ function loginShow(mode) {
     ${m === "forgot" ? "" : field("lgn-pass", m === "register" ? "Password (at least 8 characters)" : "Password", "password", `minlength="8" maxlength="64" autocomplete="${m === "register" ? "new-password" : "current-password"}"`)}
     ${m === "register" || m === "signin" ? `<label class="lgn-rem"><input type="checkbox" id="lgn-rem" checked> <span>Remember password</span></label>` : ""}
     <p class="lgn-msg" id="lgn-msg" role="alert"></p><button type="submit" class="btn lgn-g">${LGN[m][2]}</button></form>
+    ${m === "delete" ? "" : `<button type="button" class="lgn-skip" data-lgn="skip">Skip for now</button>`}
     <p class="lgn-t">${m === "register" ? "Already registered? " + link("signin", "Sign in") : m === "signin" ? link("forgot", "Forgot password?") + " · " + link("register", "Create an account") : m === "forgot" ? link("signin", "Back to sign in") : link("cancel", "Cancel")}</p>
     ${m === "register" ? lgnLegal("en") : ""}</div>`;
 }
@@ -1589,7 +1590,8 @@ async function loginSubmit() {
 }
 // the account row at the top of the menu: only when registration is set up
 function accountRow() {
-  if (!authOn() || !state.user) return "";
+  if (!authOn()) return "";
+  if (!state.user) return `<div class="dacc"><button type="button" class="linkb" data-lgn="open">${ic("user")} Sign in / Register</button></div>`;
   const u = state.user;
   return `<div class="duser"><span class="av" aria-hidden="true">${esc(initials(u.name))}</span><div><b>${esc(u.name)}</b><small>${esc(u.email)}</small></div></div><div class="dacc"><button type="button" class="linkb" data-lgn="out">Sign out</button><button type="button" class="linkb" data-lgn="delete">Delete account</button></div>`;
 }
@@ -1599,6 +1601,8 @@ document.addEventListener("click", e => {
   if (v === "out") { store.set("user", null); try { sessionStorage.removeItem("user"); } catch {} state.user = null; state.drawer = false; render(); loginShow("signin"); }
   else if (v === "delete") { state.drawer = false; render(); loginShow("delete"); }
   else if (v === "cancel") loginClose();
+  else if (v === "skip") { store.set("skipReg", true); loginClose(); }
+  else if (v === "open") { state.drawer = false; render(); loginShow(gateMode()); }
   else loginShow(v);
 });
 document.addEventListener("submit", e => { if (e.target.id === "lgn-form") { e.preventDefault(); loginSubmit(); } });
@@ -1607,7 +1611,7 @@ const ONB = [
   { ic: "rocket", tone: "t1", t: "Every IPO in one place", hi: "No more hopping between apps", p: "Open, upcoming and closed IPOs with price band, lot size, dates and the minimum you need to invest, taken from NSE and the offer documents.", chips: ["Live", "Upcoming", "Closed", "SME"] },
   { ic: "chart-bar", tone: "t2", t: "Subscription, as it moves", hi: "Know the demand before you bid", p: "Category-wise and day-wise subscription from NSE, who is bidding, and demand at each price.", chips: ["QIB · NII · Retail", "Day-wise", "Demand by price"] },
   { ic: "trophy", tone: "t3", t: "Check before you apply", hi: "Facts first, never tips", p: "Company figures and risks from the offer document, a data-based score, listing history, a calculator and reports. Information only, never advice.", chips: ["Score", "Financials", "Reports", "Calculator"] },
-  { ic: "wallet", tone: "t4", t: "Mutual funds too", hi: "IPOs and funds in one app", p: "Switch from the bottom bar. Free to use, and your watchlist stays on your own device.", chips: ["Free", authOn() ? "One-time registration" : "No login", "Private"] },
+  { ic: "wallet", tone: "t4", t: "Mutual funds too", hi: "IPOs and funds in one app", p: "Switch from the bottom bar. Free to use, and your watchlist stays on your own device.", chips: ["Free", authOn() ? "Sign-in optional" : "No login", "Private"] },
 ];
 let onbEl = null, onbI = 0;
 function onbShow() {
@@ -1634,7 +1638,7 @@ function onbGo(n) {
   onbEl.querySelector('[data-onb="next"]').textContent = last ? "Get started" : "Next";
   onbEl.querySelector(".onb-skip").hidden = last;
 }
-function onbDone() { store.set("onb", true); if (onbEl) { onbEl.remove(); onbEl = null; } loginShow(store.get("hasAccount", false) ? "signin" : "register"); }
+function onbDone() { store.set("onb", true); if (onbEl) { onbEl.remove(); onbEl = null; } if (!store.get("skipReg", false)) loginShow(gateMode()); }
 document.addEventListener("click", e => {
   const b = onbEl && e.target.closest("[data-onb]"); if (!b) return;
   const v = b.dataset.onb; if (v === "next") onbGo(onbI + 1); else if (v === "back") onbGo(onbI - 1); else if (v === "skip") onbDone();
@@ -1647,7 +1651,7 @@ document.addEventListener("keydown", e => {
 const gateMode = () => store.get("hasAccount", false) ? "signin" : "register";
 // swaps only the acceptance block, so what was already typed in the form stays
 document.addEventListener("click", e => { const b = e.target.closest("[data-lgnlang]"); if (!b) return; const box = b.closest(".lgn-terms"), open = box.querySelector("details").open; box.outerHTML = lgnLegal(b.dataset.lgnlang); if (lgnEl) lgnEl.querySelector(".lgn-terms details").open = open; });
-const startup = () => { onbShow(); if (!onbEl) loginShow(gateMode()); };
+const startup = () => { onbShow(); if (!onbEl && !store.get("skipReg", false)) loginShow(gateMode()); };
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", startup); else startup();
 
 let ackEl = null, ackPrevFocus = null, ackLang = "en";
