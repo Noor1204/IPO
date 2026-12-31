@@ -1539,6 +1539,8 @@ const initials = n => String(n || "?").split(" ").filter(Boolean).slice(0, 2).ma
 let lgnEl = null;
 const LGN = { register: ["Create your account", "Register once to start using Trendy IPO.", "Register"], signin: ["Sign in", "Welcome back.", "Sign in"], forgot: ["Reset password", "We will e-mail you a link to set a new password.", "Send link"], delete: ["Delete account", "This removes your registration for good. Enter your password to confirm.", "Delete my account"] };
 // register / signin / forgot keep the app closed until done; delete can be cancelled
+// the acceptance line under Register: English, with a Hindi translation on tap
+const lgnLegal = g => { const hi = g === "hi"; return `<div class="lgn-terms" lang="${g}"><details class="lgn-legal"><summary>${hi ? "रजिस्टर करने पर आप नियम और प्राइवेसी पॉलिसी स्वीकार करते हैं" : "By registering you accept the terms and the privacy policy"}</summary><p>${TEXT.disclaimer[g]}</p><p>${TEXT.privacy[g]}</p><p>${hi ? "आपका नाम और ई-मेल इस ऐप के Firebase (Google) अकाउंट में रखा जाता है। आप मेन्यू से अपना अकाउंट हटा सकते हैं।" : "Your name and e-mail are stored in this app's Firebase account (Google). You can delete your account from the menu."}</p></details><button type="button" class="linkbtn" data-lgnlang="${hi ? "en" : "hi"}">${ic("language")} ${hi ? "Show in English / अंग्रेज़ी में पढ़ें" : "Translate to Hindi / हिंदी में पढ़ें"}</button></div>`; };
 function loginShow(mode) {
   if (!authOn() || (mode !== "delete" && state.user)) return;
   const m = LGN[mode] ? mode : "register";
@@ -1551,10 +1553,10 @@ function loginShow(mode) {
     ${m === "register" ? field("lgn-name", "Your name", "text", 'maxlength="60" autocomplete="name"') : ""}
     ${m === "delete" ? "" : field("lgn-email", "E-mail", "email", `maxlength="100" autocomplete="username" autocapitalize="off" value="${m === "register" ? "" : lastEmail}"`)}
     ${m === "forgot" ? "" : field("lgn-pass", m === "register" ? "Password (at least 8 characters)" : "Password", "password", `minlength="8" maxlength="64" autocomplete="${m === "register" ? "new-password" : "current-password"}"`)}
-    ${m === "register" || m === "signin" ? `<label class="lgn-rem"><input type="checkbox" id="lgn-rem" checked> <span>Remember password · <span lang="hi">पासवर्ड याद रखें</span></span></label>` : ""}
+    ${m === "register" || m === "signin" ? `<label class="lgn-rem"><input type="checkbox" id="lgn-rem" checked> <span>Remember password</span></label>` : ""}
     <p class="lgn-msg" id="lgn-msg" role="alert"></p><button type="submit" class="btn lgn-g">${LGN[m][2]}</button></form>
     <p class="lgn-t">${m === "register" ? "Already registered? " + link("signin", "Sign in") : m === "signin" ? link("forgot", "Forgot password?") + " · " + link("register", "Create an account") : m === "forgot" ? link("signin", "Back to sign in") : link("cancel", "Cancel")}</p>
-    ${m === "register" ? `<div class="lgn-note">${ic("info-circle")}<div><b>By registering you accept the terms and the privacy policy.</b><b lang="hi">रजिस्टर करने का मतलब है कि आप नियम और प्राइवेसी पॉलिसी स्वीकार करते हैं।</b><details><summary>Read / पढ़ें</summary>${["en", "hi"].map(g => `<p lang="${g}">${TEXT.disclaimer[g]}</p><p lang="${g}">${TEXT.privacy[g]}</p><p lang="${g}">${g === "en" ? "Your name and e-mail are stored in this app's Firebase account (Google). You can delete your account from the menu." : "आपका नाम और ई-मेल इस ऐप के Firebase (Google) अकाउंट में रखा जाता है। आप मेन्यू से अपना अकाउंट हटा सकते हैं।"}</p>`).join("<hr>")}</details></div></div>` : ""}</div>`;
+    ${m === "register" ? lgnLegal("en") : ""}</div>`;
 }
 function loginClose() { if (lgnEl) { lgnEl.remove(); lgnEl = null; } }
 async function loginSubmit() {
@@ -1643,6 +1645,8 @@ document.addEventListener("keydown", e => {
   else if (e.key === "Tab") { const f = [...onbEl.querySelectorAll("button")].filter(x => !x.hidden && !x.closest("[inert]")); if (!f.length) return; const i = f.indexOf(document.activeElement); if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); } else if (!e.shiftKey && (i === f.length - 1 || i < 0)) { e.preventDefault(); f[0].focus(); } }
 });
 const gateMode = () => store.get("hasAccount", false) ? "signin" : "register";
+// swaps only the acceptance block, so what was already typed in the form stays
+document.addEventListener("click", e => { const b = e.target.closest("[data-lgnlang]"); if (!b) return; const box = b.closest(".lgn-terms"), open = box.querySelector("details").open; box.outerHTML = lgnLegal(b.dataset.lgnlang); if (lgnEl) lgnEl.querySelector(".lgn-terms details").open = open; });
 const startup = () => { onbShow(); if (!onbEl) loginShow(gateMode()); };
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", startup); else startup();
 
