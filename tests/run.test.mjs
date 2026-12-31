@@ -122,11 +122,10 @@ test("workflow files: no unquoted ': ' inside a step name (it breaks the YAML an
   });
 });
 
-test("sign-in ships switched off (no client ID committed by accident) and never stores a token", () => {
+test("registration stays off without a real key, and neither password nor token is ever stored", () => {
   const s = read("app.js");
-  assert.match(s, /const AUTH = \{ clientId: "([0-9]+-[a-z0-9]+\.apps\.googleusercontent\.com)?" \};/, "AUTH.clientId must be empty or a real Google client ID");
-  assert.ok(!/localStorage\.setItem\("(id_token|token|access_token)/.test(s) && !/store\.set\("(id_token|token)/.test(s));
-  assert.ok(!/client_secret/i.test(s), "no client secret in the app");
+  assert.match(s, /const AUTH = \{ apiKey: "(AIza[0-9A-Za-z_-]{35})?" \};/, "AUTH.apiKey must be empty or a real Firebase web API key");
+  assert.ok(!/store\.set\("[^"]*(pass|token)/i.test(s) && !/(local|session)Storage\.setItem\("[^"]*(pass|token)/i.test(s));
 });
 
 test("mfapi.in history is requested with a query string (the bare URL is served from cache without CORS headers and the browser blocks it)", () => {

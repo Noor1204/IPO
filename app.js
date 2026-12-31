@@ -1264,7 +1264,7 @@ function subContent(k) {
   if (k === "us") return subPage("About Us", usCards());
   if (k === "terms") return subPage("Terms & Condition", card("", `<ol class="alist" style="padding-left:20px">${TERMS.map(t => `<li>${esc(t)}</li>`).join("")}</ol>`));
   if (k === "privacy") {
-    return subPage("Privacy Policy", card("", `<p class="sm" style="margin-top:0">${TEXT.privacy[lang()]}</p>${langBtn()}`) + card("What is stored on your device", `<ul class="alist"><li>Watchlist, compare list, reminders, applied IPOs, language and theme — in this browser only. If you sign in with Google (optional), only your name and e-mail are kept here, and Google's own page handles the password. A PAN you enter stays in the open tab only and is gone when you close it.</li><li>Nothing like that is sent to a server.</li></ul>`));
+    return subPage("Privacy Policy", card("", `<p class="sm" style="margin-top:0">${TEXT.privacy[lang()]}</p>${langBtn()}`) + card("What is stored on your device", `<ul class="alist"><li>Watchlist, compare list, reminders, applied IPOs, language and theme — in this browser only. If the app asks you to register, your name and e-mail are stored in the app owner's Firebase (Google) account and on this device; the password is handled by Google and is never kept by the app. You can delete the account from the menu. A PAN you enter stays in the open tab only and is gone when you close it.</li><li>Nothing like that is sent to a server.</li></ul>`));
   }
   if (k === "faq") return subPage("FAQs", card("", FAQ.map(([q, a]) => `<details class="faq"><summary>${esc(q)}</summary><p class="sm">${esc(a)}</p></details>`).join("")));
   return null;
@@ -1520,83 +1520,81 @@ function render() {
 // Both languages are stacked in the same grid cell, so the dialog keeps one fixed height when the language is switched.
 // The dialog ALWAYS opens in English. Its Hindi / English switch only changes ackLang (this opening of the dialog): nothing is stored and the app language
 // (localStorage "lang", used by About / Privacy / the footer note) is not touched.
-// ---------- optional Google sign-in: OAuth "id_token" flow in the browser, no server. Only the name and e-mail are kept (on this device); no token is stored ----------
-const AUTH = { clientId: "" };   // the public Google OAuth client ID. Empty = sign-in is off and no sign-in screen or button is shown (setup: ADMIN.md)
-const authOn = () => /^[0-9]+-[a-z0-9]+\.apps\.googleusercontent\.com$/.test(AUTH.clientId);
+// ---------- registration and sign-in: Firebase Authentication (e-mail + password) over its REST API: no SDK, and it works inside the Android app ----------
+// While apiKey is empty there is no registration at all. Once it is set, a new user has to register (or sign in) before using the app (setup: ADMIN.md).
+const AUTH = { apiKey: "" };   // the project's public "Web API key" (not a secret)
+const authOn = () => /^AIza[0-9A-Za-z_-]{35}$/.test(AUTH.apiKey);
 const userGet = () => { const u = store.get("user", null); return u && typeof u.name === "string" && typeof u.email === "string" ? { name: cleanStr(u.name).slice(0, 60), email: cleanStr(u.email).slice(0, 100) } : null; };
 state.user = userGet();
-const b64u = s => Uint8Array.from(atob(String(s).replace(/-/g, "+").replace(/_/g, "/").padEnd(Math.ceil(String(s).length / 4) * 4, "=")), c => c.charCodeAt(0));
-const rnd = () => [...crypto.getRandomValues(new Uint8Array(24))].map(b => b.toString(16).padStart(2, "0")).join("");
-// checks the token like a server would: issuer, audience (our client ID), expiry, nonce and Google's RS256 signature (public keys from Google)
-async function authVerify(jwt, nonce, fetchFn = fetch) {
-  const p = String(jwt).split("."); if (p.length !== 3) throw new Error("format");
-  const dec = new TextDecoder(), head = JSON.parse(dec.decode(b64u(p[0]))), body = JSON.parse(dec.decode(b64u(p[1])));
-  if (head.alg !== "RS256" || !head.kid) throw new Error("alg");
-  if (!["https://accounts.google.com", "accounts.google.com"].includes(body.iss) || body.aud !== AUTH.clientId || body.nonce !== nonce || !(body.exp * 1000 > Date.now()) || body.email_verified === false || typeof body.email !== "string") throw new Error("claims");
-  const certs = await (await fetchFn("https://www.googleapis.com/oauth2/v3/certs", { cache: "no-store" })).json(), jwk = (certs.keys || []).find(k => k.kid === head.kid && k.kty === "RSA");
-  if (!jwk) throw new Error("key");
-  const key = await crypto.subtle.importKey("jwk", jwk, { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" }, false, ["verify"]);
-  if (!(await crypto.subtle.verify("RSASSA-PKCS1-v1_5", key, b64u(p[2]), new TextEncoder().encode(p[0] + "." + p[1])))) throw new Error("signature");
-  return body;
+const AUTH_ERR = { EMAIL_EXISTS: "This e-mail is already registered. Please sign in.", EMAIL_NOT_FOUND: "Wrong e-mail or password.", INVALID_PASSWORD: "Wrong e-mail or password.", INVALID_LOGIN_CREDENTIALS: "Wrong e-mail or password.", INVALID_EMAIL: "That e-mail address is not valid.", WEAK_PASSWORD: "Use a password of at least 8 characters.", TOO_MANY_ATTEMPTS_TRY_LATER: "Too many tries. Please wait a little and try again.", USER_DISABLED: "This account has been disabled.", OPERATION_NOT_ALLOWED: "Registration is not switched on for this app yet." };
+// the password goes only to Google's sign-in service; neither it nor any token is kept by the app
+async function authCall(method, body) {
+  const r = await fetch("https://identitytoolkit.googleapis.com/v1/accounts:" + method + "?key=" + AUTH.apiKey, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body), referrerPolicy: "origin" });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(String(j.error?.message || "").split(" ")[0] || "NETWORK");
+  return j;
 }
-function authStart() {
-  if (!authOn()) return;
-  const nonce = rnd(), st = rnd();
-  try { sessionStorage.setItem("authNonce", nonce); sessionStorage.setItem("authState", st); } catch { toast("Sign-in needs browser storage"); return; }
-  const q = new URLSearchParams({ client_id: AUTH.clientId, redirect_uri: location.origin + location.pathname, response_type: "id_token", scope: "openid email profile", nonce, state: st, prompt: "select_account" });
-  location.assign("https://accounts.google.com/o/oauth2/v2/auth?" + q);
-}
-async function authReturn() {
-  if (!/[#&](id_token|error)=/.test(location.hash)) return;
-  const P = new URLSearchParams(location.hash.slice(1)); history.replaceState(history.state, "", location.pathname + location.search);   // the token never stays in the address bar
-  let nonce = "", st = ""; try { nonce = sessionStorage.getItem("authNonce") || ""; st = sessionStorage.getItem("authState") || ""; sessionStorage.removeItem("authNonce"); sessionStorage.removeItem("authState"); } catch {}
-  if (P.get("error")) { toast("Sign-in was cancelled"); return; }
-  try {
-    if (!authOn() || !nonce || P.get("state") !== st) throw new Error("state");
-    const b = await authVerify(P.get("id_token"), nonce);
-    store.set("user", { name: cleanStr(String(b.name || b.email.split("@")[0])).slice(0, 60), email: cleanStr(String(b.email)).slice(0, 100) });
-    store.set("loginSeen", true); state.user = userGet(); toast("Signed in"); render();
-  } catch { toast("Sign-in could not be verified. Please try again."); }
-}
-const initials = n => String(n || "?").split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0].toUpperCase()).join("") || "?";
+const initials = n => String(n || "?").split(" ").filter(Boolean).slice(0, 2).map(w => w[0].toUpperCase()).join("") || "?";
 let lgnEl = null;
-function loginShow(force) {
-  if (!authOn() || lgnEl || (!force && (store.get("loginSeen", false) || state.user))) return;
-  lgnEl = document.createElement("div"); lgnEl.className = "lgn"; lgnEl.setAttribute("role", "dialog"); lgnEl.setAttribute("aria-modal", "true"); lgnEl.setAttribute("aria-label", "Sign in");
-  lgnEl.innerHTML = `<div class="lgn-in"><img src="icons/logo.svg" alt="" width="64" height="64"><h2>Sign in to Trendy IPO</h2><p class="lgn-p">Optional. Every feature works without it. Signing in only saves your name on this device.</p>
-    <button type="button" class="btn lgn-g" data-lgn="go"><span class="lgn-gl" aria-hidden="true">G</span> Continue with Google</button>
-    <p class="lgn-t">By proceeding, you accept the <button type="button" class="linkb" data-lgn="terms">Terms &amp; Conditions</button> and <button type="button" class="linkb" data-lgn="privacy">Privacy Policy</button></p>
-    <button type="button" class="lgn-skip" data-lgn="skip">Skip for now</button></div>`;
-  document.body.appendChild(lgnEl);
-  setTimeout(() => { const b = lgnEl && lgnEl.querySelector('[data-lgn="go"]'); if (b) b.focus({ preventScroll: true }); }, 60);
+const LGN = { register: ["Create your account", "Register once to start using Trendy IPO.", "Register"], signin: ["Sign in", "Welcome back.", "Sign in"], forgot: ["Reset password", "We will e-mail you a link to set a new password.", "Send link"], delete: ["Delete account", "This removes your registration for good. Enter your password to confirm.", "Delete my account"] };
+// register / signin / forgot keep the app closed until done; delete can be cancelled
+function loginShow(mode) {
+  if (!authOn() || (mode !== "delete" && state.user)) return;
+  const m = LGN[mode] ? mode : "register";
+  if (!lgnEl) { lgnEl = document.createElement("div"); lgnEl.className = "lgn"; lgnEl.setAttribute("role", "dialog"); lgnEl.setAttribute("aria-modal", "true"); document.body.appendChild(lgnEl); }
+  lgnEl.dataset.mode = m; lgnEl.setAttribute("aria-label", LGN[m][0]);
+  const field = (id, label, type, extra) => `<label class="cl"><span>${label}</span><input id="${id}" type="${type}" required ${extra}></label>`;
+  const link = (v, t) => `<button type="button" class="linkb" data-lgn="${v}">${t}</button>`;
+  lgnEl.innerHTML = `<div class="lgn-in"><img src="icons/logo.svg" alt="" width="64" height="64"><h2>${LGN[m][0]}</h2><p class="lgn-p">${LGN[m][1]}</p><form id="lgn-form" novalidate>
+    ${m === "register" ? field("lgn-name", "Your name", "text", 'maxlength="60" autocomplete="name"') : ""}
+    ${m === "delete" ? "" : field("lgn-email", "E-mail", "email", 'maxlength="100" autocomplete="email" autocapitalize="off"')}
+    ${m === "forgot" ? "" : field("lgn-pass", m === "register" ? "Password (at least 8 characters)" : "Password", "password", `minlength="8" maxlength="64" autocomplete="${m === "register" ? "new-password" : "current-password"}"`)}
+    <p class="lgn-msg" id="lgn-msg" role="alert"></p><button type="submit" class="btn lgn-g">${LGN[m][2]}</button></form>
+    <p class="lgn-t">${m === "register" ? "Already registered? " + link("signin", "Sign in") : m === "signin" ? link("forgot", "Forgot password?") + " · " + link("register", "Create an account") : m === "forgot" ? link("signin", "Back to sign in") : link("cancel", "Cancel")}</p>
+    ${m === "register" ? `<details class="lgn-legal"><summary>By registering you accept the terms and the privacy policy</summary><p>${TEXT.disclaimer[lang()]}</p><p>${TEXT.privacy[lang()]}</p><p>Your name and e-mail are stored in this app's Firebase account (Google). You can delete your account from the menu.</p></details>` : ""}</div>`;
 }
-// the account row at the top of the menu: only when sign-in is set up
+function loginClose() { if (lgnEl) { lgnEl.remove(); lgnEl = null; } }
+async function loginSubmit() {
+  const mode = lgnEl.dataset.mode, val = id => (lgnEl.querySelector("#" + id)?.value || "").trim(), msg = lgnEl.querySelector("#lgn-msg"), btn = lgnEl.querySelector('button[type="submit"]');
+  const name = cleanStr(val("lgn-name")).slice(0, 60), email = mode === "delete" ? state.user?.email || "" : val("lgn-email"), password = lgnEl.querySelector("#lgn-pass")?.value || "";
+  const say = t => { msg.textContent = t; };
+  if (mode === "register" && name.length < 2) return say("Please enter your name.");
+  if (!email.includes("@") || !email.includes(".")) return say("Please enter your e-mail address.");
+  if (mode !== "forgot" && password.length < 8) return say("The password needs at least 8 characters.");
+  btn.disabled = true; say("Please wait…");
+  const done = u => { store.set("user", u); state.user = userGet(); loginClose(); render(); };
+  try {
+    if (mode === "forgot") { await authCall("sendOobCode", { requestType: "PASSWORD_RESET", email }).catch(e => { if (e.message !== "EMAIL_NOT_FOUND") throw e; }); btn.disabled = false; return say("If that e-mail is registered, a reset link has been sent to it."); }
+    const j = await authCall(mode === "register" ? "signUp" : "signInWithPassword", { email, password, returnSecureToken: true });
+    if (mode === "delete") { await authCall("delete", { idToken: j.idToken }); store.set("user", null); state.user = null; toast("Account deleted"); loginShow("register"); render(); return; }
+    if (mode === "register") {
+      await authCall("update", { idToken: j.idToken, displayName: name }).catch(() => {});
+      authCall("sendOobCode", { requestType: "VERIFY_EMAIL", idToken: j.idToken }).catch(() => {});
+      done({ name, email }); toast("Registered. Welcome!");
+    } else { done({ name: cleanStr(String(j.displayName || email.split("@")[0])), email }); toast("Signed in"); }
+  } catch (e) { btn.disabled = false; say(AUTH_ERR[e.message] || "Could not reach the sign-in service. Check your internet and try again."); }
+}
+// the account row at the top of the menu: only when registration is set up
 function accountRow() {
-  if (!authOn()) return "";
+  if (!authOn() || !state.user) return "";
   const u = state.user;
-  return u ? `<div class="duser"><span class="av" aria-hidden="true">${esc(initials(u.name))}</span><div><b>${esc(u.name)}</b><small>${esc(u.email)}</small></div><button type="button" class="linkb" data-lgn="out">Sign out</button></div>` : `<button type="button" data-lgn="open">${ic("user")}<span>Sign in</span></button>`;
+  return `<div class="duser"><span class="av" aria-hidden="true">${esc(initials(u.name))}</span><div><b>${esc(u.name)}</b><small>${esc(u.email)}</small></div></div><div class="dacc"><button type="button" class="linkb" data-lgn="out">Sign out</button><button type="button" class="linkb" data-lgn="delete">Delete account</button></div>`;
 }
-function loginClose() { store.set("loginSeen", true); if (lgnEl) { lgnEl.remove(); lgnEl = null; } }
 document.addEventListener("click", e => {
   const b = e.target.closest("[data-lgn]"); if (!b) return;
   const v = b.dataset.lgn;
-  if (v === "go") authStart();
-  else if (v === "skip") loginClose();
-  else if (v === "open") { state.drawer = false; loginShow(true); }
-  else if (v === "out") { store.set("user", null); state.user = null; state.drawer = false; toast("Signed out"); render(); }
-  else if (v === "terms" || v === "privacy") { loginClose(); state.tab = "help"; state.sub = v; state.detail = null; state.report = null; state.drawer = false; render(); scrollTo(0, 0); }
+  if (v === "out") { store.set("user", null); state.user = null; state.drawer = false; render(); loginShow("signin"); }
+  else if (v === "delete") { state.drawer = false; render(); loginShow("delete"); }
+  else if (v === "cancel") loginClose();
+  else loginShow(v);
 });
-document.addEventListener("keydown", e => {
-  if (!lgnEl || onbEl) return;
-  if (e.key === "Escape") loginClose();
-  else if (e.key === "Tab") { const f = [...lgnEl.querySelectorAll("button")]; const i = f.indexOf(document.activeElement); if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); } else if (!e.shiftKey && (i === f.length - 1 || i < 0)) { e.preventDefault(); f[0].focus(); } }
-});
+document.addEventListener("submit", e => { if (e.target.id === "lgn-form") { e.preventDefault(); loginSubmit(); } });
 // ---------- first-run welcome screens (shown once per device; the disclaimer dialog still appears after them) ----------
 const ONB = [
   { ic: "rocket", tone: "t1", t: "Every IPO in one place", hi: "No more hopping between apps", p: "Open, upcoming and closed IPOs with price band, lot size, dates and the minimum you need to invest, taken from NSE and the offer documents.", chips: ["Live", "Upcoming", "Closed", "SME"] },
   { ic: "chart-bar", tone: "t2", t: "Subscription, as it moves", hi: "Know the demand before you bid", p: "Category-wise and day-wise subscription from NSE, who is bidding, and demand at each price.", chips: ["QIB · NII · Retail", "Day-wise", "Demand by price"] },
   { ic: "trophy", tone: "t3", t: "Check before you apply", hi: "Facts first, never tips", p: "Company figures and risks from the offer document, a data-based score, listing history, a calculator and reports. Information only, never advice.", chips: ["Score", "Financials", "Reports", "Calculator"] },
-  { ic: "wallet", tone: "t4", t: "Mutual funds too", hi: "IPOs and funds in one app", p: "Switch from the bottom bar. Free to use, signing in is optional, and your watchlist stays on your own device.", chips: ["Free", "Sign-in optional", "Private"] },
+  { ic: "wallet", tone: "t4", t: "Mutual funds too", hi: "IPOs and funds in one app", p: "Switch from the bottom bar. Free to use, and your watchlist stays on your own device.", chips: ["Free", authOn() ? "One-time registration" : "No login", "Private"] },
 ];
 let onbEl = null, onbI = 0;
 function onbShow() {
@@ -1623,7 +1621,7 @@ function onbGo(n) {
   onbEl.querySelector('[data-onb="next"]').textContent = last ? "Get started" : "Next";
   onbEl.querySelector(".onb-skip").hidden = last;
 }
-function onbDone() { store.set("onb", true); if (onbEl) { onbEl.remove(); onbEl = null; } loginShow(false); }
+function onbDone() { store.set("onb", true); if (onbEl) { onbEl.remove(); onbEl = null; } loginShow("register"); }
 document.addEventListener("click", e => {
   const b = onbEl && e.target.closest("[data-onb]"); if (!b) return;
   const v = b.dataset.onb; if (v === "next") onbGo(onbI + 1); else if (v === "back") onbGo(onbI - 1); else if (v === "skip") onbDone();
@@ -1633,7 +1631,7 @@ document.addEventListener("keydown", e => {
   if (e.key === "ArrowRight") onbGo(onbI + 1); else if (e.key === "ArrowLeft") onbGo(onbI - 1); else if (e.key === "Escape") onbDone();
   else if (e.key === "Tab") { const f = [...onbEl.querySelectorAll("button")].filter(x => !x.hidden && !x.closest("[inert]")); if (!f.length) return; const i = f.indexOf(document.activeElement); if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); } else if (!e.shiftKey && (i === f.length - 1 || i < 0)) { e.preventDefault(); f[0].focus(); } }
 });
-const startup = () => { onbShow(); if (!onbEl) loginShow(false); authReturn(); };
+const startup = () => { onbShow(); if (!onbEl) loginShow("register"); };
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", startup); else startup();
 
 let ackEl = null, ackPrevFocus = null, ackLang = "en";
@@ -1650,8 +1648,8 @@ function syncAck() {
     ackEl =document.createElement("div"); ackEl.className = "modal ackm"; ackEl.setAttribute("role", "dialog"); ackEl.setAttribute("aria-modal", "true"); ackEl.setAttribute("aria-label", "Disclaimer");
     ackEl.innerHTML = '<div class="card"><div class="ackbody">' + ackPane("en") + ackPane("hi") + '</div><button class="btn wide ackok" data-ack></button></div>';
     document.body.appendChild(ackEl);
-    [...document.body.children].forEach(n => { if (n !== ackEl && !n.classList.contains("onb") && n.id !== "splash" && n.tagName !== "SCRIPT" && n.tagName !== "STYLE") n.setAttribute("inert", ""); });
-    setTimeout(() => { const b = !onbEl && ackEl && ackEl.querySelector("[data-ack]"); if (b) b.focus({ preventScroll: true }); }, 60);
+    [...document.body.children].forEach(n => { if (n !== ackEl && !n.classList.contains("onb") && !n.classList.contains("lgn") && n.id !== "splash" && n.tagName !== "SCRIPT" && n.tagName !== "STYLE") n.setAttribute("inert", ""); });
+    setTimeout(() => { const b = !onbEl && !lgnEl && ackEl && ackEl.querySelector("[data-ack]"); if (b) b.focus({ preventScroll: true }); }, 60);
   }
   const l = ackLang, hi = l === "hi";
   ackEl.querySelectorAll(".ackpane").forEach(p => { const on = p.dataset.l === l; p.classList.toggle("off", !on); if (on) p.removeAttribute("inert"); else p.setAttribute("inert", ""); p.setAttribute("aria-hidden", on ? "false" : "true"); });
@@ -1659,7 +1657,7 @@ function syncAck() {
   setLock();
 }
 document.addEventListener("keydown", e => {
-  if (e.key === "Tab" && ackEl && !onbEl) {   // focus trap
+  if (e.key === "Tab" && ackEl && !onbEl && !lgnEl) {   // focus trap
     const f = [...ackEl.querySelectorAll("button,a[href]")].filter(x => !x.closest("[inert]"));
     if (!f.length) return; const first = f[0], last = f[f.length - 1];
     if (!ackEl.contains(document.activeElement)) { e.preventDefault(); first.focus(); }

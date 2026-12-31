@@ -63,8 +63,8 @@ The Stocks module (app-stocks.js, mod-stocks.css, live.js, pipeline/stocks.mjs, 
 ## First-run welcome screens
 `ONB` / `onbShow` in app.js: four swipeable screens (IPOs, subscription and GMP, check before you apply, mutual funds) shown once per device (flag `onb` in localStorage, a per-device convenience only). Skip / Back / Next / Get started, swipe, arrow keys, Escape, focus trap. They are a separate element above the disclaimer dialog (z-index 300), so the disclaimer still appears right after them and neither rebuilds on `render()`. To show them again: `localStorage.removeItem("onb")`.
 
-## Optional Google sign-in
-`AUTH`, `authVerify`, `authStart`, `authReturn`, `loginShow` in app.js. Off while `AUTH.clientId` is empty (no screen, no menu row). Browser-only OAuth `id_token` flow; the token is verified in the page and never stored, only name and e-mail are kept (`user` in localStorage). CSP `connect-src` allows `https://www.googleapis.com` for Google's signing keys. Setup in ADMIN.md.
+## Registration
+`AUTH`, `authCall`, `loginShow`, `loginSubmit`, `accountRow` in app.js: Firebase e-mail/password, mandatory once `AUTH.apiKey` is set, off while it is empty. Sign out and Delete account are in the menu. Setup in ADMIN.md.
 
 ## Menu pages: News, Gold & Silver (Dec 2026)
 `app-extra.js` (two screens, `state.tab` = `news` / `rates`, listed in `SIDE`). `pipeline/news.mjs` keeps headline, source, time and link from publisher RSS feeds (Economic Times, Business Standard, BusinessLine, Mint, SEBI; Hindi: News18, NDTV, India TV, Amar Ujala, TV9, ABP Live, Money9); never article text. Rows carry a language (`g`) and a subject (`c`: ipo, gold, mf, sebi). `pipeline/metals.mjs` reads the India Bullion and Jewellers Association benchmark from ibjarates.com (AM / PM, working days). IBJA asks anyone using its price for valuation, pricing or transactions to subscribe to its API: this app only shows it, with the source named; revisit if the app starts using it for any of those. Both run inside `refresh.yml`, which now keeps its chain going 08:00-23:00 IST.

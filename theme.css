@@ -904,3 +904,8 @@ input:not([type=checkbox]):not([type=radio]):not([type=range]):focus-visible{out
 .rates{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .rate{background:var(--tint);border:1px solid var(--bd);border-radius:var(--r-md);padding:10px 12px;display:flex;flex-direction:column;gap:1px;min-width:0}
 .rate b{font-size:20px;font-weight:800}
+
+/* registration / sign-in screen */
+.lgn form{width:100%;text-align:left}.lgn-msg{min-height:20px;margin:0 0 8px;color:var(--bad-tx);font-size:13px;font-weight:700;text-align:center}
+.lgn-legal{width:100%;font-size:12.5px;color:var(--mut);text-align:left}.lgn-legal summary{cursor:pointer;text-align:center;font-weight:700}
+.dacc{display:flex;justify-content:space-between;padding:0 12px 8px}
