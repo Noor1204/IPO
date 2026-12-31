@@ -1537,7 +1537,7 @@ async function authCall(method, body) {
 }
 const initials = n => String(n || "?").split(" ").filter(Boolean).slice(0, 2).map(w => w[0].toUpperCase()).join("") || "?";
 let lgnEl = null;
-const LGN = { register: ["Create your account", "Register once, or skip for now.", "Register"], signin: ["Sign in", "Welcome back.", "Sign in"], forgot: ["Reset password", "We will e-mail you a link to set a new password.", "Send link"], delete: ["Delete account", "This removes your registration for good. Enter your password to confirm.", "Delete my account"] };
+const LGN = { register: ["Create your account", "Register once, or skip for now.", "Create account"], signin: ["Sign in", "Welcome back.", "Sign in"], forgot: ["Reset password", "We will e-mail you a link to set a new password.", "Send link"], delete: ["Delete account", "This removes your registration for good. Enter your password to confirm.", "Delete my account"] };
 // register / signin / forgot keep the app closed until done; delete can be cancelled
 // the acceptance line under Register: English, with a Hindi translation on tap
 const lgnLegal = g => { const hi = g === "hi"; return `<div class="lgn-terms" lang="${g}"><details class="lgn-legal"><summary>${hi ? "रजिस्टर करने पर आप नियम और प्राइवेसी पॉलिसी स्वीकार करते हैं" : "By registering you accept the terms and the privacy policy"}</summary><p>${TEXT.disclaimer[g]}</p><p>${TEXT.privacy[g]}</p><p>${hi ? "आपका नाम और ई-मेल इस ऐप के Firebase (Google) अकाउंट में रखा जाता है। आप मेन्यू से अपना अकाउंट हटा सकते हैं।" : "Your name and e-mail are stored in this app's Firebase account (Google). You can delete your account from the menu."}</p></details><button type="button" class="linkbtn" data-lgnlang="${hi ? "en" : "hi"}">${ic("language")} ${hi ? "Show in English / अंग्रेज़ी में पढ़ें" : "Translate to Hindi / हिंदी में पढ़ें"}</button></div>`; };
@@ -1547,15 +1547,14 @@ function loginShow(mode) {
   if (!lgnEl) { lgnEl = document.createElement("div"); lgnEl.className = "lgn"; lgnEl.setAttribute("role", "dialog"); lgnEl.setAttribute("aria-modal", "true"); document.body.appendChild(lgnEl); }
   lgnEl.dataset.mode = m; lgnEl.setAttribute("aria-label", LGN[m][0]);
   const lastEmail = esc(String(store.get("lastEmail", "") || "").slice(0, 100));
-  const field = (id, label, type, extra) => `<label class="cl"><span>${label}</span><input id="${id}" type="${type}" required ${extra}></label>`;
+  const field = (id, label, type, extra, icn) => `<label class="cl"><span>${label}</span><span class="lgn-f">${ic(icn)}<input id="${id}" type="${type}" required ${extra}>${type === "password" ? `<button type="button" class="lgn-eye" data-eye="${id}" aria-label="Show password" aria-pressed="false">${ic("eye")}</button>` : ""}</span></label>`;
   const link = (v, t) => `<button type="button" class="linkb" data-lgn="${v}">${t}</button>`;
-  lgnEl.innerHTML = `<div class="lgn-in"><img src="icons/logo.svg" alt="" width="64" height="64"><h2>${LGN[m][0]}</h2><p class="lgn-p">${LGN[m][1]}</p><form id="lgn-form" novalidate>
-    ${m === "register" ? field("lgn-name", "Your name", "text", 'maxlength="60" autocomplete="name"') : ""}
-    ${m === "delete" ? "" : field("lgn-email", "E-mail", "email", `maxlength="100" autocomplete="username" autocapitalize="off" value="${m === "register" ? "" : lastEmail}"`)}
-    ${m === "forgot" ? "" : field("lgn-pass", m === "register" ? "Password (at least 8 characters)" : "Password", "password", `minlength="8" maxlength="64" autocomplete="${m === "register" ? "new-password" : "current-password"}"`)}
+  lgnEl.innerHTML = `${m === "delete" ? "" : `<button type="button" class="lgn-skip" data-lgn="skip">Skip</button>`}<div class="lgn-in"><img src="icons/logo.svg" alt="" width="72" height="72"><b class="lgn-app">Trendy IPO</b><h2>${LGN[m][0]}</h2><p class="lgn-p">${LGN[m][1]}</p><form id="lgn-form" novalidate>
+    ${m === "register" ? field("lgn-name", "Your name", "text", 'maxlength="60" autocomplete="name"', "user") : ""}
+    ${m === "delete" ? "" : field("lgn-email", "E-mail", "email", `maxlength="100" autocomplete="username" autocapitalize="off" value="${m === "register" ? "" : lastEmail}"`, "mail")}
+    ${m === "forgot" ? "" : field("lgn-pass", m === "register" ? "Password (at least 8 characters)" : "Password", "password", `minlength="8" maxlength="64" autocomplete="${m === "register" ? "new-password" : "current-password"}"`, "lock")}
     ${m === "register" || m === "signin" ? `<label class="lgn-rem"><input type="checkbox" id="lgn-rem" checked> <span>Remember password</span></label>` : ""}
     <p class="lgn-msg" id="lgn-msg" role="alert"></p><button type="submit" class="btn lgn-g">${LGN[m][2]}</button></form>
-    ${m === "delete" ? "" : `<button type="button" class="lgn-skip" data-lgn="skip">Skip for now</button>`}
     <p class="lgn-t">${m === "register" ? "Already registered? " + link("signin", "Sign in") : m === "signin" ? link("forgot", "Forgot password?") + " · " + link("register", "Create an account") : m === "forgot" ? link("signin", "Back to sign in") : link("cancel", "Cancel")}</p>
     ${m === "register" ? lgnLegal("en") : ""}</div>`;
 }
@@ -1591,7 +1590,7 @@ async function loginSubmit() {
 // the account row at the top of the menu: only when registration is set up
 function accountRow() {
   if (!authOn()) return "";
-  if (!state.user) return `<div class="dacc"><button type="button" class="linkb" data-lgn="open">${ic("user")} Sign in / Register</button></div>`;
+  if (!state.user) return `<div class="dacc"><button type="button" class="linkb" data-lgn="open">${ic("user")}<span><b>Sign in / Register</b><small>Optional. The app works without it.</small></span></button></div>`;
   const u = state.user;
   return `<div class="duser"><span class="av" aria-hidden="true">${esc(initials(u.name))}</span><div><b>${esc(u.name)}</b><small>${esc(u.email)}</small></div></div><div class="dacc"><button type="button" class="linkb" data-lgn="out">Sign out</button><button type="button" class="linkb" data-lgn="delete">Delete account</button></div>`;
 }
@@ -1649,6 +1648,7 @@ document.addEventListener("keydown", e => {
   else if (e.key === "Tab") { const f = [...onbEl.querySelectorAll("button")].filter(x => !x.hidden && !x.closest("[inert]")); if (!f.length) return; const i = f.indexOf(document.activeElement); if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); } else if (!e.shiftKey && (i === f.length - 1 || i < 0)) { e.preventDefault(); f[0].focus(); } }
 });
 const gateMode = () => store.get("hasAccount", false) ? "signin" : "register";
+document.addEventListener("click", e => { const b = e.target.closest("[data-eye]"); if (!b) return; const i = document.getElementById(b.dataset.eye), show = i.type === "password"; i.type = show ? "text" : "password"; b.setAttribute("aria-pressed", show); b.setAttribute("aria-label", show ? "Hide password" : "Show password"); });
 // swaps only the acceptance block, so what was already typed in the form stays
 document.addEventListener("click", e => { const b = e.target.closest("[data-lgnlang]"); if (!b) return; const box = b.closest(".lgn-terms"), open = box.querySelector("details").open; box.outerHTML = lgnLegal(b.dataset.lgnlang); if (lgnEl) lgnEl.querySelector(".lgn-terms details").open = open; });
 const startup = () => { onbShow(); if (!onbEl) loginShow(gateMode()); };
