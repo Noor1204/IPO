@@ -1524,7 +1524,8 @@ function render() {
 // While apiKey is empty there is no registration at all. Once it is set, a new user has to register (or sign in) before using the app (setup: ADMIN.md).
 const AUTH = { apiKey: "AIzaSyAZE6Gh0HGKJfkIpW1Ihp1olJ1rYXpRvUU" };   // the project's public "Web API key" (not a secret)
 const authOn = () => /^AIza[0-9A-Za-z_-]{35}$/.test(AUTH.apiKey);
-const userGet = () => { const u = store.get("user", null); return u && typeof u.name === "string" && typeof u.email === "string" ? { name: cleanStr(u.name).slice(0, 60), email: cleanStr(u.email).slice(0, 100) } : null; };
+const sessUser = () => { try { return JSON.parse(sessionStorage.getItem("user") || "null"); } catch { return null; } };
+const userGet = () => { const u = sessUser() || store.get("user", null); return u && typeof u.name === "string" && typeof u.email === "string" ? { name: cleanStr(u.name).slice(0, 60), email: cleanStr(u.email).slice(0, 100) } : null; };
 state.user = userGet();
 const AUTH_ERR = { EMAIL_EXISTS: "This e-mail is already registered. Please sign in.", EMAIL_NOT_FOUND: "Wrong e-mail or password.", INVALID_PASSWORD: "Wrong e-mail or password.", INVALID_LOGIN_CREDENTIALS: "Wrong e-mail or password.", INVALID_EMAIL: "That e-mail address is not valid.", WEAK_PASSWORD: "Use a password of at least 8 characters.", TOO_MANY_ATTEMPTS_TRY_LATER: "Too many tries. Please wait a little and try again.", USER_DISABLED: "This account has been disabled.", OPERATION_NOT_ALLOWED: "Registration is not switched on for this app yet." };
 // the password goes only to Google's sign-in service; neither it nor any token is kept by the app
@@ -1543,15 +1544,17 @@ function loginShow(mode) {
   const m = LGN[mode] ? mode : "register";
   if (!lgnEl) { lgnEl = document.createElement("div"); lgnEl.className = "lgn"; lgnEl.setAttribute("role", "dialog"); lgnEl.setAttribute("aria-modal", "true"); document.body.appendChild(lgnEl); }
   lgnEl.dataset.mode = m; lgnEl.setAttribute("aria-label", LGN[m][0]);
+  const lastEmail = esc(String(store.get("lastEmail", "") || "").slice(0, 100));
   const field = (id, label, type, extra) => `<label class="cl"><span>${label}</span><input id="${id}" type="${type}" required ${extra}></label>`;
   const link = (v, t) => `<button type="button" class="linkb" data-lgn="${v}">${t}</button>`;
   lgnEl.innerHTML = `<div class="lgn-in"><img src="icons/logo.svg" alt="" width="64" height="64"><h2>${LGN[m][0]}</h2><p class="lgn-p">${LGN[m][1]}</p><form id="lgn-form" novalidate>
     ${m === "register" ? field("lgn-name", "Your name", "text", 'maxlength="60" autocomplete="name"') : ""}
-    ${m === "delete" ? "" : field("lgn-email", "E-mail", "email", 'maxlength="100" autocomplete="email" autocapitalize="off"')}
+    ${m === "delete" ? "" : field("lgn-email", "E-mail", "email", `maxlength="100" autocomplete="username" autocapitalize="off" value="${m === "register" ? "" : lastEmail}"`)}
     ${m === "forgot" ? "" : field("lgn-pass", m === "register" ? "Password (at least 8 characters)" : "Password", "password", `minlength="8" maxlength="64" autocomplete="${m === "register" ? "new-password" : "current-password"}"`)}
+    ${m === "register" || m === "signin" ? `<label class="lgn-rem"><input type="checkbox" id="lgn-rem" checked> <span>Remember password · <span lang="hi">पासवर्ड याद रखें</span></span></label>` : ""}
     <p class="lgn-msg" id="lgn-msg" role="alert"></p><button type="submit" class="btn lgn-g">${LGN[m][2]}</button></form>
     <p class="lgn-t">${m === "register" ? "Already registered? " + link("signin", "Sign in") : m === "signin" ? link("forgot", "Forgot password?") + " · " + link("register", "Create an account") : m === "forgot" ? link("signin", "Back to sign in") : link("cancel", "Cancel")}</p>
-    ${m === "register" ? `<details class="lgn-legal"><summary>By registering you accept the terms and the privacy policy</summary><p>${TEXT.disclaimer[lang()]}</p><p>${TEXT.privacy[lang()]}</p><p>Your name and e-mail are stored in this app's Firebase account (Google). You can delete your account from the menu.</p></details>` : ""}</div>`;
+    ${m === "register" ? `<div class="lgn-note">${ic("info-circle")}<div><b>By registering you accept the terms and the privacy policy.</b><b lang="hi">रजिस्टर करने का मतलब है कि आप नियम और प्राइवेसी पॉलिसी स्वीकार करते हैं।</b><details><summary>Read / पढ़ें</summary>${["en", "hi"].map(g => `<p lang="${g}">${TEXT.disclaimer[g]}</p><p lang="${g}">${TEXT.privacy[g]}</p><p lang="${g}">${g === "en" ? "Your name and e-mail are stored in this app's Firebase account (Google). You can delete your account from the menu." : "आपका नाम और ई-मेल इस ऐप के Firebase (Google) अकाउंट में रखा जाता है। आप मेन्यू से अपना अकाउंट हटा सकते हैं।"}</p>`).join("<hr>")}</details></div></div>` : ""}</div>`;
 }
 function loginClose() { if (lgnEl) { lgnEl.remove(); lgnEl = null; } }
 async function loginSubmit() {
@@ -1562,11 +1565,19 @@ async function loginSubmit() {
   if (!email.includes("@") || !email.includes(".")) return say("Please enter your e-mail address.");
   if (mode !== "forgot" && password.length < 8) return say("The password needs at least 8 characters.");
   btn.disabled = true; say("Please wait…");
-  const done = u => { store.set("user", u); state.user = userGet(); loginClose(); render(); };
+  const remember = !!lgnEl.querySelector("#lgn-rem")?.checked;
+  const done = u => {
+    store.set("hasAccount", true);
+    try { sessionStorage.removeItem("user"); if (!remember) sessionStorage.setItem("user", JSON.stringify(u)); } catch {}
+    store.set("user", remember ? u : null); store.set("lastEmail", remember ? u.email : "");
+    // the password itself is offered to the phone's / browser's own password manager, never stored by the app
+    if (remember && window.PasswordCredential) navigator.credentials.store(new window.PasswordCredential({ id: u.email, password, name: u.name })).catch(() => {});
+    state.user = userGet() || u; loginClose(); render();
+  };
   try {
     if (mode === "forgot") { await authCall("sendOobCode", { requestType: "PASSWORD_RESET", email }).catch(e => { if (e.message !== "EMAIL_NOT_FOUND") throw e; }); btn.disabled = false; return say("If that e-mail is registered, a reset link has been sent to it."); }
     const j = await authCall(mode === "register" ? "signUp" : "signInWithPassword", { email, password, returnSecureToken: true });
-    if (mode === "delete") { await authCall("delete", { idToken: j.idToken }); store.set("user", null); state.user = null; toast("Account deleted"); loginShow("register"); render(); return; }
+    if (mode === "delete") { await authCall("delete", { idToken: j.idToken }); store.set("user", null); try { sessionStorage.removeItem("user"); } catch {} state.user = null; toast("Account deleted"); store.set("hasAccount", false); store.set("lastEmail", ""); loginShow("register"); render(); return; }
     if (mode === "register") {
       await authCall("update", { idToken: j.idToken, displayName: name }).catch(() => {});
       authCall("sendOobCode", { requestType: "VERIFY_EMAIL", idToken: j.idToken }).catch(() => {});
@@ -1583,7 +1594,7 @@ function accountRow() {
 document.addEventListener("click", e => {
   const b = e.target.closest("[data-lgn]"); if (!b) return;
   const v = b.dataset.lgn;
-  if (v === "out") { store.set("user", null); state.user = null; state.drawer = false; render(); loginShow("signin"); }
+  if (v === "out") { store.set("user", null); try { sessionStorage.removeItem("user"); } catch {} state.user = null; state.drawer = false; render(); loginShow("signin"); }
   else if (v === "delete") { state.drawer = false; render(); loginShow("delete"); }
   else if (v === "cancel") loginClose();
   else loginShow(v);
@@ -1621,7 +1632,7 @@ function onbGo(n) {
   onbEl.querySelector('[data-onb="next"]').textContent = last ? "Get started" : "Next";
   onbEl.querySelector(".onb-skip").hidden = last;
 }
-function onbDone() { store.set("onb", true); if (onbEl) { onbEl.remove(); onbEl = null; } loginShow("register"); }
+function onbDone() { store.set("onb", true); if (onbEl) { onbEl.remove(); onbEl = null; } loginShow(store.get("hasAccount", false) ? "signin" : "register"); }
 document.addEventListener("click", e => {
   const b = onbEl && e.target.closest("[data-onb]"); if (!b) return;
   const v = b.dataset.onb; if (v === "next") onbGo(onbI + 1); else if (v === "back") onbGo(onbI - 1); else if (v === "skip") onbDone();
@@ -1631,7 +1642,8 @@ document.addEventListener("keydown", e => {
   if (e.key === "ArrowRight") onbGo(onbI + 1); else if (e.key === "ArrowLeft") onbGo(onbI - 1); else if (e.key === "Escape") onbDone();
   else if (e.key === "Tab") { const f = [...onbEl.querySelectorAll("button")].filter(x => !x.hidden && !x.closest("[inert]")); if (!f.length) return; const i = f.indexOf(document.activeElement); if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); } else if (!e.shiftKey && (i === f.length - 1 || i < 0)) { e.preventDefault(); f[0].focus(); } }
 });
-const startup = () => { onbShow(); if (!onbEl) loginShow("register"); };
+const gateMode = () => store.get("hasAccount", false) ? "signin" : "register";
+const startup = () => { onbShow(); if (!onbEl) loginShow(gateMode()); };
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", startup); else startup();
 
 let ackEl = null, ackPrevFocus = null, ackLang = "en";
