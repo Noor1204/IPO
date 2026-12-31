@@ -20,12 +20,36 @@
   "sourceDoc": "RHP",
   "stale": false
  },
+ "ACOL": {
+  "status": "ok",
+  "checked": 86,
+  "ungrounded": [],
+  "issues": [],
+  "sourceDoc": "RHP",
+  "stale": false
+ },
+ "ADD": {
+  "status": "ok",
+  "checked": 59,
+  "ungrounded": [],
+  "issues": [],
+  "sourceDoc": "RHP",
+  "stale": false
+ },
  "ADROITIND": {
   "status": "ok",
   "checked": 74,
   "ungrounded": [],
   "issues": [],
   "sourceDoc": "Prospectus",
+  "stale": false
+ },
+ "AJPACK": {
+  "status": "ok",
+  "checked": 74,
+  "ungrounded": [],
+  "issues": [],
+  "sourceDoc": "RHP",
   "stale": false
  },
  "ANJALILAB": {
@@ -139,11 +163,29 @@
   "sourceDoc": "Prospectus",
   "stale": false
  },
+ "DASRA": {
+  "status": "ok",
+  "checked": 52,
+  "ungrounded": [],
+  "issues": [],
+  "sourceDoc": "RHP",
+  "stale": false
+ },
  "DSL": {
   "status": "ok",
   "checked": 66,
   "ungrounded": [],
   "issues": [],
+  "sourceDoc": "RHP",
+  "stale": false
+ },
+ "ECOFUEL": {
+  "status": "warn",
+  "checked": 54,
+  "ungrounded": [],
+  "issues": [
+   "no peer companies extracted"
+  ],
   "sourceDoc": "RHP",
   "stale": false
  },
@@ -248,6 +290,14 @@
   "ungrounded": [],
   "issues": [],
   "sourceDoc": "Prospectus",
+  "stale": false
+ },
+ "HARITIND": {
+  "status": "ok",
+  "checked": 71,
+  "ungrounded": [],
+  "issues": [],
+  "sourceDoc": "RHP",
   "stale": false
  },
  "HDFIRE": {
@@ -391,6 +441,16 @@
   "checked": 69,
   "ungrounded": [],
   "issues": [],
+  "sourceDoc": "RHP",
+  "stale": false
+ },
+ "MILEGEARS": {
+  "status": "warn",
+  "checked": 84,
+  "ungrounded": [],
+  "issues": [
+   "Mar-26: reported debt/equity 3.17 vs borrowings/net worth 2.76 (RHP debt may include leases)"
+  ],
   "sourceDoc": "RHP",
   "stale": false
  },
@@ -592,6 +652,14 @@
   "sourceDoc": "Prospectus",
   "stale": false
  },
+ "SFABTECH": {
+  "status": "ok",
+  "checked": 58,
+  "ungrounded": [],
+  "issues": [],
+  "sourceDoc": "RHP",
+  "stale": false
+ },
  "SFCTECH": {
   "status": "warn",
   "checked": 76,
@@ -635,6 +703,20 @@
   "issues": [
    "Mar-25: reported debt/equity 1.93 vs borrowings/net worth 1.40 (RHP debt may include leases)",
    "Mar-26: reported debt/equity 1.71 vs borrowings/net worth 0.93 (RHP debt may include leases)"
+  ],
+  "sourceDoc": "RHP",
+  "stale": false
+ },
+ "SHREESIDHI": {
+  "status": "fail",
+  "checked": 0,
+  "ungrounded": [],
+  "issues": [
+   "MISSING core field financials.revenue",
+   "MISSING core field financials.pat",
+   "MISSING core field financials.net_worth",
+   "no peer companies extracted",
+   "only 0 risk factors extracted"
   ],
   "sourceDoc": "RHP",
   "stale": false
@@ -699,10 +781,10 @@
  },
  "SUPREET": {
   "status": "ok",
-  "checked": 89,
+  "checked": 90,
   "ungrounded": [],
   "issues": [],
-  "sourceDoc": "RHP",
+  "sourceDoc": "Prospectus",
   "stale": false
  },
  "SVATANTRA": {
@@ -839,6 +921,14 @@
  "VPFL": {
   "status": "ok",
   "checked": 58,
+  "ungrounded": [],
+  "issues": [],
+  "sourceDoc": "RHP",
+  "stale": false
+ },
+ "WATRANA": {
+  "status": "ok",
+  "checked": 65,
   "ungrounded": [],
   "issues": [],
   "sourceDoc": "RHP",
