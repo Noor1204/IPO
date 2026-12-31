@@ -1537,7 +1537,7 @@ async function authCall(method, body) {
 }
 const initials = n => String(n || "?").split(" ").filter(Boolean).slice(0, 2).map(w => w[0].toUpperCase()).join("") || "?";
 let lgnEl = null;
-const LGN = { register: ["Create your account", "Register once, or skip and start using the app.", "Register"], signin: ["Sign in", "Welcome back.", "Sign in"], forgot: ["Reset password", "We will e-mail you a link to set a new password.", "Send link"], delete: ["Delete account", "This removes your registration for good. Enter your password to confirm.", "Delete my account"] };
+const LGN = { register: ["Create your account", "Register once, or skip for now.", "Register"], signin: ["Sign in", "Welcome back.", "Sign in"], forgot: ["Reset password", "We will e-mail you a link to set a new password.", "Send link"], delete: ["Delete account", "This removes your registration for good. Enter your password to confirm.", "Delete my account"] };
 // register / signin / forgot keep the app closed until done; delete can be cancelled
 // the acceptance line under Register: English, with a Hindi translation on tap
 const lgnLegal = g => { const hi = g === "hi"; return `<div class="lgn-terms" lang="${g}"><details class="lgn-legal"><summary>${hi ? "रजिस्टर करने पर आप नियम और प्राइवेसी पॉलिसी स्वीकार करते हैं" : "By registering you accept the terms and the privacy policy"}</summary><p>${TEXT.disclaimer[g]}</p><p>${TEXT.privacy[g]}</p><p>${hi ? "आपका नाम और ई-मेल इस ऐप के Firebase (Google) अकाउंट में रखा जाता है। आप मेन्यू से अपना अकाउंट हटा सकते हैं।" : "Your name and e-mail are stored in this app's Firebase account (Google). You can delete your account from the menu."}</p></details><button type="button" class="linkbtn" data-lgnlang="${hi ? "en" : "hi"}">${ic("language")} ${hi ? "Show in English / अंग्रेज़ी में पढ़ें" : "Translate to Hindi / हिंदी में पढ़ें"}</button></div>`; };
@@ -1601,7 +1601,7 @@ document.addEventListener("click", e => {
   if (v === "out") { store.set("user", null); try { sessionStorage.removeItem("user"); } catch {} state.user = null; state.drawer = false; render(); loginShow("signin"); }
   else if (v === "delete") { state.drawer = false; render(); loginShow("delete"); }
   else if (v === "cancel") loginClose();
-  else if (v === "skip") { store.set("skipReg", true); loginClose(); }
+  else if (v === "skip") loginClose();   // only for this time: the page comes back on the next opening until signed in
   else if (v === "open") { state.drawer = false; render(); loginShow(gateMode()); }
   else loginShow(v);
 });
@@ -1638,7 +1638,7 @@ function onbGo(n) {
   onbEl.querySelector('[data-onb="next"]').textContent = last ? "Get started" : "Next";
   onbEl.querySelector(".onb-skip").hidden = last;
 }
-function onbDone() { store.set("onb", true); if (onbEl) { onbEl.remove(); onbEl = null; } if (!store.get("skipReg", false)) loginShow(gateMode()); }
+function onbDone() { store.set("onb", true); if (onbEl) { onbEl.remove(); onbEl = null; } loginShow(gateMode()); }
 document.addEventListener("click", e => {
   const b = onbEl && e.target.closest("[data-onb]"); if (!b) return;
   const v = b.dataset.onb; if (v === "next") onbGo(onbI + 1); else if (v === "back") onbGo(onbI - 1); else if (v === "skip") onbDone();
@@ -1651,7 +1651,7 @@ document.addEventListener("keydown", e => {
 const gateMode = () => store.get("hasAccount", false) ? "signin" : "register";
 // swaps only the acceptance block, so what was already typed in the form stays
 document.addEventListener("click", e => { const b = e.target.closest("[data-lgnlang]"); if (!b) return; const box = b.closest(".lgn-terms"), open = box.querySelector("details").open; box.outerHTML = lgnLegal(b.dataset.lgnlang); if (lgnEl) lgnEl.querySelector(".lgn-terms details").open = open; });
-const startup = () => { onbShow(); if (!onbEl && !store.get("skipReg", false)) loginShow(gateMode()); };
+const startup = () => { onbShow(); if (!onbEl) loginShow(gateMode()); };
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", startup); else startup();
 
 let ackEl = null, ackPrevFocus = null, ackLang = "en";
