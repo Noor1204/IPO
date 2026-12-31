@@ -1522,7 +1522,7 @@ function render() {
 // (localStorage "lang", used by About / Privacy / the footer note) is not touched.
 // ---------- registration and sign-in: Firebase Authentication (e-mail + password) over its REST API: no SDK, and it works inside the Android app ----------
 // While apiKey is empty there is no registration at all. Once it is set, a new user has to register (or sign in) before using the app (setup: ADMIN.md).
-const AUTH = { apiKey: "" };   // the project's public "Web API key" (not a secret)
+const AUTH = { apiKey: "AIzaSyAZE6Gh0HGKJfkIpW1Ihp1olJ1rYXpRvUU" };   // the project's public "Web API key" (not a secret)
 const authOn = () => /^AIza[0-9A-Za-z_-]{35}$/.test(AUTH.apiKey);
 const userGet = () => { const u = store.get("user", null); return u && typeof u.name === "string" && typeof u.email === "string" ? { name: cleanStr(u.name).slice(0, 60), email: cleanStr(u.email).slice(0, 100) } : null; };
 state.user = userGet();
