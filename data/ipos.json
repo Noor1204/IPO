@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T18:36:35.915Z",
+ "generatedAt": "2027-01-01T00:17:20.787Z",
  "sources": [
   {
    "name": "NSE India (official): dates, price, subscription, registrar",
@@ -11,11 +11,11 @@
   },
   {
    "name": "SEBI public issues (official): DRHP / RHP filings",
-   "fetchedAt": "2026-12-31T18:36:13.826Z"
+   "fetchedAt": "2027-01-01T00:16:52.779Z"
   },
   {
    "name": "ipowatch.in + investorgain.com: GMP (unofficial, rumour data)",
-   "fetchedAt": "2026-12-31T18:35:36.846Z"
+   "fetchedAt": "2027-01-01T00:16:18.280Z"
   },
   {
    "name": "Yahoo Finance: post-listing prices",
@@ -23,6 +23,78 @@
   }
  ],
  "ipos": [
+  {
+   "symbol": "IG-1976",
+   "name": "Sobo Films Holdings",
+   "board": "SME",
+   "status": "upcoming",
+   "open": "2027-12-09",
+   "close": "2027-12-11",
+   "timeline": {
+    "open": "2027-12-09",
+    "close": "2027-12-11",
+    "allotment": "2027-12-14",
+    "refund": "2027-12-15",
+    "demat": "2027-12-15",
+    "listing": "2027-12-16"
+   },
+   "allotment": "2027-12-14",
+   "listing": "2027-12-16",
+   "datesExpected": false,
+   "priceLow": null,
+   "priceHigh": 81,
+   "lot": 1600,
+   "faceValue": null,
+   "issueShares": null,
+   "issueSizeCr": 27.8,
+   "issueType": null,
+   "maxRetailAmount": null,
+   "issueDetail": null,
+   "upiCutoff": null,
+   "bids": {
+    "total": {
+     "offered": null,
+     "bid": null,
+     "times": 1.44
+    }
+   },
+   "bidsSource": "InvestorGain (unofficial)",
+   "subsAsOn": "2027-01-01T00:16:18.280Z",
+   "subsAsOnSource": "fetched",
+   "applyAs": null,
+   "minInvestment": null,
+   "minInvestmentLots": null,
+   "contacts": null,
+   "anchorSummary": null,
+   "anchorInvestors": null,
+   "demand": null,
+   "registrar": {
+    "name": null,
+    "address": null,
+    "contact": null
+   },
+   "leadManagers": null,
+   "leadManagersList": null,
+   "sponsorBank": null,
+   "docs": {},
+   "documents": [
+    {
+     "label": "GMP & schedule page",
+     "url": "https://www.investorgain.com/ipo/sobo-films-holdings-ipo/1976/",
+     "source": "InvestorGain",
+     "kind": "link",
+     "group": "Links"
+    }
+   ],
+   "anchor": false,
+   "gmp": null,
+   "subHistory": [],
+   "listingPerf": null,
+   "checks": [],
+   "fundamentals": null,
+   "fetchedAt": "2027-01-01T00:16:18.280Z",
+   "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
+  },
   {
    "symbol": "IG-2439",
    "name": "Nexa Defence",
@@ -55,7 +127,7 @@
     "total": null
    },
    "bidsSource": "InvestorGain (unofficial)",
-   "subsAsOn": "2026-12-31T18:35:36.746Z",
+   "subsAsOn": "2027-01-01T00:16:18.267Z",
    "subsAsOnSource": "fetched",
    "applyAs": null,
    "minInvestment": null,
@@ -88,7 +160,7 @@
    "listingPerf": null,
    "checks": [],
    "fundamentals": null,
-   "fetchedAt": "2026-12-31T18:35:36.746Z",
+   "fetchedAt": "2027-01-01T00:16:18.267Z",
    "sourceNote": "Schedule from InvestorGain only (not in NSE's public API)"
   },
   {
@@ -101,12 +173,12 @@
    "timeline": {
     "open": "2026-12-28",
     "close": "2026-12-30",
-    "allotment": "2026-12-31",
-    "refund": "2027-01-01",
-    "demat": "2027-01-01",
+    "allotment": "2027-12-31",
+    "refund": "2028-01-03",
+    "demat": "2028-01-03",
     "listing": "2027-01-04"
    },
-   "allotment": "2026-12-31",
+   "allotment": "2027-12-31",
    "listing": "2027-01-04",
    "datesExpected": false,
    "priceLow": 100,
@@ -456,8 +528,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-30",
-     "other": "2026-12-30",
-     "ok": true
+     "other": "2027-12-30",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -792,12 +864,12 @@
    "timeline": {
     "open": "2026-12-28",
     "close": "2026-12-30",
-    "allotment": "2026-12-31",
-    "refund": "2027-01-01",
-    "demat": "2027-01-01",
+    "allotment": "2027-12-31",
+    "refund": "2028-01-03",
+    "demat": "2028-01-03",
     "listing": "2027-01-04"
    },
-   "allotment": "2026-12-31",
+   "allotment": "2027-12-31",
    "listing": "2027-01-04",
    "datesExpected": false,
    "priceLow": 52,
@@ -1152,8 +1224,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-30",
-     "other": "2026-12-30",
-     "ok": true
+     "other": "2027-12-30",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -1478,12 +1550,12 @@
    "timeline": {
     "open": "2026-12-28",
     "close": "2026-12-30",
-    "allotment": "2026-12-31",
-    "refund": "2027-01-01",
-    "demat": "2027-01-01",
+    "allotment": "2027-12-31",
+    "refund": "2028-01-03",
+    "demat": "2028-01-03",
     "listing": "2027-01-04"
    },
-   "allotment": "2026-12-31",
+   "allotment": "2027-12-31",
    "listing": "2027-01-04",
    "datesExpected": false,
    "priceLow": 252,
@@ -1814,8 +1886,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-30",
-     "other": "2026-12-30",
-     "ok": true
+     "other": "2027-12-30",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -2149,12 +2221,12 @@
    "timeline": {
     "open": "2026-12-28",
     "close": "2026-12-30",
-    "allotment": "2026-12-31",
-    "refund": "2027-01-01",
-    "demat": "2027-01-01",
+    "allotment": "2027-12-31",
+    "refund": "2028-01-03",
+    "demat": "2028-01-03",
     "listing": "2027-01-04"
    },
-   "allotment": "2026-12-31",
+   "allotment": "2027-12-31",
    "listing": "2027-01-04",
    "datesExpected": false,
    "priceLow": 77,
@@ -2457,8 +2529,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-30",
-     "other": "2026-12-30",
-     "ok": true
+     "other": "2027-12-30",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -2775,12 +2847,12 @@
    "timeline": {
     "open": "2026-12-22",
     "close": "2026-12-24",
-    "allotment": "2026-12-28",
-    "refund": "2026-12-29",
-    "demat": "2026-12-29",
+    "allotment": "2027-12-28",
+    "refund": "2027-12-29",
+    "demat": "2027-12-29",
     "listing": "2026-12-30"
    },
-   "allotment": "2026-12-28",
+   "allotment": "2027-12-28",
    "listing": "2026-12-30",
    "datesExpected": false,
    "priceLow": 134,
@@ -3133,8 +3205,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-24",
-     "other": "2026-12-24",
-     "ok": true
+     "other": "2027-12-24",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -3478,12 +3550,12 @@
    "timeline": {
     "open": "2026-12-22",
     "close": "2026-12-24",
-    "allotment": "2026-12-28",
-    "refund": "2026-12-29",
-    "demat": "2026-12-29",
+    "allotment": "2027-12-28",
+    "refund": "2027-12-29",
+    "demat": "2027-12-29",
     "listing": "2026-12-30"
    },
-   "allotment": "2026-12-28",
+   "allotment": "2027-12-28",
    "listing": "2026-12-30",
    "datesExpected": false,
    "priceLow": 93,
@@ -3863,8 +3935,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-24",
-     "other": "2026-12-24",
-     "ok": true
+     "other": "2027-12-24",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -4222,12 +4294,12 @@
    "timeline": {
     "open": "2026-12-22",
     "close": "2026-12-24",
-    "allotment": "2026-12-28",
-    "refund": "2026-12-29",
-    "demat": "2026-12-29",
+    "allotment": "2027-12-28",
+    "refund": "2027-12-29",
+    "demat": "2027-12-29",
     "listing": "2026-12-30"
    },
-   "allotment": "2026-12-28",
+   "allotment": "2027-12-28",
    "listing": "2026-12-30",
    "datesExpected": false,
    "priceLow": 129,
@@ -4579,8 +4651,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-24",
-     "other": "2026-12-24",
-     "ok": true
+     "other": "2027-12-24",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -5449,12 +5521,12 @@
    "timeline": {
     "open": "2026-12-18",
     "close": "2026-12-22",
-    "allotment": "2026-12-23",
-    "refund": "2026-12-24",
-    "demat": "2026-12-24",
+    "allotment": "2027-12-23",
+    "refund": "2027-12-24",
+    "demat": "2027-12-24",
     "listing": "2026-12-28"
    },
-   "allotment": "2026-12-23",
+   "allotment": "2027-12-23",
    "listing": "2026-12-28",
    "datesExpected": false,
    "priceLow": 512,
@@ -5847,8 +5919,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-22",
-     "other": "2026-12-22",
-     "ok": true
+     "other": "2027-12-22",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -6145,12 +6217,12 @@
    "timeline": {
     "open": "2026-12-18",
     "close": "2026-12-22",
-    "allotment": "2026-12-28",
-    "refund": "2026-12-29",
-    "demat": "2026-12-29",
+    "allotment": "2027-12-28",
+    "refund": "2027-12-29",
+    "demat": "2027-12-29",
     "listing": "2026-12-30"
    },
-   "allotment": "2026-12-28",
+   "allotment": "2027-12-28",
    "listing": "2026-12-30",
    "datesExpected": false,
    "priceLow": 144,
@@ -6448,8 +6520,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-22",
-     "other": "2026-12-22",
-     "ok": true
+     "other": "2027-12-22",
+     "ok": false
     }
    ],
    "fundamentals": null,
@@ -6466,12 +6538,12 @@
    "timeline": {
     "open": "2026-12-17",
     "close": "2026-12-21",
-    "allotment": "2026-12-22",
-    "refund": "2026-12-23",
-    "demat": "2026-12-23",
+    "allotment": "2027-12-22",
+    "refund": "2027-12-23",
+    "demat": "2027-12-23",
     "listing": "2026-12-24"
    },
-   "allotment": "2026-12-22",
+   "allotment": "2027-12-22",
    "listing": "2026-12-24",
    "datesExpected": false,
    "priceLow": 404,
@@ -6869,8 +6941,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-21",
-     "other": "2026-12-21",
-     "ok": true
+     "other": "2027-12-21",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -7212,12 +7284,12 @@
    "timeline": {
     "open": "2026-12-17",
     "close": "2026-12-21",
-    "allotment": "2026-12-22",
-    "refund": "2026-12-23",
-    "demat": "2026-12-23",
+    "allotment": "2027-12-22",
+    "refund": "2027-12-23",
+    "demat": "2027-12-23",
     "listing": "2026-12-24"
    },
-   "allotment": "2026-12-22",
+   "allotment": "2027-12-22",
    "listing": "2026-12-24",
    "datesExpected": false,
    "priceLow": 255,
@@ -7595,8 +7667,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-21",
-     "other": "2026-12-21",
-     "ok": true
+     "other": "2027-12-21",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -7966,12 +8038,12 @@
    "timeline": {
     "open": "2026-12-17",
     "close": "2026-12-21",
-    "allotment": "2026-12-22",
-    "refund": "2026-12-23",
-    "demat": "2026-12-23",
+    "allotment": "2027-12-22",
+    "refund": "2027-12-23",
+    "demat": "2027-12-23",
     "listing": "2026-12-24"
    },
-   "allotment": "2026-12-22",
+   "allotment": "2027-12-22",
    "listing": "2026-12-24",
    "datesExpected": false,
    "priceLow": 774,
@@ -8374,8 +8446,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-21",
-     "other": "2026-12-21",
-     "ok": true
+     "other": "2027-12-21",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -8670,12 +8742,12 @@
    "timeline": {
     "open": "2026-12-17",
     "close": "2026-12-21",
-    "allotment": "2026-12-22",
-    "refund": "2026-12-23",
-    "demat": "2026-12-23",
+    "allotment": "2027-12-22",
+    "refund": "2027-12-23",
+    "demat": "2027-12-23",
     "listing": "2026-12-24"
    },
-   "allotment": "2026-12-22",
+   "allotment": "2027-12-22",
    "listing": "2026-12-24",
    "datesExpected": false,
    "priceLow": 145,
@@ -9049,8 +9121,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-21",
-     "other": "2026-12-21",
-     "ok": true
+     "other": "2027-12-21",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -9380,12 +9452,12 @@
    "timeline": {
     "open": "2026-12-17",
     "close": "2026-12-21",
-    "allotment": "2026-12-22",
-    "refund": "2026-12-23",
-    "demat": "2026-12-23",
+    "allotment": "2027-12-22",
+    "refund": "2027-12-23",
+    "demat": "2027-12-23",
     "listing": "2026-12-24"
    },
-   "allotment": "2026-12-22",
+   "allotment": "2027-12-22",
    "listing": "2026-12-24",
    "datesExpected": false,
    "priceLow": 114,
@@ -9700,8 +9772,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-21",
-     "other": "2026-12-21",
-     "ok": true
+     "other": "2027-12-21",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -10011,12 +10083,12 @@
    "timeline": {
     "open": "2026-12-16",
     "close": "2026-12-18",
-    "allotment": "2026-12-21",
-    "refund": "2026-12-22",
-    "demat": "2026-12-22",
+    "allotment": "2027-12-21",
+    "refund": "2027-12-22",
+    "demat": "2027-12-22",
     "listing": "2026-12-23"
    },
-   "allotment": "2026-12-21",
+   "allotment": "2027-12-21",
    "listing": "2026-12-23",
    "datesExpected": false,
    "priceLow": 104,
@@ -10398,8 +10470,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-18",
-     "other": "2026-12-18",
-     "ok": true
+     "other": "2027-12-18",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -10728,12 +10800,12 @@
    "timeline": {
     "open": "2026-12-16",
     "close": "2026-12-18",
-    "allotment": "2026-12-21",
-    "refund": "2026-12-22",
-    "demat": "2026-12-22",
+    "allotment": "2027-12-21",
+    "refund": "2027-12-22",
+    "demat": "2027-12-22",
     "listing": "2026-12-23"
    },
-   "allotment": "2026-12-21",
+   "allotment": "2027-12-21",
    "listing": "2026-12-23",
    "datesExpected": false,
    "priceLow": 68,
@@ -11082,8 +11154,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-18",
-     "other": "2026-12-18",
-     "ok": true
+     "other": "2027-12-18",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -11416,12 +11488,12 @@
    "timeline": {
     "open": "2026-12-15",
     "close": "2026-12-17",
-    "allotment": "2026-12-18",
-    "refund": "2026-12-21",
-    "demat": "2026-12-21",
+    "allotment": "2027-12-18",
+    "refund": "2027-12-20",
+    "demat": "2027-12-20",
     "listing": "2026-12-22"
    },
-   "allotment": "2026-12-18",
+   "allotment": "2027-12-18",
    "listing": "2026-12-22",
    "datesExpected": false,
    "priceLow": 184,
@@ -11718,8 +11790,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-17",
-     "other": "2026-12-17",
-     "ok": true
+     "other": "2027-12-17",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -12053,12 +12125,12 @@
    "timeline": {
     "open": "2026-12-15",
     "close": "2026-12-17",
-    "allotment": "2026-12-18",
-    "refund": "2026-12-21",
-    "demat": "2026-12-21",
+    "allotment": "2027-12-18",
+    "refund": "2027-12-20",
+    "demat": "2027-12-20",
     "listing": "2026-12-22"
    },
-   "allotment": "2026-12-18",
+   "allotment": "2027-12-18",
    "listing": "2026-12-22",
    "datesExpected": false,
    "priceLow": 112,
@@ -12356,8 +12428,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-17",
-     "other": "2026-12-17",
-     "ok": true
+     "other": "2027-12-17",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -13301,12 +13373,12 @@
    "timeline": {
     "open": "2026-12-11",
     "close": "2026-12-15",
-    "allotment": "2026-12-16",
-    "refund": "2026-12-17",
-    "demat": "2026-12-17",
+    "allotment": "2027-12-16",
+    "refund": "2027-12-17",
+    "demat": "2027-12-17",
     "listing": "2026-12-18"
    },
-   "allotment": "2026-12-16",
+   "allotment": "2027-12-16",
    "listing": "2026-12-18",
    "datesExpected": false,
    "priceLow": 120,
@@ -13717,8 +13789,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-15",
-     "other": "2026-12-15",
-     "ok": true
+     "other": "2027-12-15",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -13991,12 +14063,12 @@
    "timeline": {
     "open": "2026-12-10",
     "close": "2026-12-14",
-    "allotment": "2026-12-15",
-    "refund": "2026-12-16",
-    "demat": "2026-12-16",
+    "allotment": "2027-12-15",
+    "refund": "2027-12-16",
+    "demat": "2027-12-16",
     "listing": "2026-12-17"
    },
-   "allotment": "2026-12-15",
+   "allotment": "2027-12-15",
    "listing": "2026-12-17",
    "datesExpected": false,
    "priceLow": 170,
@@ -14394,8 +14466,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-14",
-     "other": "2026-12-14",
-     "ok": true
+     "other": "2027-12-14",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -14737,12 +14809,12 @@
    "timeline": {
     "open": "2026-12-10",
     "close": "2026-12-14",
-    "allotment": "2026-12-15",
-    "refund": "2026-12-16",
-    "demat": "2026-12-16",
+    "allotment": "2027-12-15",
+    "refund": "2027-12-16",
+    "demat": "2027-12-16",
     "listing": "2026-12-17"
    },
-   "allotment": "2026-12-15",
+   "allotment": "2027-12-15",
    "listing": "2026-12-17",
    "datesExpected": false,
    "priceLow": 400,
@@ -15118,8 +15190,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-14",
-     "other": "2026-12-14",
-     "ok": true
+     "other": "2027-12-14",
+     "ok": false
     }
    ],
    "fundamentals": null,
@@ -15136,12 +15208,12 @@
    "timeline": {
     "open": "2026-12-09",
     "close": "2026-12-11",
-    "allotment": "2026-12-14",
-    "refund": "2026-12-15",
-    "demat": "2026-12-15",
+    "allotment": "2027-12-14",
+    "refund": "2027-12-15",
+    "demat": "2027-12-15",
     "listing": "2026-12-16"
    },
-   "allotment": "2026-12-14",
+   "allotment": "2027-12-14",
    "listing": "2026-12-16",
    "datesExpected": false,
    "priceLow": 333,
@@ -15499,8 +15571,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-11",
-     "other": "2026-12-11",
-     "ok": true
+     "other": "2027-12-11",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -15846,12 +15918,12 @@
    "timeline": {
     "open": "2026-12-09",
     "close": "2026-12-11",
-    "allotment": "2026-12-14",
-    "refund": "2026-12-15",
-    "demat": "2026-12-15",
+    "allotment": "2027-12-14",
+    "refund": "2027-12-15",
+    "demat": "2027-12-15",
     "listing": "2026-12-16"
    },
-   "allotment": "2026-12-14",
+   "allotment": "2027-12-14",
    "listing": "2026-12-16",
    "datesExpected": false,
    "priceLow": 101,
@@ -16158,8 +16230,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-11",
-     "other": "2026-12-11",
-     "ok": true
+     "other": "2027-12-11",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -16521,12 +16593,12 @@
    "timeline": {
     "open": "2026-12-09",
     "close": "2026-12-11",
-    "allotment": "2026-12-14",
-    "refund": "2026-12-15",
-    "demat": "2026-12-15",
+    "allotment": "2027-12-14",
+    "refund": "2027-12-15",
+    "demat": "2027-12-15",
     "listing": "2026-12-16"
    },
-   "allotment": "2026-12-14",
+   "allotment": "2027-12-14",
    "listing": "2026-12-16",
    "datesExpected": false,
    "priceLow": 123,
@@ -16903,8 +16975,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-11",
-     "other": "2026-12-11",
-     "ok": true
+     "other": "2027-12-11",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -17394,12 +17466,12 @@
    "timeline": {
     "open": "2026-12-08",
     "close": "2026-12-10",
-    "allotment": "2026-12-11",
-    "refund": "2026-12-14",
-    "demat": "2026-12-14",
+    "allotment": "2027-12-11",
+    "refund": "2027-12-13",
+    "demat": "2027-12-13",
     "listing": "2026-12-15"
    },
-   "allotment": "2026-12-11",
+   "allotment": "2027-12-11",
    "listing": "2026-12-15",
    "datesExpected": false,
    "priceLow": 225,
@@ -17786,8 +17858,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-10",
-     "other": "2026-12-10",
-     "ok": true
+     "other": "2027-12-10",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -18098,12 +18170,12 @@
    "timeline": {
     "open": "2026-12-08",
     "close": "2026-12-10",
-    "allotment": "2026-12-11",
-    "refund": "2026-12-14",
-    "demat": "2026-12-14",
+    "allotment": "2027-12-11",
+    "refund": "2027-12-13",
+    "demat": "2027-12-13",
     "listing": "2026-12-15"
    },
-   "allotment": "2026-12-11",
+   "allotment": "2027-12-11",
    "listing": "2026-12-15",
    "datesExpected": false,
    "priceLow": 211,
@@ -18448,8 +18520,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-10",
-     "other": "2026-12-10",
-     "ok": true
+     "other": "2027-12-10",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -19440,12 +19512,12 @@
    "timeline": {
     "open": "2026-12-07",
     "close": "2026-12-09",
-    "allotment": "2026-12-10",
-    "refund": "2026-12-11",
-    "demat": "2026-12-11",
+    "allotment": "2027-12-10",
+    "refund": "2027-12-13",
+    "demat": "2027-12-13",
     "listing": "2026-12-14"
    },
-   "allotment": "2026-12-10",
+   "allotment": "2027-12-10",
    "listing": "2026-12-14",
    "datesExpected": false,
    "priceLow": 66,
@@ -19747,8 +19819,8 @@
     {
      "field": "Close date",
      "nse": "2026-12-09",
-     "other": "2026-12-09",
-     "ok": true
+     "other": "2027-12-09",
+     "ok": false
     }
    ],
    "fundamentals": {
@@ -31354,12 +31426,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 78.0999984741211,
+    "dayOpen": 91,
     "ltp": 80.17,
     "exchange": "NSE",
-    "listDate": "2026-12-31",
+    "listDate": "2026-11-05",
     "asOf": "2026-12-31",
-    "dayOpenGainPct": -4.76,
+    "dayOpenGainPct": 10.98,
     "ltpGainPct": -2.23
    },
    "checks": [],
@@ -32660,12 +32732,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 431.3500061035156,
+    "dayOpen": 355.1000061035156,
     "ltp": 434.65,
     "exchange": "NSE",
-    "listDate": "2026-12-31",
+    "listDate": "2026-11-03",
     "asOf": "2026-12-31",
-    "dayOpenGainPct": 30.71,
+    "dayOpenGainPct": 7.61,
     "ltpGainPct": 31.71
    },
    "checks": [],
@@ -36085,12 +36157,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 1684.699951171875,
+    "dayOpen": 1160,
     "ltp": 1756.5,
     "exchange": "NSE",
-    "listDate": "2026-12-31",
+    "listDate": "2026-10-23",
     "asOf": "2026-12-31",
-    "dayOpenGainPct": 140.67,
+    "dayOpenGainPct": 65.71,
     "ltpGainPct": 150.93
    },
    "checks": [],
@@ -36767,12 +36839,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 711.1500244140625,
+    "dayOpen": 586,
     "ltp": 727.3,
     "exchange": "NSE",
-    "listDate": "2026-12-31",
+    "listDate": "2026-10-23",
     "asOf": "2026-12-31",
-    "dayOpenGainPct": 21.36,
+    "dayOpenGainPct": 0,
     "ltpGainPct": 24.11
    },
    "checks": [],
@@ -37479,12 +37551,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 632.4500122070312,
+    "dayOpen": 371.1499938964844,
     "ltp": 645.2,
     "exchange": "NSE",
-    "listDate": "2026-12-31",
+    "listDate": "2026-10-23",
     "asOf": "2026-12-31",
-    "dayOpenGainPct": 83.85,
+    "dayOpenGainPct": 7.89,
     "ltpGainPct": 87.56
    },
    "checks": [],
@@ -38166,12 +38238,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 234.5500030517578,
+    "dayOpen": 159.25,
     "ltp": 245.22,
     "exchange": "NSE",
-    "listDate": "2026-12-31",
+    "listDate": "2026-10-23",
     "asOf": "2026-12-31",
-    "dayOpenGainPct": 55.33,
+    "dayOpenGainPct": 5.46,
     "ltpGainPct": 62.4
    },
    "checks": [],
@@ -39351,12 +39423,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 267,
+    "dayOpen": 305,
     "ltp": 287.65,
     "exchange": "NSE",
-    "listDate": "2026-12-31",
+    "listDate": "2026-10-22",
     "asOf": "2026-12-31",
-    "dayOpenGainPct": -7.61,
+    "dayOpenGainPct": 5.54,
     "ltpGainPct": -0.47
    },
    "checks": [],
@@ -41892,12 +41964,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 113.2300033569336,
+    "dayOpen": 215,
     "ltp": 114.62,
     "exchange": "NSE",
-    "listDate": "2026-12-31",
+    "listDate": "2026-10-08",
     "asOf": "2026-12-31",
-    "dayOpenGainPct": -48.53,
+    "dayOpenGainPct": -2.27,
     "ltpGainPct": -47.9
    },
    "checks": [],
@@ -42512,12 +42584,12 @@
     }
    ],
    "listingPerf": {
-    "dayOpen": 57.66999816894531,
+    "dayOpen": 80,
     "ltp": 56.27,
     "exchange": "NSE",
-    "listDate": "2026-12-31",
+    "listDate": "2026-10-08",
     "asOf": "2026-12-31",
-    "dayOpenGainPct": -23.11,
+    "dayOpenGainPct": 6.67,
     "ltpGainPct": -24.97
    },
    "checks": [],
