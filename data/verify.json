@@ -390,6 +390,21 @@
   "sourceDoc": "Prospectus",
   "stale": false
  },
+ "LALBABA": {
+  "status": "fail",
+  "checked": 0,
+  "ungrounded": [],
+  "issues": [
+   "offer document text missing: numbers could not be grounded",
+   "MISSING core field financials.revenue",
+   "MISSING core field financials.pat",
+   "MISSING core field financials.net_worth",
+   "no peer companies extracted",
+   "only 0 risk factors extracted"
+  ],
+  "sourceDoc": null,
+  "stale": false
+ },
  "LIQVD": {
   "status": "ok",
   "checked": 75,
